@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dimensión de cada nodo del árbol del péndulo y reglas de combinación</title>
+<desc>Árbol de la fórmula del periodo del péndulo, 2 pi por la raíz cuadrada de L entre g. Cada nodo lleva su dimensión: L para la longitud, longitud por tiempo a la menos dos para g, tiempo al cuadrado para el cociente, tiempo para la raíz y el producto. A la derecha, cuatro reglas: la suma exige dimensiones iguales, el producto suma exponentes, el cociente los resta y las funciones trascendentes exigen argumento sin dimensión.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">La dimensión viaja por el árbol, de las hojas a la raíz</text>
+<g stroke="#334155" stroke-width="2">
+<line x1="300" y1="110" x2="180" y2="190"/><line x1="300" y1="110" x2="420" y2="190"/>
+<line x1="420" y1="190" x2="420" y2="270"/>
+<line x1="420" y1="270" x2="340" y2="350"/><line x1="420" y1="270" x2="500" y2="350"/>
+</g>
+<g fill="#bae6fd" stroke="#334155" stroke-width="2">
+<circle cx="300" cy="110" r="24"/><circle cx="420" cy="190" r="24"/><circle cx="420" cy="270" r="24"/>
+</g>
+<g fill="#fde68a" stroke="#334155" stroke-width="2">
+<circle cx="180" cy="190" r="24"/><circle cx="340" cy="350" r="24"/><circle cx="500" cy="350" r="24"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="300" y="118">*</text><text x="420" y="196" font-size="15">raíz</text><text x="420" y="277">/</text>
+<text x="180" y="197">2π</text><text x="340" y="357">L</text><text x="500" y="357">g</text>
+</g>
+<g font-size="15" fill="#475569">
+<text x="266" y="104" text-anchor="end">dimensión T</text>
+<text x="180" y="236" text-anchor="middle">sin dimensión</text>
+<text x="456" y="196">T</text>
+<text x="456" y="276">T²</text>
+<text x="340" y="396" text-anchor="middle">L</text>
+<text x="500" y="396" text-anchor="middle">L·T⁻²</text>
+</g>
+<text x="330" y="450" font-size="15" text-anchor="middle" fill="#0f172a">T = 2π · raíz( L / g )</text>
+<text x="330" y="474" font-size="15" text-anchor="middle" fill="#475569">L entre g: L / (L·T⁻²) = T²; la raíz da T</text>
+<text x="330" y="498" font-size="15" text-anchor="middle" fill="#475569">Con g = 9,81 y L = 1 m, T = 2,0061 s</text>
+<rect x="620" y="80" width="350" height="400" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="795" y="110" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Reglas de combinación</text>
+<g font-size="15" fill="#0f172a">
+<text x="640" y="150" font-weight="bold">Suma y resta</text>
+<text x="640" y="172" fill="#475569">Exigen dimensiones iguales;</text>
+<text x="640" y="192" fill="#475569">el resultado las conserva.</text>
+<text x="640" y="232" font-weight="bold">Producto</text>
+<text x="640" y="254" fill="#475569">Se suman los exponentes.</text>
+<text x="640" y="294" font-weight="bold">Cociente</text>
+<text x="640" y="316" fill="#475569">Se restan los exponentes.</text>
+<text x="640" y="356" font-weight="bold">Raíz cuadrada</text>
+<text x="640" y="378" fill="#475569">Se dividen los exponentes por 2.</text>
+<text x="640" y="418" font-weight="bold">sin, exp, log</text>
+<text x="640" y="440" fill="#475569">Exigen argumento sin dimensión;</text>
+<text x="640" y="460" fill="#475569">el resultado tampoco la tiene.</text>
+</g>
+</svg>

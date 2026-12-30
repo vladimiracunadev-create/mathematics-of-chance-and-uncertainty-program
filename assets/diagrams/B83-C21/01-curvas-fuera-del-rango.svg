@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro ajustes iguales dentro del rango y distintos fuera de él</title>
+<desc>Ley verdadera de saturación y tres ajustes hechos solo con datos entre 0 y 2: un polinomio de grado 3, uno de grado 5 y el modelo a por uno menos exponencial de menos b x. Dentro de la zona de datos las curvas coinciden. Después de 2, el polinomio de grado 5 se dispara hacia arriba cerca de 2,8, el de grado 3 sigue subiendo hasta 12,3 en x igual a 6, y el modelo saturante se mantiene cerca de 4,2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismos datos, mismos errores dentro del rango, futuros muy distintos</text>
+<rect x="100" y="120" width="267" height="330" fill="#bbf7d0" opacity="0.55"/>
+<line x1="100" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="120" x2="100" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="413" x2="900" y2="413" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="267" x2="900" y2="267" stroke="#cbd5e1" stroke-width="1"/>
+<text x="92" y="418" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="272" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<text x="92" y="126" font-size="16" text-anchor="end" fill="#0f172a">8</text>
+<text x="100" y="478" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="367" y="478" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="633" y="478" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="900" y="478" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">x</text>
+<text x="110" y="145" font-size="16" fill="#15803d" font-weight="bold">zona de datos</text>
+<polyline points="100,413 113,403 127,394 140,386 153,378 167,370 180,363 193,357 207,350 220,345 233,339 247,335 260,330 273,326 287,322 300,318 313,315 327,311 340,308 353,305 367,303 380,300 393,298 407,296 420,294 433,292 447,290 460,289 473,287 487,286 500,285 513,283 527,282 540,281 553,280 567,279 580,278 593,278 607,277 620,276 633,276 647,275 660,274 673,274 687,273 700,273 713,273 727,272 740,272 753,271 767,271 780,271 793,271 807,270 820,270 833,270 847,270 860,269 873,269 887,269 900,269" fill="none" stroke="#16a34a" stroke-width="4"/>
+<polyline points="100,411 113,402 127,393 140,385 153,377 167,370 180,363 193,357 207,350 220,345 233,339 247,334 260,330 273,325 287,321 300,317 313,313 327,310 340,306 353,303 367,300 380,297 393,293 407,290 420,287 433,284 447,281 460,278 473,274 487,271 500,267 513,263 527,259 540,255 553,250 567,246 580,241 593,235 607,229 620,223 633,217 647,210 660,202 673,195 687,186 700,177 713,168 727,158 740,147 753,136 767,124" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<polyline points="100,411 113,402 127,393 140,385 153,378 167,370 180,364 193,357 207,350 220,344 233,339 247,334 260,329 273,325 287,321 300,317 313,314 327,311 340,307 353,303 367,298 380,290 393,280 407,267 420,248 433,224 447,193 460,153" fill="none" stroke="#d97706" stroke-width="3"/>
+<polyline points="100,413 113,404 127,394 140,386 153,378 167,370 180,363 193,356 207,350 220,345 233,339 247,334 260,329 273,325 287,321 300,317 313,313 327,310 340,307 353,304 367,301 380,298 393,296 407,293 420,291 433,289 447,287 460,286 473,284 487,282 500,281 513,280 527,278 540,277 553,276 567,275 580,274 593,273 607,272 620,271 633,271 647,270 660,269 673,269 687,268 700,268 713,267 727,267 740,266 753,266 767,265 780,265 793,265 807,264 820,264 833,264 847,263 860,263 873,263 887,263 900,263" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="10 5"/>
+<text x="110" y="175" font-size="16" fill="#d97706" font-weight="bold">grado 5: sale del cuadro (x ≈ 2,8)</text>
+<text x="900" y="108" font-size="16" text-anchor="end" fill="#b91c1c" font-weight="bold">grado 3: llega a 12,3 en x = 6</text>
+<text x="640" y="244" font-size="16" fill="#1d4ed8" font-weight="bold">a(1 − e^(−bx)): cerca de 4,2</text>
+<text x="640" y="316" font-size="16" fill="#16a34a" font-weight="bold">ley verdadera: se acerca a 4</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos entre 0 y 2 con ruido de desviación 0,1. Los valores fuera del cuadro no se dibujan.</text>
+</svg>

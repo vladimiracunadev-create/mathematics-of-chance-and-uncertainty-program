@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Grado elegido por cada criterio en dos leyes</title>
+<desc>Tabla con el grado elegido y el error de prueba de cada criterio para la ley cuadrática, cuya verdad es el grado 2, y para la ley con término cúbico, cuya verdad es el grado 3. Las celdas verdes aciertan el grado y las rojas no.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué grado elige cada precio o criterio</text>
+<rect x="40" y="56" width="260" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="300" y="56" width="330" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="630" y="56" width="330" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="170" y="92">Criterio</text>
+<text x="465" y="82">Ley cuadrática</text>
+<text x="465" y="104" font-size="16" font-weight="normal">verdad: grado 2</text>
+<text x="795" y="82">Ley con término cúbico</text>
+<text x="795" y="104" font-size="16" font-weight="normal">verdad: grado 3</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="40" y="116" width="260" height="46" fill="#ffffff"/><rect x="300" y="116" width="330" height="46" fill="#fecaca"/><rect x="630" y="116" width="330" height="46" fill="#fecaca"/>
+<rect x="40" y="162" width="260" height="46" fill="#ffffff"/><rect x="300" y="162" width="330" height="46" fill="#fecaca"/><rect x="630" y="162" width="330" height="46" fill="#bbf7d0"/>
+<rect x="40" y="208" width="260" height="46" fill="#ffffff"/><rect x="300" y="208" width="330" height="46" fill="#bbf7d0"/><rect x="630" y="208" width="330" height="46" fill="#bbf7d0"/>
+<rect x="40" y="254" width="260" height="46" fill="#ffffff"/><rect x="300" y="254" width="330" height="46" fill="#bbf7d0"/><rect x="630" y="254" width="330" height="46" fill="#bbf7d0"/>
+<rect x="40" y="300" width="260" height="46" fill="#ffffff"/><rect x="300" y="300" width="330" height="46" fill="#bbf7d0"/><rect x="630" y="300" width="330" height="46" fill="#fecaca"/>
+<rect x="40" y="346" width="260" height="46" fill="#ffffff"/><rect x="300" y="346" width="330" height="46" fill="#fecaca"/><rect x="630" y="346" width="330" height="46" fill="#bbf7d0"/>
+<rect x="40" y="392" width="260" height="46" fill="#ffffff"/><rect x="300" y="392" width="330" height="46" fill="#fecaca"/><rect x="630" y="392" width="330" height="46" fill="#bbf7d0"/>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="56" y="146">precio 0,00 por parámetro</text>
+<text x="56" y="192">precio 0,01 por parámetro</text>
+<text x="56" y="238">precio 0,05 por parámetro</text>
+<text x="56" y="284">precio 0,20 por parámetro</text>
+<text x="56" y="330">precio 1,00 por parámetro</text>
+<text x="56" y="376">criterio bayesiano (BIC)</text>
+<text x="56" y="422">criterio de Akaike (AIC)</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="465" y="146">grado 6 · prueba 0,3712</text><text x="795" y="146">grado 6 · prueba 0,2638</text>
+<text x="465" y="192">grado 5 · prueba 0,3747</text><text x="795" y="192">grado 3 · prueba 0,2493</text>
+<text x="465" y="238">grado 2 · prueba 0,3113</text><text x="795" y="238">grado 3 · prueba 0,2493</text>
+<text x="465" y="284">grado 2 · prueba 0,3113</text><text x="795" y="284">grado 3 · prueba 0,2493</text>
+<text x="465" y="330">grado 2 · prueba 0,3113</text><text x="795" y="330">grado 2 · prueba 0,4677</text>
+<text x="465" y="376">grado 4 · prueba 0,3675</text><text x="795" y="376">grado 3 · prueba 0,2493</text>
+<text x="465" y="422">grado 5 · prueba 0,3747</text><text x="795" y="422">grado 3 · prueba 0,2493</text>
+</g>
+<text x="500" y="474" font-size="17" text-anchor="middle" fill="#0f172a">Verde: acierta el grado de la ley. Rojo: sobreajusta o recorta la ley.</text>
+<text x="500" y="506" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">Un precio muy bajo sobreajusta y uno muy alto subajusta; los criterios también fallan en una muestra</text>
+<text x="500" y="534" font-size="15" text-anchor="middle" fill="#475569">Treinta datos de entrenamiento, ruido con desviación 0,5; prueba con 400 datos nuevos.</text>
+</svg>

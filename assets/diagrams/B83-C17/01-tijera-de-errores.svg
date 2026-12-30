@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de entrenamiento, validación y prueba según el grado del polinomio</title>
+<desc>Tres curvas para los grados 2 a 8. El error de entrenamiento baja de 0,957 a 0,581. El de validación y el de prueba suben: validación de 0,838 a 1,228 y prueba de 0,878 a 1,439, con un máximo de prueba de 1,642 en el grado 7. Una línea punteada marca el piso del ruido, 0,64.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más complejidad baja el error de entrenamiento y sube el de prueba</text>
+<line x1="100" y1="480" x2="940" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="120" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="426" x2="940" y2="426" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="930" y="418" font-size="16" text-anchor="end" fill="#475569">piso del ruido 0,64</text>
+<polyline points="130,347 260,353 390,369 520,414 650,417 780,428 910,440" fill="none" stroke="#16a34a" stroke-width="3"/>
+<polyline points="130,377 260,361 390,342 520,274 650,269 780,265 910,281" fill="none" stroke="#d97706" stroke-width="3"/>
+<polyline points="130,367 260,352 390,333 520,250 650,232 780,179 910,229" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="130" cy="347" r="6" fill="#16a34a"/><circle cx="260" cy="353" r="6" fill="#16a34a"/><circle cx="390" cy="369" r="6" fill="#16a34a"/><circle cx="520" cy="414" r="6" fill="#16a34a"/><circle cx="650" cy="417" r="6" fill="#16a34a"/><circle cx="780" cy="428" r="6" fill="#16a34a"/><circle cx="910" cy="440" r="6" fill="#16a34a"/>
+<circle cx="130" cy="377" r="6" fill="#d97706"/><circle cx="260" cy="361" r="6" fill="#d97706"/><circle cx="390" cy="342" r="6" fill="#d97706"/><circle cx="520" cy="274" r="6" fill="#d97706"/><circle cx="650" cy="269" r="6" fill="#d97706"/><circle cx="780" cy="265" r="6" fill="#d97706"/><circle cx="910" cy="281" r="6" fill="#d97706"/>
+<circle cx="130" cy="367" r="6" fill="#b91c1c"/><circle cx="260" cy="352" r="6" fill="#b91c1c"/><circle cx="390" cy="333" r="6" fill="#b91c1c"/><circle cx="520" cy="250" r="6" fill="#b91c1c"/><circle cx="650" cy="232" r="6" fill="#b91c1c"/><circle cx="780" cy="179" r="6" fill="#b91c1c"/><circle cx="910" cy="229" r="6" fill="#b91c1c"/>
+<text x="130" y="508" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="260" y="508" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="390" y="508" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="520" y="508" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="650" y="508" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="780" y="508" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<text x="910" y="508" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="520" y="540" font-size="16" text-anchor="middle" fill="#0f172a">grado del polinomio (complejidad)</text>
+<text x="95" y="110" font-size="16" fill="#0f172a">error cuadrático medio</text>
+<text x="150" y="150" font-size="16" fill="#16a34a" font-weight="bold">verde: entrenamiento (24 puntos)</text>
+<text x="150" y="174" font-size="16" fill="#d97706" font-weight="bold">ámbar: validación (60 puntos)</text>
+<text x="150" y="198" font-size="16" fill="#b91c1c" font-weight="bold">rojo: prueba (1.000 puntos)</text>
+<text x="780" y="165" font-size="16" text-anchor="middle" fill="#0f172a">máximo de prueba: 1,64</text>
+</svg>

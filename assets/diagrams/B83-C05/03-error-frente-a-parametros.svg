@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de entrenamiento frente al número de parámetros en la ley cúbica</title>
+<desc>Curva en escala logarítmica del error de entrenamiento para uno a siete parámetros: 8,27, 7,01, 0,5865, 0,3015, 0,2938, 0,2930 y 0,2912. Cae con fuerza hasta cuatro parámetros y luego se aplana cerca del suelo de ruido 0,25. El modelo elegido tiene cuatro parámetros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El codo de la curva marca la complejidad razonable</text>
+<g stroke="#cbd5e1" stroke-width="1.5">
+<line x1="120" y1="120" x2="900" y2="120"/>
+<line x1="120" y1="182" x2="900" y2="182"/>
+<line x1="120" y1="263" x2="900" y2="263"/>
+<line x1="120" y1="325" x2="900" y2="325"/>
+<line x1="120" y1="387" x2="900" y2="387"/>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="112" y="125">10</text>
+<text x="112" y="187">5</text>
+<text x="112" y="268">2</text>
+<text x="112" y="330">1</text>
+<text x="112" y="392">0,5</text>
+</g>
+<line x1="120" y1="448" x2="900" y2="448" stroke="#475569" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="880" y="440" font-size="14" fill="#475569" text-anchor="end">suelo de ruido 0,25</text>
+<polyline points="150,137 260,151 370,372 480,432 590,434 700,434 810,435" fill="none" stroke="#2563eb" stroke-width="3"/>
+<g fill="#2563eb">
+<circle cx="150" cy="137" r="7"/><circle cx="260" cy="151" r="7"/><circle cx="370" cy="372" r="7"/><circle cx="590" cy="434" r="7"/><circle cx="700" cy="434" r="7"/><circle cx="810" cy="435" r="7"/>
+</g>
+<circle cx="480" cy="432" r="12" fill="#fde68a" stroke="#dc2626" stroke-width="3"/>
+<g font-size="14" text-anchor="middle" fill="#0f172a">
+<text x="150" y="122">8,27</text><text x="260" y="136">7,01</text><text x="370" y="357">0,5865</text>
+<text x="480" y="410">0,3015</text><text x="590" y="418">0,2938</text><text x="700" y="418">0,2930</text><text x="810" y="419">0,2912</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="150" y="478">1</text><text x="260" y="478">2</text><text x="370" y="478">3</text><text x="480" y="478">4</text><text x="590" y="478">5</text><text x="700" y="478">6</text><text x="810" y="478">7</text>
+<text x="480" y="504">número de parámetros (grado + 1)</text>
+</g>
+<rect x="560" y="200" width="330" height="82" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+<text x="725" y="228" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">Modelo elegido: 4 parámetros (grado 3)</text>
+<text x="725" y="252" font-size="16" text-anchor="middle" fill="#0f172a">el cuarto parámetro baja el error 0,285;</text>
+<text x="725" y="272" font-size="16" text-anchor="middle" fill="#0f172a">el quinto solo lo baja 0,0077</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Escala vertical logarítmica; treinta datos de la ley con término cúbico y ruido de desviación 0,5.</text>
+</svg>

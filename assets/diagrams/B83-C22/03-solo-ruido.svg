@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Datos de puro ruido: el error de entrenamiento baja y el de prueba sube</title>
+<desc>Gráfico de líneas para polinomios de grado 1, 2, 3 y 6 ajustados a datos que son solo ruido de varianza 1. El error de entrenamiento baja de 1,007 a 0,825. El error de prueba sube de 1,318 a 3,199. Una línea punteada marca la varianza del ruido, 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin estructura, más parámetros solo empeoran la prueba</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Datos y = 3 + ruido de desviación 1; error cuadrático medio de cada polinomio</text>
+<line x1="120" y1="100" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="410" x2="900" y2="410" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="908" y="415" font-size="16" fill="#475569">ruido = 1</text>
+<text x="108" y="475" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="108" y="355" font-size="16" text-anchor="end" fill="#0f172a">2</text>
+<text x="108" y="235" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<text x="108" y="115" font-size="16" text-anchor="end" fill="#0f172a">6</text>
+<polyline points="200,410 400,410 600,415 800,420" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="200,391 400,391 600,384 800,278" fill="none" stroke="#dc2626" stroke-width="4"/>
+<circle cx="200" cy="410" r="7" fill="#2563eb"/><circle cx="400" cy="410" r="7" fill="#2563eb"/><circle cx="600" cy="415" r="7" fill="#2563eb"/><circle cx="800" cy="420" r="7" fill="#2563eb"/>
+<circle cx="200" cy="391" r="7" fill="#dc2626"/><circle cx="400" cy="391" r="7" fill="#dc2626"/><circle cx="600" cy="384" r="7" fill="#dc2626"/><circle cx="800" cy="278" r="7" fill="#dc2626"/>
+<text x="200" y="442" font-size="16" text-anchor="middle" fill="#1d4ed8">1,007</text>
+<text x="400" y="442" font-size="16" text-anchor="middle" fill="#1d4ed8">1,005</text>
+<text x="600" y="446" font-size="16" text-anchor="middle" fill="#1d4ed8">0,924</text>
+<text x="800" y="452" font-size="16" text-anchor="middle" fill="#1d4ed8">0,825</text>
+<text x="200" y="368" font-size="16" text-anchor="middle" fill="#b91c1c">1,318</text>
+<text x="400" y="368" font-size="16" text-anchor="middle" fill="#b91c1c">1,320</text>
+<text x="600" y="362" font-size="16" text-anchor="middle" fill="#b91c1c">1,434</text>
+<text x="800" y="256" font-size="16" text-anchor="middle" fill="#b91c1c">3,199</text>
+<text x="200" y="500" font-size="16" text-anchor="middle" fill="#0f172a">grado 1</text>
+<text x="400" y="500" font-size="16" text-anchor="middle" fill="#0f172a">grado 2</text>
+<text x="600" y="500" font-size="16" text-anchor="middle" fill="#0f172a">grado 3</text>
+<text x="800" y="500" font-size="16" text-anchor="middle" fill="#0f172a">grado 6</text>
+<line x1="330" y1="528" x2="370" y2="528" stroke="#2563eb" stroke-width="4"/>
+<text x="380" y="534" font-size="16" fill="#0f172a">entrenamiento</text>
+<line x1="560" y1="528" x2="600" y2="528" stroke="#dc2626" stroke-width="4"/>
+<text x="610" y="534" font-size="16" fill="#0f172a">prueba</text>
+</svg>

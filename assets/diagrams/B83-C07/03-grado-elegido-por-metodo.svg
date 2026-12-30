@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Grado elegido por cada método en 300 conjuntos de datos</title>
+<desc>Barras agrupadas por grado de 2 a 6 con el número de veces que lo eligió cada método. El criterio de entrenamiento elige siempre el grado 6, 300 veces. La partición 30 y 10 elige el grado 2 en 131 casos y la validación cruzada de cinco pliegues en 193.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué grado elige cada método (la ley verdadera es de grado 2)</text>
+<g font-size="16" fill="#0f172a">
+<rect x="200" y="54" width="18" height="18" fill="#94a3b8"/><text x="224" y="69">error de entrenamiento</text>
+<rect x="440" y="54" width="18" height="18" fill="#f59e0b"/><text x="464" y="69">partición 30 / 10</text>
+<rect x="650" y="54" width="18" height="18" fill="#10b981"/><text x="674" y="69">validación cruzada 5</text>
+</g>
+<g stroke="#cbd5e1" stroke-width="1.5">
+<line x1="50" y1="450" x2="900" y2="450"/>
+<line x1="50" y1="340" x2="900" y2="340"/>
+<line x1="50" y1="230" x2="900" y2="230"/>
+<line x1="50" y1="120" x2="900" y2="120"/>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="44" y="455">0</text><text x="44" y="345">100</text><text x="44" y="235">200</text><text x="44" y="125">300</text>
+</g>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="114" y="306" width="44" height="144" fill="#f59e0b"/>
+<rect x="158" y="238" width="44" height="212" fill="#10b981"/>
+<rect x="274" y="383" width="44" height="67" fill="#f59e0b"/>
+<rect x="318" y="396" width="44" height="54" fill="#10b981"/>
+<rect x="434" y="420" width="44" height="30" fill="#f59e0b"/>
+<rect x="478" y="424" width="44" height="26" fill="#10b981"/>
+<rect x="594" y="406" width="44" height="44" fill="#f59e0b"/>
+<rect x="638" y="428" width="44" height="22" fill="#10b981"/>
+<rect x="710" y="120" width="44" height="330" fill="#94a3b8"/>
+<rect x="754" y="405" width="44" height="45" fill="#f59e0b"/>
+<rect x="798" y="435" width="44" height="15" fill="#10b981"/>
+</g>
+<g font-size="15" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="136" y="300">131</text><text x="180" y="232">193</text>
+<text x="296" y="377">61</text><text x="340" y="390">49</text>
+<text x="456" y="414">27</text><text x="500" y="418">24</text>
+<text x="616" y="400">40</text><text x="660" y="422">20</text>
+<text x="732" y="114">300</text><text x="776" y="399">41</text><text x="820" y="429">14</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#334155">
+<text x="92" y="443">0</text><text x="252" y="443">0</text><text x="412" y="443">0</text><text x="572" y="443">0</text>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="136" y="480">grado 2</text><text x="296" y="480">grado 3</text><text x="456" y="480">grado 4</text><text x="616" y="480">grado 5</text><text x="776" y="480">grado 6</text>
+</g>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">El entrenamiento siempre elige el grado más alto; la validación cruzada acierta más que la partición</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Nodos de un polinomio escrito de dos maneras y grado elegido según la medida</title>
+<desc>A la izquierda, líneas con el número de nodos de un polinomio de grado uno a seis escrito en forma natural, que llega a 55 nodos, y en forma de Horner, que llega a 25, junto al número de parámetros. A la derecha, una tabla del grado elegido al minimizar error más lambda por complejidad según la medida y el valor de lambda.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">La complejidad depende de cómo se escribe, y cambia la elección</text>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="90" y1="410" x2="470" y2="410"/><line x1="90" y1="350" x2="470" y2="350"/><line x1="90" y1="290" x2="470" y2="290"/>
+<line x1="90" y1="230" x2="470" y2="230"/><line x1="90" y1="170" x2="470" y2="170"/><line x1="90" y1="110" x2="470" y2="110"/>
+</g>
+<line x1="90" y1="470" x2="470" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="100" x2="90" y2="470" stroke="#334155" stroke-width="2"/>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="82" y="475">0</text><text x="82" y="415">10</text><text x="82" y="355">20</text><text x="82" y="295">30</text><text x="82" y="235">40</text><text x="82" y="175">50</text><text x="82" y="115">60</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="130" y="492">1</text><text x="190" y="492">2</text><text x="250" y="492">3</text><text x="310" y="492">4</text><text x="370" y="492">5</text><text x="430" y="492">6</text>
+</g>
+<text x="280" y="522" font-size="15" text-anchor="middle" fill="#0f172a">grado del polinomio</text>
+<text x="36" y="285" font-size="15" fill="#0f172a" text-anchor="middle" transform="rotate(-90 36 285)">nodos del árbol (o parámetros)</text>
+<polyline fill="none" stroke="#dc2626" stroke-width="3" points="130,440 190,404 250,356 310,296 370,224 430,140"/>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" points="130,440 190,416 250,392 310,368 370,344 430,320"/>
+<polyline fill="none" stroke="#16a34a" stroke-width="3" points="130,458 190,452 250,446 310,440 370,434 430,428"/>
+<g fill="#dc2626"><circle cx="130" cy="440" r="5"/><circle cx="190" cy="404" r="5"/><circle cx="250" cy="356" r="5"/><circle cx="310" cy="296" r="5"/><circle cx="370" cy="224" r="5"/><circle cx="430" cy="140" r="5"/></g>
+<g fill="#2563eb"><circle cx="190" cy="416" r="5"/><circle cx="250" cy="392" r="5"/><circle cx="310" cy="368" r="5"/><circle cx="370" cy="344" r="5"/><circle cx="430" cy="320" r="5"/></g>
+<g fill="#16a34a"><circle cx="130" cy="458" r="5"/><circle cx="190" cy="452" r="5"/><circle cx="250" cy="446" r="5"/><circle cx="310" cy="440" r="5"/><circle cx="370" cy="434" r="5"/><circle cx="430" cy="428" r="5"/></g>
+<g font-size="14" font-weight="bold">
+<text x="190" y="128" fill="#dc2626">forma natural: 55 nodos</text>
+<text x="344" y="312" fill="#2563eb" text-anchor="end">Horner: 25</text>
+<text x="330" y="458" fill="#16a34a">parámetros: 7</text>
+</g>
+<text x="280" y="86" font-size="15" text-anchor="middle" fill="#475569">Mismo polinomio, tres maneras de medirlo</text>
+<rect x="520" y="100" width="450" height="320" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="745" y="130" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Grado elegido al minimizar error + lambda por complejidad</text>
+<text x="745" y="152" font-size="14" text-anchor="middle" fill="#475569">Datos sintéticos de 2x² + 1 con ruido; el grado verdadero es 2</text>
+<rect x="540" y="168" width="410" height="36" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<g font-size="15" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="590" y="192">lambda</text><text x="690" y="192">parámetros</text><text x="800" y="192">Horner</text><text x="905" y="192">natural</text>
+</g>
+<g stroke="#334155" stroke-width="1" fill="#ffffff">
+<rect x="540" y="204" width="410" height="34"/><rect x="540" y="238" width="410" height="34"/><rect x="540" y="272" width="410" height="34"/><rect x="540" y="306" width="410" height="34"/><rect x="540" y="340" width="410" height="34"/>
+</g>
+<rect x="640" y="204" width="100" height="68" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<rect x="750" y="204" width="100" height="34" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="590" y="227">0,0003</text><text x="690" y="227" font-weight="bold">3</text><text x="800" y="227" font-weight="bold">3</text><text x="905" y="227">2</text>
+<text x="590" y="261">0,001</text><text x="690" y="261" font-weight="bold">3</text><text x="800" y="261">2</text><text x="905" y="261">2</text>
+<text x="590" y="295">0,003</text><text x="690" y="295">2</text><text x="800" y="295">2</text><text x="905" y="295">2</text>
+<text x="590" y="329">0,01</text><text x="690" y="329">2</text><text x="800" y="329">2</text><text x="905" y="329">2</text>
+<text x="590" y="363">0,03</text><text x="690" y="363">2</text><text x="800" y="363">2</text><text x="905" y="363">2</text>
+</g>
+<text x="745" y="400" font-size="14" text-anchor="middle" fill="#475569">Con lambda pequeña, la medida decide si se elige 2 o 3.</text>
+<text x="500" y="545" font-size="15" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Declara la medida y el lambda antes de ver el resultado.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árboles que superan el filtro dimensional</title>
+<desc>Barras en escala logarítmica para uno, dos y tres operadores. Con tres operadores hay 81.920 árboles, 16.328 son dimensionalmente consistentes y 358 tienen dimensión de tiempo al cuadrado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El filtro dimensional descarta casi todo el espacio</text>
+<g font-size="16" fill="#0f172a">
+<rect x="210" y="56" width="18" height="18" fill="#7c5cff"/><text x="234" y="71">todos los árboles</text>
+<rect x="420" y="56" width="18" height="18" fill="#f59e0b"/><text x="444" y="71">consistentes</text>
+<rect x="590" y="56" width="18" height="18" fill="#10b981"/><text x="614" y="71">con dimensión T al cuadrado</text>
+</g>
+<g stroke="#cbd5e1" stroke-width="1.5">
+<line x1="130" y1="470" x2="900" y2="470"/>
+<line x1="130" y1="400" x2="900" y2="400"/>
+<line x1="130" y1="330" x2="900" y2="330"/>
+<line x1="130" y1="260" x2="900" y2="260"/>
+<line x1="130" y1="190" x2="900" y2="190"/>
+<line x1="130" y1="120" x2="900" y2="120"/>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="122" y="475">1</text>
+<text x="122" y="405">10</text>
+<text x="122" y="335">100</text>
+<text x="122" y="265">1.000</text>
+<text x="122" y="195">10.000</text>
+<text x="122" y="125">100.000</text>
+</g>
+<g>
+<rect x="195" y="344" width="50" height="126" fill="#7c5cff"/>
+<rect x="250" y="358" width="50" height="112" fill="#f59e0b"/>
+<rect x="305" y="466" width="50" height="4" fill="#10b981"/>
+<rect x="445" y="238" width="50" height="232" fill="#7c5cff"/>
+<rect x="500" y="270" width="50" height="200" fill="#f59e0b"/>
+<rect x="555" y="386" width="50" height="84" fill="#10b981"/>
+<rect x="695" y="126" width="50" height="344" fill="#7c5cff"/>
+<rect x="750" y="175" width="50" height="295" fill="#f59e0b"/>
+<rect x="805" y="291" width="50" height="179" fill="#10b981"/>
+</g>
+<g font-size="14" fill="#0f172a" text-anchor="middle">
+<text x="220" y="338">64</text><text x="275" y="352">40</text><text x="330" y="460">1</text>
+<text x="470" y="232">2.048</text><text x="525" y="264">728</text><text x="580" y="380">16</text>
+<text x="720" y="120">81.920</text><text x="775" y="169">16.328</text><text x="830" y="285">358</text>
+</g>
+<g font-size="17" fill="#0f172a" text-anchor="middle">
+<text x="275" y="497">1 operador</text>
+<text x="525" y="497">2 operadores</text>
+<text x="775" y="497">3 operadores</text>
+</g>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">Con tres operadores solo 358 de 81.920 árboles (0,44 %) tienen la dimensión pedida</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Número de nodos frente a coste ponderado de diez expresiones</title>
+<desc>Gráfico de puntos con el número de nodos en el eje horizontal y el coste ponderado por operador en el vertical. La función seno tiene 2 nodos y coste 5, más que x por x menos 1, que tiene 5 nodos y coste 3. La exponencial de 2 por el logaritmo de x tiene 5 nodos y coste 12.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos medidas, dos ordenaciones</text>
+<text x="500" y="62" font-size="15" text-anchor="middle" fill="#475569">Cada punto es una expresión; el coste pondera los operadores (suma 1, producto 2, potencia 4, seno 5)</text>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="235" y1="100" x2="235" y2="470"/><line x1="302" y1="100" x2="302" y2="470"/><line x1="370" y1="100" x2="370" y2="470"/><line x1="437" y1="100" x2="437" y2="470"/>
+<line x1="505" y1="100" x2="505" y2="470"/><line x1="572" y1="100" x2="572" y2="470"/>
+<line x1="100" y1="413" x2="640" y2="413"/><line x1="100" y1="356" x2="640" y2="356"/><line x1="100" y1="299" x2="640" y2="299"/>
+<line x1="100" y1="242" x2="640" y2="242"/><line x1="100" y1="185" x2="640" y2="185"/><line x1="100" y1="128" x2="640" y2="128"/>
+</g>
+<line x1="100" y1="470" x2="640" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="235" y="492">2</text><text x="302" y="492">3</text><text x="370" y="492">4</text><text x="437" y="492">5</text><text x="505" y="492">6</text><text x="572" y="492">7</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="92" y="418">2</text><text x="92" y="361">4</text><text x="92" y="304">6</text><text x="92" y="247">8</text><text x="92" y="190">10</text><text x="92" y="133">12</text>
+</g>
+<text x="370" y="522" font-size="15" text-anchor="middle" fill="#0f172a">número de nodos</text>
+<text x="40" y="285" font-size="15" fill="#0f172a" text-anchor="middle" transform="rotate(-90 40 285)">coste ponderado</text>
+<g fill="#2563eb">
+<circle cx="302" cy="413" r="7"/>
+<circle cx="302" cy="356" r="7"/>
+<circle cx="235" cy="413" r="7"/>
+<circle cx="572" cy="356" r="7"/>
+<circle cx="437" cy="385" r="7"/>
+<circle cx="235" cy="299" r="7"/>
+<circle cx="437" cy="128" r="7"/>
+<circle cx="572" cy="299" r="7"/>
+<circle cx="437" cy="299" r="7"/>
+</g>
+<g font-size="14" fill="#0f172a">
+<text x="312" y="430">x*x</text>
+<text x="312" y="351">x^2 (potencia)</text>
+<text x="188" y="418" text-anchor="end">sq(x)</text>
+<text x="582" y="351">(x+1)*(x-1)</text>
+<text x="447" y="405">x*x-1 y 2*x+1</text>
+<text x="205" y="294" text-anchor="end">sin(x)</text>
+<text x="447" y="123">exp(2*log(x))</text>
+<text x="582" y="294">x/(1+x*x)</text>
+<text x="447" y="294">3,14*x^2,72</text>
+</g>
+<rect x="680" y="110" width="290" height="340" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<g font-size="14" fill="#475569">
+<text x="696" y="140" font-weight="bold" fill="#0f172a" font-size="16">Qué se ve</text>
+<text x="696" y="172">sin(x) tiene 2 nodos y coste 5;</text>
+<text x="696" y="192">x*x-1 tiene 5 nodos y coste 3.</text>
+<text x="696" y="212">Por nodos gana el seno; por</text>
+<text x="696" y="232">coste, la resta.</text>
+<text x="696" y="268">exp(2*log(x)) tiene los mismos</text>
+<text x="696" y="288">5 nodos que x*x-1 y cuatro veces</text>
+<text x="696" y="308">su coste.</text>
+<text x="696" y="344">De 45 pares de expresiones,</text>
+<text x="696" y="364">10 quedan ordenados al revés</text>
+<text x="696" y="384">por nodos y por coste.</text>
+<text x="696" y="420">No hay una medida correcta:</text>
+<text x="696" y="440">hay que decir cuál se usa.</text>
+</g>
+</svg>

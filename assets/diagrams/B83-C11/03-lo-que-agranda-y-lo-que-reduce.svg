@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Lo que agranda el espacio de expresiones y lo que lo reduce</title>
+<desc>Dos columnas. A la izquierda, tres decisiones que agrandan el espacio con las cifras del laboratorio para seis operadores: añadir una variable, añadir operadores unarios y subir el tamaño. A la derecha, tres recursos que lo reducen: fijar el menú, identificar árboles equivalentes y guiar la búsqueda.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que agranda el espacio y lo que lo reduce</text>
+<rect x="30" y="64" width="450" height="40" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="255" y="91" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Lo agranda</text>
+<rect x="520" y="64" width="450" height="40" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="745" y="91" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Lo reduce</text>
+<rect x="30" y="120" width="450" height="110" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="46" y="148" font-size="16" fill="#0f172a" font-weight="bold">Una variable más (y)</text>
+<text x="46" y="176" font-size="15" fill="#0f172a">Con k = 6, de 69.206.016 a</text>
+<text x="46" y="198" font-size="15" fill="#0f172a">1.182.449.664 expresiones: unas 17 veces más.</text>
+<rect x="30" y="244" width="450" height="110" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="46" y="272" font-size="16" fill="#0f172a" font-weight="bold">Tres operadores unarios más</text>
+<text x="46" y="300" font-size="15" fill="#0f172a">Con k = 6, de 69.206.016 a 219.634.338:</text>
+<text x="46" y="322" font-size="15" fill="#0f172a">unas 3,2 veces más.</text>
+<rect x="30" y="368" width="450" height="110" rx="10" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+<text x="46" y="396" font-size="16" fill="#0f172a" font-weight="bold">Un operador más en el tamaño</text>
+<text x="46" y="424" font-size="15" fill="#0f172a">De k = 6 a k = 8, de 69.206.016 a</text>
+<text x="46" y="446" font-size="15" fill="#0f172a">47.982.837.760: unas 693 veces más.</text>
+<rect x="520" y="120" width="450" height="110" rx="10" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+<text x="536" y="148" font-size="16" fill="#0f172a" font-weight="bold">Un menú corto, justificado</text>
+<text x="536" y="176" font-size="15" fill="#0f172a">Solo los operadores que el problema pide.</text>
+<text x="536" y="198" font-size="15" fill="#0f172a">Con tres operadores y k = 6 quedan 12.317.184,</text>
+<text x="536" y="218" font-size="15" fill="#0f172a">menos de una quinta parte.</text>
+<rect x="520" y="244" width="450" height="110" rx="10" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+<text x="536" y="272" font-size="16" fill="#0f172a" font-weight="bold">Identificar árboles equivalentes</text>
+<text x="536" y="300" font-size="15" fill="#0f172a">Con cuatro operadores, 114.688 árboles</text>
+<text x="536" y="322" font-size="15" fill="#0f172a">dan solo 1.049 funciones distintas</text>
+<text x="536" y="342" font-size="15" fill="#0f172a">en los cinco puntos de prueba.</text>
+<rect x="520" y="368" width="450" height="110" rx="10" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+<text x="536" y="396" font-size="16" fill="#0f172a" font-weight="bold">Búsqueda guiada</text>
+<text x="536" y="424" font-size="15" fill="#0f172a">Evolución, poda y reglas de formación:</text>
+<text x="536" y="446" font-size="15" fill="#0f172a">no recorren todo, visitan lo prometedor.</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#475569">Ninguna reducción garantiza que la ley buscada esté en el espacio que queda.</text>
+</svg>

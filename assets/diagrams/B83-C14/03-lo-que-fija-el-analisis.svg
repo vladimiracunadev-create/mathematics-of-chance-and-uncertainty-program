@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué fija el análisis dimensional y qué deja abierto</title>
+<desc>Esquema de tres columnas. Primera: cinco variables m, L, g, v y T con rango dimensional 3, de lo que resultan 2 grupos adimensionales. Segunda: el grupo T al cuadrado por g entre L, que debe ser una constante. Tercera: lo que queda abierto, el valor de la constante, que para el péndulo pequeño es 2 pi al cuadrado, 39,4784, y que solo los datos o una teoría pueden fijar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Las unidades fijan la forma; la constante la fijan los datos</text>
+<rect x="30" y="80" width="290" height="360" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="355" y="80" width="290" height="360" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="80" width="290" height="360" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<g font-size="17" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="175" y="112">1. Contar</text><text x="500" y="112">2. Agrupar</text><text x="825" y="112">3. Lo que queda abierto</text>
+</g>
+<g font-size="15" fill="#0f172a">
+<text x="48" y="150">Variables: m, L, g, v, T</text>
+<text x="48" y="176">Dimensiones base: M, L, T</text>
+<text x="48" y="202">Rango de la matriz: 3</text>
+<text x="48" y="238" font-weight="bold">5 − 3 = 2 grupos</text>
+<text x="48" y="262" fill="#475569">sin dimensión e independientes</text>
+<text x="48" y="304">v² / (L·g)</text>
+<text x="48" y="328">T² · g / L</text>
+<text x="48" y="366" fill="#475569">La masa m no aparece en</text>
+<text x="48" y="388" fill="#475569">ningún grupo: la fórmula</text>
+<text x="48" y="410" fill="#475569">no puede depender de ella.</text>
+</g>
+<g font-size="15" fill="#0f172a">
+<text x="373" y="150">Del segundo grupo:</text>
+<text x="373" y="190" font-size="17" font-weight="bold">T² · g / L = Π</text>
+<text x="373" y="230">Despejando T:</text>
+<text x="373" y="266" font-size="17" font-weight="bold">T = raíz(Π) · raíz(L / g)</text>
+<text x="373" y="310" fill="#475569">La raíz de L entre g y la</text>
+<text x="373" y="332" fill="#475569">proporcionalidad quedan fijadas</text>
+<text x="373" y="354" fill="#475569">sin medir nada, solo con las</text>
+<text x="373" y="376" fill="#475569">unidades de cada variable.</text>
+</g>
+<g font-size="15" fill="#0f172a">
+<text x="698" y="150">Π es un número sin dimensión</text>
+<text x="698" y="172">que el análisis no determina.</text>
+<text x="698" y="212">Péndulo pequeño:</text>
+<text x="698" y="238" font-size="17" font-weight="bold">Π = (2π)² = 39,4784</text>
+<text x="698" y="278" fill="#475569">Se obtiene con una teoría o</text>
+<text x="698" y="300" fill="#475569">se estima ajustando datos.</text>
+<text x="698" y="340">Tampoco decide entre</text>
+<text x="698" y="362">fórmulas con las mismas</text>
+<text x="698" y="384">dimensiones, como sin(Π)</text>
+<text x="698" y="406">frente a Π.</text>
+</g>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Una fórmula puede respetar las unidades y ser falsa.</text>
+<text x="500" y="512" font-size="15" text-anchor="middle" fill="#475569">La consistencia dimensional es una condición necesaria, no suficiente.</text>
+</svg>

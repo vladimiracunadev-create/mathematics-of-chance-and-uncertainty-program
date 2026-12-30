@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Errores de una parábola según el número de datos</title>
+<desc>Gráfico de líneas para 6, 10, 30, 100 y 1.000 datos. El error de prueba baja de 0,3277 a 0,2505 acercándose al suelo de ruido 0,25 desde arriba; el error de entrenamiento oscila entre 0,0748 y 0,2433.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con más datos, la predicción se acerca al suelo desde arriba</text>
+<g font-size="16" fill="#0f172a">
+<circle cx="250" cy="66" r="7" fill="#2563eb"/><text x="266" y="72">error de entrenamiento</text>
+<circle cx="520" cy="66" r="7" fill="#dc2626"/><text x="536" y="72">error de prueba (20.000 datos nuevos)</text>
+</g>
+<g stroke="#cbd5e1" stroke-width="1.5">
+<line x1="120" y1="450" x2="900" y2="450"/>
+<line x1="120" y1="370" x2="900" y2="370"/>
+<line x1="120" y1="290" x2="900" y2="290"/>
+<line x1="120" y1="210" x2="900" y2="210"/>
+<line x1="120" y1="130" x2="900" y2="130"/>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="112" y="455">0,0</text>
+<text x="112" y="375">0,1</text>
+<text x="112" y="295">0,2</text>
+<text x="112" y="215">0,3</text>
+<text x="112" y="135">0,4</text>
+</g>
+<line x1="120" y1="250" x2="900" y2="250" stroke="#475569" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="126" y="243" font-size="14" fill="#475569">suelo de ruido 0,25</text>
+<polyline points="160,302 330,390 500,263 670,307 840,255" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="160,188 330,179 500,235 670,246 840,250" fill="none" stroke="#dc2626" stroke-width="3"/>
+<g fill="#2563eb">
+<circle cx="160" cy="302" r="7"/><circle cx="330" cy="390" r="7"/><circle cx="500" cy="263" r="7"/><circle cx="670" cy="307" r="7"/><circle cx="840" cy="255" r="7"/>
+</g>
+<g fill="#dc2626">
+<circle cx="160" cy="188" r="7"/><circle cx="330" cy="179" r="7"/><circle cx="500" cy="235" r="7"/><circle cx="670" cy="246" r="7"/><circle cx="840" cy="250" r="7"/>
+</g>
+<g font-size="14" text-anchor="middle" fill="#1e3a8a">
+<text x="160" y="328">0,1845</text><text x="330" y="416">0,0748</text><text x="500" y="289">0,2337</text><text x="670" y="333">0,1787</text><text x="840" y="281">0,2433</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#7f1d1d">
+<text x="160" y="170">0,3277</text><text x="330" y="161">0,3389</text><text x="500" y="217">0,2683</text><text x="670" y="228">0,2555</text><text x="840" y="232">0,2505</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="160" y="480">6 datos</text><text x="330" y="480">10 datos</text><text x="500" y="480">30 datos</text><text x="670" y="480">100 datos</text><text x="840" y="480">1.000 datos</text>
+</g>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">El exceso sobre el suelo es del orden de σ² k / n: 0,0075 con 100 datos y 0,00075 con 1.000</text>
+<text x="500" y="546" font-size="15" text-anchor="middle" fill="#475569">Parábola ajustada (k = 3) a la ley 2x² + 1 con ruido de desviación 0,5; una muestra por tamaño.</text>
+</svg>

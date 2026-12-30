@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árboles con la dimensión de cada nodo</title>
+<desc>A la izquierda, el árbol de la raíz cuadrada de l entre g con las dimensiones L, L por T a la menos dos, T al cuadrado y T, que es consistente. A la derecha, el árbol que suma una longitud con una masa, que es inconsistente porque las dimensiones difieren.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las dimensiones se calculan de las hojas a la raíz</text>
+<line x1="500" y1="60" x2="500" y2="540" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="250" y="84" font-size="20" text-anchor="middle" fill="#15803d" font-weight="bold">Consistente: raíz de (l / g)</text>
+<text x="750" y="84" font-size="20" text-anchor="middle" fill="#b91c1c" font-weight="bold">Inconsistente: l + m</text>
+<g stroke="#334155" stroke-width="2.5" fill="none">
+<line x1="250" y1="120" x2="250" y2="230"/>
+<line x1="250" y1="230" x2="150" y2="360"/>
+<line x1="250" y1="230" x2="350" y2="360"/>
+<line x1="750" y1="210" x2="650" y2="360"/>
+<line x1="750" y1="210" x2="850" y2="360"/>
+</g>
+<g stroke="#334155" stroke-width="2.5">
+<circle cx="250" cy="120" r="30" fill="#bae6fd"/>
+<circle cx="250" cy="230" r="30" fill="#bae6fd"/>
+<circle cx="150" cy="360" r="30" fill="#fde68a"/>
+<circle cx="350" cy="360" r="30" fill="#fde68a"/>
+<circle cx="750" cy="210" r="30" fill="#fecaca"/>
+<circle cx="650" cy="360" r="30" fill="#fde68a"/>
+<circle cx="850" cy="360" r="30" fill="#fde68a"/>
+</g>
+<g font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="250" y="129">√</text>
+<text x="250" y="239">÷</text>
+<text x="150" y="369">l</text>
+<text x="350" y="369">g</text>
+<text x="750" y="219">+</text>
+<text x="650" y="369">l</text>
+<text x="850" y="369">m</text>
+</g>
+<g font-size="16" fill="#0f172a">
+<text x="292" y="115">T</text>
+<text x="292" y="136">(0, 0, 1)</text>
+<text x="292" y="225">T al cuadrado</text>
+<text x="292" y="246">(0, 0, 2)</text>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="150" y="418">L</text>
+<text x="150" y="440">(0, 1, 0)</text>
+<text x="350" y="418">L / T al cuadrado</text>
+<text x="350" y="440">(0, 1, −2)</text>
+<text x="650" y="418">L</text>
+<text x="650" y="440">(0, 1, 0)</text>
+<text x="850" y="418">M</text>
+<text x="850" y="440">(1, 0, 0)</text>
+</g>
+<text x="750" y="150" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">Error: se suman</text>
+<text x="750" y="172" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">dimensiones distintas</text>
+<text x="250" y="490" font-size="17" text-anchor="middle" fill="#15803d" font-weight="bold">El resultado tiene dimensión de tiempo</text>
+<text x="750" y="490" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">Se descarta sin mirar ningún dato</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Vector de exponentes (M, L, T): el producto suma vectores, el cociente los resta, la raíz los divide por 2.</text>
+</svg>

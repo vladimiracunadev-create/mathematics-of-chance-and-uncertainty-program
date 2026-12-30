@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recuperación de la estructura según el ruido y el número de datos</title>
+<desc>Dos paneles de líneas. Eje horizontal: ruido relativo 0,01; 0,05; 0,2; 0,5; 1. Eje vertical: porcentaje de repeticiones que recuperan la estructura exacta. Con 40 datos: L1 90, 92, 88, 68, 32; L2 88, 82, 78, 65, 38; L3 92, 62, 20, 8, 0; L4 72, 42, 10, 0, 0. Con 200 datos: L1 95, 92, 92, 92, 60; L2 95, 92, 95, 85, 55; L3 95, 88, 55, 10, 5; L4 92, 75, 42, 0, 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Recuperar la ley exacta: ruido, datos y complejidad</text>
+<text x="270" y="78" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 40 datos</text>
+<text x="730" y="78" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 200 datos</text>
+<line x1="80" y1="100" x2="80" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="400" x2="470" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="100" x2="540" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="540" y1="400" x2="930" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="250" x2="470" y2="250" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="540" y1="250" x2="930" y2="250" stroke="#cbd5e1" stroke-width="1"/>
+<text x="70" y="406" font-size="14" text-anchor="end" fill="#0f172a">0 %</text>
+<text x="70" y="256" font-size="14" text-anchor="end" fill="#0f172a">50 %</text>
+<text x="70" y="106" font-size="14" text-anchor="end" fill="#0f172a">100 %</text>
+<text x="530" y="406" font-size="14" text-anchor="end" fill="#0f172a">0 %</text>
+<text x="530" y="256" font-size="14" text-anchor="end" fill="#0f172a">50 %</text>
+<text x="530" y="106" font-size="14" text-anchor="end" fill="#0f172a">100 %</text>
+<polyline points="110,130 190,124 270,136 350,196 430,304" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+<polyline points="110,136 190,154 270,166 350,205 430,286" fill="none" stroke="#16a34a" stroke-width="3.5"/>
+<polyline points="110,124 190,214 270,340 350,376 430,400" fill="none" stroke="#d97706" stroke-width="3.5"/>
+<polyline points="110,184 190,274 270,370 350,400 430,400" fill="none" stroke="#dc2626" stroke-width="3.5"/>
+<polyline points="570,115 650,124 730,124 810,124 890,220" fill="none" stroke="#2563eb" stroke-width="3.5"/>
+<polyline points="570,115 650,124 730,115 810,145 890,235" fill="none" stroke="#16a34a" stroke-width="3.5"/>
+<polyline points="570,115 650,136 730,235 810,370 890,385" fill="none" stroke="#d97706" stroke-width="3.5"/>
+<polyline points="570,124 650,175 730,274 810,400 890,400" fill="none" stroke="#dc2626" stroke-width="3.5"/>
+<text x="110" y="424" font-size="14" text-anchor="middle" fill="#0f172a">0,01</text>
+<text x="190" y="424" font-size="14" text-anchor="middle" fill="#0f172a">0,05</text>
+<text x="270" y="424" font-size="14" text-anchor="middle" fill="#0f172a">0,2</text>
+<text x="350" y="424" font-size="14" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="430" y="424" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<text x="570" y="424" font-size="14" text-anchor="middle" fill="#0f172a">0,01</text>
+<text x="650" y="424" font-size="14" text-anchor="middle" fill="#0f172a">0,05</text>
+<text x="730" y="424" font-size="14" text-anchor="middle" fill="#0f172a">0,2</text>
+<text x="810" y="424" font-size="14" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="890" y="424" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<text x="270" y="448" font-size="16" text-anchor="middle" fill="#475569">ruido relativo a la señal</text>
+<text x="730" y="448" font-size="16" text-anchor="middle" fill="#475569">ruido relativo a la señal</text>
+<line x1="90" y1="488" x2="130" y2="488" stroke="#2563eb" stroke-width="4"/>
+<text x="138" y="494" font-size="16" fill="#0f172a">L1: 1+2x²</text>
+<line x1="290" y1="488" x2="330" y2="488" stroke="#16a34a" stroke-width="4"/>
+<text x="338" y="494" font-size="16" fill="#0f172a">L2: 2+3·exp(−x)</text>
+<line x1="90" y1="522" x2="130" y2="522" stroke="#d97706" stroke-width="4"/>
+<text x="138" y="528" font-size="16" fill="#0f172a">L3: 1+1,5x+2·sin(x)</text>
+<line x1="450" y1="522" x2="490" y2="522" stroke="#dc2626" stroke-width="4"/>
+<text x="498" y="528" font-size="16" fill="#0f172a">L4: 2x²−3·log(x)+1</text>
+<text x="700" y="494" font-size="16" fill="#475569">Más términos en la ley, más frágil.</text>
+<text x="700" y="528" font-size="16" fill="#475569">Más datos, más tolerancia al ruido.</text>
+</svg>

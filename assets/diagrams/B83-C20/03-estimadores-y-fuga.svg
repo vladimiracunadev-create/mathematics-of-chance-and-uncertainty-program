@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres estimadores del error y el efecto de una división mal hecha</title>
+<desc>Panel izquierdo: desviación típica del error de estimación para tres métodos: error de entrenamiento 0,277 con sesgo menos 0,207; reserva de 10 puntos 0,530 con sesgo 0,027; validación cruzada de 5 bloques 0,350 con sesgo 0,042. Panel derecho: error de un vecino temporal con división al azar 0,018 y con división pasado a futuro 1,507.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Estimar el error: sesgo, dispersión y fugas</text>
+<text x="260" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dispersión del error de estimación</text>
+<line x1="50" y1="400" x2="470" y2="400" stroke="#334155" stroke-width="2"/>
+<rect x="80" y="303" width="90" height="97" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="200" y="215" width="90" height="185" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="320" y="277" width="90" height="123" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="125" y="293" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,277</text>
+<text x="245" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,530</text>
+<text x="365" y="267" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,350</text>
+<text x="125" y="428" font-size="16" text-anchor="middle" fill="#0f172a">entrenamiento</text>
+<text x="245" y="428" font-size="16" text-anchor="middle" fill="#0f172a">reserva de 10</text>
+<text x="365" y="428" font-size="16" text-anchor="middle" fill="#0f172a">validación</text>
+<text x="365" y="448" font-size="16" text-anchor="middle" fill="#0f172a">cruzada de 5</text>
+<text x="125" y="480" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">sesgo −0,207</text>
+<text x="245" y="480" font-size="16" text-anchor="middle" fill="#0f172a">sesgo +0,027</text>
+<text x="365" y="480" font-size="16" text-anchor="middle" fill="#0f172a">sesgo +0,042</text>
+<text x="740" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Serie temporal: dos divisiones</text>
+<line x1="540" y1="400" x2="950" y2="400" stroke="#334155" stroke-width="2"/>
+<rect x="590" y="396" width="100" height="4" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="780" y="99" width="100" height="301" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="640" y="385" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,018</text>
+<text x="830" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,507</text>
+<text x="640" y="428" font-size="16" text-anchor="middle" fill="#0f172a">al azar</text>
+<text x="830" y="428" font-size="16" text-anchor="middle" fill="#0f172a">pasado → futuro</text>
+<text x="740" y="470" font-size="16" text-anchor="middle" fill="#0f172a">varianza de la serie: 0,653</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Izquierda: 300 repeticiones, modelo parabólico con 30 puntos. Derecha: modelo de un vecino temporal, 400 instantes.</text>
+</svg>

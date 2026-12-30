@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error absoluto según la distancia al borde de los datos</title>
+<desc>Gráfico con escala logarítmica en el eje vertical. El error de la parábola crece de 0,19 a 0,84 al alejarse cuatro unidades del borde, mientras que el del polinomio de grado seis crece de 0,74 a 4213,62.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">El error de un modelo flexible explota al alejarse</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#475569">Error absoluto en escala logarítmica; distancia medida desde x = 2, el borde de los datos</text>
+<g stroke="#cbd5e1" stroke-width="1">
+<line x1="100" y1="470" x2="650" y2="470"/>
+<line x1="100" y1="398" x2="650" y2="398"/>
+<line x1="100" y1="326" x2="650" y2="326"/>
+<line x1="100" y1="254" x2="650" y2="254"/>
+<line x1="100" y1="182" x2="650" y2="182"/>
+<line x1="100" y1="110" x2="650" y2="110"/>
+</g>
+<g font-size="14" text-anchor="end" fill="#475569">
+<text x="92" y="475">0,1</text>
+<text x="92" y="403">1</text>
+<text x="92" y="331">10</text>
+<text x="92" y="259">100</text>
+<text x="92" y="187">1.000</text>
+<text x="92" y="115">10.000</text>
+</g>
+<line x1="100" y1="110" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="470" x2="650" y2="470" stroke="#334155" stroke-width="2"/>
+<g font-size="14" text-anchor="middle" fill="#475569">
+<text x="100" y="494">0</text>
+<text x="162" y="494">0,5</text>
+<text x="225" y="494">1</text>
+<text x="350" y="494">2</text>
+<text x="600" y="494">4</text>
+</g>
+<text x="375" y="524" font-size="15" text-anchor="middle" fill="#0f172a">distancia al borde del rango de los datos</text>
+<polyline fill="none" stroke="#16a34a" stroke-width="3" points="100,450 162,441 225,435 350,423 600,403"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="3" points="100,407 162,356 225,294 350,223 600,137"/>
+<g fill="#16a34a"><circle cx="100" cy="450" r="5"/><circle cx="162" cy="441" r="5"/><circle cx="225" cy="435" r="5"/><circle cx="350" cy="423" r="5"/><circle cx="600" cy="403" r="5"/></g>
+<g fill="#dc2626"><circle cx="100" cy="407" r="5"/><circle cx="162" cy="356" r="5"/><circle cx="225" cy="294" r="5"/><circle cx="350" cy="223" r="5"/><circle cx="600" cy="137" r="5"/></g>
+<text x="440" y="440" font-size="15" fill="#16a34a" font-weight="bold">parábola: 0,19 a 0,84</text>
+<text x="300" y="150" font-size="15" fill="#dc2626" font-weight="bold">grado 6: 0,74 a 4.213,62</text>
+<rect x="690" y="110" width="290" height="300" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<g font-size="15" fill="#0f172a">
+<text x="708" y="142" font-weight="bold">Cómo leerlo</text>
+<text x="708" y="176" font-size="14" fill="#475569">Cada marca horizontal vale diez</text>
+<text x="708" y="196" font-size="14" fill="#475569">veces la anterior.</text>
+<text x="708" y="232" font-size="14" fill="#475569">La parábola multiplica su error</text>
+<text x="708" y="252" font-size="14" fill="#475569">por menos de cinco en cuatro</text>
+<text x="708" y="272" font-size="14" fill="#475569">unidades.</text>
+<text x="708" y="308" font-size="14" fill="#475569">El grado 6 lo multiplica por casi</text>
+<text x="708" y="328" font-size="14" fill="#475569">seis mil. Pasa de superar a la</text>
+<text x="708" y="348" font-size="14" fill="#475569">parábola por un factor de cuatro</text>
+<text x="708" y="368" font-size="14" fill="#475569">a superarla por uno de cinco mil.</text>
+</g>
+</svg>

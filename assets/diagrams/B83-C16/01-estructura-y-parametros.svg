@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estructura de la expresión y parámetros ajustables</title>
+<desc>A la izquierda, el árbol de a por exponencial de b por x, con las constantes a y b marcadas como parámetros y x como variable. A la derecha, dos bucles anidados: el externo propone estructuras y el interno ajusta las constantes de cada estructura antes de medir el error.</desc>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos problemas distintos: qué forma y qué números</text>
+<text x="200" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Una estructura con parámetros</text>
+<line x1="200" y1="160" x2="120" y2="250" stroke="#334155" stroke-width="2"/>
+<line x1="200" y1="160" x2="280" y2="250" stroke="#334155" stroke-width="2"/>
+<line x1="280" y1="270" x2="230" y2="350" stroke="#334155" stroke-width="2"/>
+<line x1="280" y1="270" x2="330" y2="350" stroke="#334155" stroke-width="2"/>
+<circle cx="200" cy="150" r="28" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="200" y="158" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">×</text>
+<circle cx="120" cy="260" r="30" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="120" y="268" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">a</text>
+<circle cx="280" cy="260" r="30" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="280" y="266" font-size="16" text-anchor="middle" fill="#0f172a">exp</text>
+<circle cx="230" cy="360" r="30" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="230" y="368" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">×</text>
+<line x1="230" y1="390" x2="190" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="230" y1="390" x2="270" y2="440" stroke="#334155" stroke-width="2"/>
+<circle cx="190" cy="455" r="26" fill="#bbf7d0" stroke="#15803d" stroke-width="3"/>
+<text x="190" y="463" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">b</text>
+<circle cx="270" cy="455" r="26" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="270" y="463" font-size="20" text-anchor="middle" fill="#0f172a">x</text>
+<text x="200" y="518" font-size="16" text-anchor="middle" fill="#0f172a">verde: constantes a ajustar · ámbar: variable</text>
+<rect x="470" y="110" width="500" height="390" rx="14" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="720" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bucle externo: búsqueda de estructuras</text>
+<rect x="500" y="170" width="440" height="190" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="720" y="200" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bucle interno: ajuste de constantes</text>
+<text x="720" y="232" font-size="16" text-anchor="middle" fill="#0f172a">fijada la forma, se buscan a y b</text>
+<text x="720" y="256" font-size="16" text-anchor="middle" fill="#0f172a">con mínimos cuadrados o descenso</text>
+<text x="720" y="280" font-size="16" text-anchor="middle" fill="#0f172a">varios inicios, un tope de pasos</text>
+<text x="720" y="320" font-size="16" text-anchor="middle" fill="#0f172a">sale: el menor error de esa forma</text>
+<path d="M720 360 L720 392" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<text x="720" y="425" font-size="16" text-anchor="middle" fill="#0f172a">costo = error + penalización por tamaño</text>
+<text x="720" y="455" font-size="16" text-anchor="middle" fill="#0f172a">el externo conserva o descarta la forma</text>
+<text x="720" y="482" font-size="16" text-anchor="middle" fill="#475569">cada forma cuesta muchas evaluaciones</text>
+</svg>

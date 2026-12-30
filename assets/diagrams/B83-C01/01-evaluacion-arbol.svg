@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Evaluación del árbol de (x+2)·x−3 en x=3</title>
+<desc>Árbol de siete nodos con la resta en la raíz. Cada nodo muestra el valor que se calcula de las hojas hacia la raíz con x igual a 3: la suma da 5, el producto da 15 y la resta da 12. Un panel lateral lista el orden de cálculo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Se evalúa de las hojas hacia la raíz (x = 3)</text>
+<g stroke="#334155" stroke-width="2.5" fill="none">
+<line x1="500" y1="100" x2="340" y2="230"/>
+<line x1="500" y1="100" x2="660" y2="230"/>
+<line x1="340" y1="230" x2="200" y2="360"/>
+<line x1="340" y1="230" x2="480" y2="360"/>
+<line x1="200" y1="360" x2="110" y2="490"/>
+<line x1="200" y1="360" x2="290" y2="490"/>
+</g>
+<g stroke="#334155" stroke-width="2.5">
+<circle cx="500" cy="100" r="34" fill="#bae6fd"/>
+<circle cx="340" cy="230" r="34" fill="#bae6fd"/>
+<circle cx="200" cy="360" r="34" fill="#bae6fd"/>
+<circle cx="660" cy="230" r="34" fill="#fde68a"/>
+<circle cx="480" cy="360" r="34" fill="#fde68a"/>
+<circle cx="110" cy="490" r="34" fill="#fde68a"/>
+<circle cx="290" cy="490" r="34" fill="#fde68a"/>
+</g>
+<g font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="500" y="109">−</text>
+<text x="340" y="239">×</text>
+<text x="200" y="369">+</text>
+<text x="660" y="239">3</text>
+<text x="480" y="369">x</text>
+<text x="110" y="499">x</text>
+<text x="290" y="499">2</text>
+</g>
+<g font-size="18" fill="#b91c1c" font-weight="bold">
+<text x="545" y="107">= 12</text>
+<text x="385" y="237">= 15</text>
+<text x="245" y="367">= 5</text>
+<text x="525" y="367">= 3</text>
+<text x="155" y="497">= 3</text>
+</g>
+<g font-size="14" fill="#475569">
+<text x="20" y="105">nivel 1</text>
+<text x="20" y="235">nivel 2</text>
+<text x="20" y="365">nivel 3</text>
+<text x="14" y="495">nivel 4</text>
+</g>
+<rect x="730" y="290" width="250" height="210" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="855" y="322" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Orden de cálculo</text>
+<g font-size="16" fill="#0f172a">
+<text x="748" y="360">1. hojas: 3, 2, 3, 3</text>
+<text x="748" y="398">2. suma: 3 + 2 = 5</text>
+<text x="748" y="436">3. producto: 5 · 3 = 15</text>
+<text x="748" y="474">4. resta: 15 − 3 = 12</text>
+</g>
+<text x="730" y="530" font-size="14" fill="#475569">Azul: operadores. Amarillo: hojas.</text>
+</svg>

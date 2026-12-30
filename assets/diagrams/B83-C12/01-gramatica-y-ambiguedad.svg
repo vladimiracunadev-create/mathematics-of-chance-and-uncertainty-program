@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una gramática ambigua: dos análisis de x + 1 * x</title>
+<desc>A la izquierda, las reglas de una gramática de expresiones sin precedencia. A la derecha, los dos árboles de análisis de la cadena x + 1 * x, que valen 6 y 4 para x igual a 2. Debajo, el número de análisis de una cadena con k operadores, que sigue los números de Catalan.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin reglas de precedencia, una cadena tiene varios análisis</text>
+<rect x="30" y="64" width="300" height="250" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="94" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Gramática libre</text>
+<g font-size="16" fill="#0f172a">
+<text x="50" y="128">E → x</text>
+<text x="50" y="156">E → 1</text>
+<text x="50" y="184">E → E + E</text>
+<text x="50" y="212">E → E - E</text>
+<text x="50" y="240">E → E * E</text>
+<text x="50" y="268">E → E / E</text>
+</g>
+<text x="50" y="296" font-size="14" fill="#475569">E es una expresión cualquiera.</text>
+<text x="640" y="64" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos análisis de la cadena x + 1 * x, con x = 2</text>
+<g stroke="#334155" stroke-width="2">
+<line x1="480" y1="120" x2="430" y2="180"/>
+<line x1="480" y1="120" x2="540" y2="180"/>
+<line x1="430" y1="180" x2="400" y2="240"/>
+<line x1="430" y1="180" x2="460" y2="240"/>
+<line x1="800" y1="120" x2="750" y2="180"/>
+<line x1="800" y1="120" x2="860" y2="180"/>
+<line x1="860" y1="180" x2="830" y2="240"/>
+<line x1="860" y1="180" x2="890" y2="240"/>
+</g>
+<g fill="#bae6fd" stroke="#334155" stroke-width="2">
+<circle cx="480" cy="120" r="22"/>
+<circle cx="430" cy="180" r="22"/>
+<circle cx="800" cy="120" r="22"/>
+<circle cx="860" cy="180" r="22"/>
+</g>
+<g fill="#fde68a" stroke="#334155" stroke-width="2">
+<circle cx="540" cy="180" r="22"/>
+<circle cx="400" cy="240" r="22"/>
+<circle cx="460" cy="240" r="22"/>
+<circle cx="750" cy="180" r="22"/>
+<circle cx="830" cy="240" r="22"/>
+<circle cx="890" cy="240" r="22"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="480" y="127">*</text>
+<text x="430" y="187">+</text>
+<text x="800" y="127">+</text>
+<text x="860" y="187">*</text>
+<text x="540" y="187">x</text>
+<text x="400" y="247">x</text>
+<text x="460" y="247">1</text>
+<text x="750" y="187">x</text>
+<text x="830" y="247">1</text>
+<text x="890" y="247">x</text>
+</g>
+<text x="470" y="290" font-size="16" text-anchor="middle" fill="#0f172a">(x + 1) * x = 6</text>
+<text x="820" y="290" font-size="16" text-anchor="middle" fill="#0f172a">x + (1 * x) = 4</text>
+<rect x="30" y="340" width="940" height="170" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="370" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Análisis de una cadena con k operadores = número de Catalan</text>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="130" y="410" font-weight="bold">k</text>
+<text x="230" y="410">1</text><text x="320" y="410">2</text><text x="410" y="410">3</text><text x="500" y="410">4</text>
+<text x="590" y="410">5</text><text x="680" y="410">6</text><text x="770" y="410">7</text><text x="860" y="410">8</text>
+<text x="130" y="450" font-weight="bold">análisis</text>
+<text x="230" y="450">1</text><text x="320" y="450">2</text><text x="410" y="450">5</text><text x="500" y="450">14</text>
+<text x="590" y="450">42</text><text x="680" y="450">132</text><text x="770" y="450">429</text><text x="860" y="450">1.430</text>
+</g>
+<text x="500" y="490" font-size="15" text-anchor="middle" fill="#475569">Una gramática ambigua cuenta como distintas expresiones que escribimos igual; la precedencia o los paréntesis lo evitan.</text>
+</svg>

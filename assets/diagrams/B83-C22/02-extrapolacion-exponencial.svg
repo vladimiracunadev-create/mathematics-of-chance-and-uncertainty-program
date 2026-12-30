@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de extrapolación de cinco modelos sobre una ley exponencial</title>
+<desc>Barras horizontales en escala logarítmica con el error cuadrático medio fuera del rango de ajuste para la ley 5 por exponencial de 0,8x. Grado 1: 1908,6. Grado 2: 414,3. Grado 3: 68,3. Grado 6: 10.605.473. Exponencial con exponente fijo en 1: 563,1. Exponencial con exponente libre: 0,459.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Error fuera del rango de ajuste (escala logarítmica)</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Ley 5·exp(0,8x); ajuste con x entre 0 y 2, evaluación con x entre 2,5 y 4</text>
+<line x1="300" y1="95" x2="300" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="470" x2="910" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="450" y1="95" x2="450" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="600" y1="95" x2="600" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="750" y1="95" x2="750" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="900" y1="95" x2="900" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<text x="300" y="495" font-size="16" text-anchor="middle" fill="#0f172a">0,1</text>
+<text x="450" y="495" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="600" y="495" font-size="16" text-anchor="middle" fill="#0f172a">1.000</text>
+<text x="750" y="495" font-size="16" text-anchor="middle" fill="#0f172a">100.000</text>
+<text x="900" y="495" font-size="16" text-anchor="middle" fill="#0f172a">10.000.000</text>
+<text x="285" y="132" font-size="16" text-anchor="end" fill="#0f172a">polinomio grado 1</text>
+<rect x="300" y="108" width="321" height="38" fill="#94a3b8" stroke="#334155"/>
+<text x="631" y="134" font-size="16" fill="#0f172a">1.908,6</text>
+<text x="285" y="192" font-size="16" text-anchor="end" fill="#0f172a">polinomio grado 2</text>
+<rect x="300" y="168" width="271" height="38" fill="#94a3b8" stroke="#334155"/>
+<text x="581" y="194" font-size="16" fill="#0f172a">414,3</text>
+<text x="285" y="252" font-size="16" text-anchor="end" fill="#0f172a">polinomio grado 3</text>
+<rect x="300" y="228" width="213" height="38" fill="#94a3b8" stroke="#334155"/>
+<text x="523" y="254" font-size="16" fill="#0f172a">68,3</text>
+<text x="285" y="312" font-size="16" text-anchor="end" fill="#0f172a">polinomio grado 6</text>
+<rect x="300" y="288" width="602" height="38" fill="#94a3b8" stroke="#334155"/>
+<text x="892" y="314" font-size="16" text-anchor="end" fill="#0f172a">10.605.473</text>
+<text x="285" y="372" font-size="16" text-anchor="end" fill="#0f172a">exp(x), exponente fijo</text>
+<rect x="300" y="348" width="281" height="38" fill="#f59e0b" stroke="#334155"/>
+<text x="591" y="374" font-size="16" fill="#0f172a">563,1</text>
+<text x="285" y="432" font-size="16" text-anchor="end" fill="#0f172a">a·exp(kx)+b, k libre</text>
+<rect x="300" y="408" width="50" height="38" fill="#38bdf8" stroke="#334155"/>
+<text x="360" y="434" font-size="16" fill="#0f172a">0,459</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Gris: clásico · ámbar: biblioteca con forma casi correcta · azul: forma y exponente correctos</text>
+</svg>

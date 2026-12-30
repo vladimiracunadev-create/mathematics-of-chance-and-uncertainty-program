@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Suelo de error de la ley verdadera para tres niveles de ruido</title>
+<desc>Tres barras con el error cuadrático medio de la ley verdadera sobre datos nuevos: 0,0100 con ruido de desviación 0,1, 0,2533 con 0,5 y 0,9998 con 1,0. Debajo se indica el coeficiente de determinación: 0,9982, 0,9576 y 0,8525.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ni la ley verdadera baja del ruido</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Error cuadrático medio de y = 2x² + 1 sobre 20.000 datos nuevos con ruido</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2.5"/>
+<g stroke="#334155" stroke-width="2">
+<rect x="180" y="437" width="140" height="3" fill="#10b981"/>
+<rect x="430" y="356" width="140" height="84" fill="#f59e0b"/>
+<rect x="680" y="110" width="140" height="330" fill="#7c5cff"/>
+</g>
+<g stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 5">
+<line x1="160" y1="437" x2="340" y2="437"/>
+<line x1="410" y1="358" x2="590" y2="358"/>
+<line x1="660" y1="110" x2="840" y2="110"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="250" y="424">0,0100</text>
+<text x="500" y="343">0,2533</text>
+<text x="750" y="100">0,9998</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="250" y="474">ruido σ = 0,1</text>
+<text x="500" y="474">ruido σ = 0,5</text>
+<text x="750" y="474">ruido σ = 1,0</text>
+</g>
+<g font-size="17" text-anchor="middle" fill="#475569">
+<text x="250" y="502">R² = 0,9982</text>
+<text x="500" y="502">R² = 0,9576</text>
+<text x="750" y="502">R² = 0,8525</text>
+</g>
+<text x="500" y="536" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">Línea discontinua roja: σ², el mínimo teórico. El error de la ley verdadera la sigue.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Número de expresiones según los operadores permitidos</title>
+<desc>Barras horizontales en escala logarítmica con el número de árboles de expresión con cuatro operadores binarios y hojas x y 1: 16 con un operador, 256 con dos, 5.120 con tres, 114.688 con cuatro, 69.206.016 con seis, 47.982.837.760 con ocho y 36.069.135.351.808 con diez.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada operador añadido multiplica el espacio</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#475569">Árboles con k operadores binarios (+, -, *, /) y hojas x y 1; escala logarítmica</text>
+<line x1="240" y1="90" x2="240" y2="470" stroke="#334155" stroke-width="2"/>
+<g stroke="#e2e8f0" stroke-width="1">
+<line x1="469" y1="90" x2="469" y2="470"/>
+<line x1="697" y1="90" x2="697" y2="470"/>
+<line x1="926" y1="90" x2="926" y2="470"/>
+</g>
+<line x1="240" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="240" y="494">1</text>
+<text x="469" y="494">10^5</text>
+<text x="697" y="494">10^10</text>
+<text x="926" y="494">10^15</text>
+</g>
+<text x="590" y="522" font-size="15" text-anchor="middle" fill="#0f172a">número de expresiones (cada marca vale cien mil veces la anterior)</text>
+<g font-size="16" fill="#0f172a" text-anchor="end" font-weight="bold">
+<text x="228" y="118">k = 1</text>
+<text x="228" y="172">k = 2</text>
+<text x="228" y="226">k = 3</text>
+<text x="228" y="280">k = 4</text>
+<text x="228" y="334">k = 6</text>
+<text x="228" y="388">k = 8</text>
+<text x="228" y="442">k = 10</text>
+</g>
+<g fill="#2563eb">
+<rect x="240" y="98" width="55" height="28"/>
+<rect x="240" y="152" width="110" height="28"/>
+<rect x="240" y="206" width="170" height="28"/>
+<rect x="240" y="260" width="231" height="28"/>
+<rect x="240" y="314" width="358" height="28"/>
+<rect x="240" y="368" width="488" height="28"/>
+<rect x="240" y="422" width="620" height="28"/>
+</g>
+<g font-size="15" fill="#0f172a" font-weight="bold">
+<text x="303" y="118">16</text>
+<text x="358" y="172">256</text>
+<text x="418" y="226">5.120</text>
+<text x="479" y="280">114.688</text>
+<text x="606" y="334">69.206.016</text>
+<text x="736" y="388">47.982.837.760</text>
+<text x="640" y="442" fill="#ffffff">36.069.135.351.808</text>
+</g>
+</svg>

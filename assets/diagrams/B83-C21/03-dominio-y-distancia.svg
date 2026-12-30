@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fallos de dominio y crecimiento del error con la distancia a los datos</title>
+<desc>Arriba, una recta numérica de x entre menos 1 y 9: las fórmulas logaritmo de x menos 1 y raíz de x menos 1 quedan indefinidas para x menor o igual que 1, la fórmula 1 dividido por x menos 3 tiene un polo en 3, y los datos cubren solo entre 4 y 8. Abajo, el error cuadrático medio por zona en escala logarítmica para el polinomio de grado 3 y el modelo saturante: el del polinomio sube de 0,0009 a 22,5 y el del saturante de 0,0007 a 0,024.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que falla al salir del rango: dominios y error creciente</text>
+<line x1="80" y1="150" x2="920" y2="150" stroke="#334155" stroke-width="3"/>
+<rect x="500" y="120" width="336" height="60" fill="#86efac" opacity="0.7" stroke="#15803d" stroke-width="2"/>
+<rect x="80" y="120" width="168" height="60" fill="#fca5a5" opacity="0.7" stroke="#b91c1c" stroke-width="2"/>
+<line x1="416" y1="105" x2="416" y2="195" stroke="#b91c1c" stroke-width="4"/>
+<text x="164" y="108" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">log y raíz: sin valor</text>
+<text x="416" y="98" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">polo de 1/(x − 3)</text>
+<text x="668" y="108" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">datos: x de 4 a 8</text>
+<text x="80" y="215" font-size="16" text-anchor="middle" fill="#0f172a">−1</text>
+<text x="248" y="215" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="416" y="215" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="500" y="215" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="836" y="215" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<text x="500" y="245" font-size="16" text-anchor="middle" fill="#475569">Las tres fórmulas se portan bien en [4, 8]; en [0, 4) falla una cuarta parte de los puntos de las dos primeras.</text>
+<text x="500" y="285" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error cuadrático medio por zona (escala logarítmica)</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<rect x="130" y="455" width="55" height="15" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="195" y="459" width="55" height="11" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="393" width="55" height="77" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="395" y="426" width="55" height="44" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="530" y="355" width="55" height="115" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="595" y="416" width="55" height="54" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<rect x="730" y="311" width="55" height="159" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="795" y="408" width="55" height="62" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="157" y="445" font-size="16" text-anchor="middle" fill="#0f172a">0,0009</text>
+<text x="222" y="449" font-size="16" text-anchor="middle" fill="#0f172a">0,0007</text>
+<text x="357" y="383" font-size="16" text-anchor="middle" fill="#0f172a">0,071</text>
+<text x="422" y="416" font-size="16" text-anchor="middle" fill="#0f172a">0,0067</text>
+<text x="557" y="345" font-size="16" text-anchor="middle" fill="#0f172a">1,02</text>
+<text x="622" y="406" font-size="16" text-anchor="middle" fill="#0f172a">0,014</text>
+<text x="757" y="301" font-size="16" text-anchor="middle" fill="#0f172a">22,5</text>
+<text x="822" y="398" font-size="16" text-anchor="middle" fill="#0f172a">0,024</text>
+<text x="190" y="498" font-size="16" text-anchor="middle" fill="#0f172a">datos [0, 2]</text>
+<text x="390" y="498" font-size="16" text-anchor="middle" fill="#0f172a">(2, 3]</text>
+<text x="590" y="498" font-size="16" text-anchor="middle" fill="#0f172a">(3, 4]</text>
+<text x="790" y="498" font-size="16" text-anchor="middle" fill="#0f172a">(4, 6]</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#475569">Rojo: polinomio de grado 3. Azul: a(1 − e^(−bx)). La altura de cada barra crece con el logaritmo del error.</text>
+</svg>

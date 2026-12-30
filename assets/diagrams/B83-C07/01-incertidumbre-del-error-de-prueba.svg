@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Incertidumbre del error de prueba según el tamaño del conjunto</title>
+<desc>Barras con la desviación típica aproximada del error cuadrático medio de prueba para 10, 30, 100, 400 y 1.000 datos con ruido de varianza 0,25: 0,112, 0,065, 0,035, 0,018 y 0,011. Una línea marca la diferencia de 0,0115 entre los grados 2 y 3 del laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un conjunto de prueba pequeño mide con mucho margen</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Desviación típica del error de prueba ≈ σ² · √(2 / m), con σ² = 0,25</text>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2.5"/>
+<g stroke="#334155" stroke-width="2" fill="#7c5cff">
+<rect x="150" y="133" width="100" height="307"/>
+<rect x="300" y="263" width="100" height="177"/>
+<rect x="450" y="343" width="100" height="97"/>
+<rect x="600" y="391" width="100" height="49"/>
+<rect x="750" y="409" width="100" height="31"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="200" y="124">0,112</text>
+<text x="350" y="254">0,065</text>
+<text x="500" y="334">0,035</text>
+<text x="650" y="382">0,018</text>
+<text x="800" y="400">0,011</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="200" y="470">10 datos</text>
+<text x="350" y="470">30 datos</text>
+<text x="500" y="470">100 datos</text>
+<text x="650" y="470">400 datos</text>
+<text x="800" y="470">1.000 datos</text>
+</g>
+<line x1="100" y1="408" x2="900" y2="408" stroke="#b91c1c" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="900" y="170" font-size="16" text-anchor="end" fill="#b91c1c" font-weight="bold">Línea roja discontinua:</text>
+<text x="900" y="192" font-size="16" text-anchor="end" fill="#b91c1c" font-weight="bold">diferencia 0,0115 entre</text>
+<text x="900" y="214" font-size="16" text-anchor="end" fill="#b91c1c" font-weight="bold">el grado 2 y el grado 3</text>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#0f172a">Con 10 datos esa diferencia es una décima parte de la incertidumbre: no distingue nada.</text>
+<text x="500" y="536" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">La precisión depende de cuántos datos se usan para medir, no para ajustar</text>
+</svg>

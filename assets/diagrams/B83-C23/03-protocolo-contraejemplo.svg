@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Protocolo de búsqueda de contraejemplos</title>
+<desc>Diagrama de flujo. Una fórmula candidata con dominio declarado pasa por una batería de búsquedas. Si aparece un contraejemplo se reproduce, se minimiza y se clasifica, y después se acota el dominio o se descarta la fórmula. Si no aparece, se registra el presupuesto y se afirma solo que no se halló contraejemplo con esa búsqueda.</desc>
+<defs>
+<marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De la fórmula candidata al veredicto</text>
+<rect x="60" y="62" width="380" height="96" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="250" y="92" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fórmula candidata</text>
+<text x="250" y="120" font-size="16" text-anchor="middle" fill="#0f172a">con su dominio de validez</text>
+<text x="250" y="142" font-size="16" text-anchor="middle" fill="#0f172a">declarado antes de probar</text>
+<line x1="440" y1="110" x2="558" y2="110" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="560" y="62" width="380" height="96" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="750" y="92" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Batería de búsquedas</text>
+<text x="750" y="120" font-size="16" text-anchor="middle" fill="#0f172a">azar, bordes, escalas extremas,</text>
+<text x="750" y="142" font-size="16" text-anchor="middle" fill="#0f172a">singularidades y búsqueda local</text>
+<polyline points="750,158 750,262 642,262" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<polygon points="500,185 640,262 500,339 360,262" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="268" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Contraejemplo?</text>
+<polyline points="360,262 250,262 250,368" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<text x="300" y="252" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">sí</text>
+<polyline points="500,339 500,404 558,404" fill="none" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<text x="520" y="378" font-size="17" text-anchor="start" fill="#0f172a" font-weight="bold">no</text>
+<rect x="60" y="370" width="380" height="76" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="250" y="400" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Reproducir y minimizar</text>
+<text x="250" y="426" font-size="16" text-anchor="middle" fill="#0f172a">clasificar el tipo de fallo</text>
+<rect x="560" y="370" width="380" height="76" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="400" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Registrar el presupuesto</text>
+<text x="750" y="426" font-size="16" text-anchor="middle" fill="#0f172a">puntos, estrategias y semilla</text>
+<line x1="250" y1="446" x2="250" y2="480" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<line x1="750" y1="446" x2="750" y2="480" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="60" y="482" width="380" height="64" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="250" y="510" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Acotar el dominio o descartar</text>
+<text x="250" y="532" font-size="16" text-anchor="middle" fill="#0f172a">y volver a buscar</text>
+<rect x="560" y="482" width="380" height="64" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="750" y="510" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Afirmar solo lo logrado</text>
+<text x="750" y="532" font-size="16" text-anchor="middle" fill="#0f172a">«no se halló», no «es cierto»</text>
+</svg>

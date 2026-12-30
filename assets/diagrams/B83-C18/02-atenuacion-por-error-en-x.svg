@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Atenuación de la pendiente por error de medición en x</title>
+<desc>Cuatro barras con la pendiente estimada cuando la variable x se mide con error de desviación tau: 1,9998 para tau 0; 1,7896 para 1; 1,3532 para 2; 0,9596 para 3. La pendiente verdadera es 2. Marcas negras indican el valor teórico 2 por lambda: 2,0000; 1,7857; 1,3514; 0,9615.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El error en x encoge la pendiente hacia cero</text>
+<line x1="90" y1="460" x2="930" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="110" x2="90" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="180" x2="930" y2="180" stroke="#16a34a" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="920" y="170" font-size="16" text-anchor="end" fill="#15803d">pendiente verdadera: 2</text>
+<rect x="140" y="180" width="140" height="280" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="340" y="210" width="140" height="250" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="540" y="271" width="140" height="189" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<rect x="740" y="326" width="140" height="134" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<line x1="140" y1="180" x2="280" y2="180" stroke="#0f172a" stroke-width="4"/>
+<line x1="340" y1="210" x2="480" y2="210" stroke="#0f172a" stroke-width="4"/>
+<line x1="540" y1="271" x2="680" y2="271" stroke="#0f172a" stroke-width="4"/>
+<line x1="740" y1="326" x2="880" y2="326" stroke="#0f172a" stroke-width="4"/>
+<text x="210" y="440" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1,9998</text>
+<text x="410" y="440" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1,7896</text>
+<text x="610" y="440" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1,3532</text>
+<text x="810" y="440" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9596</text>
+<text x="210" y="490" font-size="18" text-anchor="middle" fill="#0f172a">τ = 0</text>
+<text x="410" y="490" font-size="18" text-anchor="middle" fill="#0f172a">τ = 1</text>
+<text x="610" y="490" font-size="18" text-anchor="middle" fill="#0f172a">τ = 2</text>
+<text x="810" y="490" font-size="18" text-anchor="middle" fill="#0f172a">τ = 3</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Marca negra: valor teórico 2·λ con λ = var(x) / (var(x) + τ²) y var(x) = 100/12.</text>
+<text x="85" y="100" font-size="16" fill="#0f172a">pendiente estimada</text>
+</svg>

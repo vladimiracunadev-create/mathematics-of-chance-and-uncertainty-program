@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres estrategias cuando el divisor vale cero</title>
+<desc>Un nodo de división con divisor cero se resuelve de tres maneras: proteger devolviendo un valor fijo, descartar el árbol con error infinito, o restringir por construcción para que el divisor nunca sea cero. Cada columna indica el riesgo de la estrategia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué hacer cuando el operador no está definido</text>
+<rect x="300" y="64" width="400" height="70" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="96" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Nodo de división a / b</text>
+<text x="500" y="122" font-size="17" text-anchor="middle" fill="#0f172a">en algún dato, b vale 0</text>
+<g stroke="#334155" stroke-width="2.5" fill="none">
+<line x1="400" y1="134" x2="180" y2="200"/>
+<line x1="500" y1="134" x2="500" y2="200"/>
+<line x1="600" y1="134" x2="820" y2="200"/>
+</g>
+<g fill="#334155">
+<polygon points="180,204 172,190 188,192"/>
+<polygon points="500,204 492,190 508,190"/>
+<polygon points="820,204 812,192 828,190"/>
+</g>
+<rect x="40" y="206" width="280" height="250" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="360" y="206" width="280" height="250" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="206" width="280" height="250" rx="10" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<g font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="180" y="242">1. Proteger</text>
+<text x="500" y="242">2. Descartar</text>
+<text x="820" y="242">3. Restringir</text>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="180" y="284">devuelve un valor fijo</text>
+<text x="180" y="310">(por ejemplo, 1)</text>
+<text x="180" y="346">el programa nunca falla</text>
+<text x="500" y="284">asigna error infinito</text>
+<text x="500" y="310">a todo el árbol</text>
+<text x="500" y="346">se respeta la matemática</text>
+<text x="820" y="284">el divisor no puede ser 0</text>
+<text x="820" y="310">por intervalos o gramática</text>
+<text x="820" y="346">resultado siempre definido</text>
+</g>
+<g font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">
+<text x="180" y="402">Riesgo:</text>
+<text x="180" y="428">ajuste artificial</text>
+<text x="500" y="402">Riesgo:</text>
+<text x="500" y="428">se pierden candidatos</text>
+<text x="820" y="402">Riesgo:</text>
+<text x="820" y="428">más trabajo, menos libertad</text>
+</g>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Ninguna estrategia es gratis: hay que anotar cuál se usó junto con el resultado.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Registrar cuántas veces se activó la protección permite sospechar de ajustes artificiales.</text>
+</svg>

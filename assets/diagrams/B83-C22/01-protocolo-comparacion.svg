@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Protocolo de una comparación justa entre regresión clásica y simbólica</title>
+<desc>Diagrama de flujo. Los datos se parten una sola vez en entrenamiento, validación, prueba y extrapolación. Después la línea base clásica y la búsqueda simbólica se ajustan con los mismos datos, se miden con las mismas métricas y se informa de la diferencia con repeticiones.</desc>
+<defs>
+<marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una comparación justa: todo igual salvo el método</text>
+<rect x="290" y="62" width="420" height="92" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="90" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Partición fijada una sola vez</text>
+<text x="500" y="116" font-size="16" text-anchor="middle" fill="#0f172a">30 entrenamiento · 30 validación</text>
+<text x="500" y="140" font-size="16" text-anchor="middle" fill="#0f172a">30 prueba · 30 de extrapolación</text>
+<line x1="430" y1="154" x2="250" y2="202" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<line x1="570" y1="154" x2="750" y2="202" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="50" y="204" width="400" height="112" rx="10" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="250" y="232" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2a. Línea base clásica</text>
+<text x="250" y="258" font-size="16" text-anchor="middle" fill="#0f172a">polinomios de grado 1 a 6</text>
+<text x="250" y="282" font-size="16" text-anchor="middle" fill="#0f172a">grado elegido por validación</text>
+<text x="250" y="304" font-size="16" text-anchor="middle" fill="#0f172a">cruzada de 5 bloques</text>
+<rect x="550" y="204" width="400" height="112" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="750" y="232" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2b. Búsqueda simbólica</text>
+<text x="750" y="258" font-size="16" text-anchor="middle" fill="#0f172a">biblioteca de formas con</text>
+<text x="750" y="282" font-size="16" text-anchor="middle" fill="#0f172a">constantes ajustadas; forma</text>
+<text x="750" y="304" font-size="16" text-anchor="middle" fill="#0f172a">elegida con la validación</text>
+<line x1="250" y1="316" x2="420" y2="364" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<line x1="750" y1="316" x2="580" y2="364" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="250" y="366" width="500" height="74" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="396" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Mismas métricas, sin tocar la prueba</text>
+<text x="500" y="422" font-size="16" text-anchor="middle" fill="#0f172a">error cuadrático medio en prueba y en extrapolación</text>
+<line x1="500" y1="440" x2="500" y2="466" stroke="#334155" stroke-width="2.5" marker-end="url(#fl)"/>
+<rect x="150" y="468" width="700" height="76" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="498" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Informe con incertidumbre</text>
+<text x="500" y="524" font-size="16" text-anchor="middle" fill="#0f172a">200 repeticiones, parámetros usados, tiempo y semilla</text>
+</svg>

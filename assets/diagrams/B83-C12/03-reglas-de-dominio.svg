@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué proporción de árboles fracasa por el dominio y qué admite la gramática</title>
+<desc>Barras apiladas al cien por cien para uno, dos y tres operadores con exp, sqrt, log y las cuatro operaciones. Fracasan por dominio el 18,2, el 33,0 y el 44,8 por ciento de los árboles; la gramática admite el 81,8, el 66,0 y el 52,5 por ciento, y una franja pequeña no fracasa pero la gramática la excluye.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Una gramática con tipos evita los fallos de dominio</text>
+<text x="500" y="64" font-size="15" text-anchor="middle" fill="#475569">Árboles con + - * /, exp, sqrt y log, evaluados en x = -2, -1, 0, 1, 2</text>
+<g font-size="16" fill="#0f172a" text-anchor="end" font-weight="bold">
+<text x="188" y="135">k = 1</text>
+<text x="188" y="235">k = 2</text>
+<text x="188" y="335">k = 3</text>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="188" y="155">22 árboles</text>
+<text x="188" y="255">418 árboles</text>
+<text x="188" y="355">9.878 árboles</text>
+</g>
+<rect x="200" y="105" width="109" height="60" fill="#dc2626"/>
+<rect x="309" y="105" width="491" height="60" fill="#16a34a"/>
+<rect x="200" y="205" width="198" height="60" fill="#dc2626"/>
+<rect x="398" y="205" width="396" height="60" fill="#16a34a"/>
+<rect x="794" y="205" width="6" height="60" fill="#9ca3af"/>
+<rect x="200" y="305" width="269" height="60" fill="#dc2626"/>
+<rect x="469" y="305" width="315" height="60" fill="#16a34a"/>
+<rect x="784" y="305" width="16" height="60" fill="#9ca3af"/>
+<g font-size="16" fill="#ffffff" font-weight="bold" text-anchor="middle">
+<text x="254" y="142">18,2 %</text>
+<text x="554" y="142">81,8 %</text>
+<text x="299" y="242">33,0 %</text>
+<text x="596" y="242">66,0 %</text>
+<text x="334" y="342">44,8 %</text>
+<text x="626" y="342">52,5 %</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<line x1="200" y1="90" x2="200" y2="380"/>
+<line x1="800" y1="90" x2="800" y2="380"/>
+</g>
+<g font-size="14" fill="#475569" text-anchor="middle">
+<text x="200" y="400">0 %</text>
+<text x="500" y="400">50 %</text>
+<text x="800" y="400">100 %</text>
+</g>
+<rect x="200" y="430" width="16" height="16" fill="#dc2626"/>
+<text x="224" y="443" font-size="14" fill="#0f172a">fracasa por dominio (raíz o logaritmo de un negativo, división por cero)</text>
+<rect x="200" y="456" width="16" height="16" fill="#16a34a"/>
+<text x="224" y="469" font-size="14" fill="#0f172a">admitido por la gramática: cero fallos de dominio</text>
+<rect x="200" y="482" width="16" height="16" fill="#9ca3af"/>
+<text x="224" y="495" font-size="14" fill="#0f172a">no fracasa en esos puntos, pero la gramática lo excluye por prudencia (2,7 % con k = 3)</text>
+<text x="500" y="535" font-size="15" text-anchor="middle" fill="#475569">Queda un desbordamiento: exp(exp(exp(x))) con x = 2. Los tipos no vigilan el tamaño de los números.</text>
+</svg>

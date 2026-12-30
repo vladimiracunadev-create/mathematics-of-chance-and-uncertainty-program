@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cruce de subárboles entre dos expresiones</title>
+<desc>Tres árboles de expresión. El padre A es (x + 1) por x. El padre B es 3 por x. Se cambia el subárbol x + 1 del padre A por el subárbol 3 por x del padre B y resulta el hijo, que es (3 por x) por x.</desc>
+<defs>
+<marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El cruce cambia un subárbol por otro</text>
+<text x="130" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Padre A</text>
+<line x1="130" y1="150" x2="80" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="130" y1="150" x2="190" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="260" x2="40" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="260" x2="120" y2="330" stroke="#334155" stroke-width="2"/>
+<rect x="45" y="205" width="130" height="80" rx="10" fill="#fecaca" opacity="0.6"/>
+<circle cx="130" cy="140" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="148" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">×</text>
+<circle cx="80" cy="245" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="80" y="253" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">+</text>
+<circle cx="190" cy="245" r="26" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="190" y="253" font-size="20" text-anchor="middle" fill="#0f172a">x</text>
+<circle cx="40" cy="345" r="26" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="40" y="353" font-size="20" text-anchor="middle" fill="#0f172a">x</text>
+<circle cx="120" cy="345" r="26" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="120" y="353" font-size="20" text-anchor="middle" fill="#0f172a">1</text>
+<text x="130" y="410" font-size="16" text-anchor="middle" fill="#0f172a">(x + 1) × x</text>
+<text x="130" y="434" font-size="16" text-anchor="middle" fill="#0f172a">sombreado: se reemplaza</text>
+<text x="420" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Padre B</text>
+<line x1="420" y1="150" x2="370" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="420" y1="150" x2="480" y2="230" stroke="#334155" stroke-width="2"/>
+<rect x="335" y="105" width="180" height="170" rx="10" fill="#bbf7d0" opacity="0.6"/>
+<circle cx="420" cy="140" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="420" y="148" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">×</text>
+<circle cx="370" cy="245" r="26" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="370" y="253" font-size="20" text-anchor="middle" fill="#0f172a">3</text>
+<circle cx="480" cy="245" r="26" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="480" y="253" font-size="20" text-anchor="middle" fill="#0f172a">x</text>
+<text x="420" y="320" font-size="16" text-anchor="middle" fill="#0f172a">3 × x</text>
+<text x="420" y="344" font-size="16" text-anchor="middle" fill="#0f172a">sombreado: se copia</text>
+<path d="M545 200 L645 200" stroke="#334155" stroke-width="3" fill="none" marker-end="url(#f)"/>
+<text x="595" y="185" font-size="16" text-anchor="middle" fill="#0f172a">cruce</text>
+<text x="830" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Hijo</text>
+<line x1="830" y1="150" x2="780" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="830" y1="150" x2="900" y2="230" stroke="#334155" stroke-width="2"/>
+<line x1="780" y1="260" x2="740" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="780" y1="260" x2="820" y2="330" stroke="#334155" stroke-width="2"/>
+<circle cx="830" cy="140" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="830" y="148" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">×</text>
+<circle cx="780" cy="245" r="26" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="780" y="253" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">×</text>
+<circle cx="900" cy="245" r="26" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="900" y="253" font-size="20" text-anchor="middle" fill="#0f172a">x</text>
+<circle cx="740" cy="345" r="26" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="353" font-size="20" text-anchor="middle" fill="#0f172a">3</text>
+<circle cx="820" cy="345" r="26" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="820" y="353" font-size="20" text-anchor="middle" fill="#0f172a">x</text>
+<text x="830" y="410" font-size="16" text-anchor="middle" fill="#0f172a">(3 × x) × x = 3x²</text>
+<text x="830" y="434" font-size="16" text-anchor="middle" fill="#0f172a">el hijo valida: sigue siendo un árbol</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Cada nodo interno tiene dos hijos, así que cualquier recorte y pegado produce una expresión bien formada.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres reglas para elegir el modelo en 200 repeticiones</title>
+<desc>Panel izquierdo: cuántas veces de 200 cada regla eligió el grado 2, que es el de la ley verdadera: 0 con la regla de menor error de entrenamiento, 118 con la de menor error de validación y 179 con la regla del simple dentro del 5 por ciento. Panel derecho: mediana del error de prueba: 1,447, 0,715 y 0,713.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quién elige mejor: 200 muestras sintéticas nuevas</text>
+<text x="260" y="68" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Veces que eligió el grado 2 (de 200)</text>
+<line x1="70" y1="440" x2="450" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="95" y="438" width="80" height="2" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="205" y="217" width="80" height="223" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="315" y="105" width="80" height="335" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="135" y="425" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0</text>
+<text x="245" y="205" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">118</text>
+<text x="355" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">179</text>
+<text x="135" y="468" font-size="16" text-anchor="middle" fill="#0f172a">menor error</text>
+<text x="135" y="488" font-size="16" text-anchor="middle" fill="#0f172a">de entreno</text>
+<text x="245" y="468" font-size="16" text-anchor="middle" fill="#0f172a">menor error</text>
+<text x="245" y="488" font-size="16" text-anchor="middle" fill="#0f172a">de validación</text>
+<text x="355" y="468" font-size="16" text-anchor="middle" fill="#0f172a">el más simple</text>
+<text x="355" y="488" font-size="16" text-anchor="middle" fill="#0f172a">dentro del 5 %</text>
+<text x="740" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Mediana del error de prueba</text>
+<line x1="540" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="565" y="158" width="80" height="282" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="675" y="297" width="80" height="143" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="785" y="297" width="80" height="143" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="605" y="148" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1,447</text>
+<text x="715" y="287" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,715</text>
+<text x="825" y="287" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,713</text>
+<text x="605" y="468" font-size="16" text-anchor="middle" fill="#0f172a">entreno</text>
+<text x="715" y="468" font-size="16" text-anchor="middle" fill="#0f172a">validación</text>
+<text x="825" y="468" font-size="16" text-anchor="middle" fill="#0f172a">5 %</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Con la regla de entreno, el grado 8 se eligió siempre y el error medio llegó a 373,98 por una sola muestra desastrosa.</text>
+</svg>

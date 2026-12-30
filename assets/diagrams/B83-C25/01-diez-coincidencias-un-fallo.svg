@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diez coincidencias y un fallo</title>
+<desc>Recta con los puntos enteros de 0 a 10. En los diez primeros, x al cuadrado más 2x más 1 y el impostor valen lo mismo. En x igual a 10 valen 121 y 3.628.921. La diferencia es un polinomio de grado 10, que necesita once puntos para delatarse.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Coincidir en diez puntos no es ser idénticos</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Comparación de (x+1)² con (x+1)² + x(x−1)(x−2)…(x−9)</text>
+<line x1="60" y1="190" x2="940" y2="190" stroke="#334155" stroke-width="3"/>
+<circle cx="100" cy="190" r="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="180" cy="190" r="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="260" cy="190" r="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="340" cy="190" r="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="420" cy="190" r="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="500" cy="190" r="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="580" cy="190" r="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="660" cy="190" r="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="740" cy="190" r="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="820" cy="190" r="22" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<circle cx="900" cy="190" r="26" fill="#fca5a5" stroke="#b91c1c" stroke-width="3"/>
+<text x="100" y="196" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<text x="180" y="196" font-size="18" text-anchor="middle" fill="#0f172a">1</text>
+<text x="260" y="196" font-size="18" text-anchor="middle" fill="#0f172a">2</text>
+<text x="340" y="196" font-size="18" text-anchor="middle" fill="#0f172a">3</text>
+<text x="420" y="196" font-size="18" text-anchor="middle" fill="#0f172a">4</text>
+<text x="500" y="196" font-size="18" text-anchor="middle" fill="#0f172a">5</text>
+<text x="580" y="196" font-size="18" text-anchor="middle" fill="#0f172a">6</text>
+<text x="660" y="196" font-size="18" text-anchor="middle" fill="#0f172a">7</text>
+<text x="740" y="196" font-size="18" text-anchor="middle" fill="#0f172a">8</text>
+<text x="820" y="196" font-size="18" text-anchor="middle" fill="#0f172a">9</text>
+<text x="900" y="196" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">10</text>
+<text x="460" y="262" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Los dos lados valen lo mismo en x = 0, 1, …, 9</text>
+<line x1="100" y1="236" x2="820" y2="236" stroke="#16a34a" stroke-width="3"/>
+<text x="900" y="262" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">falla</text>
+<rect x="60" y="310" width="400" height="120" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="260" y="342" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Muestreo de diez puntos</text>
+<text x="260" y="372" font-size="16" text-anchor="middle" fill="#0f172a">todas las comprobaciones pasan</text>
+<text x="260" y="396" font-size="16" text-anchor="middle" fill="#0f172a">y la igualdad parece cierta</text>
+<rect x="540" y="310" width="400" height="120" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="740" y="342" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">En x = 10</text>
+<text x="740" y="372" font-size="16" text-anchor="middle" fill="#0f172a">121 frente a 3.628.921</text>
+<text x="740" y="396" font-size="16" text-anchor="middle" fill="#0f172a">la diferencia es 10! = 3.628.800</text>
+<text x="500" y="474" font-size="17" text-anchor="middle" fill="#0f172a">La diferencia de los dos lados tiene grado 10: hacen falta once puntos</text>
+<text x="500" y="504" font-size="17" text-anchor="middle" fill="#0f172a">para obligarla a ser cero. La forma normal lo decide sin muestrear.</text>
+</svg>

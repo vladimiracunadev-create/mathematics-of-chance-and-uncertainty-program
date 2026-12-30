@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Buscar entre muchas fórmulas sobre datos que son solo ruido</title>
+<desc>Error medio según el número K de fórmulas aleatorias probadas, con datos sin relación entre x e y y varianza 1. El mejor error de entrenamiento baja de 0,833 a 0,639. El mejor error de validación baja de 1,068 a 0,850. El error de prueba del modelo elegido por validación no baja: 1,093; 1,081; 1,112; 1,129. La línea de referencia es 1,0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con más fórmulas probadas, el ajuste mejora y la realidad no</text>
+<line x1="100" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="120" x2="100" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="310" x2="920" y2="310" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="910" y="302" font-size="16" text-anchor="end" fill="#475569">1,0: error de predecir siempre la media</text>
+<polyline points="200,360 400,371 600,387 800,418" fill="none" stroke="#16a34a" stroke-width="3"/>
+<polyline points="200,290 400,318 600,350 800,355" fill="none" stroke="#d97706" stroke-width="3"/>
+<polyline points="200,282 400,286 600,276 800,271" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="200" cy="360" r="6" fill="#16a34a"/><circle cx="400" cy="371" r="6" fill="#16a34a"/><circle cx="600" cy="387" r="6" fill="#16a34a"/><circle cx="800" cy="418" r="6" fill="#16a34a"/>
+<circle cx="200" cy="290" r="6" fill="#d97706"/><circle cx="400" cy="318" r="6" fill="#d97706"/><circle cx="600" cy="350" r="6" fill="#d97706"/><circle cx="800" cy="355" r="6" fill="#d97706"/>
+<circle cx="200" cy="282" r="6" fill="#b91c1c"/><circle cx="400" cy="286" r="6" fill="#b91c1c"/><circle cx="600" cy="276" r="6" fill="#b91c1c"/><circle cx="800" cy="271" r="6" fill="#b91c1c"/>
+<text x="200" y="488" font-size="16" text-anchor="middle" fill="#0f172a">K = 1</text>
+<text x="400" y="488" font-size="16" text-anchor="middle" fill="#0f172a">K = 10</text>
+<text x="600" y="488" font-size="16" text-anchor="middle" fill="#0f172a">K = 100</text>
+<text x="800" y="488" font-size="16" text-anchor="middle" fill="#0f172a">K = 1.000</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">K: fórmulas aleatorias probadas por repetición (40 repeticiones)</text>
+<text x="95" y="110" font-size="16" fill="#0f172a">error cuadrático medio</text>
+<text x="820" y="440" font-size="16" fill="#16a34a" font-weight="bold">0,639</text>
+<text x="820" y="372" font-size="16" fill="#d97706" font-weight="bold">0,850</text>
+<text x="820" y="256" font-size="16" fill="#b91c1c" font-weight="bold">1,129</text>
+<text x="130" y="150" font-size="16" fill="#16a34a" font-weight="bold">verde: mejor error de entrenamiento</text>
+<text x="130" y="174" font-size="16" fill="#d97706" font-weight="bold">ámbar: mejor error de validación</text>
+<text x="130" y="198" font-size="16" fill="#b91c1c" font-weight="bold">rojo: error de prueba de la fórmula elegida por validación</text>
+</svg>

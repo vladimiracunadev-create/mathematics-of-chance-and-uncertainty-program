@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Esquema de la validación cruzada de cinco pliegues</title>
+<desc>Cinco filas, una por ronda. En cada fila hay cinco pliegues: cuatro azules se usan para ajustar y uno ámbar se aparta para validar. En la ronda 1 se aparta el pliegue 1, en la 2 el pliegue 2, y así hasta la 5. Cada ronda produce un error E1 a E5 y la estimación es su promedio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada pliegue se aparta una vez</text>
+<g font-size="17" fill="#0f172a">
+<rect x="250" y="56" width="22" height="22" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="280" y="74">ajustar</text>
+<rect x="400" y="56" width="22" height="22" fill="#fcd34d" stroke="#334155" stroke-width="2"/><text x="430" y="74">validar (se aparta)</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="280" y="116">pliegue 1</text><text x="410" y="116">pliegue 2</text><text x="540" y="116">pliegue 3</text><text x="670" y="116">pliegue 4</text><text x="800" y="116">pliegue 5</text>
+</g>
+<g stroke="#334155" stroke-width="2">
+<rect x="220" y="130" width="120" height="52" fill="#fcd34d"/><rect x="350" y="130" width="120" height="52" fill="#bae6fd"/><rect x="480" y="130" width="120" height="52" fill="#bae6fd"/><rect x="610" y="130" width="120" height="52" fill="#bae6fd"/><rect x="740" y="130" width="120" height="52" fill="#bae6fd"/>
+<rect x="220" y="198" width="120" height="52" fill="#bae6fd"/><rect x="350" y="198" width="120" height="52" fill="#fcd34d"/><rect x="480" y="198" width="120" height="52" fill="#bae6fd"/><rect x="610" y="198" width="120" height="52" fill="#bae6fd"/><rect x="740" y="198" width="120" height="52" fill="#bae6fd"/>
+<rect x="220" y="266" width="120" height="52" fill="#bae6fd"/><rect x="350" y="266" width="120" height="52" fill="#bae6fd"/><rect x="480" y="266" width="120" height="52" fill="#fcd34d"/><rect x="610" y="266" width="120" height="52" fill="#bae6fd"/><rect x="740" y="266" width="120" height="52" fill="#bae6fd"/>
+<rect x="220" y="334" width="120" height="52" fill="#bae6fd"/><rect x="350" y="334" width="120" height="52" fill="#bae6fd"/><rect x="480" y="334" width="120" height="52" fill="#bae6fd"/><rect x="610" y="334" width="120" height="52" fill="#fcd34d"/><rect x="740" y="334" width="120" height="52" fill="#bae6fd"/>
+<rect x="220" y="402" width="120" height="52" fill="#bae6fd"/><rect x="350" y="402" width="120" height="52" fill="#bae6fd"/><rect x="480" y="402" width="120" height="52" fill="#bae6fd"/><rect x="610" y="402" width="120" height="52" fill="#bae6fd"/><rect x="740" y="402" width="120" height="52" fill="#fcd34d"/>
+</g>
+<g font-size="18" fill="#0f172a" font-weight="bold">
+<text x="60" y="162">Ronda 1</text><text x="60" y="230">Ronda 2</text><text x="60" y="298">Ronda 3</text><text x="60" y="366">Ronda 4</text><text x="60" y="434">Ronda 5</text>
+<text x="885" y="162">E1</text><text x="885" y="230">E2</text><text x="885" y="298">E3</text><text x="885" y="366">E4</text><text x="885" y="434">E5</text>
+</g>
+<rect x="150" y="474" width="700" height="56" rx="10" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="500" y="500" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Estimación del error = (E1 + E2 + E3 + E4 + E5) / 5</text>
+<text x="500" y="522" font-size="15" text-anchor="middle" fill="#0f172a">El modelo final se reajusta con todos los datos una vez elegido el grado.</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaño de paso del descenso y pasos hasta converger</title>
+<desc>Barras horizontales con los pasos necesarios para llegar a la tolerancia según la tasa de aprendizaje: 10.872 pasos con 0,001; 1.083 con 0,01; 358 con 0,03. Con 0,05 y 0,1 el método diverge. El límite teórico de estabilidad es 0,0446.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El tamaño de paso: demasiado pequeño tarda, demasiado grande diverge</text>
+<text x="500" y="85" font-size="16" text-anchor="middle" fill="#475569">Modelo y = a + b·x², trece puntos sintéticos; límite de estabilidad 2 dividido por el mayor valor propio = 0,0446</text>
+<line x1="230" y1="130" x2="230" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="215" y="172" font-size="18" text-anchor="end" fill="#0f172a">tasa 0,001</text>
+<rect x="230" y="145" width="660" height="50" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="880" y="177" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">10.872 pasos</text>
+<text x="215" y="252" font-size="18" text-anchor="end" fill="#0f172a">tasa 0,01</text>
+<rect x="230" y="225" width="66" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="310" y="257" font-size="18" fill="#0f172a" font-weight="bold">1.083 pasos</text>
+<text x="215" y="332" font-size="18" text-anchor="end" fill="#0f172a">tasa 0,03</text>
+<rect x="230" y="305" width="22" height="50" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="266" y="337" font-size="18" fill="#0f172a" font-weight="bold">358 pasos</text>
+<text x="215" y="412" font-size="18" text-anchor="end" fill="#0f172a">tasa 0,05</text>
+<rect x="230" y="385" width="660" height="50" fill="#ffffff" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="560" y="417" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">diverge: el error crece sin límite</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Con 0,1 también diverge, pero más rápido: sale de rango en 22 pasos, frente a 131 con 0,05.</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#475569">La longitud de cada barra es proporcional al número de pasos hasta la tolerancia.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Frontera de Pareto entre nodos y error de entrenamiento</title>
+<desc>Once modelos candidatos colocados según su número de nodos y su error de entrenamiento en escala logarítmica. El modelo lineal de cinco nodos con error 26,18 está dominado por a por x al cuadrado, también de cinco nodos y error 2,02. Los demás puntos forman la frontera, con un codo en siete nodos, donde el error cae a 1,00.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La frontera de Pareto: mejor error para cada tamaño</text>
+<line x1="90" y1="460" x2="940" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="110" x2="90" y2="460" stroke="#334155" stroke-width="2"/>
+<polyline points="114,152 210,339 258,390 306,393 402,395 498,400 594,417 690,419 786,424 882,429" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="114" cy="152" r="9" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+<circle cx="210" cy="154" r="9" fill="#fca5a5" stroke="#b91c1c" stroke-width="3"/>
+<circle cx="210" cy="339" r="9" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+<circle cx="258" cy="390" r="11" fill="#fde68a" stroke="#0f172a" stroke-width="3"/>
+<circle cx="306" cy="393" r="9" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+<circle cx="402" cy="395" r="9" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+<circle cx="498" cy="400" r="9" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+<circle cx="594" cy="417" r="9" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+<circle cx="690" cy="419" r="9" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+<circle cx="786" cy="424" r="9" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+<circle cx="882" cy="429" r="9" fill="#86efac" stroke="#0f172a" stroke-width="2"/>
+<text x="140" y="172" font-size="16" fill="#0f172a">constante: 1 nodo, 26,83</text>
+<text x="235" y="200" font-size="16" fill="#b91c1c" font-weight="bold">dominado: recta, 5 nodos, 26,18</text>
+<text x="235" y="300" font-size="16" fill="#0f172a">a·x²: 5 nodos, 2,02</text>
+<text x="275" y="355" font-size="16" fill="#0f172a" font-weight="bold">codo: a + b·x², 7 nodos, 1,00</text>
+<text x="330" y="440" font-size="16" fill="#0f172a">grado 2, 9 nodos, 0,957</text>
+<text x="882" y="452" font-size="16" text-anchor="end" fill="#0f172a">grado 8, 33 nodos, 0,581</text>
+<text x="90" y="490" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="498" y="490" font-size="16" text-anchor="middle" fill="#0f172a">17</text>
+<text x="882" y="490" font-size="16" text-anchor="middle" fill="#0f172a">33</text>
+<text x="515" y="525" font-size="16" text-anchor="middle" fill="#0f172a">complejidad: nodos del árbol</text>
+<text x="85" y="100" font-size="16" fill="#0f172a">error de entrenamiento (escala logarítmica)</text>
+<text x="640" y="170" font-size="16" fill="#475569">verde: no dominados</text>
+<text x="640" y="192" font-size="16" fill="#475569">rojo: dominado por otro modelo</text>
+</svg>

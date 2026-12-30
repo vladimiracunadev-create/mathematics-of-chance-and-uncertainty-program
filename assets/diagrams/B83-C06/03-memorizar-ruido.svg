@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Memorizar ruido con quince datos</title>
+<desc>Barras agrupadas para polinomios de grado 2, 4, 6, 8 y 10 ajustados a quince datos. El error de entrenamiento baja de 0,2240 a 0,0906, por debajo del suelo 0,25, mientras el error de prueba sube de 0,2741 a 0,4920.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Bajar del suelo de ruido en entrenamiento es memorizar</text>
+<g font-size="16" fill="#0f172a">
+<rect x="270" y="56" width="18" height="18" fill="#2563eb"/><text x="294" y="71">error de entrenamiento</text>
+<rect x="540" y="56" width="18" height="18" fill="#dc2626"/><text x="564" y="71">error de prueba</text>
+</g>
+<g stroke="#cbd5e1" stroke-width="1.5">
+<line x1="100" y1="450" x2="940" y2="450"/>
+<line x1="100" y1="386" x2="940" y2="386"/>
+<line x1="100" y1="322" x2="940" y2="322"/>
+<line x1="100" y1="258" x2="940" y2="258"/>
+<line x1="100" y1="194" x2="940" y2="194"/>
+<line x1="100" y1="130" x2="940" y2="130"/>
+</g>
+<g font-size="14" fill="#475569" text-anchor="end">
+<text x="92" y="455">0,0</text><text x="92" y="391">0,1</text><text x="92" y="327">0,2</text><text x="92" y="263">0,3</text><text x="92" y="199">0,4</text><text x="92" y="135">0,5</text>
+</g>
+<g fill="#2563eb">
+<rect x="165" y="307" width="50" height="143"/>
+<rect x="325" y="309" width="50" height="141"/>
+<rect x="485" y="327" width="50" height="123"/>
+<rect x="645" y="356" width="50" height="94"/>
+<rect x="805" y="392" width="50" height="58"/>
+</g>
+<g fill="#dc2626">
+<rect x="225" y="275" width="50" height="175"/>
+<rect x="385" y="274" width="50" height="176"/>
+<rect x="545" y="252" width="50" height="198"/>
+<rect x="705" y="207" width="50" height="243"/>
+<rect x="865" y="135" width="50" height="315"/>
+</g>
+<line x1="100" y1="290" x2="940" y2="290" stroke="#0f172a" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="330" y="240" font-size="14" fill="#0f172a" text-anchor="end">suelo de ruido 0,25</text>
+<g font-size="14" text-anchor="middle" fill="#ffffff" font-weight="bold">
+<text x="190" y="332">0,2240</text><text x="350" y="334">0,2210</text><text x="510" y="352">0,1916</text><text x="670" y="381">0,1475</text><text x="830" y="417">0,0906</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#7f1d1d">
+<text x="250" y="266">0,2741</text><text x="410" y="266">0,2757</text><text x="570" y="244">0,3102</text><text x="730" y="199">0,3803</text><text x="890" y="127">0,4920</text>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a">
+<text x="220" y="480">grado 2</text><text x="380" y="480">grado 4</text><text x="540" y="480">grado 6</text><text x="700" y="480">grado 8</text><text x="860" y="480">grado 10</text>
+</g>
+<text x="500" y="516" font-size="17" text-anchor="middle" fill="#b91c1c" font-weight="bold">Con grado 10 (11 parámetros, 15 datos) el entrenamiento cae a 0,0906 y la predicción empeora a 0,4920</text>
+<text x="500" y="542" font-size="15" text-anchor="middle" fill="#475569">Ley 2x² + 1, ruido de desviación 0,5; prueba con 20.000 datos nuevos.</text>
+</svg>
