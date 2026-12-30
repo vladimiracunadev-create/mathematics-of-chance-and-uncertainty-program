@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Detección de fallos según la parte de fallos en el punto ciego compartido</title>
+<desc>Barras verticales agrupadas para cuatro valores de la fracción s de fallos en el punto ciego compartido: 0, 0,3, 0,6 y 0,9. El crítico clon detecta 0,801, 0,593, 0,378 y 0,169. El crítico independiente detecta cerca de 0,80 en todos los casos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto detecta cada crítico según el punto ciego compartido</text>
+<rect x="320" y="70" width="22" height="22" fill="#dc2626"/>
+<text x="350" y="88" font-size="16" fill="#0f172a">Crítico clon</text>
+<rect x="500" y="70" width="22" height="22" fill="#16a34a"/>
+<text x="530" y="88" font-size="16" fill="#0f172a">Crítico independiente</text>
+<path d="M 100 120 L 100 420 L 940 420" stroke="#334155" stroke-width="2" fill="none"/>
+<text x="90" y="425" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="275" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="125" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<path d="M 100 270 L 940 270" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="150" y="180" width="70" height="240" fill="#dc2626"/>
+<text x="185" y="172" font-size="16" text-anchor="middle" fill="#0f172a">0,801</text>
+<rect x="230" y="179" width="70" height="241" fill="#16a34a"/>
+<text x="265" y="171" font-size="16" text-anchor="middle" fill="#0f172a">0,804</text>
+<text x="225" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">s = 0</text>
+<rect x="360" y="242" width="70" height="178" fill="#dc2626"/>
+<text x="395" y="234" font-size="16" text-anchor="middle" fill="#0f172a">0,593</text>
+<rect x="440" y="179" width="70" height="241" fill="#16a34a"/>
+<text x="475" y="171" font-size="16" text-anchor="middle" fill="#0f172a">0,804</text>
+<text x="435" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">s = 0,3</text>
+<rect x="570" y="307" width="70" height="113" fill="#dc2626"/>
+<text x="605" y="299" font-size="16" text-anchor="middle" fill="#0f172a">0,378</text>
+<rect x="650" y="181" width="70" height="239" fill="#16a34a"/>
+<text x="685" y="173" font-size="16" text-anchor="middle" fill="#0f172a">0,796</text>
+<text x="645" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">s = 0,6</text>
+<rect x="780" y="369" width="70" height="51" fill="#dc2626"/>
+<text x="815" y="361" font-size="16" text-anchor="middle" fill="#0f172a">0,169</text>
+<rect x="860" y="180" width="70" height="240" fill="#16a34a"/>
+<text x="895" y="172" font-size="16" text-anchor="middle" fill="#0f172a">0,800</text>
+<text x="855" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">s = 0,9</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">s es la fracción de los fallos que cae en un punto ciego del proponente.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Simulación sintética con 200.000 afirmaciones por grupo; la detección normal es 0,80.</text>
+</svg>

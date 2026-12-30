@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se localizan las discrepancias entre una reimplementación y el original</title>
+<desc>Tres cajas apiladas con flechas hacia abajo. La primera muestra el original: n 39, media 0,3843, desviación 0,87 y t 2,758. La primera discrepancia con la reimplementación es n. Al corregir el descarte de la última observación, la segunda caja muestra n 40, media 0,4022, desviación 0,8663 y t 2,936, y la primera discrepancia pasa a ser la desviación. Al alinear la desviación muestral, la tercera caja muestra n 40, media 0,4022, desviación 0,8773 y t 2,899, idéntica a la reimplementación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs>
+<marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+</marker>
+</defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Comparar cantidades intermedias localiza la causa</text>
+<rect x="40" y="70" width="520" height="100" rx="8" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="300" y="104" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Original</text>
+<text x="300" y="138" font-size="16" text-anchor="middle" fill="#0f172a">n 39 · media 0,3843 · sd 0,87 · t 2,758</text>
+<rect x="40" y="240" width="520" height="100" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="300" y="274" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin el descarte de la última fila</text>
+<text x="300" y="308" font-size="16" text-anchor="middle" fill="#0f172a">n 40 · media 0,4022 · sd 0,8663 · t 2,936</text>
+<rect x="40" y="410" width="520" height="100" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="300" y="444" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con desviación muestral</text>
+<text x="300" y="478" font-size="16" text-anchor="middle" fill="#0f172a">n 40 · media 0,4022 · sd 0,8773 · t 2,899</text>
+<line x1="300" y1="170" x2="300" y2="236" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="300" y1="340" x2="300" y2="406" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="600" y="110" font-size="18" fill="#0f172a" font-weight="bold">Primera discrepancia: n</text>
+<text x="600" y="138" font-size="16" fill="#0f172a">39 frente a 40 observaciones.</text>
+<text x="600" y="162" font-size="16" fill="#0f172a">El original perdía una fila.</text>
+<text x="600" y="280" font-size="18" fill="#0f172a" font-weight="bold">Primera discrepancia: sd</text>
+<text x="600" y="308" font-size="16" fill="#0f172a">0,8663 frente a 0,8773.</text>
+<text x="600" y="332" font-size="16" fill="#0f172a">Poblacional frente a muestral.</text>
+<text x="600" y="450" font-size="18" fill="#0f172a" font-weight="bold">Sin discrepancias</text>
+<text x="600" y="478" font-size="16" fill="#0f172a">Coincide con la reimplementación.</text>
+<text x="600" y="502" font-size="16" fill="#0f172a">La especificación debe aclararlo.</text>
+</svg>

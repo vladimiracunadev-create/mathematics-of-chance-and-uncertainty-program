@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Registro de aprobaciones encadenado por huellas</title>
+<desc>Cuatro entradas de un registro de aprobaciones, cada una con su huella calculada a partir de su contenido y de la huella anterior. Si se cambia una decisión de la segunda entrada, de rechazada a aprobada, su huella y las de las entradas siguientes dejan de coincidir y la verificación devuelve falso.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un registro que delata los cambios</text>
+<rect x="25" y="110" width="225" height="190" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="137" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 1</text>
+<text x="137" y="172" font-size="16" text-anchor="middle" fill="#0f172a">prerregistro</text>
+<text x="137" y="196" font-size="16" text-anchor="middle" fill="#0f172a">aprobada · Marta</text>
+<text x="137" y="236" font-size="16" text-anchor="middle" fill="#475569">huella 1 =</text>
+<text x="137" y="260" font-size="16" text-anchor="middle" fill="#475569">f(contenido, inicio)</text>
+<rect x="275" y="110" width="225" height="190" rx="10" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="387" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 2</text>
+<text x="387" y="172" font-size="16" text-anchor="middle" fill="#0f172a">ejecución</text>
+<text x="387" y="196" font-size="16" text-anchor="middle" fill="#0f172a">rechazada · Luis</text>
+<text x="387" y="236" font-size="16" text-anchor="middle" fill="#475569">huella 2 =</text>
+<text x="387" y="260" font-size="16" text-anchor="middle" fill="#475569">f(contenido, huella 1)</text>
+<rect x="525" y="110" width="225" height="190" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="637" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 3</text>
+<text x="637" y="172" font-size="16" text-anchor="middle" fill="#0f172a">ejecución</text>
+<text x="637" y="196" font-size="16" text-anchor="middle" fill="#0f172a">aprobada · Luis</text>
+<text x="637" y="236" font-size="16" text-anchor="middle" fill="#475569">huella 3 =</text>
+<text x="637" y="260" font-size="16" text-anchor="middle" fill="#475569">f(contenido, huella 2)</text>
+<rect x="775" y="110" width="200" height="190" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="875" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 4</text>
+<text x="875" y="172" font-size="16" text-anchor="middle" fill="#0f172a">publicación</text>
+<text x="875" y="196" font-size="16" text-anchor="middle" fill="#0f172a">aprobada · Ana</text>
+<text x="875" y="236" font-size="16" text-anchor="middle" fill="#475569">huella 4 =</text>
+<text x="875" y="260" font-size="16" text-anchor="middle" fill="#475569">f(contenido, huella 3)</text>
+<line x1="250" y1="205" x2="271" y2="205" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="205" x2="521" y2="205" stroke="#334155" stroke-width="3"/>
+<line x1="750" y1="205" x2="771" y2="205" stroke="#334155" stroke-width="3"/>
+<rect x="25" y="340" width="950" height="120" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="376" font-size="18" text-anchor="middle" fill="#0f172a">Si alguien cambia «rechazada» por «aprobada» en la entrada 2,</text>
+<text x="500" y="402" font-size="18" text-anchor="middle" fill="#0f172a">su huella ya no coincide, y tampoco las de las entradas 3 y 4.</text>
+<text x="500" y="436" font-size="16" text-anchor="middle" fill="#0f172a">La verificación devuelve falso: la cadena deja de ser fiable desde esa entrada.</text>
+<text x="500" y="504" font-size="16" text-anchor="middle" fill="#475569">La cadena delata las alteraciones; no impide que alguien reescriba todo el registro si controla las huellas.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Por eso la última huella se guarda aparte, en manos de una persona.</text>
+</svg>

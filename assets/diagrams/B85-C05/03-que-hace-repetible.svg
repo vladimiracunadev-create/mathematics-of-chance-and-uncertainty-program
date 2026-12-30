@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué cambia el resultado de una ejecución y qué lo deja igual</title>
+<desc>Cuadrícula de cuatro casos. Con el mismo código, parámetros y semilla el resultado se repite: −0,112193. Con otra semilla da 0,034673. Una ficha editada a mano falla la comprobación de su huella. Con estado global compartido, el orden de ejecución cambia el resultado de −1,1788 a −1,1482.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro pruebas de repetibilidad</text>
+<rect x="30" y="75" width="455" height="200" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="257" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Misma ficha, misma semilla</text>
+<text x="257" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Resultado original: −0,112193</text>
+<text x="257" y="172" font-size="16" text-anchor="middle" fill="#0f172a">Resultado repetido: −0,112193</text>
+<text x="257" y="209" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Coincide: se puede reproducir</text>
+<text x="257" y="245" font-size="16" text-anchor="middle" fill="#475569">El generador es propio de cada ejecución.</text>
+<rect x="515" y="75" width="455" height="200" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="742" y="108" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Otra semilla</text>
+<text x="742" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Semilla 1007: −0,112193</text>
+<text x="742" y="172" font-size="16" text-anchor="middle" fill="#0f172a">Semilla 1008: 0,034673</text>
+<text x="742" y="209" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">No coincide: es otra ejecución</text>
+<text x="742" y="245" font-size="16" text-anchor="middle" fill="#475569">Por eso la semilla se anota siempre.</text>
+<rect x="30" y="300" width="455" height="200" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="257" y="333" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Ficha editada a mano</text>
+<text x="257" y="370" font-size="16" text-anchor="middle" fill="#0f172a">Se cambia la puntuación a 0,9</text>
+<text x="257" y="397" font-size="16" text-anchor="middle" fill="#0f172a">sin recalcular la huella</text>
+<text x="257" y="434" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Huella correcta: falso</text>
+<text x="257" y="470" font-size="16" text-anchor="middle" fill="#475569">La edición queda a la vista.</text>
+<rect x="515" y="300" width="455" height="200" rx="8" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="742" y="333" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Estado global compartido</text>
+<text x="742" y="370" font-size="16" text-anchor="middle" fill="#0f172a">A primero: −1,1788</text>
+<text x="742" y="397" font-size="16" text-anchor="middle" fill="#0f172a">A después de B: −1,1482</text>
+<text x="742" y="434" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">El orden cambia el resultado</text>
+<text x="742" y="470" font-size="16" text-anchor="middle" fill="#475569">Mismo código y misma semilla.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Valores producidos por el laboratorio de la clase, con datos sintéticos.</text>
+</svg>

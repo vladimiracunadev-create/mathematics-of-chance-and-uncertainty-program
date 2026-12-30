@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de impacto: qué se invalida si cambia cada origen</title>
+<desc>Matriz con tres filas y siete columnas. Las filas son los orígenes crudo_a, crudo_b y umbral. Las columnas son los datos derivados limpio_a, limpio_b, union, resumen, tabla, figura e informe. Una celda roja indica que ese dato queda invalidado. Si cambia crudo_a, se invalidan seis: todos menos limpio_b. Si cambia crudo_b, se invalidan seis: todos menos limpio_a. Si cambia umbral, se invalidan cuatro: resumen, tabla, figura e informe.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Análisis de impacto: qué deja de valer si cambia un origen</text>
+<text x="330" y="118" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">limpio_a</text>
+<text x="430" y="118" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">limpio_b</text>
+<text x="530" y="118" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">union</text>
+<text x="630" y="118" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">resumen</text>
+<text x="730" y="118" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">tabla</text>
+<text x="830" y="118" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">figura</text>
+<text x="930" y="118" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">informe</text>
+<text x="260" y="200" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">cambia crudo_a</text>
+<text x="260" y="310" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">cambia crudo_b</text>
+<text x="260" y="420" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">cambia umbral</text>
+<rect x="280" y="150" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="150" width="100" height="80" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="480" y="150" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="150" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="150" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="780" y="150" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="880" y="150" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="280" y="260" width="100" height="80" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="260" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="480" y="260" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="260" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="260" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="780" y="260" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="880" y="260" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="280" y="370" width="100" height="80" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="380" y="370" width="100" height="80" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="480" y="370" width="100" height="80" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="580" y="370" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="370" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="780" y="370" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="880" y="370" width="100" height="80" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="330" y="196" font-size="16" text-anchor="middle" fill="#0f172a">invalida</text>
+<text x="330" y="306" font-size="16" text-anchor="middle" fill="#0f172a">intacto</text>
+<text x="330" y="416" font-size="16" text-anchor="middle" fill="#0f172a">intacto</text>
+<text x="430" y="196" font-size="16" text-anchor="middle" fill="#0f172a">intacto</text>
+<text x="430" y="306" font-size="16" text-anchor="middle" fill="#0f172a">invalida</text>
+<text x="430" y="416" font-size="16" text-anchor="middle" fill="#0f172a">intacto</text>
+<text x="40" y="500" font-size="16" fill="#0f172a">Totales: crudo_a invalida 6, crudo_b invalida 6, umbral invalida 4 de 7 datos derivados.</text>
+<text x="40" y="530" font-size="16" fill="#0f172a">Rojo: invalidado. Gris: intacto. El resumen, la tabla, la figura y el informe dependen de los tres orígenes.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reproducir y replicar son pruebas distintas</title>
+<desc>Dos columnas. Reproducir: mismo código, misma semilla y mismos datos dan las mismas huellas, y el laboratorio lo confirma con verdadero. Cambiar la semilla cambia el resultado. Replicar: otro generador y otros datos dan un resultado compatible, a 1,54 desvíos de la original, pero no una huella idéntica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismas huellas o resultado compatible</text>
+<rect x="30" y="80" width="450" height="60" rx="10" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<text x="255" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Reproducir</text>
+<rect x="520" y="80" width="450" height="60" rx="10" fill="#e9d5ff" stroke="#6b21a8" stroke-width="2"/>
+<text x="745" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Replicar</text>
+<rect x="30" y="160" width="450" height="230" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="50" y="196" font-size="16" fill="#0f172a">Mismos datos, mismo código y misma semilla.</text>
+<text x="50" y="228" font-size="16" fill="#0f172a">Se espera igualdad exacta de las huellas.</text>
+<text x="50" y="268" font-size="16" fill="#0f172a">Misma semilla (2026): huellas idénticas = True</text>
+<text x="50" y="300" font-size="16" fill="#0f172a">Otra semilla (2028): mismo resultado = False</text>
+<text x="50" y="344" font-size="16" fill="#475569">Prueba que el procedimiento está bien descrito.</text>
+<text x="50" y="368" font-size="16" fill="#475569">No prueba que el resultado sea cierto.</text>
+<rect x="520" y="160" width="450" height="230" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="540" y="196" font-size="16" fill="#0f172a">Otros datos, otro generador, otra persona.</text>
+<text x="540" y="228" font-size="16" fill="#0f172a">Se espera compatibilidad, no igualdad.</text>
+<text x="540" y="268" font-size="16" fill="#0f172a">Original 0,5146 frente a réplica 0,5255</text>
+<text x="540" y="300" font-size="16" fill="#0f172a">Diferencia +0,0109, a 1,54 desvíos</text>
+<text x="540" y="344" font-size="16" fill="#475569">Pone a prueba el hallazgo, no solo el código.</text>
+<text x="540" y="368" font-size="16" fill="#475569">Un error de la versión original no se hereda.</text>
+<rect x="30" y="420" width="940" height="60" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="448" font-size="18" text-anchor="middle" fill="#0f172a">El informe debe decir cuál de las dos se hizo y con qué resultado.</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Llamar «replicado» a algo que solo se reprodujo exagera lo que se sabe.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Las cifras son del laboratorio de esta clase: un problema de juguete con datos sintéticos.</text>
+</svg>

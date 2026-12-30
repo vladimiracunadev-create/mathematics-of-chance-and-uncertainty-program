@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pausas y tamaño del paquete frente a la detección de defectos</title>
+<desc>A la izquierda, detección media en 100 solicitudes según cada cuántas se hace una pausa: 0,472 sin pausas, 0,680 con pausa cada 50, 0,792 cada 25 y 0,860 cada 10. A la derecha, detección de un defecto aislado según el tamaño del paquete: 0,100 con 600 líneas, 0,500 con 120, 1,000 con 60 y 0,850 con un resumen de una página generado por programa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Atención y tamaño: lo que decide si la puerta detecta</text>
+<line x1="70" y1="100" x2="70" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="420" x2="940" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="260" y="88" font-size="18" text-anchor="middle" fill="#0f172a">Pausa cada n solicitudes</text>
+<text x="740" y="88" font-size="18" text-anchor="middle" fill="#0f172a">Tamaño del paquete</text>
+<line x1="500" y1="100" x2="500" y2="480" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="58" y="426" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="58" y="276" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="58" y="126" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<rect x="100" y="278" width="80" height="142" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="140" y="268" font-size="18" text-anchor="middle" fill="#0f172a">0,472</text>
+<text x="140" y="446" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<rect x="200" y="216" width="80" height="204" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="240" y="206" font-size="18" text-anchor="middle" fill="#0f172a">0,680</text>
+<text x="240" y="446" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<rect x="300" y="182" width="80" height="238" fill="#fbbf24" stroke="#334155" stroke-width="1"/>
+<text x="340" y="172" font-size="18" text-anchor="middle" fill="#0f172a">0,792</text>
+<text x="340" y="446" font-size="16" text-anchor="middle" fill="#0f172a">25</text>
+<rect x="400" y="162" width="80" height="258" fill="#34d399" stroke="#334155" stroke-width="1"/>
+<text x="440" y="152" font-size="18" text-anchor="middle" fill="#0f172a">0,860</text>
+<text x="440" y="446" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<rect x="540" y="390" width="80" height="30" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="580" y="380" font-size="18" text-anchor="middle" fill="#0f172a">0,100</text>
+<text x="580" y="446" font-size="16" text-anchor="middle" fill="#0f172a">600</text>
+<text x="580" y="468" font-size="16" text-anchor="middle" fill="#475569">líneas</text>
+<rect x="640" y="270" width="80" height="150" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="680" y="260" font-size="18" text-anchor="middle" fill="#0f172a">0,500</text>
+<text x="680" y="446" font-size="16" text-anchor="middle" fill="#0f172a">120</text>
+<text x="680" y="468" font-size="16" text-anchor="middle" fill="#475569">líneas</text>
+<rect x="740" y="120" width="80" height="300" fill="#34d399" stroke="#334155" stroke-width="1"/>
+<text x="780" y="110" font-size="18" text-anchor="middle" fill="#0f172a">1,000</text>
+<text x="780" y="446" font-size="16" text-anchor="middle" fill="#0f172a">60</text>
+<text x="780" y="468" font-size="16" text-anchor="middle" fill="#475569">líneas</text>
+<rect x="840" y="165" width="80" height="255" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="880" y="155" font-size="18" text-anchor="middle" fill="#0f172a">0,850</text>
+<text x="880" y="446" font-size="16" text-anchor="middle" fill="#0f172a">resumen</text>
+<text x="880" y="468" font-size="16" text-anchor="middle" fill="#475569">1 página</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Izquierda: la atención baja 1 % por solicitud seguida. Derecha: se pueden leer 60 líneas por solicitud.</text>
+<text x="500" y="546" font-size="16" text-anchor="middle" fill="#475569">El resumen tiene que salir de un programa que lea los registros, no de la narración del agente.</text>
+</svg>

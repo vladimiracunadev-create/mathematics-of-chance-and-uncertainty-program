@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cociente de error entre el método propuesto y la línea base</title>
+<desc>Dos barras comparan el error cuadrático medio del método antitético con el del método simple. Para la función exponencial el cociente es 0,20, una mejora clara. Para la función simétrica es 1,40, un empeoramiento. Una línea marca el cociente 1, que significa empate.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una mejora que depende del problema</text>
+<line x1="220" y1="90" x2="220" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="220" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="220" y1="230" x2="900" y2="230" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="205" y="446" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="205" y="236" font-size="16" text-anchor="end" fill="#b91c1c">1,0</text>
+<text x="205" y="116" font-size="16" text-anchor="end" fill="#0f172a">1,6</text>
+<text x="990" y="220" font-size="16" text-anchor="end" fill="#b91c1c">empate con la línea base</text>
+<rect x="320" y="398" width="150" height="42" fill="#34d399" stroke="#065f46" stroke-width="1"/>
+<rect x="600" y="146" width="150" height="294" fill="#f87171" stroke="#7f1d1d" stroke-width="1"/>
+<text x="395" y="388" font-size="20" text-anchor="middle" fill="#0f172a">0,20</text>
+<text x="675" y="136" font-size="20" text-anchor="middle" fill="#0f172a">1,40</text>
+<text x="395" y="472" font-size="18" text-anchor="middle" fill="#0f172a">f(x) = exp(x)</text>
+<text x="675" y="472" font-size="18" text-anchor="middle" fill="#0f172a">f(x) = (x - 0,5)²</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Cociente = error del antitético / error del simple, con 100 evaluaciones de f en cada método.</text>
+<text x="500" y="534" font-size="16" text-anchor="middle" fill="#475569">Menos de 1: el método propuesto gana. Más de 1: pierde frente a lo sencillo.</text>
+</svg>

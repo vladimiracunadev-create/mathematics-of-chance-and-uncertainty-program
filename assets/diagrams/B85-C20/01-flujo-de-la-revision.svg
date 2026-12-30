@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Flujo de una revisión sintética: de 40 registros a 12 incluidos</title>
+<desc>Diagrama de flujo en columna. Se identifican 40 registros con la consulta final. Se eliminan 3 duplicados y quedan 37 para cribar. Se excluyen 11 por ser anteriores a 2015 y 14 por diseño no empírico. Quedan 12 registros incluidos. A la derecha, cada exclusión se anota con su motivo.</desc>
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+<path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+</marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada paso deja una cifra y un motivo</text>
+<rect x="60" y="64" width="360" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="240" y="94" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Identificados: 40</text>
+<text x="240" y="120" font-size="16" text-anchor="middle" fill="#0f172a">consulta y fecha registradas</text>
+<rect x="60" y="184" width="360" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="240" y="214" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">A cribar: 37</text>
+<text x="240" y="240" font-size="16" text-anchor="middle" fill="#0f172a">tras quitar duplicados</text>
+<rect x="60" y="304" width="360" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="240" y="334" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tras criterio de año: 26</text>
+<text x="240" y="360" font-size="16" text-anchor="middle" fill="#0f172a">año 2015 o posterior</text>
+<rect x="60" y="424" width="360" height="70" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="240" y="454" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Incluidos: 12</text>
+<text x="240" y="480" font-size="16" text-anchor="middle" fill="#0f172a">ensayo o simulación</text>
+<line x1="240" y1="134" x2="240" y2="180" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<line x1="240" y1="254" x2="240" y2="300" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<line x1="240" y1="374" x2="240" y2="420" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="540" y="124" width="400" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="154" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Duplicados eliminados: 3</text>
+<text x="740" y="180" font-size="16" text-anchor="middle" fill="#0f172a">mismo título normalizado</text>
+<rect x="540" y="244" width="400" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="274" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Excluidos por año: 11</text>
+<text x="740" y="300" font-size="16" text-anchor="middle" fill="#0f172a">anteriores a 2015</text>
+<rect x="540" y="364" width="400" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="740" y="394" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Excluidos por diseño: 14</text>
+<text x="740" y="420" font-size="16" text-anchor="middle" fill="#0f172a">observacional u opinión</text>
+<line x1="240" y1="159" x2="536" y2="159" stroke="#334155" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<line x1="240" y1="279" x2="536" y2="279" stroke="#334155" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<line x1="240" y1="399" x2="536" y2="399" stroke="#334155" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<text x="540" y="520" font-size="16" fill="#0f172a">Registros sintéticos; 40 − 3 − 11 − 14 = 12.</text>
+</svg>

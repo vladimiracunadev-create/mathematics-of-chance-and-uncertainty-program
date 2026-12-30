@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Media de las puntuaciones según qué ejecuciones se registran</title>
+<desc>Barras horizontales a ambos lados del cero. El valor verdadero es 0. La media con las 200 fichas es −0,0025. La media solo con las ejecuciones que terminaron es 0,0738. La media de las ejecuciones que fallaron es −0,1609.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si solo se guardan las ejecuciones buenas, el promedio engaña</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">200 ejecuciones sintéticas con valor verdadero 0; 65 fallaron</text>
+<path d="M 600 110 L 600 400" stroke="#334155" stroke-width="3"/>
+<text x="600" y="425" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="400" y="425" font-size="16" text-anchor="middle" fill="#0f172a">−0,2</text>
+<text x="800" y="425" font-size="16" text-anchor="middle" fill="#0f172a">0,2</text>
+<path d="M 400 405 L 400 415 M 800 405 L 800 415" stroke="#334155" stroke-width="2"/>
+<text x="30" y="168" font-size="16" fill="#0f172a">Todas las fichas</text>
+<rect x="598" y="140" width="4" height="45" fill="#16a34a"/>
+<text x="615" y="168" font-size="18" fill="#0f172a" font-weight="bold">−0,0025</text>
+<text x="30" y="258" font-size="16" fill="#0f172a">Solo las que terminaron</text>
+<rect x="600" y="230" width="74" height="45" fill="#dc2626"/>
+<text x="686" y="258" font-size="18" fill="#0f172a" font-weight="bold">0,0738</text>
+<text x="30" y="348" font-size="16" fill="#0f172a">Solo las que fallaron</text>
+<rect x="439" y="320" width="161" height="45" fill="#f59e0b"/>
+<text x="429" y="348" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">−0,1609</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Los fallos eran más probables cuando la puntuación era mala.</text>
+<text x="500" y="497" font-size="16" text-anchor="middle" fill="#0f172a">Borrarlos deja un promedio positivo donde el efecto real es cero.</text>
+<text x="500" y="524" font-size="16" text-anchor="middle" fill="#475569">Un registro completo permite ver el sesgo; uno incompleto lo esconde.</text>
+</svg>

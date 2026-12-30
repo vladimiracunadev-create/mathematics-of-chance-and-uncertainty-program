@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Potencia teórica y simulada con 100 y con 356 datos por grupo</title>
+<desc>Barras agrupadas. Con 100 datos por grupo, la potencia teórica para distinguir 0,30 de 0,40 es 0,316 y la simulada es 0,332. Con 356 datos por grupo, la teórica es 0,800 y la simulada 0,805. Una barra aparte muestra la tasa de falsos positivos simulada sin diferencia real y con 356 datos: 0,056.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La fórmula y la simulación concuerdan</text>
+<rect x="260" y="70" width="22" height="22" fill="#2563eb"/>
+<text x="290" y="88" font-size="16" fill="#0f172a">Teórica</text>
+<rect x="420" y="70" width="22" height="22" fill="#f59e0b"/>
+<text x="450" y="88" font-size="16" fill="#0f172a">Simulada, 2.000 repeticiones</text>
+<path d="M 100 120 L 100 420 L 940 420" stroke="#334155" stroke-width="2" fill="none"/>
+<text x="90" y="425" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="275" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="125" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<path d="M 100 270 L 940 270" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<path d="M 100 180 L 940 180" stroke="#16a34a" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="935" y="172" font-size="16" text-anchor="end" fill="#16a34a">objetivo 0,80</text>
+<rect x="160" y="325" width="80" height="95" fill="#2563eb"/>
+<text x="200" y="317" font-size="16" text-anchor="middle" fill="#0f172a">0,316</text>
+<rect x="250" y="320" width="80" height="100" fill="#f59e0b"/>
+<text x="290" y="312" font-size="16" text-anchor="middle" fill="#0f172a">0,332</text>
+<text x="245" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">100 por grupo</text>
+<rect x="400" y="180" width="80" height="240" fill="#2563eb"/>
+<text x="440" y="205" font-size="16" text-anchor="middle" fill="#ffffff">0,800</text>
+<rect x="490" y="178" width="80" height="242" fill="#f59e0b"/>
+<text x="530" y="203" font-size="16" text-anchor="middle" fill="#0f172a">0,805</text>
+<text x="485" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">356 por grupo</text>
+<rect x="700" y="403" width="80" height="17" fill="#dc2626"/>
+<text x="740" y="395" font-size="16" text-anchor="middle" fill="#0f172a">0,056</text>
+<text x="740" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">356, sin efecto</text>
+<text x="740" y="472" font-size="16" text-anchor="middle" fill="#0f172a">(falsos positivos)</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Con 100 datos por grupo, la diferencia de 0,10 se detecta solo una de cada tres veces.</text>
+</svg>

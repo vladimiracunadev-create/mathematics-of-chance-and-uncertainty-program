@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de fichas enlazadas por huellas y detección de una alteración</title>
+<desc>Tres fichas en fila: limpiar, agregar e informe. Cada una guarda la huella de la anterior en el campo previo. La ficha del medio está marcada como alterada y el verificador informa que el primer fallo ocurre en el paso agregar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada ficha lleva la huella de la anterior</text>
+<rect x="30" y="85" width="270" height="200" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="165" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ficha 1: limpiar</text>
+<text x="165" y="158" font-size="16" text-anchor="middle" fill="#0f172a">previo: inicio</text>
+<text x="165" y="186" font-size="16" text-anchor="middle" fill="#0f172a">salida: 0df6e3d66493</text>
+<text x="165" y="214" font-size="16" text-anchor="middle" fill="#0f172a">actor: agente-datos</text>
+<text x="165" y="255" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">huella: dbf68f9711bb</text>
+<rect x="365" y="85" width="270" height="200" rx="8" fill="#fecaca" stroke="#dc2626" stroke-width="4"/>
+<text x="500" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ficha 2: agregar</text>
+<text x="500" y="158" font-size="16" text-anchor="middle" fill="#0f172a">previo: dbf68f9711bb</text>
+<text x="500" y="186" font-size="16" text-anchor="middle" fill="#0f172a">salida cambiada a mano</text>
+<text x="500" y="214" font-size="16" text-anchor="middle" fill="#0f172a">actor: agente-analisis</text>
+<text x="500" y="255" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">huella: ya no coincide</text>
+<rect x="700" y="85" width="270" height="200" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="835" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ficha 3: informe</text>
+<text x="835" y="158" font-size="16" text-anchor="middle" fill="#0f172a">previo: bc1f5e254049</text>
+<text x="835" y="186" font-size="16" text-anchor="middle" fill="#0f172a">salida: c486217b1e3e</text>
+<text x="835" y="214" font-size="16" text-anchor="middle" fill="#0f172a">actor: agente-redactor</text>
+<text x="835" y="255" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">huella: 05e3018cfa04</text>
+<path d="M 300 185 L 363 185 M 363 185 L 349 177 M 363 185 L 349 193" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M 635 185 L 698 185 M 698 185 L 684 177 M 698 185 L 684 193" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="30" y="330" width="940" height="170" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="365" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Verificador: recalcula cada huella y compara con el campo previo</text>
+<text x="500" y="400" font-size="16" text-anchor="middle" fill="#0f172a">Cadena íntegra: ningún fallo. Cadena con la ficha 2 alterada: el primer fallo está en «agregar».</text>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#0f172a">Cambiar un solo dato obliga a rehacer todas las fichas siguientes.</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#475569">Quien pueda reescribir toda la cadena y su huella final no deja rastro:</text>
+<text x="500" y="485" font-size="16" text-anchor="middle" fill="#475569">por eso la última huella se deposita en un lugar que él no controla.</text>
+</svg>

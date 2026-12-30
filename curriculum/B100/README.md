@@ -3,9 +3,9 @@
 
 # 📘 Bloque 100 — Proyecto integrador
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2066 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2092 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2066-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2092-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -128,12 +128,12 @@ Cómo leer la figura. A la izquierda, cada barra es una puntuación de Brier, un
 | [B100-C06 — Simulación y verificación](B100-C06.md) | ✅ desarrollada | B85, B95, B97, B98 |
 | [B100-C07 — Modelo alternativo si justificado](B100-C07.md) | ✅ desarrollada | B85, B95, B97, B98 |
 | [B100-C08 — Evaluación comparativa](B100-C08.md) | ✅ desarrollada | B85, B95, B97, B98 |
-| [B100-C09 — Incertidumbre y contraejemplos](B100-C09.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C09 — Incertidumbre y contraejemplos](B100-C09.md) | ✅ desarrollada | B85, B95, B97, B98 |
 | [B100-C10 — Auditoría de datos y seguridad](B100-C10.md) | ✅ desarrollada | B85, B95, B97, B98 |
 | [B100-C11 — Revisión legal y ética](B100-C11.md) | ✅ desarrollada | B85, B95, B97, B98 |
 | [B100-C12 — Informe y repositorio reproducible](B100-C12.md) | ✅ desarrollada | B85, B95, B97, B98 |
 | [B100-C13 — Defensa y revisión independiente](B100-C13.md) | ✅ desarrollada | B85, B95, B97, B98 |
-| [B100-C14 — Transferencia a otro dominio](B100-C14.md) | 📝 ficha (por desarrollar) | B85, B95, B97, B98 |
+| [B100-C14 — Transferencia a otro dominio](B100-C14.md) | ✅ desarrollada | B85, B95, B97, B98 |
 <!-- clases:fin -->
 
 ## Clase por clase

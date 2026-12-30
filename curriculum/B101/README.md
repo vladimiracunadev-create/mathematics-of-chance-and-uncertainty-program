@@ -3,9 +3,9 @@
 
 # 📘 Bloque 101 — Gestión inmediata después de ganar un premio
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2066 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2092 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2066-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2092-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -121,34 +121,34 @@ Observa que la barra de la comisión es muy corta y la de la retención es más 
 | [B101-C02 — Custodia del boleto y evidencia digital sin divulgar credenciales](B101-C02.md) | ✅ desarrollada | B41, B66, B96 |
 | [B101-C03 — Plazos y caducidad para reclamar premios](B101-C03.md) | ✅ desarrollada | B41, B66, B96 |
 | [B101-C04 — Titularidad y premios compartidos](B101-C04.md) | ✅ desarrollada | B41, B66, B96 |
-| [B101-C05 — Anonimato, publicidad y consentimiento](B101-C05.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C06 — Comunicación discreta con personas de confianza](B101-C06.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C07 — Protocolo de las primeras 24 horas](B101-C07.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
+| [B101-C05 — Anonimato, publicidad y consentimiento](B101-C05.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C06 — Comunicación discreta con personas de confianza](B101-C06.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C07 — Protocolo de las primeras 24 horas](B101-C07.md) | ✅ desarrollada | B41, B66, B96 |
 | [B101-C08 — Plan de los primeros siete días](B101-C08.md) | ✅ desarrollada | B41, B66, B96 |
 | [B101-C09 — Plan de 30, 90 y 365 días](B101-C09.md) | ✅ desarrollada | B41, B66, B96 |
 | [B101-C10 — Selección de abogado, contador y asesor financiero](B101-C10.md) | ✅ desarrollada | B41, B66, B96 |
-| [B101-C11 — Verificación de credenciales y conflictos de interés](B101-C11.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C12 — Documentación de origen de fondos](B101-C12.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C13 — Pago único frente a anualidades cuando existan](B101-C13.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C14 — Premios en especie y valoración](B101-C14.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
+| [B101-C11 — Verificación de credenciales y conflictos de interés](B101-C11.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C12 — Documentación de origen de fondos](B101-C12.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C13 — Pago único frente a anualidades cuando existan](B101-C13.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C14 — Premios en especie y valoración](B101-C14.md) | ✅ desarrollada | B41, B66, B96 |
 | [B101-C15 — Comisiones, retenciones y conciliación del pago](B101-C15.md) | ✅ desarrollada | B41, B66, B96 |
-| [B101-C16 — Premios extranjeros y barreras de idioma](B101-C16.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C17 — Prevención de decisiones impulsivas](B101-C17.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C18 — Transición laboral y gastos extraordinarios](B101-C18.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C19 — Casos históricos de gestión exitosa y pérdida patrimonial](B101-C19.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C20 — Plan integral de recepción del premio](B101-C20.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
+| [B101-C16 — Premios extranjeros y barreras de idioma](B101-C16.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C17 — Prevención de decisiones impulsivas](B101-C17.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C18 — Transición laboral y gastos extraordinarios](B101-C18.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C19 — Casos históricos de gestión exitosa y pérdida patrimonial](B101-C19.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C20 — Plan integral de recepción del premio](B101-C20.md) | ✅ desarrollada | B41, B66, B96 |
 | [B101-C21 — Canales oficiales y prevención de falsos cobros](B101-C21.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C22 — Boleto extraviado, deteriorado o disputado: investigación de reglas](B101-C22.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C23 — Premios de menores y capacidad jurídica](B101-C23.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C24 — Ganadores no residentes y cobro transfronterizo](B101-C24.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C25 — Inventario documental y expediente seguro](B101-C25.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C26 — Cálculo de monto bruto, descuentos y líquido](B101-C26.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C27 — Plan de liquidez transitorio sin decisiones irreversibles](B101-C27.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C28 — Entrevista y evaluación de asesores con conflictos de interés](B101-C28.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C29 — Presupuesto de transición y obligaciones existentes](B101-C29.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C30 — Plan de comunicación con familia y trabajo](B101-C30.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C31 — Errores de divulgación irreversible](B101-C31.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
-| [B101-C32 — Protocolo frente a incidentes durante el cobro](B101-C32.md) | 📝 ficha (por desarrollar) | B41, B66, B96 |
+| [B101-C22 — Boleto extraviado, deteriorado o disputado: investigación de reglas](B101-C22.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C23 — Premios de menores y capacidad jurídica](B101-C23.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C24 — Ganadores no residentes y cobro transfronterizo](B101-C24.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C25 — Inventario documental y expediente seguro](B101-C25.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C26 — Cálculo de monto bruto, descuentos y líquido](B101-C26.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C27 — Plan de liquidez transitorio sin decisiones irreversibles](B101-C27.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C28 — Entrevista y evaluación de asesores con conflictos de interés](B101-C28.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C29 — Presupuesto de transición y obligaciones existentes](B101-C29.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C30 — Plan de comunicación con familia y trabajo](B101-C30.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C31 — Errores de divulgación irreversible](B101-C31.md) | ✅ desarrollada | B41, B66, B96 |
+| [B101-C32 — Protocolo frente a incidentes durante el cobro](B101-C32.md) | ✅ desarrollada | B41, B66, B96 |
 <!-- clases:fin -->
 
 ## Clase por clase

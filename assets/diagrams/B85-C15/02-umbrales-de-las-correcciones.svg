@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Umbrales de Bonferroni, Holm y Benjamini-Hochberg sobre diez valores p</title>
+<desc>Gráfico con los siete menores valores p de un ejemplo de diez, ordenados de menor a mayor en el eje horizontal. Los valores son 0,001; 0,004; 0,010; 0,012; 0,020; 0,030 y 0,040. Una línea plana a 0,005 es el umbral de Bonferroni. Una escalera suave que sube de 0,005 a 0,0125 en siete pasos es el umbral de Holm. Una recta que sube cinco milésimas por rango es el umbral de Benjamini-Hochberg y deja pasar seis valores. Los tres valores p restantes, 0,2; 0,5 y 0,9, quedan fuera de la escala.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres umbrales para los mismos valores p ordenados</text>
+<line x1="150" y1="480" x2="880" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="120" x2="150" y2="480" stroke="#334155" stroke-width="2"/>
+<text x="140" y="486" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="126" font-size="16" text-anchor="end" fill="#0f172a">0,05</text>
+<text x="140" y="302" font-size="16" text-anchor="end" fill="#0f172a">0,025</text>
+<text x="515" y="530" font-size="18" text-anchor="middle" fill="#0f172a">rango del valor p (de menor a mayor)</text>
+<text x="230" y="505" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="310" y="505" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="390" y="505" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="470" y="505" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="550" y="505" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<text x="630" y="505" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<text x="710" y="505" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<line x1="190" y1="444" x2="750" y2="444" stroke="#dc2626" stroke-width="4"/>
+<polyline points="230,444 310,440 390,435 470,429 550,420 630,408 710,390" fill="none" stroke="#d97706" stroke-width="4"/>
+<polyline points="230,444 310,408 390,372 470,336 550,300 630,264 710,228" fill="none" stroke="#16a34a" stroke-width="4"/>
+<circle cx="230" cy="473" r="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="310" cy="451" r="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="390" cy="408" r="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="470" cy="394" r="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="550" cy="336" r="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="630" cy="264" r="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<circle cx="710" cy="192" r="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<rect x="760" y="110" width="220" height="190" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="772" y1="140" x2="812" y2="140" stroke="#dc2626" stroke-width="4"/>
+<text x="822" y="146" font-size="16" fill="#0f172a">Bonferroni</text>
+<line x1="772" y1="175" x2="812" y2="175" stroke="#d97706" stroke-width="4"/>
+<text x="822" y="181" font-size="16" fill="#0f172a">Holm</text>
+<line x1="772" y1="210" x2="812" y2="210" stroke="#16a34a" stroke-width="4"/>
+<text x="822" y="216" font-size="16" fill="#0f172a">Benjamini-Hochberg</text>
+<circle cx="792" cy="248" r="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="822" y="254" font-size="16" fill="#0f172a">valor p observado</text>
+<text x="770" y="284" font-size="16" fill="#0f172a">Fuera de escala: 0,2 0,5 0,9</text>
+<text x="765" y="340" font-size="16" fill="#0f172a">Rechazan: Bonferroni 2,</text>
+<text x="765" y="364" font-size="16" fill="#0f172a">Holm 2, BH 6.</text>
+</svg>

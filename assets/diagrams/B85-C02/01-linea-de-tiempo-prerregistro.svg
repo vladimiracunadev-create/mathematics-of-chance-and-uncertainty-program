@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Línea de tiempo de un prerregistro</title>
+<desc>Cinco cajas en orden temporal: plan escrito, sello con huella criptográfica, recogida de datos, análisis declarado e informe. Una franja inferior indica que las desviaciones se anotan y se explican en el informe, y una marca vertical señala que el sello ocurre antes de ver los datos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El plan se sella antes de mirar los datos</text>
+<rect x="20" y="100" width="170" height="190" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="105" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Plan</text>
+<text x="105" y="175" font-size="16" text-anchor="middle" fill="#0f172a">hipótesis,</text>
+<text x="105" y="200" font-size="16" text-anchor="middle" fill="#0f172a">variables, n,</text>
+<text x="105" y="225" font-size="16" text-anchor="middle" fill="#0f172a">prueba y alfa</text>
+<rect x="212" y="100" width="170" height="190" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="297" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Sello</text>
+<text x="297" y="175" font-size="16" text-anchor="middle" fill="#0f172a">huella sha256</text>
+<text x="297" y="200" font-size="16" text-anchor="middle" fill="#0f172a">y fecha del</text>
+<text x="297" y="225" font-size="16" text-anchor="middle" fill="#0f172a">plan guardados</text>
+<rect x="404" y="100" width="170" height="190" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="489" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Datos</text>
+<text x="489" y="175" font-size="16" text-anchor="middle" fill="#0f172a">se recogen o se</text>
+<text x="489" y="200" font-size="16" text-anchor="middle" fill="#0f172a">generan con la</text>
+<text x="489" y="225" font-size="16" text-anchor="middle" fill="#0f172a">semilla anotada</text>
+<rect x="596" y="100" width="170" height="190" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="681" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Análisis</text>
+<text x="681" y="175" font-size="16" text-anchor="middle" fill="#0f172a">solo el plan</text>
+<text x="681" y="200" font-size="16" text-anchor="middle" fill="#0f172a">sellado; lo demás</text>
+<text x="681" y="225" font-size="16" text-anchor="middle" fill="#0f172a">es exploratorio</text>
+<rect x="788" y="100" width="170" height="190" rx="8" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="873" y="135" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Informe</text>
+<text x="873" y="175" font-size="16" text-anchor="middle" fill="#0f172a">resultado, sea</text>
+<text x="873" y="200" font-size="16" text-anchor="middle" fill="#0f172a">cual sea, y lista</text>
+<text x="873" y="225" font-size="16" text-anchor="middle" fill="#0f172a">de desviaciones</text>
+<path d="M 190 195 L 212 195 M 382 195 L 404 195 M 574 195 L 596 195 M 766 195 L 788 195" stroke="#334155" stroke-width="3"/>
+<path d="M 393 70 L 393 330" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="393" y="355" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">Frontera: aquí se mira el primer dato</text>
+<rect x="20" y="395" width="938" height="70" rx="8" fill="#fff7ed" stroke="#334155" stroke-width="2"/>
+<text x="489" y="425" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Desviaciones: se anotan con fecha y motivo y se explican en el informe</text>
+<text x="489" y="452" font-size="16" text-anchor="middle" fill="#0f172a">Un cambio justificado no invalida el estudio; un cambio oculto sí.</text>
+<text x="489" y="510" font-size="16" text-anchor="middle" fill="#475569">Esquema general; las fechas y los sellos reales dependen del registro que se use.</text>
+</svg>

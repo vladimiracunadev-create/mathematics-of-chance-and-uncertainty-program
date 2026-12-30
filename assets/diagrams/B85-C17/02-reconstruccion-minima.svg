@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reconstrucción mínima tras dos cambios distintos</title>
+<desc>Dos filas de siete cajas en orden de construcción: limpio_a, limpio_b, union, resumen, figura, tabla e informe. En el caso 1, un valor aceptado de crudo_a cambia y se rehacen seis nodos; solo limpio_b queda intacto. En el caso 2, se añade a crudo_b una fila sin valor que la limpieza descarta; solo se rehace limpio_b, porque su salida no cambió y el resto no necesita rehacerse.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Se rehace solo lo que dejó de ser coherente</text>
+<text x="40" y="100" font-size="20" fill="#0f172a" font-weight="bold">Caso 1: cambia un valor aceptado de crudo_a (6 de 7)</text>
+<rect x="17" y="120" width="125" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="79" y="167" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">limpio_a</text>
+<rect x="157" y="120" width="125" height="80" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="219" y="167" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">limpio_b</text>
+<rect x="297" y="120" width="125" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="359" y="167" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">union</text>
+<rect x="437" y="120" width="125" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="499" y="167" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">resumen</text>
+<rect x="577" y="120" width="125" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="639" y="167" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">figura</text>
+<rect x="717" y="120" width="125" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="779" y="167" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">tabla</text>
+<rect x="857" y="120" width="125" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="919" y="167" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">informe</text>
+<text x="40" y="290" font-size="20" fill="#0f172a" font-weight="bold">Caso 2: se añade a crudo_b una fila sin valor (1 de 7)</text>
+<rect x="17" y="310" width="125" height="80" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="79" y="357" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">limpio_a</text>
+<rect x="157" y="310" width="125" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="219" y="357" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">limpio_b</text>
+<rect x="297" y="310" width="125" height="80" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="359" y="357" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">union</text>
+<rect x="437" y="310" width="125" height="80" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="499" y="357" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">resumen</text>
+<rect x="577" y="310" width="125" height="80" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="639" y="357" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">figura</text>
+<rect x="717" y="310" width="125" height="80" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="779" y="357" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">tabla</text>
+<rect x="857" y="310" width="125" height="80" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="919" y="357" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">informe</text>
+<rect x="40" y="440" width="30" height="24" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="82" y="459" font-size="16" fill="#0f172a">rehecho</text>
+<rect x="200" y="440" width="30" height="24" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="242" y="459" font-size="16" fill="#0f172a">se conserva</text>
+<text x="40" y="510" font-size="16" fill="#0f172a">En el caso 2, la salida de limpio_b no cambió, así que nada posterior queda obsoleto.</text>
+</svg>

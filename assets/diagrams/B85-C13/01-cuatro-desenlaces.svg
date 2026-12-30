@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los cuatro desenlaces de una prueba: error de tipo I, error de tipo II, potencia y acierto</title>
+<desc>Tabla de dos por dos. Las filas son la realidad: hay efecto o no lo hay. Las columnas son la decisión: se declara efecto o no se declara. Si hay efecto y se declara, es un acierto con probabilidad igual a la potencia, 0,80 en el diseño. Si hay efecto y no se declara, es un error de tipo II con probabilidad 0,20. Si no hay efecto y se declara, es un error de tipo I con probabilidad 0,05. Si no hay efecto y no se declara, es un acierto con probabilidad 0,95.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de acertar y dos de equivocarse</text>
+<text x="640" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Decisión del experimento</text>
+<text x="530" y="140" font-size="18" text-anchor="middle" fill="#0f172a">Declara efecto</text>
+<text x="780" y="140" font-size="18" text-anchor="middle" fill="#0f172a">No declara efecto</text>
+<text x="240" y="240" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Hay efecto</text>
+<text x="240" y="265" font-size="16" text-anchor="end" fill="#0f172a">real</text>
+<text x="240" y="400" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">No hay efecto</text>
+<text x="240" y="425" font-size="16" text-anchor="end" fill="#0f172a">real</text>
+<rect x="260" y="160" width="250" height="140" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="385" y="205" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Acierto</text>
+<text x="385" y="235" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad = potencia</text>
+<text x="385" y="270" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">0,80</text>
+<rect x="510" y="160" width="250" height="140" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="635" y="205" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de tipo II</text>
+<text x="635" y="235" font-size="16" text-anchor="middle" fill="#0f172a">se pierde un efecto real</text>
+<text x="635" y="270" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">0,20</text>
+<rect x="260" y="300" width="250" height="140" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="385" y="345" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de tipo I</text>
+<text x="385" y="375" font-size="16" text-anchor="middle" fill="#0f172a">falso positivo</text>
+<text x="385" y="410" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">0,05</text>
+<rect x="510" y="300" width="250" height="140" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="635" y="345" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Acierto</text>
+<text x="635" y="375" font-size="16" text-anchor="middle" fill="#0f172a">no inventa un efecto</text>
+<text x="635" y="410" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">0,95</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Las probabilidades de cada fila suman 1. Con alfa 0,05 y potencia 0,80 se fijan dos de las cuatro;</text>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#0f172a">el tamaño de muestra es lo que permite cumplir ambas a la vez.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De la corazonada a la hipótesis falsable</title>
+<desc>Cuatro cajas de izquierda a derecha: corazonada, descripción, hipótesis vaga e hipótesis falsable. Cada caja muestra una frase de ejemplo sobre una serie de datos ficticios y qué resultados prohíbe. Solo la última prohíbe resultados concretos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto más precisa, más resultados prohíbe</text>
+<rect x="20" y="90" width="220" height="300" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="130" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Corazonada</text>
+<text x="130" y="170" font-size="16" text-anchor="middle" fill="#0f172a">«Esta serie tiene</text>
+<text x="130" y="195" font-size="16" text-anchor="middle" fill="#0f172a">algo raro.»</text>
+<text x="130" y="250" font-size="16" text-anchor="middle" fill="#475569">No dice qué mirar.</text>
+<text x="130" y="275" font-size="16" text-anchor="middle" fill="#475569">No prohíbe nada.</text>
+<text x="130" y="360" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Prohíbe: 0 casos</text>
+<rect x="260" y="90" width="220" height="300" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="370" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Descripción</text>
+<text x="370" y="170" font-size="16" text-anchor="middle" fill="#0f172a">«Subió en los</text>
+<text x="370" y="195" font-size="16" text-anchor="middle" fill="#0f172a">últimos 30 pasos.»</text>
+<text x="370" y="250" font-size="16" text-anchor="middle" fill="#475569">Ya ocurrió. No</text>
+<text x="370" y="275" font-size="16" text-anchor="middle" fill="#475569">anuncia nada nuevo.</text>
+<text x="370" y="360" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Prohíbe: 0 casos</text>
+<rect x="500" y="90" width="220" height="300" rx="8" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="610" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Hipótesis vaga</text>
+<text x="610" y="170" font-size="16" text-anchor="middle" fill="#0f172a">«Hay un ciclo.»</text>
+<text x="610" y="225" font-size="16" text-anchor="middle" fill="#475569">No fija el retardo,</text>
+<text x="610" y="250" font-size="16" text-anchor="middle" fill="#475569">ni el tamaño, ni</text>
+<text x="610" y="275" font-size="16" text-anchor="middle" fill="#475569">qué la refutaría.</text>
+<text x="610" y="360" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Prohíbe: casi nada</text>
+<rect x="740" y="90" width="220" height="300" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="850" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Hipótesis falsable</text>
+<text x="850" y="165" font-size="16" text-anchor="middle" fill="#0f172a">«En 200 datos</text>
+<text x="850" y="190" font-size="16" text-anchor="middle" fill="#0f172a">nuevos, |r| en el</text>
+<text x="850" y="215" font-size="16" text-anchor="middle" fill="#0f172a">retardo 7 supera</text>
+<text x="850" y="240" font-size="16" text-anchor="middle" fill="#0f172a">0,139. Si no, la</text>
+<text x="850" y="265" font-size="16" text-anchor="middle" fill="#0f172a">descarto.»</text>
+<text x="850" y="360" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Prohíbe: |r| ≤ 0,139</text>
+<path d="M 20 440 L 940 440" stroke="#334155" stroke-width="3"/>
+<path d="M 940 440 L 920 430 M 940 440 L 920 450" stroke="#334155" stroke-width="3"/>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">Más precisión: más resultados posibles quedan prohibidos</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Datos ficticios. El valor 0,139 sale de 1,96 dividido por la raíz de 200.</text>
+</svg>
