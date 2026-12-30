@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Varianza del gradiente con costo global y local al aumentar el número de qubits</title>
+<desc>Barras por pares en escala logarítmica de 1e-5 a 1e-1. Con profundidad igual al número de qubits, el costo global cae de 4,2e-2 con 2 qubits a 2,1e-5 con 8 qubits, y el costo local cae de 9,0e-2 a 9,7e-3.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">La varianza del gradiente cae con los qubits</text>
+<line x1="120" y1="420" x2="920" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="115" y1="337.5" x2="920" y2="337.5" stroke="#cbd5e1"/>
+<line x1="115" y1="255" x2="920" y2="255" stroke="#cbd5e1"/>
+<line x1="115" y1="172.5" x2="920" y2="172.5" stroke="#cbd5e1"/>
+<line x1="115" y1="90" x2="920" y2="90" stroke="#cbd5e1"/>
+<text x="108" y="425" font-size="14" text-anchor="end" fill="#475569">1e-5</text>
+<text x="108" y="342" font-size="14" text-anchor="end" fill="#475569">1e-4</text>
+<text x="108" y="260" font-size="14" text-anchor="end" fill="#475569">1e-3</text>
+<text x="108" y="177" font-size="14" text-anchor="end" fill="#475569">1e-2</text>
+<text x="108" y="95" font-size="14" text-anchor="end" fill="#475569">1e-1</text>
+<rect x="150" y="121" width="60" height="299" fill="#b91c1c"/>
+<rect x="215" y="94" width="60" height="326" fill="#0369a1"/>
+<text x="250" y="450" font-size="17" text-anchor="middle" fill="#0f172a">2 qubits</text>
+<rect x="350" y="209" width="60" height="211" fill="#b91c1c"/>
+<rect x="415" y="123" width="60" height="297" fill="#0369a1"/>
+<text x="450" y="450" font-size="17" text-anchor="middle" fill="#0f172a">4 qubits</text>
+<rect x="550" y="305" width="60" height="115" fill="#b91c1c"/>
+<rect x="615" y="154" width="60" height="266" fill="#0369a1"/>
+<text x="650" y="450" font-size="17" text-anchor="middle" fill="#0f172a">6 qubits</text>
+<rect x="750" y="394" width="60" height="26" fill="#b91c1c"/>
+<rect x="815" y="174" width="60" height="246" fill="#0369a1"/>
+<text x="850" y="450" font-size="17" text-anchor="middle" fill="#0f172a">8 qubits</text>
+<rect x="150" y="470" width="20" height="20" fill="#b91c1c"/>
+<text x="180" y="487" font-size="16" fill="#0f172a">costo global (4,2e-2, 3,6e-3, 2,5e-4, 2,1e-5)</text>
+<rect x="560" y="470" width="20" height="20" fill="#0369a1"/>
+<text x="590" y="487" font-size="16" fill="#0f172a">costo local (9,0e-2, 4,0e-2, 1,7e-2, 9,7e-3)</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#475569">Circuitos con tantas capas como qubits, 300 inicializaciones al azar. Escala vertical logarítmica.</text>
+</svg>

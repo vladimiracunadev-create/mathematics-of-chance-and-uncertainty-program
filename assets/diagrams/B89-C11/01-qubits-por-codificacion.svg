@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qubits necesarios según la codificación y la dimensión del dato</title>
+<desc>Comparación de qubits para datos de dimensión 3, 8, 100, 784 y 1024: la codificación por ángulo usa uno por variable y la de amplitud usa el techo del logaritmo en base dos de la dimensión, es decir 2, 3, 7, 10 y 10.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántos qubits pide cada codificación</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Dimensión d del dato frente a número de qubits</text>
+<rect x="60" y="95" width="880" height="48" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="150" y="126" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">d</text>
+<text x="400" y="126" font-size="18" text-anchor="middle" fill="#9a3412" font-weight="bold">Ángulo: d qubits</text>
+<text x="750" y="126" font-size="18" text-anchor="middle" fill="#1d4ed8" font-weight="bold">Amplitud: techo(log2 d) qubits</text>
+<g font-size="18" fill="#0f172a">
+<rect x="60" y="143" width="880" height="62" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="150" y="182" text-anchor="middle">3</text>
+<rect x="260" y="160" width="60" height="28" fill="#fdba74" stroke="#334155"/>
+<text x="332" y="182">3</text>
+<rect x="560" y="160" width="40" height="28" fill="#93c5fd" stroke="#334155"/>
+<text x="612" y="182">2</text>
+<rect x="60" y="205" width="880" height="62" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="150" y="244" text-anchor="middle">8</text>
+<rect x="260" y="222" width="80" height="28" fill="#fdba74" stroke="#334155"/>
+<text x="352" y="244">8</text>
+<rect x="560" y="222" width="60" height="28" fill="#93c5fd" stroke="#334155"/>
+<text x="632" y="244">3</text>
+<rect x="60" y="267" width="880" height="62" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="150" y="306" text-anchor="middle">100</text>
+<rect x="260" y="284" width="300" height="28" fill="#fdba74" stroke="#334155"/>
+<text x="572" y="306">100</text>
+<rect x="640" y="284" width="140" height="28" fill="#93c5fd" stroke="#334155"/>
+<text x="792" y="306">7</text>
+<rect x="60" y="329" width="880" height="62" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="150" y="368" text-anchor="middle">784</text>
+<rect x="260" y="346" width="300" height="28" fill="#fdba74" stroke="#334155"/>
+<text x="572" y="368">784</text>
+<rect x="640" y="346" width="200" height="28" fill="#93c5fd" stroke="#334155"/>
+<text x="852" y="368">10</text>
+<rect x="60" y="391" width="880" height="62" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="150" y="430" text-anchor="middle">1024</text>
+<rect x="260" y="408" width="300" height="28" fill="#fdba74" stroke="#334155"/>
+<text x="572" y="430">1024</text>
+<rect x="640" y="408" width="200" height="28" fill="#93c5fd" stroke="#334155"/>
+<text x="852" y="430">10</text>
+</g>
+<rect x="60" y="475" width="880" height="62" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="502" font-size="17" text-anchor="middle" fill="#0f172a">Pocos qubits no significan poco trabajo: cargar 2^n amplitudes</text>
+<text x="500" y="526" font-size="17" text-anchor="middle" fill="#0f172a">pide del orden de 2^n operaciones en el caso general.</text>
+</svg>

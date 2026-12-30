@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de acertar el signo del gradiente según la relación señal-ruido</title>
+<desc>Curva de la probabilidad de que el signo del gradiente estimado sea correcto en función del cociente entre gradiente verdadero y error típico. Con cociente 0,625 vale 0,734; con cociente 3 supera 0,998.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuándo el gradiente ruidoso apunta bien</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de signo correcto según gradiente verdadero dividido por error típico</text>
+<line x1="100" y1="470" x2="640" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="120" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<polyline points="100.0,470.0 105.4,461.9 110.8,453.7 116.2,445.6 121.6,437.5 127.0,429.5 132.4,421.4 137.8,413.4 143.2,405.5 148.6,397.6 154.0,389.8 159.4,382.1 164.8,374.4 170.2,366.8 175.6,359.3 181.0,351.9 186.4,344.6 191.8,337.4 197.2,330.3 202.6,323.4 208.0,316.5 213.4,309.8 218.8,303.1 224.2,296.7 229.6,290.3 235.0,284.1 240.4,278.0 245.8,272.1 251.2,266.3 256.6,260.7 262.0,255.2 267.4,249.8 272.8,244.6 278.2,239.5 283.6,234.6 289.0,229.9 294.4,225.2 299.8,220.8 305.2,216.5 310.6,212.3 316.0,208.2 321.4,204.4 326.8,200.6 332.2,197.0 337.6,193.5 343.0,190.2 348.4,187.0 353.8,183.9 359.2,181.0 364.6,178.1 370.0,175.4 375.4,172.8 380.8,170.4 386.2,168.0 391.6,165.8 397.0,163.6 402.4,161.6 407.8,159.7 413.2,157.8 418.6,156.1 424.0,154.4 429.4,152.9 434.8,151.4 440.2,150.0 445.6,148.7 451.0,147.4 456.4,146.2 461.8,145.1 467.2,144.1 472.6,143.1 478.0,142.1 483.4,141.3 488.8,140.5 494.2,139.7 499.6,139.0 505.0,138.3 510.4,137.7 515.8,137.1 521.2,136.6 526.6,136.0 532.0,135.6 537.4,135.1 542.8,134.7 548.2,134.3 553.6,134.0 559.0,133.7 564.4,133.4 569.8,133.1 575.2,132.8 580.6,132.6 586.0,132.4 591.4,132.2 596.8,132.0 602.2,131.8 607.6,131.6 613.0,131.5 618.4,131.4 623.8,131.2 629.2,131.1 634.6,131.0 640.0,130.9" fill="none" stroke="#2563eb" stroke-width="4"/>
+<line x1="100" y1="470" x2="640" y2="470" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 5"/>
+<circle cx="212.5" cy="310.9" r="9" fill="#ea580c" stroke="#334155" stroke-width="2"/>
+<text x="100" y="500" font-size="16" fill="#0f172a">0</text><text x="280" y="500" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="460" y="500" font-size="16" text-anchor="middle" fill="#0f172a">2</text><text x="640" y="500" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="88" y="475" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="88" y="135" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<text x="370" y="528" font-size="16" text-anchor="middle" fill="#475569">Cociente gradiente / error típico</text>
+<text x="137" y="458" font-size="16" fill="#dc2626">0,5: lanzar una moneda</text>
+<rect x="670" y="130" width="300" height="340" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="690" y="165" font-size="18" fill="#0f172a" font-weight="bold">Caso del texto</text>
+<text x="690" y="200" font-size="16" fill="#0f172a">Gradiente 0,01 y error</text>
+<text x="690" y="224" font-size="16" fill="#0f172a">típico 0,016: cociente 0,625</text>
+<text x="690" y="254" font-size="16" fill="#ea580c">Signo correcto: 0,734</text>
+<text x="690" y="300" font-size="16" fill="#0f172a">Gradiente 0,1 y error 0,016:</text>
+<text x="690" y="324" font-size="16" fill="#0f172a">cociente 6,25, signo casi</text>
+<text x="690" y="348" font-size="16" fill="#0f172a">siempre correcto.</text>
+<text x="690" y="394" font-size="16" fill="#0f172a">Cerca de un mínimo el gradiente</text>
+<text x="690" y="418" font-size="16" fill="#0f172a">se acerca a cero y el cociente</text>
+<text x="690" y="442" font-size="16" fill="#0f172a">baja: el ruido manda.</text>
+</svg>

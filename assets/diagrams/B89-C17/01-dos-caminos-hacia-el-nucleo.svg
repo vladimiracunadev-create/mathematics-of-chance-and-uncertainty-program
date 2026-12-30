@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos caminos hacia una matriz de núcleo</title>
+<desc>Esquema con dos columnas. A la izquierda, el camino clásico: dos datos entran a una fórmula y salen un número. A la derecha, el camino cuántico: los datos se codifican en un circuito, se mide la fidelidad y sale un número. Ambos caminos desembocan en la misma matriz de Gram y en el mismo clasificador.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos caminos hacia la misma matriz de núcleo</text>
+<rect x="40" y="80" width="420" height="60" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="117" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Camino clásico</text>
+<rect x="540" y="80" width="420" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="117" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Camino cuántico</text>
+<rect x="40" y="170" width="420" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="200" font-size="16" text-anchor="middle" fill="#0f172a">Dos datos a y b</text>
+<text x="250" y="224" font-size="16" text-anchor="middle" fill="#334155">entran a una fórmula</text>
+<rect x="540" y="170" width="420" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="200" font-size="16" text-anchor="middle" fill="#0f172a">Dos datos a y b se codifican</text>
+<text x="750" y="224" font-size="16" text-anchor="middle" fill="#334155">en estados de qubits</text>
+<rect x="40" y="280" width="420" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="310" font-size="16" text-anchor="middle" fill="#0f172a">Fórmula: lineal, polinómica o RBF</text>
+<text x="250" y="334" font-size="16" text-anchor="middle" fill="#334155">costo: unas pocas operaciones</text>
+<rect x="540" y="280" width="420" height="70" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="310" font-size="16" text-anchor="middle" fill="#0f172a">Fidelidad entre los dos estados</text>
+<text x="750" y="334" font-size="16" text-anchor="middle" fill="#334155">costo: muchos disparos del circuito</text>
+<line x1="250" y1="240" x2="250" y2="280" stroke="#334155" stroke-width="3"/>
+<line x1="750" y1="240" x2="750" y2="280" stroke="#334155" stroke-width="3"/>
+<line x1="250" y1="350" x2="250" y2="395" stroke="#334155" stroke-width="3"/>
+<line x1="750" y1="350" x2="750" y2="395" stroke="#334155" stroke-width="3"/>
+<line x1="250" y1="395" x2="750" y2="395" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="395" x2="500" y2="415" stroke="#334155" stroke-width="3"/>
+<rect x="250" y="415" width="500" height="60" fill="#a7f3d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Matriz de Gram K, un número por par de datos</text>
+<text x="500" y="463" font-size="16" text-anchor="middle" fill="#334155">y el mismo clasificador de núcleo detrás</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Si los dos caminos dan la misma K, el cuántico no aporta nada que el clásico no tenga</text>
+</svg>

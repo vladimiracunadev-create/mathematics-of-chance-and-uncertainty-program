@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Paisaje de la pérdida con pendiente y paisaje de meseta estéril</title>
+<desc>A la izquierda, una curva de pérdida con una pendiente clara hacia un mínimo: un optimizador sabe hacia dónde bajar. A la derecha, una curva casi plana con una pequeña muesca lejana: el gradiente es casi cero en casi todos los puntos y el optimizador no recibe información de dirección.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Dónde hay pendiente y dónde no</text>
+<rect x="40" y="80" width="430" height="340" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="255" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Paisaje con pendiente</text>
+<path d="M70,160 C150,170 190,300 255,370 C320,300 360,170 440,160" fill="none" stroke="#0369a1" stroke-width="4"/>
+<circle cx="135" cy="215" r="9" fill="#f97316"/>
+<line x1="135" y1="215" x2="190" y2="290" stroke="#f97316" stroke-width="3"/>
+<polygon points="190,290 176,284 184,276" fill="#f97316"/>
+<text x="255" y="405" font-size="16" text-anchor="middle" fill="#334155">el gradiente indica el camino</text>
+<rect x="530" y="80" width="430" height="340" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="745" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Meseta estéril</text>
+<path d="M560,180 L690,181 C710,182 718,300 730,370 C742,300 750,182 770,181 L930,180" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<circle cx="610" cy="180" r="9" fill="#f97316"/>
+<text x="610" y="160" font-size="16" text-anchor="middle" fill="#334155">aquí</text>
+<text x="745" y="405" font-size="16" text-anchor="middle" fill="#334155">casi todo es plano; el mínimo es estrecho</text>
+<text x="500" y="462" font-size="17" text-anchor="middle" fill="#334155">En una meseta, el gradiente de casi cualquier punto es casi cero: no hay dirección que seguir.</text>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#475569">Dibujo cualitativo de la idea; las cifras reales están en la segunda y la tercera figura.</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#475569">Con más qubits, la zona plana crece y el mínimo se vuelve más estrecho.</text>
+</svg>

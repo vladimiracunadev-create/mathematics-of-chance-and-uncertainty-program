@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cadena de incertidumbre desde los disparos hasta la exactitud informada</title>
+<desc>Cuatro etapas de izquierda a derecha: disparos, probabilidad estimada, decisión por umbral y exactitud sobre el conjunto de prueba. Cada etapa añade una fuente de incertidumbre distinta, y debajo se indica cómo se cuantifica cada una.</desc>
+<rect width="1000" height="560" fill="#f7f6fb"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b3a">Una exactitud arrastra cuatro incertidumbres encadenadas</text>
+<rect x="30" y="90" width="200" height="130" rx="12" fill="#fff" stroke="#2a4a9a" stroke-width="2"/>
+<text x="130" y="122" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">1. Disparos</text>
+<text x="130" y="150" font-size="15" text-anchor="middle" fill="#444">cada medición da</text>
+<text x="130" y="170" font-size="15" text-anchor="middle" fill="#444">0 o 1 al azar</text>
+<text x="130" y="196" font-size="15" text-anchor="middle" fill="#2a4a9a">error de lectura</text>
+<rect x="280" y="90" width="200" height="130" rx="12" fill="#fff" stroke="#2a4a9a" stroke-width="2"/>
+<text x="380" y="122" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">2. Estimación p̂</text>
+<text x="380" y="150" font-size="15" text-anchor="middle" fill="#444">fracción de unos</text>
+<text x="380" y="170" font-size="15" text-anchor="middle" fill="#444">entre n disparos</text>
+<text x="380" y="196" font-size="15" text-anchor="middle" fill="#2a4a9a">desviación √(p(1−p)/n)</text>
+<rect x="530" y="90" width="200" height="130" rx="12" fill="#fff" stroke="#2a4a9a" stroke-width="2"/>
+<text x="630" y="122" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">3. Decisión</text>
+<text x="630" y="150" font-size="15" text-anchor="middle" fill="#444">p̂ mayor que 0,5</text>
+<text x="630" y="170" font-size="15" text-anchor="middle" fill="#444">significa clase 1</text>
+<text x="630" y="196" font-size="15" text-anchor="middle" fill="#2a4a9a">el umbral amplifica</text>
+<rect x="780" y="90" width="200" height="130" rx="12" fill="#fff" stroke="#2a4a9a" stroke-width="2"/>
+<text x="880" y="122" font-size="17" text-anchor="middle" font-weight="bold" fill="#222">4. Exactitud</text>
+<text x="880" y="150" font-size="15" text-anchor="middle" fill="#444">aciertos entre</text>
+<text x="880" y="170" font-size="15" text-anchor="middle" fill="#444">los casos de prueba</text>
+<text x="880" y="196" font-size="15" text-anchor="middle" fill="#2a4a9a">muestra finita</text>
+<path d="M230 155 L280 155" stroke="#444" stroke-width="3" fill="none"/>
+<path d="M480 155 L530 155" stroke="#444" stroke-width="3" fill="none"/>
+<path d="M730 155 L780 155" stroke="#444" stroke-width="3" fill="none"/>
+<path d="M270 148 L280 155 L270 162" stroke="#444" stroke-width="3" fill="none"/>
+<path d="M520 148 L530 155 L520 162" stroke="#444" stroke-width="3" fill="none"/>
+<path d="M770 148 L780 155 L770 162" stroke="#444" stroke-width="3" fill="none"/>
+<rect x="30" y="270" width="200" height="150" rx="12" fill="#fff4e6" stroke="#e8b46d" stroke-width="2"/>
+<text x="130" y="300" font-size="16" text-anchor="middle" font-weight="bold" fill="#7a4a0a">Cómo se mide</text>
+<text x="130" y="330" font-size="15" text-anchor="middle" fill="#444">calibrar con estados</text>
+<text x="130" y="350" font-size="15" text-anchor="middle" fill="#444">conocidos y estimar</text>
+<text x="130" y="370" font-size="15" text-anchor="middle" fill="#444">la matriz de</text>
+<text x="130" y="390" font-size="15" text-anchor="middle" fill="#444">confusión</text>
+<rect x="280" y="270" width="200" height="150" rx="12" fill="#fff4e6" stroke="#e8b46d" stroke-width="2"/>
+<text x="380" y="300" font-size="16" text-anchor="middle" font-weight="bold" fill="#7a4a0a">Cómo se mide</text>
+<text x="380" y="330" font-size="15" text-anchor="middle" fill="#444">repetir la estimación</text>
+<text x="380" y="350" font-size="15" text-anchor="middle" fill="#444">con semillas distintas</text>
+<text x="380" y="370" font-size="15" text-anchor="middle" fill="#444">o usar la fórmula</text>
+<text x="380" y="390" font-size="15" text-anchor="middle" fill="#444">binomial</text>
+<rect x="530" y="270" width="200" height="150" rx="12" fill="#fff4e6" stroke="#e8b46d" stroke-width="2"/>
+<text x="630" y="300" font-size="16" text-anchor="middle" font-weight="bold" fill="#7a4a0a">Cómo se mide</text>
+<text x="630" y="330" font-size="15" text-anchor="middle" fill="#444">proporción de casos</text>
+<text x="630" y="350" font-size="15" text-anchor="middle" fill="#444">cuya decisión cambia</text>
+<text x="630" y="370" font-size="15" text-anchor="middle" fill="#444">entre repeticiones</text>
+<rect x="780" y="270" width="200" height="150" rx="12" fill="#fff4e6" stroke="#e8b46d" stroke-width="2"/>
+<text x="880" y="300" font-size="16" text-anchor="middle" font-weight="bold" fill="#7a4a0a">Cómo se mide</text>
+<text x="880" y="330" font-size="15" text-anchor="middle" fill="#444">intervalo bootstrap</text>
+<text x="880" y="350" font-size="15" text-anchor="middle" fill="#444">sobre los casos de</text>
+<text x="880" y="370" font-size="15" text-anchor="middle" fill="#444">prueba, no sobre</text>
+<text x="880" y="390" font-size="15" text-anchor="middle" fill="#444">los disparos</text>
+<path d="M130 220 L130 270" stroke="#999" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<path d="M380 220 L380 270" stroke="#999" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<path d="M630 220 L630 270" stroke="#999" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<path d="M880 220 L880 270" stroke="#999" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<rect x="30" y="455" width="950" height="80" rx="12" fill="#e9f6ee" stroke="#6bb88a" stroke-width="2"/>
+<text x="505" y="487" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b5a38">Informe honesto: exactitud, intervalo, número de disparos y modelo de error de lectura</text>
+<text x="505" y="513" font-size="15" text-anchor="middle" fill="#2c6a48">Con 40 casos y exactitud 0,80, el intervalo bootstrap va de 0,675 a 0,925</text>
+</svg>

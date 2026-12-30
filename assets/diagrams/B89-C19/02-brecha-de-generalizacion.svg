@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Brecha entre exactitud de entrenamiento y de prueba</title>
+<desc>Para cada tamaño de entrenamiento, la brecha entrenamiento menos prueba de cuatro modelos. El uno-vecino mantiene una brecha de unos 0,19 porque memoriza; el centroide y la logística la reducen hasta cerca de cero; el modelo de un qubit baja de 0,21 a valores cercanos a cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La brecha mide cuánto se memoriza</text>
+<line x1="130" y1="330.0" x2="900" y2="330.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="120" y="335.0" font-size="16" text-anchor="end" fill="#334155">0,0</text>
+<line x1="130" y1="242.0" x2="900" y2="242.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="120" y="247.0" font-size="16" text-anchor="end" fill="#334155">0,1</text>
+<line x1="130" y1="154.0" x2="900" y2="154.0" stroke="#cbd5e1" stroke-width="1"/>
+<text x="120" y="159.0" font-size="16" text-anchor="end" fill="#334155">0,2</text>
+<text x="130.0" y="358" font-size="16" text-anchor="middle" fill="#334155">10</text>
+<text x="284.0" y="358" font-size="16" text-anchor="middle" fill="#334155">20</text>
+<text x="438.0" y="358" font-size="16" text-anchor="middle" fill="#334155">40</text>
+<text x="592.0" y="358" font-size="16" text-anchor="middle" fill="#334155">80</text>
+<text x="746.0" y="358" font-size="16" text-anchor="middle" fill="#334155">160</text>
+<text x="900.0" y="358" font-size="16" text-anchor="middle" fill="#334155">320</text>
+<polyline points="130.0,273.2 284.0,316.4 438.0,329.3 592.0,334.9 746.0,337.2 900.0,345.4" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="130.0" cy="273.2" r="5" fill="#2563eb"/>
+<circle cx="284.0" cy="316.4" r="5" fill="#2563eb"/>
+<circle cx="438.0" cy="329.3" r="5" fill="#2563eb"/>
+<circle cx="592.0" cy="334.9" r="5" fill="#2563eb"/>
+<circle cx="746.0" cy="337.2" r="5" fill="#2563eb"/>
+<circle cx="900.0" cy="345.4" r="5" fill="#2563eb"/>
+<polyline points="130.0,239.4 284.0,312.8 438.0,304.0 592.0,325.2 746.0,335.5 900.0,346.1" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="130.0" cy="239.4" r="5" fill="#16a34a"/>
+<circle cx="284.0" cy="312.8" r="5" fill="#16a34a"/>
+<circle cx="438.0" cy="304.0" r="5" fill="#16a34a"/>
+<circle cx="592.0" cy="325.2" r="5" fill="#16a34a"/>
+<circle cx="746.0" cy="335.5" r="5" fill="#16a34a"/>
+<circle cx="900.0" cy="346.1" r="5" fill="#16a34a"/>
+<polyline points="130.0,168.1 284.0,152.9 438.0,165.2 592.0,164.1 746.0,167.1 900.0,161.3" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="130.0" cy="168.1" r="5" fill="#dc2626"/>
+<circle cx="284.0" cy="152.9" r="5" fill="#dc2626"/>
+<circle cx="438.0" cy="165.2" r="5" fill="#dc2626"/>
+<circle cx="592.0" cy="164.1" r="5" fill="#dc2626"/>
+<circle cx="746.0" cy="167.1" r="5" fill="#dc2626"/>
+<circle cx="900.0" cy="161.3" r="5" fill="#dc2626"/>
+<polyline points="130.0,142.5 284.0,299.1 438.0,310.4 592.0,319.8 746.0,346.2 900.0,347.7" fill="none" stroke="#d97706" stroke-width="3"/>
+<circle cx="130.0" cy="142.5" r="5" fill="#d97706"/>
+<circle cx="284.0" cy="299.1" r="5" fill="#d97706"/>
+<circle cx="438.0" cy="310.4" r="5" fill="#d97706"/>
+<circle cx="592.0" cy="319.8" r="5" fill="#d97706"/>
+<circle cx="746.0" cy="346.2" r="5" fill="#d97706"/>
+<circle cx="900.0" cy="347.7" r="5" fill="#d97706"/>
+<text x="515" y="392" font-size="18" text-anchor="middle" fill="#0f172a">Datos de entrenamiento (escala log)</text>
+<text x="40" y="220" font-size="16" fill="#334155" transform="rotate(-90 40 220)" text-anchor="middle">Entrenamiento menos prueba</text>
+<rect x="130" y="420" width="770" height="110" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="515" y="452" font-size="16" text-anchor="middle" fill="#0f172a">Una brecha grande y estable, como la del 1 vecino, indica memorización.</text>
+<text x="515" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Una brecha que se cierra al crecer los datos indica que el modelo generaliza.</text>
+<text x="515" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Una brecha negativa es posible: en una muestra de prueba cualquiera, el ruido tiene signo.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Error total frente al número de disparos, en escala logarítmica</title>
+<desc>Gráfico con ambos ejes logarítmicos. La desviación del ruido de disparos baja en línea recta con pendiente menos un medio al aumentar los disparos de 100 a un millón. El error total, que suma un sesgo fijo de 0,007, se aplana en torno a 0,007 a partir de unos 10.000 disparos.</desc>
+<rect width="1000" height="560" fill="#f7f6fb"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#2b2b3a">El suelo del sesgo: cuándo dejar de pedir más disparos</text>
+<line x1="120" y1="100" x2="120" y2="450" stroke="#444" stroke-width="2"/>
+<line x1="120" y1="450" x2="900" y2="450" stroke="#444" stroke-width="2"/>
+<line x1="120" y1="100" x2="900" y2="100" stroke="#ddd" stroke-width="1"/>
+<line x1="120" y1="246" x2="900" y2="246" stroke="#ddd" stroke-width="1"/>
+<line x1="120" y1="392" x2="900" y2="392" stroke="#ddd" stroke-width="1"/>
+<text x="110" y="106" font-size="15" text-anchor="end" fill="#333">0,1</text>
+<text x="110" y="252" font-size="15" text-anchor="end" fill="#333">0,01</text>
+<text x="110" y="398" font-size="15" text-anchor="end" fill="#333">0,001</text>
+<text x="110" y="456" font-size="14" text-anchor="end" fill="#333">0,0004</text>
+<text x="120" y="478" font-size="15" text-anchor="middle" fill="#333">100</text>
+<text x="315" y="478" font-size="15" text-anchor="middle" fill="#333">1.000</text>
+<text x="510" y="478" font-size="15" text-anchor="middle" fill="#333">10.000</text>
+<text x="705" y="478" font-size="15" text-anchor="middle" fill="#333">100.000</text>
+<text x="900" y="478" font-size="15" text-anchor="middle" fill="#333">1.000.000</text>
+<text x="510" y="504" font-size="15" text-anchor="middle" fill="#333">disparos por estimación (escala logarítmica)</text>
+<text x="40" y="270" font-size="15" text-anchor="middle" fill="#333" transform="rotate(-90 40 270)">error típico (escala logarítmica)</text>
+<polyline points="120,154 315,227 510,300 705,373 900,446" fill="none" stroke="#2a4a9a" stroke-width="3"/>
+<polyline points="120,153 315,219 510,258 705,267 900,268" fill="none" stroke="#b5400c" stroke-width="3"/>
+<line x1="120" y1="268" x2="900" y2="268" stroke="#7a4a0a" stroke-width="2" stroke-dasharray="8 5"/>
+<circle cx="120" cy="154" r="5" fill="#2a4a9a"/><circle cx="315" cy="227" r="5" fill="#2a4a9a"/><circle cx="510" cy="300" r="5" fill="#2a4a9a"/><circle cx="705" cy="373" r="5" fill="#2a4a9a"/><circle cx="900" cy="446" r="5" fill="#2a4a9a"/>
+<circle cx="120" cy="153" r="5" fill="#b5400c"/><circle cx="315" cy="219" r="5" fill="#b5400c"/><circle cx="510" cy="258" r="5" fill="#b5400c"/><circle cx="705" cy="267" r="5" fill="#b5400c"/><circle cx="900" cy="268" r="5" fill="#b5400c"/>
+<rect x="560" y="110" width="400" height="100" rx="8" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<line x1="575" y1="132" x2="615" y2="132" stroke="#2a4a9a" stroke-width="3"/>
+<text x="625" y="137" font-size="15" fill="#222">solo azar: baja como 1/√n</text>
+<line x1="575" y1="160" x2="615" y2="160" stroke="#b5400c" stroke-width="3"/>
+<text x="625" y="165" font-size="15" fill="#222">azar y sesgo juntos</text>
+<line x1="575" y1="188" x2="615" y2="188" stroke="#7a4a0a" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625" y="193" font-size="15" fill="#222">sesgo fijo 0,007</text>
+<text x="420" y="300" font-size="15" fill="#7a4a0a" text-anchor="middle">el suelo</text>
+<text x="420" y="320" font-size="15" fill="#7a4a0a" text-anchor="middle">del sesgo</text>
+<rect x="40" y="520" width="920" height="30" rx="6" fill="#e9f6ee" stroke="#6bb88a" stroke-width="1.5"/>
+<text x="500" y="541" font-size="15" text-anchor="middle" fill="#1b5a38">Cada factor 10 en disparos divide el azar por 3,16; el error total ya no baja bajo el sesgo</text>
+</svg>

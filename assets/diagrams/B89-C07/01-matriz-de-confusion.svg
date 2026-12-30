@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de confusión del modelo con umbral 0,5 y las métricas que salen de ella</title>
+<desc>Matriz de dos por dos con 15 verdaderos positivos, 50 falsos positivos, 5 falsos negativos y 130 verdaderos negativos entre 200 casos, con 20 positivos reales. De ella salen exactitud 0,725, precisión 0,231, recall 0,750 y F1 0,353.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuatro números dan casi todas las métricas</text>
+<text x="290" y="90" font-size="17" text-anchor="middle" fill="#334155">predice positivo</text>
+<text x="500" y="90" font-size="17" text-anchor="middle" fill="#334155">predice negativo</text>
+<text x="170" y="170" font-size="17" text-anchor="end" fill="#334155">es positivo</text>
+<text x="170" y="280" font-size="17" text-anchor="end" fill="#334155">es negativo</text>
+<rect x="190" y="110" width="200" height="90" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="290" y="150" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">15</text>
+<text x="290" y="180" font-size="16" text-anchor="middle" fill="#0f172a">verdaderos positivos</text>
+<rect x="400" y="110" width="200" height="90" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="150" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">5</text>
+<text x="500" y="180" font-size="16" text-anchor="middle" fill="#0f172a">falsos negativos</text>
+<rect x="190" y="210" width="200" height="90" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="290" y="250" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">50</text>
+<text x="290" y="280" font-size="16" text-anchor="middle" fill="#0f172a">falsos positivos</text>
+<rect x="400" y="210" width="200" height="90" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="500" y="250" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">130</text>
+<text x="500" y="280" font-size="16" text-anchor="middle" fill="#0f172a">verdaderos negativos</text>
+<rect x="650" y="110" width="310" height="190" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="670" y="145" font-size="17" fill="#0f172a">exactitud = (15+130)/200 = 0,725</text>
+<text x="670" y="180" font-size="17" fill="#0f172a">precisión = 15/(15+50) = 0,231</text>
+<text x="670" y="215" font-size="17" fill="#0f172a">recall = 15/(15+5) = 0,750</text>
+<text x="670" y="250" font-size="17" fill="#0f172a">especificidad = 130/180 = 0,722</text>
+<text x="670" y="285" font-size="17" fill="#0f172a">F1 = 0,353</text>
+<text x="500" y="350" font-size="18" text-anchor="middle" fill="#334155">Solo 20 de los 200 casos son positivos (10 %): un modelo que diga siempre «negativo» tiene exactitud 0,900.</text>
+<text x="500" y="385" font-size="18" text-anchor="middle" fill="#334155">Por eso la exactitud sola no distingue un modelo útil de uno que no sabe nada.</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#475569">Verde: aciertos. Rojo: errores. Los dos tipos de error cuestan cosas distintas según el problema.</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos generados con semilla fija; no hay datos de personas.</text>
+</svg>

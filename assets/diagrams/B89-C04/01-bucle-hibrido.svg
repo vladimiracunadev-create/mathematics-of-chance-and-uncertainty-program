@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El bucle del entrenamiento híbrido: parámetros, circuito, disparos, pérdida y optimizador</title>
+<desc>Un ordenador clásico elige los parámetros theta. Un dispositivo cuántico o su simulación ejecuta el circuito y se mide S veces. De los disparos sale una pérdida estimada, calculada en el ordenador clásico. El optimizador usa esa pérdida o su gradiente para proponer parámetros nuevos, y el bucle vuelve a empezar.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Un bucle: el dispositivo mide, el ordenador decide</text>
+<rect x="50" y="100" width="240" height="100" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="170" y="140" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Parámetros θ</text>
+<text x="170" y="168" font-size="16" text-anchor="middle" fill="#0f172a">los ángulos del circuito</text>
+<rect x="380" y="100" width="240" height="100" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="500" y="140" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Circuito</text>
+<text x="500" y="168" font-size="16" text-anchor="middle" fill="#0f172a">codifica x y aplica θ</text>
+<rect x="710" y="100" width="240" height="100" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="830" y="140" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">3. S disparos</text>
+<text x="830" y="168" font-size="16" text-anchor="middle" fill="#0f172a">se mide y se promedia</text>
+<rect x="710" y="300" width="240" height="100" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="830" y="340" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Pérdida estimada</text>
+<text x="830" y="368" font-size="16" text-anchor="middle" fill="#0f172a">con error aleatorio</text>
+<rect x="380" y="300" width="240" height="100" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+<text x="500" y="340" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Optimizador</text>
+<text x="500" y="368" font-size="16" text-anchor="middle" fill="#0f172a">propone θ nuevo</text>
+<line x1="290" y1="150" x2="378" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="620" y1="150" x2="708" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="830" y1="200" x2="830" y2="298" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="710" y1="350" x2="622" y2="350" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<polyline points="380,350 170,350 170,202" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="275" y="338" font-size="16" text-anchor="middle" fill="#334155">vuelve y repite</text>
+<rect x="50" y="440" width="22" height="22" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="84" y="458" font-size="16" fill="#0f172a">parte cuántica (o su simulación)</text>
+<rect x="400" y="440" width="22" height="22" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="434" y="458" font-size="16" fill="#0f172a">cómputo clásico</text>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#334155">Cada vuelta cuesta (circuitos por paso) × S disparos; el optimizador manda sobre ese coste.</text>
+<text x="500" y="533" font-size="16" text-anchor="middle" fill="#475569">Con gradiente por desplazamiento hay dos circuitos extra por parámetro y por dato.</text>
+</svg>

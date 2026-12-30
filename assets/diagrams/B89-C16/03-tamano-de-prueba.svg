@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Casos de prueba necesarios para detectar una diferencia de exactitud</title>
+<desc>Para exactitud cercana a 0,85, poder 0,8 y nivel 0,05, detectar una diferencia de 0,05 pide unos 800 casos por modelo, de 0,02 unos 4998 y de 0,01 unos 19992. Escala logarítmica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Detectar diferencias pequeñas sale caro</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Casos por modelo (escala logarítmica); exactitud cerca de 0,85, poder 0,8, nivel 0,05</text>
+<text x="60" y="144" font-size="18" fill="#0f172a">Diferencia 0,05</text>
+<rect x="250" y="110" width="291.9" height="52" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="556" y="144" font-size="19" fill="#0f172a" font-weight="bold">800 casos</text>
+<text x="60" y="264" font-size="18" fill="#0f172a">Diferencia 0,02</text>
+<rect x="250" y="230" width="440.4" height="52" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="704" y="264" font-size="19" fill="#0f172a" font-weight="bold">4.998 casos</text>
+<text x="60" y="384" font-size="18" fill="#0f172a">Diferencia 0,01</text>
+<rect x="250" y="350" width="552.8" height="52" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="817" y="384" font-size="19" fill="#0f172a" font-weight="bold">19.992 casos</text>
+<rect x="60" y="480" width="880" height="62" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="508" font-size="17" text-anchor="middle" fill="#0f172a">Dividir la diferencia entre 2,5 multiplica por 6,25 los casos necesarios.</text>
+<text x="500" y="531" font-size="17" text-anchor="middle" fill="#0f172a">Con datos sintéticos se pueden generar; con datos reales, no siempre.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exactitud, precisión y recall según el umbral de decisión</title>
+<desc>Tres curvas sobre siete umbrales de 0,30 a 0,70: la exactitud sube de 0,360 a 0,890, la precisión sube de 0,135 a 0,417 y el recall baja de 1,000 a 0,250. El umbral que maximiza la exactitud no es el que maximiza el recall.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Mover el umbral cambia el reparto de errores</text>
+<line x1="120" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="115" y1="255" x2="900" y2="255" stroke="#cbd5e1"/>
+<text x="108" y="95" font-size="14" text-anchor="end" fill="#475569">1,0</text>
+<text x="108" y="260" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<text x="108" y="425" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="120.0" y="442" font-size="14" text-anchor="middle" fill="#475569">0,3</text>
+<text x="315.0" y="442" font-size="14" text-anchor="middle" fill="#475569">0,4</text>
+<text x="412.5" y="442" font-size="14" text-anchor="middle" fill="#475569">0,45</text>
+<text x="510.0" y="442" font-size="14" text-anchor="middle" fill="#475569">0,5</text>
+<text x="607.5" y="442" font-size="14" text-anchor="middle" fill="#475569">0,55</text>
+<text x="705.0" y="442" font-size="14" text-anchor="middle" fill="#475569">0,6</text>
+<text x="900.0" y="442" font-size="14" text-anchor="middle" fill="#475569">0,7</text>
+<text x="510" y="466" font-size="16" text-anchor="middle" fill="#0f172a">umbral sobre la probabilidad p</text>
+<polyline points="120.0,301.2 315.0,245.1 412.5,212.1 510.0,180.8 607.5,164.2 705.0,147.8 900.0,126.3" fill="none" stroke="#0369a1" stroke-width="4"/><circle cx="120.0" cy="301.2" r="5" fill="#0369a1"/><circle cx="315.0" cy="245.1" r="5" fill="#0369a1"/><circle cx="412.5" cy="212.1" r="5" fill="#0369a1"/><circle cx="510.0" cy="180.8" r="5" fill="#0369a1"/><circle cx="607.5" cy="164.2" r="5" fill="#0369a1"/><circle cx="705.0" cy="147.8" r="5" fill="#0369a1"/><circle cx="900.0" cy="126.3" r="5" fill="#0369a1"/>
+<polyline points="120.0,375.4 315.0,363.9 412.5,358.6 510.0,343.8 607.5,335.9 705.0,329.9 900.0,282.4" fill="none" stroke="#b45309" stroke-width="4"/><circle cx="120.0" cy="375.4" r="5" fill="#b45309"/><circle cx="315.0" cy="363.9" r="5" fill="#b45309"/><circle cx="412.5" cy="358.6" r="5" fill="#b45309"/><circle cx="510.0" cy="343.8" r="5" fill="#b45309"/><circle cx="607.5" cy="335.9" r="5" fill="#b45309"/><circle cx="705.0" cy="329.9" r="5" fill="#b45309"/><circle cx="900.0" cy="282.4" r="5" fill="#b45309"/>
+<polyline points="120.0,90.0 315.0,106.5 412.5,156.0 510.0,172.5 607.5,205.5 705.0,271.5 900.0,337.5" fill="none" stroke="#b91c1c" stroke-width="4"/><circle cx="120.0" cy="90.0" r="5" fill="#b91c1c"/><circle cx="315.0" cy="106.5" r="5" fill="#b91c1c"/><circle cx="412.5" cy="156.0" r="5" fill="#b91c1c"/><circle cx="510.0" cy="172.5" r="5" fill="#b91c1c"/><circle cx="607.5" cy="205.5" r="5" fill="#b91c1c"/><circle cx="705.0" cy="271.5" r="5" fill="#b91c1c"/><circle cx="900.0" cy="337.5" r="5" fill="#b91c1c"/>
+<text x="760" y="120" font-size="16" fill="#b91c1c">recall: de 1,000 a 0,250</text>
+<text x="640" y="200" font-size="16" fill="#0369a1">exactitud: de 0,360 a 0,890</text>
+<text x="640" y="395" font-size="16" fill="#b45309">precisión: de 0,135 a 0,417</text>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#334155">Con 10 % de positivos, subir el umbral «mejora» la exactitud mientras el recall se desploma.</text>
+<text x="500" y="533" font-size="16" text-anchor="middle" fill="#475569">Mismo modelo y mismos datos; solo cambia el umbral.</text>
+</svg>

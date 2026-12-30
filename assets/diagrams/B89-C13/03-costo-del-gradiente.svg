@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo de un gradiente según el número de parámetros</title>
+<desc>Con 1000 disparos por evaluación, un gradiente de 1, 10, 100 y 1000 parámetros pide 2, 20, 200 y 2000 evaluaciones del circuito, es decir 2000, 20000, 200000 y 2000000 disparos. El costo crece en proporción al número de parámetros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos evaluaciones por parámetro, cada paso</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">1.000 disparos por evaluación; barras en escala logarítmica de disparos</text>
+<text x="60" y="140" font-size="18" fill="#0f172a">P = 1</text>
+<rect x="200" y="110" width="205.2" height="50" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="419" y="132" font-size="17" fill="#0f172a">2 evaluaciones</text>
+<text x="419" y="154" font-size="17" fill="#0f172a">2.000 disparos</text>
+<text x="60" y="240" font-size="18" fill="#0f172a">P = 10</text>
+<rect x="200" y="210" width="316.8" height="50" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="531" y="232" font-size="17" fill="#0f172a">20 evaluaciones</text>
+<text x="531" y="254" font-size="17" fill="#0f172a">20.000 disparos</text>
+<text x="60" y="340" font-size="18" fill="#0f172a">P = 100</text>
+<rect x="200" y="310" width="428.4" height="50" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="642" y="332" font-size="17" fill="#0f172a">200 evaluaciones</text>
+<text x="642" y="354" font-size="17" fill="#0f172a">200.000 disparos</text>
+<text x="60" y="440" font-size="18" fill="#0f172a">P = 1.000</text>
+<rect x="200" y="410" width="540.0" height="50" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="754" y="432" font-size="17" fill="#0f172a">2.000 evaluaciones</text>
+<text x="754" y="454" font-size="17" fill="#0f172a">2.000.000 disparos</text>
+<rect x="60" y="500" width="880" height="44" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="529" font-size="17" text-anchor="middle" fill="#0f172a">Cada actualización de los parámetros repite este costo completo.</text>
+</svg>

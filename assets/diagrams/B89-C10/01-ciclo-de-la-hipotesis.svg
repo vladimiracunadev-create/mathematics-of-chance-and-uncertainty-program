@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de una hipótesis falsable: de la pregunta al veredicto</title>
+<desc>Seis pasos en orden: pregunta, hipótesis con umbral y regla de decisión escritas antes de ver los datos, diseño con datos, métrica y líneas base, ejecución única, veredicto con tres salidas posibles y registro del resultado incluso si es nulo.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Se decide antes de mirar</text>
+<rect x="40" y="100" width="260" height="100" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/><text x="170.0" y="138" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">1. Pregunta</text><text x="170.0" y="166" font-size="16" text-anchor="middle" fill="#0f172a">¿mejora el modelo cuántico?</text>
+<rect x="370" y="100" width="260" height="100" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="500.0" y="138" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">2. Hipótesis y regla</text><text x="500.0" y="166" font-size="16" text-anchor="middle" fill="#0f172a">umbral, métrica, repeticiones</text>
+<rect x="700" y="100" width="260" height="100" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="830.0" y="138" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">3. Diseño</text><text x="830.0" y="166" font-size="16" text-anchor="middle" fill="#0f172a">datos, líneas base, semillas</text>
+<rect x="700" y="300" width="260" height="100" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/><text x="830.0" y="338" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">4. Ejecución única</text><text x="830.0" y="366" font-size="16" text-anchor="middle" fill="#0f172a">sin ajustar después</text>
+<rect x="370" y="300" width="260" height="100" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/><text x="500.0" y="338" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">5. Veredicto</text><text x="500.0" y="366" font-size="16" text-anchor="middle" fill="#0f172a">confirma, refuta o no concluye</text>
+<rect x="40" y="300" width="260" height="100" rx="12" fill="#f1f5f9" stroke="#475569" stroke-width="2"/><text x="170.0" y="338" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">6. Registro</text><text x="170.0" y="366" font-size="16" text-anchor="middle" fill="#0f172a">se publica aunque sea nulo</text>
+<line x1="300" y1="150" x2="368" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="630" y1="150" x2="698" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="830" y1="200" x2="830" y2="298" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="700" y1="350" x2="632" y2="350" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="370" y1="350" x2="302" y2="350" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="370" y="225" width="260" height="46" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="254" font-size="16" text-anchor="middle" fill="#0f172a">escrita antes de los datos</text>
+<line x1="500" y1="200" x2="500" y2="223" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="445" font-size="17" text-anchor="middle" fill="#334155">Lo que se escribe en el paso 2 no se cambia después de ver el resultado del paso 4.</text>
+<text x="500" y="475" font-size="16" text-anchor="middle" fill="#475569">Si hay que cambiar algo, se registra como una hipótesis nueva y exploratoria.</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Un sorteo genuinamente aleatorio no admite hipótesis de predicción que pueda confirmarse.</text>
+</svg>

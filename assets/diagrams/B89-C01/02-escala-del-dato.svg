@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La escala del dato decide dónde predice uno el modelo</title>
+<desc>Tres franjas sobre el eje x de 0 a 10. La etiqueta real vale uno para x mayor que 5. El modelo sin reescalar predice uno en los tramos de 1,57 a 4,71 y de 7,85 a 10, con exactitud 0,406. El modelo reescalado con ángulo pi por x entre 10 predice uno para x mayor que 5, con exactitud 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo circuito, dos escalas, dos modelos distintos</text>
+<text x="500" y="85" font-size="18" text-anchor="middle" fill="#334155">Zona verde: el modelo responde 1. Zona gris: responde 0.</text>
+<text x="100" y="122" font-size="18" text-anchor="start" fill="#0f172a">etiqueta real</text>
+<rect x="100" y="130" width="800" height="44" fill="#e2e8f0" stroke="#334155"/>
+<rect x="500" y="130" width="400" height="44" fill="#4ade80" stroke="#334155"/>
+<text x="100" y="252" font-size="18" text-anchor="start" fill="#0f172a">ángulo = x</text>
+<rect x="100" y="260" width="800" height="44" fill="#e2e8f0" stroke="#334155"/>
+<rect x="226" y="260" width="251" height="44" fill="#4ade80" stroke="#334155"/>
+<rect x="728" y="260" width="172" height="44" fill="#4ade80" stroke="#334155"/>
+<text x="100" y="382" font-size="18" text-anchor="start" fill="#0f172a">ángulo = πx/10</text>
+<rect x="100" y="390" width="800" height="44" fill="#e2e8f0" stroke="#334155"/>
+<rect x="500" y="390" width="400" height="44" fill="#4ade80" stroke="#334155"/>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="464" x2="100" y2="476" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="464" x2="500" y2="476" stroke="#334155" stroke-width="2"/>
+<line x1="900" y1="464" x2="900" y2="476" stroke="#334155" stroke-width="2"/>
+<text x="100" y="497" font-size="16" text-anchor="middle" fill="#0f172a">x = 0</text>
+<text x="500" y="497" font-size="16" text-anchor="middle" fill="#0f172a">x = 5</text>
+<text x="900" y="497" font-size="16" text-anchor="middle" fill="#0f172a">x = 10</text>
+<text x="602" y="288" font-size="16" text-anchor="middle" fill="#7f1d1d">exactitud 0,406</text>
+<text x="700" y="413" font-size="16" text-anchor="middle" fill="#14532d">exactitud 1,000</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con ángulo = x el circuito da la vuelta completa antes de llegar a x = 10.</text>
+</svg>

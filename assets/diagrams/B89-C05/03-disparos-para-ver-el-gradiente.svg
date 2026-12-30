@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Disparos necesarios para que el ruido no supere al gradiente en el modelo de producto</title>
+<desc>Barras en escala logarítmica con la cota de disparos S mayor o igual a uno entre ocho veces la varianza del gradiente: 19 con 4 qubits, 959 con 8, 48.491 con 12, 2.452.060 con 16 y 123.995.497 con 20 qubits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Ver un gradiente que se apaga cuesta disparos</text>
+<line x1="120" y1="420" x2="920" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="115" y1="310" x2="920" y2="310" stroke="#cbd5e1"/>
+<line x1="115" y1="200" x2="920" y2="200" stroke="#cbd5e1"/>
+<line x1="115" y1="90" x2="920" y2="90" stroke="#cbd5e1"/>
+<text x="108" y="425" font-size="14" text-anchor="end" fill="#475569">1</text>
+<text x="108" y="315" font-size="14" text-anchor="end" fill="#475569">1e3</text>
+<text x="108" y="205" font-size="14" text-anchor="end" fill="#475569">1e6</text>
+<text x="108" y="95" font-size="14" text-anchor="end" fill="#475569">1e9</text>
+<rect x="160" y="373" width="100" height="47" fill="#22c55e"/>
+<text x="210" y="363" font-size="17" text-anchor="middle" fill="#0f172a">19</text>
+<text x="210" y="450" font-size="17" text-anchor="middle" fill="#0f172a">4 qubits</text>
+<rect x="320" y="311" width="100" height="109" fill="#eab308"/>
+<text x="370" y="301" font-size="17" text-anchor="middle" fill="#0f172a">959</text>
+<text x="370" y="450" font-size="17" text-anchor="middle" fill="#0f172a">8 qubits</text>
+<rect x="480" y="248" width="100" height="172" fill="#f97316"/>
+<text x="530" y="238" font-size="17" text-anchor="middle" fill="#0f172a">48.491</text>
+<text x="530" y="450" font-size="17" text-anchor="middle" fill="#0f172a">12 qubits</text>
+<rect x="640" y="186" width="100" height="234" fill="#ef4444"/>
+<text x="690" y="176" font-size="17" text-anchor="middle" fill="#0f172a">2.452.060</text>
+<text x="690" y="450" font-size="17" text-anchor="middle" fill="#0f172a">16 qubits</text>
+<rect x="800" y="123" width="100" height="297" fill="#b91c1c"/>
+<text x="850" y="113" font-size="17" text-anchor="middle" fill="#0f172a">123.995.497</text>
+<text x="850" y="450" font-size="17" text-anchor="middle" fill="#0f172a">20 qubits</text>
+<text x="500" y="492" font-size="17" text-anchor="middle" fill="#334155">Cota S ≥ 1/(8 × varianza) para que el ruido de una estimación no supere al gradiente típico.</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#475569">Modelo de producto con costo global. Escala vertical logarítmica; es un cálculo de orden de magnitud.</text>
+</svg>

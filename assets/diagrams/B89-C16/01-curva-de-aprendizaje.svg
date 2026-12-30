@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curva de aprendizaje con datos sintéticos de tamaño controlado</title>
+<desc>Exactitud media de prueba del clasificador del centroide y de tres vecinos para 10 a 320 casos de entrenamiento, en un problema de dos variables con exactitud óptima conocida de 0,8556. Ambas curvas quedan por debajo del techo y casi planas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un techo conocido: exactitud óptima 0,8556</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Exactitud media de prueba según casos de entrenamiento (d=2, separación 1,5)</text>
+<line x1="110" y1="460" x2="640" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="120" x2="110" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="210.5" x2="640" y2="210.5" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="634" y="201" font-size="16" text-anchor="end" fill="#dc2626">Techo de Bayes 0,8556</text>
+<polyline points="140.0,271.2 234.0,249.8 328.0,233.0 422.0,218.4 516.0,170.3 610.0,207.5" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="140.0" cy="271.2" r="6" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="234.0" cy="249.8" r="6" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="328.0" cy="233.0" r="6" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="422.0" cy="218.4" r="6" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="516.0" cy="170.3" r="6" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<circle cx="610.0" cy="207.5" r="6" fill="#2563eb" stroke="#334155" stroke-width="1"/>
+<polyline points="140.0,353.4 234.0,350.4 328.0,304.9 422.0,307.5 516.0,309.9 610.0,295.0" fill="none" stroke="#ea580c" stroke-width="4"/>
+<circle cx="140.0" cy="353.4" r="6" fill="#ea580c" stroke="#334155" stroke-width="1"/>
+<circle cx="234.0" cy="350.4" r="6" fill="#ea580c" stroke="#334155" stroke-width="1"/>
+<circle cx="328.0" cy="304.9" r="6" fill="#ea580c" stroke="#334155" stroke-width="1"/>
+<circle cx="422.0" cy="307.5" r="6" fill="#ea580c" stroke="#334155" stroke-width="1"/>
+<circle cx="516.0" cy="309.9" r="6" fill="#ea580c" stroke="#334155" stroke-width="1"/>
+<circle cx="610.0" cy="295.0" r="6" fill="#ea580c" stroke="#334155" stroke-width="1"/>
+<text x="140" y="485" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="234" y="485" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="328" y="485" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<text x="422" y="485" font-size="16" text-anchor="middle" fill="#0f172a">80</text>
+<text x="516" y="485" font-size="16" text-anchor="middle" fill="#0f172a">160</text>
+<text x="610" y="485" font-size="16" text-anchor="middle" fill="#0f172a">320</text>
+<text x="100" y="399" font-size="16" text-anchor="end" fill="#0f172a">0,8</text>
+<text x="100" y="267" font-size="16" text-anchor="end" fill="#0f172a">0,84</text>
+<text x="100" y="135" font-size="16" text-anchor="end" fill="#0f172a">0,88</text>
+<text x="375" y="515" font-size="16" text-anchor="middle" fill="#475569">Casos de entrenamiento</text>
+<rect x="670" y="130" width="300" height="330" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<line x1="690" y1="170" x2="740" y2="170" stroke="#2563eb" stroke-width="4"/><text x="752" y="176" font-size="16" fill="#0f172a">Centroide</text>
+<line x1="690" y1="205" x2="740" y2="205" stroke="#ea580c" stroke-width="4"/><text x="752" y="211" font-size="16" fill="#0f172a">3 vecinos</text>
+<text x="690" y="250" font-size="16" fill="#0f172a">Con 10 casos el centroide</text>
+<text x="690" y="276" font-size="16" fill="#0f172a">ya tiene 0,8372; con 320,</text>
+<text x="690" y="302" font-size="16" fill="#0f172a">0,8565. El valor 0,8678 con 160</text>
+<text x="690" y="328" font-size="16" fill="#0f172a">supera el techo solo por azar</text>
+<text x="690" y="354" font-size="16" fill="#0f172a">de muestreo. Los 3 vecinos</text>
+<text x="690" y="380" font-size="16" fill="#0f172a">quedan entre 0,81 y 0,83.</text>
+</svg>

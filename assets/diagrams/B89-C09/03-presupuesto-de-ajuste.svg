@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exactitud según el presupuesto de ajuste del modelo cuántico y de la regresión logística</title>
+<desc>Dos líneas con cinco puntos cada una. El modelo cuántico, con 5, 20, 50, 200 y 1000 candidatos de búsqueda, sube de 0,54 a 0,83. La regresión logística, con 1, 5, 20, 100 y 300 iteraciones, sube de 0,75 a 0,85. Con poco presupuesto el modelo cuántico queda muy por debajo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La conclusión depende del presupuesto de ajuste</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Exactitud media en 10 particiones; cada punto es un nivel de esfuerzo distinto</text>
+<line x1="110" y1="100" x2="110" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="480" x2="940" y2="480" stroke="#334155" stroke-width="2"/>
+<text x="100" y="486" font-size="16" text-anchor="end" fill="#334155">0,50</text>
+<text x="100" y="386" font-size="16" text-anchor="end" fill="#334155">0,60</text>
+<text x="100" y="286" font-size="16" text-anchor="end" fill="#334155">0,70</text>
+<text x="100" y="186" font-size="16" text-anchor="end" fill="#334155">0,80</text>
+<text x="100" y="126" font-size="16" text-anchor="end" fill="#334155">0,86</text>
+<polyline points="200,235 360,200 520,152 680,132 840,132" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="200,437 360,285 520,267 680,160 840,147" fill="none" stroke="#ea580c" stroke-width="4"/>
+<circle cx="200" cy="235" r="8" fill="#2563eb"/>
+<circle cx="360" cy="200" r="8" fill="#2563eb"/>
+<circle cx="520" cy="152" r="8" fill="#2563eb"/>
+<circle cx="680" cy="132" r="8" fill="#2563eb"/>
+<circle cx="840" cy="132" r="8" fill="#2563eb"/>
+<circle cx="200" cy="437" r="8" fill="#ea580c"/>
+<circle cx="360" cy="285" r="8" fill="#ea580c"/>
+<circle cx="520" cy="267" r="8" fill="#ea580c"/>
+<circle cx="680" cy="160" r="8" fill="#ea580c"/>
+<circle cx="840" cy="147" r="8" fill="#ea580c"/>
+<text x="200" y="508" font-size="16" text-anchor="middle" fill="#2563eb">1</text>
+<text x="360" y="508" font-size="16" text-anchor="middle" fill="#2563eb">5</text>
+<text x="520" y="508" font-size="16" text-anchor="middle" fill="#2563eb">20</text>
+<text x="680" y="508" font-size="16" text-anchor="middle" fill="#2563eb">100</text>
+<text x="840" y="508" font-size="16" text-anchor="middle" fill="#2563eb">300</text>
+<text x="200" y="532" font-size="16" text-anchor="middle" fill="#ea580c">5</text>
+<text x="360" y="532" font-size="16" text-anchor="middle" fill="#ea580c">20</text>
+<text x="520" y="532" font-size="16" text-anchor="middle" fill="#ea580c">50</text>
+<text x="680" y="532" font-size="16" text-anchor="middle" fill="#ea580c">200</text>
+<text x="840" y="532" font-size="16" text-anchor="middle" fill="#ea580c">1000</text>
+<text x="10" y="508" font-size="16" text-anchor="start" fill="#2563eb">Logística, iteraciones</text>
+<text x="10" y="532" font-size="16" text-anchor="start" fill="#ea580c">Cuántico, candidatos</text>
+<text x="930" y="108" font-size="16" text-anchor="end" fill="#2563eb">Regresión logística</text>
+<text x="930" y="300" font-size="16" text-anchor="end" fill="#ea580c">Modelo cuántico de un qubit</text>
+</svg>

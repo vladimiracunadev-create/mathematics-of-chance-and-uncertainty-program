@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de siete ángulos para cargar ocho amplitudes</title>
+<desc>Árbol binario de tres niveles: la raíz reparte la probabilidad entre las mitades izquierda y derecha, el segundo nivel tiene dos ángulos y el tercero cuatro. Siete ángulos fijan las ocho amplitudes de tres qubits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cargar 8 amplitudes cuesta 7 ángulos</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Cada ángulo reparte la probabilidad de su nodo entre las dos mitades</text>
+<g stroke="#334155" stroke-width="2">
+<line x1="500" y1="140" x2="280" y2="250"/><line x1="500" y1="140" x2="720" y2="250"/>
+<line x1="280" y1="290" x2="160" y2="390"/><line x1="280" y1="290" x2="400" y2="390"/>
+<line x1="720" y1="290" x2="600" y2="390"/><line x1="720" y1="290" x2="840" y2="390"/>
+</g>
+<rect x="400" y="100" width="200" height="60" rx="8" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="500" y="126" font-size="17" text-anchor="middle" fill="#0f172a">Ángulo 1: 1,2898</text>
+<text x="500" y="148" font-size="15" text-anchor="middle" fill="#0f172a">mitad baja o alta</text>
+<rect x="180" y="250" width="200" height="60" rx="8" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="280" y="276" font-size="17" text-anchor="middle" fill="#0f172a">Ángulo 2: 1,9263</text>
+<text x="280" y="298" font-size="15" text-anchor="middle" fill="#0f172a">dentro de la baja</text>
+<rect x="620" y="250" width="200" height="60" rx="8" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="720" y="276" font-size="17" text-anchor="middle" fill="#0f172a">Ángulo 5: 0,9334</text>
+<text x="720" y="298" font-size="15" text-anchor="middle" fill="#0f172a">dentro de la alta</text>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<rect x="90" y="390" width="140" height="50" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="160" y="420">Ángulo 3: 1,7822</text>
+<rect x="330" y="390" width="140" height="50" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="400" y="420">Ángulo 4: 1,2226</text>
+<rect x="530" y="390" width="140" height="50" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="600" y="420">Ángulo 6: 1,7158</text>
+<rect x="770" y="390" width="140" height="50" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/><text x="840" y="420">Ángulo 7: 2,4492</text>
+</g>
+<rect x="60" y="470" width="880" height="70" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">Con n qubits el árbol tiene 2^n menos 1 ángulos (7 con n=3, 1.023 con n=10).</text>
+<text x="500" y="526" font-size="17" text-anchor="middle" fill="#0f172a">Los valores son los del laboratorio; las hojas dan las 8 amplitudes.</text>
+</svg>

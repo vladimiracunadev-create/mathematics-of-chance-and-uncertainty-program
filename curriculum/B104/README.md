@@ -3,9 +3,9 @@
 
 # 📘 Bloque 104 — Inversiones, preservación y crecimiento patrimonial
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2177 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2198 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2177-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2198-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -140,14 +140,14 @@ Estas dos imágenes son las dos caras del bloque. La primera dice que el tiempo 
 | [B104-C33 — Diversificación por factores y geografías](B104-C33.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C34 — Frontera de Markowitz y sus limitaciones](B104-C34.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C35 — Riesgo de estimación de correlaciones](B104-C35.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
-| [B104-C36 — Simulación de shocks y pérdidas de cola](B104-C36.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
+| [B104-C36 — Simulación de shocks y pérdidas de cola](B104-C36.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C37 — Retiros sostenibles como hipótesis](B104-C37.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C38 — Longevidad y riesgo de secuencia](B104-C38.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C39 — Costos, impuestos y rentabilidad neta](B104-C39.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C40 — Inversiones empresariales y riesgo de concentración](B104-C40.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 | [B104-C41 — Fraudes de inversión y conflictos de interés](B104-C41.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
-| [B104-C42 — Política de decisiones y revisión profesional](B104-C42.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
-| [B104-C43 — Escenarios de sucesión y objetivos intergeneracionales](B104-C43.md) | 📝 ficha (por desarrollar) | B03, B18, B30, B34, B103 |
+| [B104-C42 — Política de decisiones y revisión profesional](B104-C42.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
+| [B104-C43 — Escenarios de sucesión y objetivos intergeneracionales](B104-C43.md) | ✅ desarrollada | B03, B18, B30, B34, B103 |
 <!-- clases:fin -->
 
 ## Clase por clase

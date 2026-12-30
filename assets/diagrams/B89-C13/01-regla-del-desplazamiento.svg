@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Regla del desplazamiento de parámetro sobre el coseno</title>
+<desc>Curva de f(theta)=coseno de theta con tres puntos: theta=0,8, theta más pi medios y theta menos pi medios. La derivada en 0,8 se obtiene restando los valores en los dos puntos desplazados y dividiendo entre 2: resulta menos 0,7174, igual a menos el seno de 0,8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Derivar sin derivar: dos evaluaciones desplazadas</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">f(theta) = coseno de theta, evaluada en theta más y menos pi medios</text>
+<line x1="80" y1="300" x2="620" y2="300" stroke="#94a3b8" stroke-width="1"/>
+<polyline points="80.0,245.6 84.5,240.8 89.0,236.0 93.5,231.3 98.0,226.7 102.5,222.1 107.0,217.7 111.5,213.4 116.0,209.1 120.5,205.0 125.0,201.0 129.5,197.1 134.0,193.4 138.5,189.7 143.0,186.2 147.5,182.9 152.0,179.7 156.5,176.6 161.0,173.7 165.5,171.0 170.0,168.4 174.5,165.9 179.0,163.7 183.5,161.6 188.0,159.6 192.5,157.9 197.0,156.3 201.5,154.9 206.0,153.6 210.5,152.6 215.0,151.7 219.5,151.0 224.0,150.5 228.5,150.2 233.0,150.0 237.5,150.0 242.0,150.3 246.5,150.7 251.0,151.3 255.5,152.0 260.0,153.0 264.5,154.1 269.0,155.4 273.5,156.9 278.0,158.6 282.5,160.4 287.0,162.4 291.5,164.6 296.0,167.0 300.5,169.5 305.0,172.1 309.5,174.9 314.0,177.9 318.5,181.0 323.0,184.3 327.5,187.7 332.0,191.3 336.5,195.0 341.0,198.8 345.5,202.7 350.0,206.8 354.5,210.9 359.0,215.2 363.5,219.6 368.0,224.1 372.5,228.6 377.0,233.3 381.5,238.0 386.0,242.9 390.5,247.7 395.0,252.7 399.5,257.7 404.0,262.8 408.5,267.9 413.0,273.0 417.5,278.2 422.0,283.4 426.5,288.6 431.0,293.9 435.5,299.1 440.0,304.4 444.5,309.6 449.0,314.9 453.5,320.1 458.0,325.3 462.5,330.4 467.0,335.5 471.5,340.6 476.0,345.6 480.5,350.6 485.0,355.5 489.5,360.4 494.0,365.1 498.5,369.8 503.0,374.4 507.5,378.9 512.0,383.4 516.5,387.7 521.0,391.9 525.5,396.0 530.0,399.9 534.5,403.8 539.0,407.5 543.5,411.1 548.0,414.6 552.5,417.9 557.0,421.1 561.5,424.1 566.0,427.0 570.5,429.7 575.0,432.2 579.5,434.6 584.0,436.9 588.5,438.9 593.0,440.8 597.5,442.5 602.0,444.1 606.5,445.5 611.0,446.7 615.5,447.7 620.0,448.5" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="337.1" cy="195.5" r="9" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<circle cx="539.1" cy="407.6" r="9" fill="#ea580c" stroke="#334155" stroke-width="2"/>
+<circle cx="135.2" cy="192.4" r="9" fill="#ea580c" stroke="#334155" stroke-width="2"/>
+<text x="351" y="181" font-size="16" fill="#0f172a">theta = 0,8</text>
+<text x="545" y="442" text-anchor="end" font-size="16" fill="#0f172a">theta + pi/2: -0,7174</text>
+<text x="115" y="174" font-size="16" fill="#0f172a">theta - pi/2: 0,7174</text>
+<rect x="650" y="110" width="320" height="400" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="810" y="145" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">La cuenta</text>
+<text x="670" y="185" font-size="16" fill="#0f172a">f(theta + pi/2) = -0,7174</text>
+<text x="670" y="215" font-size="16" fill="#0f172a">f(theta - pi/2) = +0,7174</text>
+<text x="670" y="255" font-size="16" fill="#0f172a">Diferencia: -1,4348</text>
+<text x="670" y="285" font-size="16" fill="#0f172a">Mitad: -0,7174</text>
+<text x="670" y="325" font-size="16" fill="#0f172a">Derivada exacta, menos</text>
+<text x="670" y="351" font-size="16" fill="#0f172a">seno de 0,8: -0,7174</text>
+<text x="670" y="400" font-size="16" fill="#9a3412">No es una pendiente de cuerda:</text>
+<text x="670" y="426" font-size="16" fill="#9a3412">el desplazamiento es grande</text>
+<text x="670" y="452" font-size="16" fill="#9a3412">y aun así la cuenta es exacta.</text>
+<text x="670" y="492" font-size="16" fill="#0f172a">Vale para puertas de rotación.</text>
+</svg>

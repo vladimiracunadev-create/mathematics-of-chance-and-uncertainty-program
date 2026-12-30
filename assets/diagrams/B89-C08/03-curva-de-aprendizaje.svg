@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exactitud y dispersión según el número de datos de entrenamiento</title>
+<desc>Curva de aprendizaje de un clasificador de centroide más cercano sobre dos nubes gaussianas. Para cada tamaño de entrenamiento, de 6 a 160 datos, un punto marca la media de la exactitud y una barra vertical marca más y menos una desviación típica. La barra es muy larga con 6 datos y casi desaparece con 160.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Pocos datos de entrenamiento: media más baja y mucha dispersión</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Media y una desviación típica de la exactitud en 300 entrenamientos por tamaño</text>
+<line x1="110" y1="460" x2="920" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="100" x2="110" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="100" y="466" font-size="16" text-anchor="end" fill="#334155">0,60</text>
+<text x="100" y="396" font-size="16" text-anchor="end" fill="#334155">0,65</text>
+<text x="100" y="326" font-size="16" text-anchor="end" fill="#334155">0,70</text>
+<text x="100" y="256" font-size="16" text-anchor="end" fill="#334155">0,75</text>
+<text x="100" y="186" font-size="16" text-anchor="end" fill="#334155">0,80</text>
+<text x="100" y="116" font-size="16" text-anchor="end" fill="#334155">0,85</text>
+<line x1="110" y1="177" x2="920" y2="177" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="915" y="130" font-size="16" text-anchor="end" fill="#dc2626">Línea roja: óptimo teórico 0,802</text>
+<line x1="190" y1="346" x2="190" y2="145" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="190" cy="245" r="9" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<line x1="320" y1="273" x2="320" y2="147" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="320" cy="210" r="9" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<line x1="450" y1="210" x2="450" y2="158" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="450" cy="188" r="9" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<line x1="580" y1="187" x2="580" y2="157" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="580" cy="176" r="9" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<line x1="710" y1="177" x2="710" y2="165" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="710" cy="171" r="9" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<line x1="840" y1="173" x2="840" y2="165" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="840" cy="169" r="9" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<text x="190" y="490" font-size="17" text-anchor="middle" fill="#0f172a">6</text>
+<text x="320" y="490" font-size="17" text-anchor="middle" fill="#0f172a">10</text>
+<text x="450" y="490" font-size="17" text-anchor="middle" fill="#0f172a">20</text>
+<text x="580" y="490" font-size="17" text-anchor="middle" fill="#0f172a">40</text>
+<text x="710" y="490" font-size="17" text-anchor="middle" fill="#0f172a">80</text>
+<text x="840" y="490" font-size="17" text-anchor="middle" fill="#0f172a">160</text>
+<text x="515" y="525" font-size="17" text-anchor="middle" fill="#0f172a">Datos de entrenamiento</text>
+<text x="190" y="380" font-size="16" text-anchor="middle" fill="#0f172a">desv. 0,072</text>
+<text x="320" y="300" font-size="16" text-anchor="middle" fill="#0f172a">desv. 0,045</text>
+<text x="450" y="240" font-size="16" text-anchor="middle" fill="#0f172a">desv. 0,016</text>
+<text x="580" y="225" font-size="16" text-anchor="middle" fill="#0f172a">desv. 0,008</text>
+<text x="710" y="215" font-size="16" text-anchor="middle" fill="#0f172a">desv. 0,004</text>
+<text x="840" y="215" font-size="16" text-anchor="middle" fill="#0f172a">desv. 0,003</text>
+</svg>

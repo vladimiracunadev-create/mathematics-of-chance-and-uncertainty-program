@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Disparos gastados y pérdida final por método de entrenamiento con 4 parámetros</title>
+<desc>Barras horizontales con los disparos totales de cinco entrenamientos con 4 parámetros: gradiente por desplazamiento exacto, con 10 y con 100 disparos, y SPSA con 10 y con 100 disparos. Se indica la pérdida final de cada una de las cinco semillas: una semilla se atasca en los métodos con gradiente por desplazamiento y en SPSA con 100 disparos, y SPSA con 10 disparos no baja de 0,43.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué cuesta cada método y qué deja</text>
+<text x="40" y="95" font-size="16" fill="#475569">Disparos totales en 60 pasos (barra, escala lineal hasta 864.000)</text>
+<text x="40" y="135" font-size="17" fill="#0f172a">desplazamiento, exacto</text>
+<rect x="290" y="118" width="3" height="24" fill="#6d28d9"/>
+<text x="305" y="136" font-size="16" fill="#0f172a">0 disparos (cuenta teórica) · pérdidas 0,396 · 0,396 · 1,000 · 0,396 · 0,396</text>
+<text x="40" y="200" font-size="17" fill="#0f172a">desplazamiento, S = 10</text>
+<rect x="290" y="183" width="66" height="24" fill="#f97316"/>
+<text x="368" y="201" font-size="16" fill="#0f172a">86.400 · 0,401 · 0,410 · 1,000 · 0,407 · 0,404</text>
+<text x="40" y="265" font-size="17" fill="#0f172a">desplazamiento, S = 100</text>
+<rect x="290" y="248" width="660" height="24" fill="#eab308"/>
+<text x="300" y="266" font-size="16" fill="#0f172a">864.000 · 0,397 · 0,397 · 1,000 · 0,397 · 0,397</text>
+<text x="40" y="330" font-size="17" fill="#0f172a">SPSA, S = 10</text>
+<rect x="290" y="313" width="15" height="24" fill="#22c55e"/>
+<text x="317" y="331" font-size="16" fill="#0f172a">19.200 · 0,483 · 0,436 · 0,456 · 0,525 · 1,057</text>
+<text x="40" y="395" font-size="17" fill="#0f172a">SPSA, S = 100</text>
+<rect x="290" y="378" width="147" height="24" fill="#0ea5e9"/>
+<text x="449" y="396" font-size="16" fill="#0f172a">192.000 · 0,404 · 0,404 · 1,002 · 0,404 · 0,412</text>
+<text x="500" y="458" font-size="17" text-anchor="middle" fill="#334155">Pérdida exacta final de las semillas 1 a 5. El mínimo alcanzable de este modelo es cerca de 0,396.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#475569">La semilla 3 cae en un valle plano (1,000) con casi todos los métodos: el ruido no es la causa.</text>
+<text x="500" y="518" font-size="16" text-anchor="middle" fill="#475569">La fila del gradiente exacto no gasta disparos porque es una cuenta teórica, no un experimento.</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ruido del gradiente: desplazamiento frente a diferencia finita</title>
+<desc>Desviación típica del gradiente estimado con 1000 disparos por evaluación: 0,0156 con la regla del desplazamiento, 0,1643 con una diferencia finita de paso 0,1 y 1,6129 con paso 0,01. La derivada verdadera es menos 0,7174.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El paso pequeño amplifica el ruido</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Desviación típica del gradiente estimado; derivada verdadera -0,7174</text>
+<text x="60" y="120" font-size="18" fill="#0f172a">Desplazamiento pi/2, 1000 disparos</text>
+<rect x="60" y="134" width="6.0" height="50" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="80" y="168" font-size="20" fill="#0f172a" font-weight="bold">0,0156</text>
+<text x="60" y="250" font-size="18" fill="#0f172a">Dif. finita eps 0,1, 1000 disparos</text>
+<rect x="60" y="264" width="53.0" height="50" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="127" y="298" font-size="20" fill="#0f172a" font-weight="bold">0,1643</text>
+<text x="60" y="380" font-size="18" fill="#0f172a">Dif. finita eps 0,01, 1000 disparos</text>
+<rect x="60" y="394" width="520.0" height="50" fill="#ea580c" stroke="#334155" stroke-width="2"/>
+<text x="594" y="428" font-size="20" fill="#0f172a" font-weight="bold">1,6129</text>
+<rect x="60" y="480" width="880" height="56" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="514" font-size="17" text-anchor="middle" fill="#0f172a">Con paso 0,01 la desviación supera al propio gradiente más de dos veces.</text>
+</svg>

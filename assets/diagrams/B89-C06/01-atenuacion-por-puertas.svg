@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Atenuación de la señal con el número de puertas</title>
+<desc>Dos curvas decrecientes de la fracción de señal que queda tras m puertas: con factor 0,99 por puerta quedan 0,9044 con 10 puertas, 0,6050 con 50 y 0,3660 con 100; con factor 0,98 quedan 0,8171, 0,3642 y 0,1326.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cada puerta se lleva una fracción de la señal</text>
+<line x1="120" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="115" y1="255" x2="900" y2="255" stroke="#cbd5e1"/>
+<text x="108" y="95" font-size="14" text-anchor="end" fill="#475569">1,0</text>
+<text x="108" y="260" font-size="14" text-anchor="end" fill="#475569">0,5</text>
+<text x="108" y="425" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="120" y="445" font-size="14" text-anchor="middle" fill="#475569">0</text>
+<text x="510" y="445" font-size="14" text-anchor="middle" fill="#475569">50</text>
+<text x="900" y="445" font-size="14" text-anchor="middle" fill="#475569">100</text>
+<text x="510" y="468" font-size="16" text-anchor="middle" fill="#0f172a">número de puertas m</text>
+<polyline points="120,90 198,121.6 276,150.1 354,175.9 432,199.2 510,220.4 588,239.4 666,256.7 744,272.3 822,286.5 900,299.2" fill="none" stroke="#0369a1" stroke-width="4"/>
+<polyline points="120,90 198,150.4 276,199.7 354,240 432,272.9 510,299.8 588,321.8 666,339.8 744,354.5 822,366.4 900,376.2" fill="none" stroke="#b91c1c" stroke-width="4"/>
+<text x="780" y="268" font-size="16" fill="#0369a1">F = 0,99: queda 0,3660</text>
+<text x="640" y="395" font-size="16" fill="#b91c1c">F = 0,98: queda 0,1326</text>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#334155">Señal restante = F elevado a m, con F = 1 − 4p/3 para ruido despolarizante p.</text>
+<text x="500" y="533" font-size="16" text-anchor="middle" fill="#475569">Una diferencia de un punto por puerta se vuelve una diferencia grande al apilar cien puertas.</text>
+</svg>
