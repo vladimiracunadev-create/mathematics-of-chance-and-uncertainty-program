@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reproducir y replicar son verificaciones distintas</title>
+<desc>Dos columnas. Reproducir usa los mismos datos y el mismo código y espera el mismo resultado; comprueba el procesamiento; en el laboratorio la misma semilla da la huella 7f5343ae36a3 dos veces. Replicar usa datos nuevos y el mismo método y pregunta si el resultado es compatible; comprueba la generalidad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos preguntas distintas sobre un resultado</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="30" y="70" width="440" height="330" rx="10" fill="#dbeafe"/>
+<rect x="530" y="70" width="440" height="330" rx="10" fill="#dcfce7"/>
+</g>
+<g font-size="24" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="250" y="110">Reproducir</text><text x="750" y="110">Replicar</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="250" y="150">Mismos datos</text><text x="250" y="175">+ mismo código</text>
+<text x="250" y="215" font-size="24">↓</text>
+<text x="250" y="250">¿El mismo resultado?</text>
+<text x="250" y="290">Comprueba el procesamiento:</text><text x="250" y="315">semillas, versiones, orden.</text>
+<text x="250" y="355">Misma semilla: 7f5343ae36a3</text><text x="250" y="380">dos veces, huella idéntica.</text>
+<text x="750" y="150">Datos nuevos</text><text x="750" y="175">+ mismo método</text>
+<text x="750" y="215" font-size="24">↓</text>
+<text x="750" y="250">¿Un resultado compatible?</text>
+<text x="750" y="290">Comprueba la generalidad:</text><text x="750" y="315">si el hallazgo se sostiene.</text>
+<text x="750" y="355">Puede fallar por azar,</text><text x="750" y="380">por potencia o por diferencias.</text>
+</g>
+<rect x="30" y="430" width="940" height="95" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="458" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Reproducir debería salir bien casi siempre;</text>
+<text x="500" y="482" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">replicar puede fallar sin que nadie haya hecho trampa.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Una réplica fallida es información, no una acusación: hay que mirar su potencia.</text>
+</svg>

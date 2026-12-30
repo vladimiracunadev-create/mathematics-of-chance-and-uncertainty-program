@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estados de una nota y quién puede cambiarlos</title>
+<desc>Diagrama de estados: borrador pasa a revisión por decisión del autor; revisión vuelve a borrador por el revisor o pasa a publicada por el editor; publicada pasa a corregida o a retirada por el editor; corregida puede corregirse otra vez o retirarse. El autor no puede publicar.</desc>
+<defs>
+<marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Cada flecha tiene un rol que puede recorrerla</text>
+<rect x="30" y="220" width="160" height="80" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="110" y="268" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Borrador</text>
+<rect x="290" y="220" width="160" height="80" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="370" y="268" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Revisión</text>
+<rect x="550" y="220" width="160" height="80" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="630" y="268" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Publicada</text>
+<rect x="810" y="110" width="160" height="80" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="890" y="158" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Corregida</text>
+<rect x="810" y="330" width="160" height="80" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="890" y="378" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Retirada</text>
+<line x1="190" y1="245" x2="288" y2="245" stroke="#334155" stroke-width="2" marker-end="url(#s)"/>
+<text x="240" y="236" font-size="15" text-anchor="middle" fill="#0f172a">autor</text>
+<line x1="288" y1="285" x2="190" y2="285" stroke="#334155" stroke-width="2" marker-end="url(#s)"/>
+<text x="240" y="312" font-size="15" text-anchor="middle" fill="#0f172a">revisor</text>
+<line x1="450" y1="260" x2="548" y2="260" stroke="#334155" stroke-width="2" marker-end="url(#s)"/>
+<text x="500" y="250" font-size="15" text-anchor="middle" fill="#0f172a">editor</text>
+<line x1="710" y1="235" x2="808" y2="170" stroke="#334155" stroke-width="2" marker-end="url(#s)"/>
+<text x="780" y="232" font-size="15" text-anchor="middle" fill="#0f172a">editor</text>
+<line x1="710" y1="285" x2="808" y2="350" stroke="#334155" stroke-width="2" marker-end="url(#s)"/>
+<text x="780" y="338" font-size="15" text-anchor="middle" fill="#0f172a">editor</text>
+<line x1="890" y1="190" x2="890" y2="328" stroke="#334155" stroke-width="2" marker-end="url(#s)"/>
+<text x="905" y="262" font-size="15" fill="#0f172a">editor</text>
+<path d="M 850 108 C 850 60, 930 60, 930 108" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#s)"/>
+<text x="890" y="64" font-size="15" text-anchor="middle" fill="#0f172a">editor, otra vez</text>
+<rect x="60" y="440" width="880" height="80" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#0f172a">El autor no puede publicar y no hay flecha de borrador a publicada.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Ninguna flecha borra: retirar deja la nota visible con su motivo.</text>
+</svg>

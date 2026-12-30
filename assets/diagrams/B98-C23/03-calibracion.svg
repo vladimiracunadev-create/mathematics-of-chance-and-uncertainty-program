@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diagrama de calibración de dos pronosticadores sintéticos</title>
+<desc>Gráfico con la probabilidad dicha en el eje horizontal y la frecuencia observada en el vertical. Los puntos del pronosticador calibrado siguen la diagonal; los del sobreconfiado se alejan: dice 0,04 y ocurre 0,18, dice 0,96 y ocurre 0,82. Puntuaciones de Brier 0,1665 y 0,1858.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Decir 90 % debería ocurrir el 90 % de las veces</text>
+<rect x="120" y="70" width="400" height="400" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<line x1="120" y1="470" x2="520" y2="70" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="120" y="496" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="108" y="475" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="320" y="496" font-size="15" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="108" y="275" font-size="15" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="520" y="496" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="108" y="75" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<text x="320" y="524" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad dicha</text>
+<text x="40" y="270" font-size="16" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 270)">Frecuencia observada</text>
+<polyline fill="none" stroke="#1d4ed8" stroke-width="3" points="160,434 240,346 320,270 400,190 480,110"/>
+<circle cx="160" cy="434" r="8" fill="#1d4ed8" stroke="#0f172a"/>
+<circle cx="240" cy="346" r="8" fill="#1d4ed8" stroke="#0f172a"/>
+<circle cx="320" cy="270" r="8" fill="#1d4ed8" stroke="#0f172a"/>
+<circle cx="400" cy="190" r="8" fill="#1d4ed8" stroke="#0f172a"/>
+<circle cx="480" cy="110" r="8" fill="#1d4ed8" stroke="#0f172a"/>
+<polyline fill="none" stroke="#b91c1c" stroke-width="3" points="136,398 240,314 320,266 400,230 504,142"/>
+<rect x="129" y="391" width="14" height="14" fill="#b91c1c" stroke="#0f172a"/>
+<rect x="233" y="307" width="14" height="14" fill="#b91c1c" stroke="#0f172a"/>
+<rect x="313" y="259" width="14" height="14" fill="#b91c1c" stroke="#0f172a"/>
+<rect x="393" y="223" width="14" height="14" fill="#b91c1c" stroke="#0f172a"/>
+<rect x="497" y="135" width="14" height="14" fill="#b91c1c" stroke="#0f172a"/>
+<rect x="580" y="110" width="380" height="140" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<circle cx="610" cy="145" r="8" fill="#1d4ed8" stroke="#0f172a"/>
+<text x="630" y="151" font-size="16" fill="#0f172a">Calibrado: Brier 0,1665</text>
+<rect x="603" y="188" width="14" height="14" fill="#b91c1c" stroke="#0f172a"/>
+<text x="630" y="201" font-size="16" fill="#0f172a">Sobreconfiado: Brier 0,1858</text>
+<text x="770" y="235" font-size="15" text-anchor="middle" fill="#334155">diagonal discontinua: calibración perfecta</text>
+<rect x="580" y="290" width="380" height="180" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="770" y="325" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Lectura</text>
+<text x="770" y="355" font-size="15" text-anchor="middle" fill="#0f172a">Dice 0,04 y ocurre 0,18</text>
+<text x="770" y="380" font-size="15" text-anchor="middle" fill="#0f172a">Dice 0,96 y ocurre 0,82</text>
+<text x="770" y="410" font-size="15" text-anchor="middle" fill="#0f172a">Los extremos exageran la certeza;</text>
+<text x="770" y="435" font-size="15" text-anchor="middle" fill="#0f172a">el centro apenas se nota</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De una población ficticia a las alertas de una regla</title>
+<desc>Árbol de conteo con 100.000 personas ficticias. 1.000 son casos reales, de los cuales 900 son detectados y 100 no. Las 99.000 restantes producen 4.950 falsas alertas. Las alertas totales son 5.850 y solo 900 son correctas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una regla buena puede producir mayoría de falsas alertas</text>
+<rect x="330" y="60" width="340" height="50" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="92" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Población ficticia: 100.000</text>
+<line x1="450" y1="110" x2="280" y2="160" stroke="#334155" stroke-width="2"/>
+<line x1="550" y1="110" x2="710" y2="160" stroke="#334155" stroke-width="2"/>
+<rect x="140" y="160" width="280" height="50" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="280" y="192" font-size="18" text-anchor="middle" fill="#0f172a">Casos reales: 1.000</text>
+<rect x="560" y="160" width="300" height="50" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="710" y="192" font-size="18" text-anchor="middle" fill="#0f172a">No problemáticos: 99.000</text>
+<line x1="230" y1="210" x2="145" y2="270" stroke="#334155" stroke-width="2"/>
+<line x1="330" y1="210" x2="380" y2="270" stroke="#334155" stroke-width="2"/>
+<line x1="660" y1="210" x2="630" y2="270" stroke="#334155" stroke-width="2"/>
+<line x1="760" y1="210" x2="875" y2="270" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="270" width="210" height="64" rx="8" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<text x="145" y="298" font-size="18" text-anchor="middle" fill="#0f172a">Detectados: 900</text>
+<text x="145" y="322" font-size="16" text-anchor="middle" fill="#0f172a">90 % de los reales</text>
+<rect x="270" y="270" width="220" height="64" rx="8" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="380" y="298" font-size="18" text-anchor="middle" fill="#0f172a">No detectados: 100</text>
+<text x="380" y="322" font-size="16" text-anchor="middle" fill="#0f172a">10 % de los reales</text>
+<rect x="510" y="270" width="240" height="64" rx="8" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="630" y="298" font-size="18" text-anchor="middle" fill="#0f172a">Falsas alertas: 4.950</text>
+<text x="630" y="322" font-size="16" text-anchor="middle" fill="#0f172a">5 % de 99.000</text>
+<rect x="770" y="270" width="210" height="64" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="875" y="298" font-size="18" text-anchor="middle" fill="#0f172a">Sin alerta: 94.050</text>
+<text x="875" y="322" font-size="16" text-anchor="middle" fill="#0f172a">95 % de 99.000</text>
+<line x1="145" y1="334" x2="260" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="630" y1="334" x2="660" y2="430" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="430" width="640" height="92" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+<text x="470" y="464" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Alertas totales: 5.850</text>
+<text x="470" y="496" font-size="18" text-anchor="middle" fill="#0f172a">Correctas: 900 (15,38 %). Falsas: 4.950 (84,62 %).</text>
+</svg>

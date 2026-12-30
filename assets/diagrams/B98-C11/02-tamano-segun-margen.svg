@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaño de muestra según el margen de error deseado</title>
+<desc>Barras horizontales con el tamaño de muestra necesario para estimar una proporción con un intervalo del 95 por ciento: 97 personas para más o menos 10 puntos, 385 para 5 puntos, 1 068 para 3 puntos y 9 604 para 1 punto. Dividir el margen entre diez multiplica el tamaño por cien.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Precisión que cuesta: n según el margen de error</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Proporción desconocida (caso más desfavorable, 0,5) e intervalo del 95 %</text>
+<g font-size="18" fill="#0f172a" text-anchor="end">
+<text x="230" y="143">± 10 puntos</text><text x="230" y="228">± 5 puntos</text><text x="230" y="313">± 3 puntos</text><text x="230" y="398">± 1 punto</text>
+</g>
+<path d="M250 100 V440" stroke="#334155" stroke-width="2"/>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="250" y="115" width="7" height="40" fill="#7dd3fc"/>
+<rect x="250" y="200" width="26" height="40" fill="#7dd3fc"/>
+<rect x="250" y="285" width="72" height="40" fill="#fbbf24"/>
+<rect x="250" y="370" width="650" height="40" fill="#ef4444"/>
+</g>
+<g font-size="18" fill="#0f172a" font-weight="bold">
+<text x="268" y="143">97</text><text x="288" y="228">385</text><text x="334" y="313">1 068</text><text x="780" y="397" fill="#ffffff">9 604</text>
+</g>
+<rect x="150" y="460" width="700" height="60" rx="8" fill="#ffedd5" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="488" font-size="17" text-anchor="middle" fill="#0f172a">Dividir el margen entre 10 multiplica el tamaño por 100:</text>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#0f172a">el tamaño crece con el inverso del cuadrado del margen.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diagrama de embudo con todos los estudios y con solo los publicados</title>
+<desc>Dos esquemas de embudo. En el de la izquierda, con todos los estudios, los puntos se reparten de forma simétrica alrededor de la línea del efecto real, y la correlación entre error típico y estimación es menos 0,016. En el de la derecha, con los publicados, faltan los puntos del lado izquierdo de la parte baja, la correlación es 0,266 y el intercepto de Egger es 1,01. Los puntos del esquema son ilustrativos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El embudo pierde un lado cuando no se publica todo</text>
+<g stroke="#334155" stroke-width="1.5" fill="#e0f2fe"><path d="M255 100 L60 400 L450 400 Z"/></g>
+<g stroke="#334155" stroke-width="1.5" fill="#fee2e2"><path d="M745 100 L550 400 L940 400 Z"/></g>
+<path d="M255 100 L255 400" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="8 6"/>
+<path d="M745 100 L745 400" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="8 6"/>
+<g fill="#0f172a">
+<circle cx="255" cy="230" r="5"/><circle cx="245" cy="270" r="5"/><circle cx="267" cy="275" r="5"/><circle cx="225" cy="320" r="5"/><circle cx="280" cy="325" r="5"/><circle cx="255" cy="315" r="5"/><circle cx="200" cy="370" r="5"/><circle cx="305" cy="365" r="5"/><circle cx="235" cy="380" r="5"/><circle cx="285" cy="380" r="5"/><circle cx="175" cy="395" r="5"/><circle cx="330" cy="395" r="5"/><circle cx="210" cy="345" r="5"/><circle cx="260" cy="350" r="5"/>
+<circle cx="745" cy="230" r="5"/><circle cx="735" cy="270" r="5"/><circle cx="757" cy="275" r="5"/><circle cx="770" cy="325" r="5"/><circle cx="745" cy="315" r="5"/><circle cx="795" cy="365" r="5"/><circle cx="775" cy="380" r="5"/><circle cx="820" cy="395" r="5"/><circle cx="850" cy="385" r="5"/><circle cx="800" cy="345" r="5"/><circle cx="750" cy="350" r="5"/><circle cx="830" cy="360" r="5"/>
+</g>
+<g font-size="20" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="255" y="82">Todos los estudios</text><text x="745" y="82">Solo los publicados</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="255" y="428">Estimación del efecto →</text><text x="745" y="428">Estimación del efecto →</text>
+<text x="255" y="462">Correlación: -0,016</text><text x="255" y="486">Intercepto de Egger: -0,03</text>
+<text x="745" y="462">Correlación: +0,266</text><text x="745" y="486">Intercepto de Egger: +1,01</text>
+</g>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#475569">Esquema ilustrativo: los puntos no son los datos; las cifras sí son las del laboratorio. Arriba, estudios precisos.</text>
+</svg>

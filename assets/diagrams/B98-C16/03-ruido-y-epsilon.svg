@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error medio de un recuento con ruido según epsilon</title>
+<desc>Cuatro barras verticales con el error absoluto medio de un recuento verdadero de 23 personas al que se añade ruido de Laplace: 9,96 con epsilon 0,1; 2,01 con epsilon 0,5; 0,99 con epsilon 1 y 0,50 con epsilon 2. A menor epsilon, mayor privacidad y mayor error.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más privacidad cuesta más error</text>
+<g stroke="#334155" stroke-width="1.5"><path d="M110 100 L110 440"/><path d="M110 440 L930 440"/></g>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="100" y="445">0</text><text x="100" y="345">3</text><text x="100" y="245">6</text><text x="100" y="145">9</text>
+</g>
+<g stroke="#334155" stroke-width="1">
+<rect x="170" y="108" width="120" height="332" fill="#fca5a5"/>
+<rect x="380" y="373" width="120" height="67" fill="#fdba74"/>
+<rect x="590" y="407" width="120" height="33" fill="#fde68a"/>
+<rect x="800" y="423" width="120" height="17" fill="#bbf7d0"/>
+</g>
+<g font-size="18" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="230" y="98">9,96</text><text x="440" y="363">2,01</text><text x="650" y="397">0,99</text><text x="860" y="413">0,50</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="230" y="470">epsilon 0,1</text><text x="440" y="470">epsilon 0,5</text><text x="650" y="470">epsilon 1</text><text x="860" y="470">epsilon 2</text>
+</g>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Recuento verdadero: 23 personas (zona 7, de 30 a 39 años). Error absoluto medio de 20 000 repeticiones.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con epsilon 0,1 el ruido es casi la mitad del recuento: la cifra deja de servir para este grupo pequeño.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Precisión y exhaustividad de una búsqueda</title>
+<desc>Dos círculos que se solapan: los 40 registros relevantes y los 128 recuperados por la consulta Q4. En la intersección hay 34 registros. Quedan 6 relevantes sin recuperar y 94 recuperados que no son relevantes. La precisión es 34 entre 128 y la exhaustividad es 34 entre 40.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo recuperado frente a lo relevante (consulta Q4)</text>
+<rect x="30" y="70" width="940" height="330" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<circle cx="360" cy="235" r="130" fill="#bae6fd" fill-opacity="0.7" stroke="#334155" stroke-width="3"/>
+<circle cx="560" cy="235" r="150" fill="#fde68a" fill-opacity="0.7" stroke="#334155" stroke-width="3"/>
+<text x="290" y="228" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+<text x="290" y="254" font-size="16" text-anchor="middle" fill="#0f172a">relevantes</text>
+<text x="290" y="276" font-size="16" text-anchor="middle" fill="#0f172a">no hallados</text>
+<text x="460" y="228" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">34</text>
+<text x="460" y="254" font-size="16" text-anchor="middle" fill="#0f172a">aciertos</text>
+<text x="640" y="228" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">94</text>
+<text x="640" y="254" font-size="16" text-anchor="middle" fill="#0f172a">recuperados</text>
+<text x="640" y="276" font-size="16" text-anchor="middle" fill="#0f172a">sin relevancia</text>
+<text x="200" y="100" font-size="16" text-anchor="middle" fill="#0f172a">Relevantes: 40</text>
+<text x="700" y="85" font-size="16" text-anchor="middle" fill="#0f172a">Recuperados: 128</text>
+<text x="250" y="440" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Precisión = 34 / 128 = 0,266</text>
+<text x="250" y="468" font-size="16" text-anchor="middle" fill="#0f172a">de lo que sale, qué parte sirve</text>
+<text x="750" y="440" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Exhaustividad = 34 / 40 = 0,85</text>
+<text x="750" y="468" font-size="16" text-anchor="middle" fill="#0f172a">de lo que existe, qué parte se halló</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Corpus ficticio de 200 registros, 40 de ellos relevantes</text>
+</svg>

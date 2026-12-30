@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de una entrada del registro de cambios</title>
+<desc>Una entrada con seis campos: identificador, fecha, componente, tipo de cambio, versión y evidencia. Debajo, la regla de solo añadir: las entradas nuevas se agregan al final y las correcciones son entradas nuevas que citan a la corregida.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una entrada, seis campos y ninguna edición</text>
+<rect x="40" y="90" width="140" height="120" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="110" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Id</text>
+<text x="110" y="165" font-size="16" text-anchor="middle" fill="#0f172a">C004</text>
+<text x="110" y="190" font-size="14" text-anchor="middle" fill="#0f172a">opaco</text>
+<rect x="190" y="90" width="150" height="120" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="265" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fecha</text>
+<text x="265" y="165" font-size="16" text-anchor="middle" fill="#0f172a">2023-03-14</text>
+<text x="265" y="190" font-size="14" text-anchor="middle" fill="#0f172a">formato ISO</text>
+<rect x="350" y="90" width="170" height="120" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="435" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Componente</text>
+<text x="435" y="165" font-size="16" text-anchor="middle" fill="#0f172a">portal-</text>
+<text x="435" y="187" font-size="16" text-anchor="middle" fill="#0f172a">resultados</text>
+<rect x="530" y="90" width="150" height="120" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="605" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tipo</text>
+<text x="605" y="165" font-size="16" text-anchor="middle" fill="#0f172a">modificación</text>
+<text x="605" y="190" font-size="14" text-anchor="middle" fill="#0f172a">alta, retirada</text>
+<rect x="690" y="90" width="120" height="120" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Versión</text>
+<text x="750" y="165" font-size="16" text-anchor="middle" fill="#0f172a">1.1.1</text>
+<rect x="820" y="90" width="150" height="120" rx="8" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="895" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Evidencia</text>
+<text x="895" y="165" font-size="16" text-anchor="middle" fill="#0f172a">página</text>
+<text x="895" y="187" font-size="16" text-anchor="middle" fill="#0f172a">archivada</text>
+<text x="500" y="270" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla de solo añadir</text>
+<rect x="60" y="295" width="250" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="185" y="332" font-size="16" text-anchor="middle" fill="#0f172a">C006 publicada</text>
+<rect x="350" y="295" width="250" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="475" y="332" font-size="16" text-anchor="middle" fill="#0f172a">C007 publicada</text>
+<rect x="640" y="295" width="300" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="790" y="332" font-size="16" text-anchor="middle" fill="#0f172a">C009 corrige a C007</text>
+<line x1="310" y1="325" x2="350" y2="325" stroke="#334155" stroke-width="3"/>
+<line x1="600" y1="325" x2="640" y2="325" stroke="#334155" stroke-width="3"/>
+<rect x="60" y="410" width="880" height="110" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">Una entrada equivocada no se borra ni se edita: se añade otra que la cita</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">y dice qué campo corrige. Así el registro conserva lo que se creyó y cuándo,</text>
+<text x="500" y="502" font-size="18" text-anchor="middle" fill="#0f172a">y cualquier lector puede reconstruir el estado en cualquier fecha.</text>
+</svg>

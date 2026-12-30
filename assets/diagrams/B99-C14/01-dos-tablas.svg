@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La matriz como dos tablas enlazadas</title>
+<desc>Una tabla de afirmaciones con identificador, texto e importancia, enlazada con una tabla de evidencia que tiene una fila por cada fuente: afirmación, fuente, clase, origen, posición, fecha de consulta y verificada. De ellas se calcula el nivel de cada afirmación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Separar la afirmación de su evidencia</text>
+<rect x="30" y="80" width="300" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="113" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tabla de afirmaciones</text>
+<rect x="30" y="130" width="300" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="160" font-size="16" text-anchor="middle" fill="#0f172a">id (clave)</text>
+<rect x="30" y="176" width="300" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="206" font-size="16" text-anchor="middle" fill="#0f172a">texto de la afirmación</text>
+<rect x="30" y="222" width="300" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="252" font-size="16" text-anchor="middle" fill="#0f172a">importancia de 1 a 3</text>
+<rect x="400" y="80" width="570" height="50" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="685" y="113" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tabla de evidencia (una fila por fuente)</text>
+<rect x="400" y="130" width="285" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="542" y="160" font-size="16" text-anchor="middle" fill="#0f172a">afirmación (enlace)</text>
+<rect x="685" y="130" width="285" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="827" y="160" font-size="16" text-anchor="middle" fill="#0f172a">fuente</text>
+<rect x="400" y="176" width="285" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="542" y="206" font-size="16" text-anchor="middle" fill="#0f172a">clase: primaria, secundaria, gris</text>
+<rect x="685" y="176" width="285" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="827" y="206" font-size="16" text-anchor="middle" fill="#0f172a">origen (contra circularidad)</text>
+<rect x="400" y="222" width="285" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="542" y="252" font-size="16" text-anchor="middle" fill="#0f172a">posición: apoya o contradice</text>
+<rect x="685" y="222" width="285" height="46" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="827" y="252" font-size="16" text-anchor="middle" fill="#0f172a">fecha de consulta y verificada</text>
+<path d="M330 150 H400" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="365" y="140" font-size="16" text-anchor="middle" fill="#0f172a">1 a N</text>
+<path d="M500 268 V330 H500" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M492 322 L500 330 L508 322" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="250" y="330" width="500" height="80" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="500" y="365" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Nivel de cada afirmación</text>
+<text x="500" y="392" font-size="16" text-anchor="middle" fill="#0f172a">calculado con reglas escritas, no a ojo</text>
+<rect x="30" y="440" width="940" height="90" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="472" font-size="16" text-anchor="middle" fill="#0f172a">Una afirmación puede tener varias filas de evidencia, y una fuente puede apoyar varias afirmaciones.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Una fila de evidencia sin afirmación existente es huérfana y se corrige o se elimina.</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De ocho entradas a cuatro DOI únicos</title>
+<desc>Embudo en cuatro etapas: ocho cadenas de entrada, ocho tras normalizar, seis con forma válida y cuatro identificadores únicos. Cada etapa indica lo que se eliminó.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un embudo de limpieza en cuatro etapas</text>
+<rect x="60" y="90" width="880" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">8 cadenas de entrada</text>
+<text x="500" y="153" font-size="16" text-anchor="middle" fill="#0f172a">enlaces, prefijos «doi:», espacios, mayúsculas, puntos finales</text>
+<rect x="130" y="200" width="740" height="80" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="235" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">8 cadenas normalizadas</text>
+<text x="500" y="263" font-size="16" text-anchor="middle" fill="#0f172a">minúsculas, sin envoltorio ni puntuación sobrante</text>
+<rect x="200" y="310" width="600" height="80" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="345" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">6 con forma válida</text>
+<text x="500" y="373" font-size="16" text-anchor="middle" fill="#0f172a">se descartan 2: prefijo corto y directorio 11</text>
+<rect x="270" y="420" width="460" height="80" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="455" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">4 DOI únicos</text>
+<text x="500" y="483" font-size="16" text-anchor="middle" fill="#0f172a">se funden 2 repeticiones; 1 no existe en el registro</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Con forma válida no significa que exista: solo el registro lo confirma.</text>
+</svg>

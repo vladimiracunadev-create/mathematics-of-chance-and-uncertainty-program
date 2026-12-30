@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Códigos de estado de un enlace y acción que corresponde</title>
+<desc>Cinco filas que asocian una clase de respuesta con su clasificación y su acción. 200 es vivo y no requiere acción. 301 y 302 son redirecciones que se siguen y se actualiza la dirección. 404 y 410 son rotos y se busca una copia o fuente alternativa. 401 y 403 son restringidos y no cuentan como rotos. 429, 500 y 503 son temporales y se reintenta más tarde.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un enlace que no abre no siempre está roto</text>
+<text x="150" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Respuesta</text>
+<text x="420" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Clasificación</text>
+<text x="780" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Acción</text>
+<rect x="40" y="110" width="220" height="62" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="150" y="148" font-size="18" text-anchor="middle" fill="#0f172a">200</text>
+<rect x="260" y="110" width="320" height="62" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="420" y="148" font-size="18" text-anchor="middle" fill="#0f172a">vivo</text>
+<rect x="580" y="110" width="380" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="770" y="148" font-size="16" text-anchor="middle" fill="#0f172a">comprobar que el contenido sigue</text>
+<rect x="40" y="185" width="220" height="62" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="150" y="223" font-size="18" text-anchor="middle" fill="#0f172a">301, 302</text>
+<rect x="260" y="185" width="320" height="62" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="420" y="223" font-size="18" text-anchor="middle" fill="#0f172a">redirigido</text>
+<rect x="580" y="185" width="380" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="770" y="223" font-size="16" text-anchor="middle" fill="#0f172a">seguir y anotar la dirección final</text>
+<rect x="40" y="260" width="220" height="62" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="150" y="298" font-size="18" text-anchor="middle" fill="#0f172a">404, 410</text>
+<rect x="260" y="260" width="320" height="62" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="420" y="298" font-size="18" text-anchor="middle" fill="#0f172a">roto</text>
+<rect x="580" y="260" width="380" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="770" y="298" font-size="16" text-anchor="middle" fill="#0f172a">buscar copia archivada o fuente</text>
+<rect x="40" y="335" width="220" height="62" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="150" y="373" font-size="18" text-anchor="middle" fill="#0f172a">401, 403</text>
+<rect x="260" y="335" width="320" height="62" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="420" y="373" font-size="18" text-anchor="middle" fill="#0f172a">restringido</text>
+<rect x="580" y="335" width="380" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="770" y="373" font-size="16" text-anchor="middle" fill="#0f172a">no es roto: revisar acceso a mano</text>
+<rect x="40" y="410" width="220" height="62" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="150" y="448" font-size="18" text-anchor="middle" fill="#0f172a">429, 500, 503</text>
+<rect x="260" y="410" width="320" height="62" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="420" y="448" font-size="18" text-anchor="middle" fill="#0f172a">temporal</text>
+<rect x="580" y="410" width="380" height="62" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="770" y="448" font-size="16" text-anchor="middle" fill="#0f172a">reintentar con espera creciente</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Solo 404 y 410 se cuentan como rotos; los demás se reintentan o se revisan.</text>
+</svg>

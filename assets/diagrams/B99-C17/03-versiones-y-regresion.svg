@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Versiones con tres números y detección de una regresión</title>
+<desc>A la izquierda, un número de versión mayor.menor.parche con el significado de cada parte. A la derecha, la secuencia de versiones del generador de sorteo ficticio 2.0.0, 2.1.0 y 2.0.5, donde el último paso baja de versión y se marca como regresión con evidencia débil.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres números, tres tamaños de cambio</text>
+<rect x="40" y="90" width="430" height="260" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="255" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">mayor . menor . parche</text>
+<rect x="70" y="155" width="110" height="60" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="125" y="193" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">2</text>
+<rect x="200" y="155" width="110" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="255" y="193" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1</text>
+<rect x="330" y="155" width="110" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="385" y="193" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">0</text>
+<text x="125" y="250" font-size="16" text-anchor="middle" fill="#0f172a">cambio</text>
+<text x="125" y="272" font-size="16" text-anchor="middle" fill="#0f172a">incompatible</text>
+<text x="255" y="250" font-size="16" text-anchor="middle" fill="#0f172a">función</text>
+<text x="255" y="272" font-size="16" text-anchor="middle" fill="#0f172a">añadida</text>
+<text x="385" y="250" font-size="16" text-anchor="middle" fill="#0f172a">corrección</text>
+<text x="385" y="272" font-size="16" text-anchor="middle" fill="#0f172a">menor</text>
+<text x="255" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Se comparan como números, no como texto.</text>
+<rect x="520" y="90" width="440" height="260" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Generador de sorteo (ficticio)</text>
+<rect x="545" y="160" width="115" height="55" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="602" y="194" font-size="18" text-anchor="middle" fill="#0f172a">2.0.0</text>
+<rect x="680" y="160" width="115" height="55" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="737" y="194" font-size="18" text-anchor="middle" fill="#0f172a">2.1.0</text>
+<rect x="815" y="160" width="115" height="55" fill="#fca5a5" stroke="#b91c1c" stroke-width="4"/>
+<text x="872" y="194" font-size="18" text-anchor="middle" fill="#0f172a">2.0.5</text>
+<line x1="660" y1="187" x2="680" y2="187" stroke="#334155" stroke-width="3"/>
+<line x1="795" y1="187" x2="815" y2="187" stroke="#334155" stroke-width="3"/>
+<text x="602" y="245" font-size="16" text-anchor="middle" fill="#0f172a">informe</text>
+<text x="737" y="245" font-size="16" text-anchor="middle" fill="#0f172a">informe</text>
+<text x="872" y="245" font-size="16" text-anchor="middle" fill="#0f172a">rumor</text>
+<text x="740" y="300" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">regresión con evidencia débil</text>
+<text x="740" y="325" font-size="16" text-anchor="middle" fill="#0f172a">no se acepta sin fuente primaria</text>
+<rect x="40" y="390" width="920" height="130" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="425" font-size="18" text-anchor="middle" fill="#0f172a">Ordenar versiones como texto pone 1.10.0 antes de 1.2.0, lo cual es falso.</text>
+<text x="500" y="455" font-size="18" text-anchor="middle" fill="#0f172a">Una versión que baja puede ser un error de captura, una vuelta atrás real</text>
+<text x="500" y="485" font-size="18" text-anchor="middle" fill="#0f172a">o una rama paralela. El registro debe preguntar, no suponer.</text>
+</svg>

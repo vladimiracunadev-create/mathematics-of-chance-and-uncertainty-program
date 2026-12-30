@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de detectar al menos un registro defectuoso según el tamaño de la muestra</title>
+<desc>Barras agrupadas por tamaño de muestra. Con tasa de defectos de 1 por ciento la probabilidad de detección es 0,395 con 50 registros, 0,634 con 100 y 0,951 con 300. Con tasa de 5 por ciento es 0,9231, 0,9941 y 1,0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto se detecta según cuánto se revisa</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de ver al menos un defecto: 1 − (1 − d) elevado a n.</text>
+<line x1="150" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="110" x2="150" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="140" y="116" font-size="16" text-anchor="end" fill="#475569">1</text>
+<text x="140" y="446" font-size="16" text-anchor="end" fill="#475569">0</text>
+<rect x="210" y="310" width="70" height="130" fill="#38bdf8" stroke="#334155"/>
+<rect x="290" y="137" width="70" height="303" fill="#f59e0b" stroke="#334155"/>
+<text x="245" y="300" font-size="16" text-anchor="middle" fill="#0f172a">0,395</text>
+<text x="325" y="127" font-size="16" text-anchor="middle" fill="#0f172a">0,923</text>
+<text x="300" y="468" font-size="18" text-anchor="middle" fill="#0f172a">n = 50</text>
+<rect x="450" y="231" width="70" height="209" fill="#38bdf8" stroke="#334155"/>
+<rect x="530" y="112" width="70" height="328" fill="#f59e0b" stroke="#334155"/>
+<text x="485" y="221" font-size="16" text-anchor="middle" fill="#0f172a">0,634</text>
+<text x="565" y="104" font-size="16" text-anchor="middle" fill="#0f172a">0,994</text>
+<text x="525" y="468" font-size="18" text-anchor="middle" fill="#0f172a">n = 100</text>
+<rect x="690" y="126" width="70" height="314" fill="#38bdf8" stroke="#334155"/>
+<rect x="770" y="110" width="70" height="330" fill="#f59e0b" stroke="#334155"/>
+<text x="725" y="118" font-size="16" text-anchor="middle" fill="#0f172a">0,951</text>
+<text x="805" y="102" font-size="16" text-anchor="middle" fill="#0f172a">1,000</text>
+<text x="765" y="468" font-size="18" text-anchor="middle" fill="#0f172a">n = 300</text>
+<rect x="150" y="500" width="18" height="18" fill="#38bdf8" stroke="#334155"/>
+<text x="176" y="515" font-size="16" fill="#0f172a">1 % de defectos</text>
+<rect x="360" y="500" width="18" height="18" fill="#f59e0b" stroke="#334155"/>
+<text x="386" y="515" font-size="16" fill="#0f172a">5 % de defectos</text>
+</svg>

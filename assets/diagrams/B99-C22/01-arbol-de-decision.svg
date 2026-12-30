@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de decisión para clasificar un par de afirmaciones</title>
+<desc>Cinco preguntas en cascada: mismo indicador, misma fuente con otra versión, mismo periodo, mismo método y diferencia mayor que la tolerancia. Cada respuesta negativa lleva a una etiqueta de desacuerdo aparente; solo la última pregunta puede llevar a un desacuerdo real abierto.</desc>
+<defs>
+<marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Cinco preguntas antes de llamar contradicción a un par</text>
+
+<rect x="40" y="70" width="330" height="56" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="205" y="104" font-size="16" text-anchor="middle" fill="#0f172a">1. ¿Miden el mismo indicador?</text>
+<rect x="40" y="170" width="330" height="56" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="205" y="198" font-size="16" text-anchor="middle" fill="#0f172a">2. ¿Son dos versiones de</text>
+<text x="205" y="217" font-size="16" text-anchor="middle" fill="#0f172a">la misma fuente?</text>
+<rect x="40" y="270" width="330" height="56" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="205" y="304" font-size="16" text-anchor="middle" fill="#0f172a">3. ¿Corresponden al mismo periodo?</text>
+<rect x="40" y="370" width="330" height="56" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="205" y="404" font-size="16" text-anchor="middle" fill="#0f172a">4. ¿Usan el mismo método?</text>
+<rect x="40" y="470" width="330" height="56" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="205" y="498" font-size="16" text-anchor="middle" fill="#0f172a">5. ¿Difieren más que la tolerancia,</text>
+<text x="205" y="517" font-size="16" text-anchor="middle" fill="#0f172a">ya con la misma unidad?</text>
+
+<line x1="205" y1="126" x2="205" y2="168" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<line x1="205" y1="226" x2="205" y2="268" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<line x1="205" y1="326" x2="205" y2="368" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<line x1="205" y1="426" x2="205" y2="468" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<text x="222" y="152" font-size="15" fill="#334155">sí</text>
+<text x="222" y="252" font-size="15" fill="#334155">no</text>
+<text x="222" y="352" font-size="15" fill="#334155">sí</text>
+<text x="222" y="452" font-size="15" fill="#334155">sí</text>
+
+<line x1="370" y1="98" x2="600" y2="98" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<text x="385" y="90" font-size="15" fill="#334155">no</text>
+<line x1="370" y1="198" x2="600" y2="198" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<text x="385" y="190" font-size="15" fill="#334155">sí</text>
+<line x1="370" y1="298" x2="600" y2="298" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<text x="385" y="290" font-size="15" fill="#334155">no</text>
+<line x1="370" y1="398" x2="600" y2="398" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<text x="385" y="390" font-size="15" fill="#334155">no</text>
+<line x1="370" y1="498" x2="600" y2="498" stroke="#334155" stroke-width="2" marker-end="url(#p)"/>
+<text x="385" y="490" font-size="15" fill="#334155">sí</text>
+
+<rect x="600" y="70" width="360" height="56" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="780" y="104" font-size="16" text-anchor="middle" fill="#0f172a">No comparable</text>
+<rect x="600" y="170" width="360" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="780" y="204" font-size="16" text-anchor="middle" fill="#0f172a">Revisión de la misma fuente</text>
+<rect x="600" y="270" width="360" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="780" y="304" font-size="16" text-anchor="middle" fill="#0f172a">Aparente: otro periodo</text>
+<rect x="600" y="370" width="360" height="56" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="780" y="404" font-size="16" text-anchor="middle" fill="#0f172a">Aparente: otro método</text>
+<rect x="600" y="470" width="360" height="56" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="780" y="504" font-size="16" text-anchor="middle" fill="#0f172a">Real: desacuerdo abierto</text>
+<text x="690" y="548" font-size="15" fill="#334155">Si la respuesta a 5 es «no»: concordante</text>
+</svg>

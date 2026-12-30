@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que una lista tenga alguna referencia inexistente</title>
+<desc>Barras agrupadas para listas de 10, 30 y 50 referencias con dos tasas de error por referencia. Con tasa 0,05: 0,401; 0,785 y 0,923. Con tasa 0,10: 0,651; 0,958 y 0,995. Aunque cada referencia falle poco, una lista larga casi seguro contiene alguna inexistente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una lista larga casi siempre contiene un fallo</text>
+<g stroke="#334155" stroke-width="1.5"><path d="M110 90 L110 440"/><path d="M110 440 L930 440"/></g>
+<g font-size="16" fill="#0f172a" text-anchor="end">
+<text x="100" y="445">0</text><text x="100" y="275">0,5</text><text x="100" y="105">1,0</text>
+</g>
+<g stroke="#334155" stroke-width="1">
+<rect x="155" y="304" width="90" height="136" fill="#fde68a"/><rect x="255" y="219" width="90" height="221" fill="#fb923c"/>
+<rect x="425" y="173" width="90" height="267" fill="#fde68a"/><rect x="525" y="114" width="90" height="326" fill="#fb923c"/>
+<rect x="695" y="126" width="90" height="314" fill="#fde68a"/><rect x="795" y="102" width="90" height="338" fill="#fb923c"/>
+</g>
+<g font-size="16" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="200" y="294">0,401</text><text x="300" y="209">0,651</text>
+<text x="470" y="163">0,785</text><text x="570" y="104">0,958</text>
+<text x="740" y="116">0,923</text><text x="840" y="92">0,995</text>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="middle">
+<text x="250" y="470">10 referencias</text><text x="520" y="470">30 referencias</text><text x="790" y="470">50 referencias</text>
+</g>
+<g font-size="16" fill="#0f172a">
+<rect x="150" y="490" width="20" height="20" fill="#fde68a" stroke="#334155"/><text x="178" y="506">Cada referencia falla con probabilidad 0,05</text>
+<rect x="520" y="490" width="20" height="20" fill="#fb923c" stroke="#334155"/><text x="548" y="506">Cada referencia falla con probabilidad 0,10</text>
+</g>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">1 - (1 - p)^n con fallos independientes; cifras del laboratorio.</text>
+</svg>

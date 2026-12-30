@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anonimato k antes y después de generalizar</title>
+<desc>Dos paneles con registros sintéticos. Original con banda de edad, distrito y sexo: 72 clases, 9 registros únicos y k igual a 1. Generalizado sin sexo, con 60 o más y distritos pequeños agrupados: 24 clases, ningún registro único y k igual a 10.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un registro único es una persona señalable</text>
+<rect x="40" y="90" width="430" height="330" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="255" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Original (600 registros)</text>
+<text x="255" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Cuasi-identificadores:</text>
+<text x="255" y="195" font-size="16" text-anchor="middle" fill="#0f172a">banda de edad, distrito, sexo</text>
+<text x="255" y="250" font-size="30" text-anchor="middle" fill="#7f1d1d" font-weight="bold">k = 1</text>
+<text x="255" y="295" font-size="17" text-anchor="middle" fill="#0f172a">72 clases de equivalencia</text>
+<text x="255" y="325" font-size="17" text-anchor="middle" fill="#0f172a">9 registros únicos</text>
+<text x="255" y="375" font-size="15" text-anchor="middle" fill="#0f172a">Cada uno de esos 9 se reconoce</text>
+<text x="255" y="397" font-size="15" text-anchor="middle" fill="#0f172a">con solo tres datos corrientes</text>
+<polygon points="490,255 530,235 530,275" fill="#0f172a"/>
+<text x="500" y="440" font-size="15" text-anchor="middle" fill="#0f172a">generalizar</text>
+<rect x="530" y="90" width="430" height="330" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="745" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Generalizado</text>
+<text x="745" y="170" font-size="16" text-anchor="middle" fill="#0f172a">sin sexo; 60 o más; distritos</text>
+<text x="745" y="195" font-size="16" text-anchor="middle" fill="#0f172a">pequeños en «Otros»</text>
+<text x="745" y="250" font-size="30" text-anchor="middle" fill="#14532d" font-weight="bold">k = 10</text>
+<text x="745" y="295" font-size="17" text-anchor="middle" fill="#0f172a">24 clases de equivalencia</text>
+<text x="745" y="325" font-size="17" text-anchor="middle" fill="#0f172a">0 registros únicos</text>
+<text x="745" y="375" font-size="15" text-anchor="middle" fill="#0f172a">Toda combinación comparte</text>
+<text x="745" y="397" font-size="15" text-anchor="middle" fill="#0f172a">al menos 10 personas</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#334155">El precio: se pierde detalle (sexo, edades altas, distritos pequeños)</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#334155">k mide la agrupación, no garantiza por sí solo que no se deduzca nada sensible</text>
+</svg>

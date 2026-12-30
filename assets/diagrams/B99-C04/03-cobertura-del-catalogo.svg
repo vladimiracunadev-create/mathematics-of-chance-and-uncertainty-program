@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cobertura y frescura del catálogo ficticio</title>
+<desc>Seis casillas, una por ficha de país, coloreadas según tengan o no operadores registrados: tres con operadores y tres sin ellos, cobertura 0,5. Debajo, un operador huérfano cuyo país no está en el catálogo y una ficha con más de 365 días.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué parte del catálogo está realmente cubierta</text>
+<rect x="60" y="90" width="130" height="110" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="125" y="140" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">XN</text><text x="125" y="170" font-size="16" text-anchor="middle" fill="#0f172a">con operador</text>
+<rect x="210" y="90" width="130" height="110" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="275" y="140" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">XA</text><text x="275" y="170" font-size="16" text-anchor="middle" fill="#0f172a">con operador</text>
+<rect x="360" y="90" width="130" height="110" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="425" y="140" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">XA (2.ª)</text><text x="425" y="170" font-size="16" text-anchor="middle" fill="#0f172a">cuenta por error</text>
+<rect x="510" y="90" width="130" height="110" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="575" y="140" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">XP</text><text x="575" y="170" font-size="16" text-anchor="middle" fill="#0f172a">sin operador</text>
+<rect x="660" y="90" width="130" height="110" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="725" y="140" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">xq</text><text x="725" y="170" font-size="16" text-anchor="middle" fill="#0f172a">sin operador</text>
+<rect x="810" y="90" width="130" height="110" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="875" y="140" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">XM</text><text x="875" y="170" font-size="16" text-anchor="middle" fill="#0f172a">sin operador</text>
+<text x="500" y="250" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cobertura de operadores: 3 de 6 = 0,5</text>
+<rect x="60" y="290" width="410" height="190" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="265" y="325" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Operador huérfano</text>
+<text x="265" y="360" font-size="16" text-anchor="middle" fill="#0f172a">OP3 apunta al código XZ</text>
+<text x="265" y="388" font-size="16" text-anchor="middle" fill="#0f172a">que no existe en el catálogo.</text>
+<text x="265" y="424" font-size="16" text-anchor="middle" fill="#0f172a">Es un fallo de integridad:</text>
+<text x="265" y="450" font-size="16" text-anchor="middle" fill="#0f172a">falta el país o sobra el operador.</text>
+<rect x="530" y="290" width="410" height="190" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="735" y="325" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ficha vencida</text>
+<text x="735" y="360" font-size="16" text-anchor="middle" fill="#0f172a">Puerto Lume: 709 días sin revisar,</text>
+<text x="735" y="388" font-size="16" text-anchor="middle" fill="#0f172a">frente a un límite de 365.</text>
+<text x="735" y="424" font-size="16" text-anchor="middle" fill="#0f172a">Es un fallo de frescura:</text>
+<text x="735" y="450" font-size="16" text-anchor="middle" fill="#0f172a">el dato puede haber cambiado.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">La segunda casilla XA cuenta como cubierta solo porque repite el código de otra ficha.</text>
+</svg>

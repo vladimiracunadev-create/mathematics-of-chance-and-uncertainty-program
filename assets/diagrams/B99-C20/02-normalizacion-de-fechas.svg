@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Normalización de fechas a formato ISO con casos ambiguos</title>
+<desc>Cinco cadenas de fecha de entrada y su resultado. 2024/03/05 y 5 de marzo de 2024 dan 2024-03-05. 13/04/2024 da 2024-04-13 porque el 13 no puede ser un mes. 03/04/2024 queda como ambigua y no se adivina. marzo 2024 queda como formato no reconocido.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Normalizar sin adivinar</text>
+<text x="230" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Texto encontrado</text>
+<text x="760" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado</text>
+<rect x="60" y="110" width="340" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="230" y="146" font-size="18" text-anchor="middle" fill="#0f172a">2024/03/05</text>
+<rect x="520" y="110" width="420" height="56" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="730" y="146" font-size="18" text-anchor="middle" fill="#0f172a">2024-03-05 (ok)</text>
+<rect x="60" y="180" width="340" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="230" y="216" font-size="18" text-anchor="middle" fill="#0f172a">5 de marzo de 2024</text>
+<rect x="520" y="180" width="420" height="56" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="730" y="216" font-size="18" text-anchor="middle" fill="#0f172a">2024-03-05 (ok)</text>
+<rect x="60" y="250" width="340" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="230" y="286" font-size="18" text-anchor="middle" fill="#0f172a">13/04/2024</text>
+<rect x="520" y="250" width="420" height="56" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="730" y="286" font-size="18" text-anchor="middle" fill="#0f172a">2024-04-13 (el 13 no es mes)</text>
+<rect x="60" y="320" width="340" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="230" y="356" font-size="18" text-anchor="middle" fill="#0f172a">03/04/2024</text>
+<rect x="520" y="320" width="420" height="56" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="730" y="356" font-size="18" text-anchor="middle" fill="#0f172a">sin fecha: ambigua, revisar</text>
+<rect x="60" y="390" width="340" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="230" y="426" font-size="18" text-anchor="middle" fill="#0f172a">marzo 2024</text>
+<rect x="520" y="390" width="420" height="56" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="730" y="426" font-size="18" text-anchor="middle" fill="#0f172a">sin fecha: formato no reconocido</text>
+<line x1="400" y1="138" x2="520" y2="138" stroke="#334155" stroke-width="3"/>
+<line x1="400" y1="208" x2="520" y2="208" stroke="#334155" stroke-width="3"/>
+<line x1="400" y1="278" x2="520" y2="278" stroke="#334155" stroke-width="3"/>
+<line x1="400" y1="348" x2="520" y2="348" stroke="#334155" stroke-width="3"/>
+<line x1="400" y1="418" x2="520" y2="418" stroke="#334155" stroke-width="3"/>
+<rect x="60" y="470" width="880" height="70" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Un vacío con aviso es mejor que una fecha inventada con aspecto de dato.</text>
+<text x="500" y="526" font-size="18" text-anchor="middle" fill="#0f172a">La ambigüedad se resuelve abriendo la fuente, no suponiendo.</text>
+</svg>

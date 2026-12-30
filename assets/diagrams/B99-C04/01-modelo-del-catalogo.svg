@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Modelo de un catálogo de países con regiones y operadores</title>
+<desc>Tres tablas relacionadas: países con códigos alfa-2, alfa-3 y numérico; regiones cuyo código empieza por el alfa-2 del país; y operadores que apuntan al país por su alfa-2. Las flechas muestran las claves que enlazan las tablas.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres tablas unidas por el código de país</text>
+<rect x="340" y="90" width="320" height="200" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">PAÍS</text>
+<text x="360" y="160" font-size="16" fill="#0f172a">a2 (clave): XN</text>
+<text x="360" y="186" font-size="16" fill="#0f172a">a3: XNO · numérico: 901</text>
+<text x="360" y="212" font-size="16" fill="#0f172a">nombre: Norlandia</text>
+<text x="360" y="238" font-size="16" fill="#0f172a">fecha de la ficha: 2026-11-02</text>
+<text x="360" y="264" font-size="16" fill="#0f172a">estado de verificación</text>
+<rect x="30" y="340" width="360" height="170" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="210" y="375" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">REGIÓN</text>
+<text x="50" y="410" font-size="16" fill="#0f172a">código (clave): XN-C</text>
+<text x="50" y="436" font-size="16" fill="#0f172a">país (a2): XN</text>
+<text x="50" y="462" font-size="16" fill="#0f172a">nombre de la región</text>
+<text x="50" y="488" font-size="16" fill="#0f172a">el código empieza por «XN-»</text>
+<rect x="610" y="340" width="360" height="170" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="790" y="375" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">OPERADOR</text>
+<text x="630" y="410" font-size="16" fill="#0f172a">id (clave): OP1</text>
+<text x="630" y="436" font-size="16" fill="#0f172a">país (a2): XN</text>
+<text x="630" y="462" font-size="16" fill="#0f172a">nombre ficticio</text>
+<text x="630" y="488" font-size="16" fill="#0f172a">fuente y fecha de consulta</text>
+<line x1="420" y1="290" x2="250" y2="336" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="580" y1="290" x2="750" y2="336" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="260" y="305" font-size="16" fill="#475569">1 país, varias regiones</text>
+<text x="640" y="305" font-size="16" fill="#475569">1 país, varios operadores</text>
+</svg>

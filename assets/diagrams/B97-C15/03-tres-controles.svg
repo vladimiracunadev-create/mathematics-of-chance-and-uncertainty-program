@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres controles de auditoría sobre el libro de sorteos</title>
+<desc>Tres columnas: continuidad, conservación y regla de arrastre. Cada una indica qué compara y qué defecto detecta. Debajo, una tabla indica qué controles saltan en dos defectos inyectados en el laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres controles independientes, tres tipos de alarma</text>
+<rect x="30" y="70" width="300" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Continuidad</text>
+<text x="180" y="136" font-size="16" text-anchor="middle" fill="#0f172a">Compara el arrastre final</text>
+<text x="180" y="158" font-size="16" text-anchor="middle" fill="#0f172a">del sorteo n con el inicial</text>
+<text x="180" y="180" font-size="16" text-anchor="middle" fill="#0f172a">del sorteo n + 1.</text>
+<text x="180" y="218" font-size="16" text-anchor="middle" fill="#475569">Detecta saltos entre filas.</text>
+<rect x="350" y="70" width="300" height="190" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Conservación</text>
+<text x="500" y="136" font-size="16" text-anchor="middle" fill="#0f172a">Arrastre inicial + fondo</text>
+<text x="500" y="158" font-size="16" text-anchor="middle" fill="#0f172a">debe ser igual a pagado</text>
+<text x="500" y="180" font-size="16" text-anchor="middle" fill="#0f172a">+ arrastre final.</text>
+<text x="500" y="218" font-size="16" text-anchor="middle" fill="#475569">Detecta dinero que sobra o falta.</text>
+<rect x="670" y="70" width="300" height="190" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Regla de arrastre</text>
+<text x="820" y="136" font-size="16" text-anchor="middle" fill="#0f172a">Recalcula el sorteo con las</text>
+<text x="820" y="158" font-size="16" text-anchor="middle" fill="#0f172a">reglas publicadas y compara</text>
+<text x="820" y="180" font-size="16" text-anchor="middle" fill="#0f172a">con lo declarado.</text>
+<text x="820" y="218" font-size="16" text-anchor="middle" fill="#475569">Detecta reglas mal aplicadas.</text>
+<text x="500" y="305" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué control salta en cada defecto del laboratorio</text>
+<rect x="30" y="325" width="940" height="44" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="50" y="353" font-size="16" fill="#0f172a" font-weight="bold">Defecto</text>
+<text x="450" y="353" font-size="16" fill="#0f172a" font-weight="bold">Continuidad</text>
+<text x="620" y="353" font-size="16" fill="#0f172a" font-weight="bold">Conservación</text>
+<text x="800" y="353" font-size="16" fill="#0f172a" font-weight="bold">Regla</text>
+<rect x="30" y="369" width="940" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="50" y="394" font-size="16" fill="#0f172a">Se pierden 25.000,00 del arrastre</text>
+<text x="50" y="416" font-size="16" fill="#0f172a">en el sorteo 3</text>
+<text x="450" y="404" font-size="16" fill="#15803d">sí (sorteo 4)</text>
+<text x="620" y="404" font-size="16" fill="#15803d">sí (sorteo 3)</text>
+<text x="800" y="404" font-size="16" fill="#15803d">sí (sorteo 3)</text>
+<rect x="30" y="429" width="940" height="60" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="50" y="454" font-size="16" fill="#0f172a">El sorteo 5 abre con 1.000,00</text>
+<text x="50" y="476" font-size="16" fill="#0f172a">de arrastre que no corresponde</text>
+<text x="450" y="464" font-size="16" fill="#15803d">sí (sorteo 5)</text>
+<text x="620" y="464" font-size="16" fill="#15803d">sí (sorteo 5)</text>
+<text x="800" y="464" font-size="16" fill="#15803d">sí (sorteo 5)</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Un libro limpio no dispara ninguno; que no salten alarmas no prueba que las reglas sean justas.</text>
+</svg>

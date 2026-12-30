@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Línea de tiempo de vigencias de operadores ficticios</title>
+<desc>Barras horizontales entre 2015 y 2026 para los registros O1, O6, O2 y O3. O1 y O6 se solapan desde 2019 y se marca como error. O2 termina en 2024 y O3 empieza en 2025 sin solape.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La vigencia se comprueba con intervalos</text>
+<line x1="200" y1="430" x2="960" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="200" y="460" font-size="16" text-anchor="middle" fill="#0f172a">2015</text>
+<text x="352" y="460" font-size="16" text-anchor="middle" fill="#0f172a">2018</text>
+<text x="504" y="460" font-size="16" text-anchor="middle" fill="#0f172a">2021</text>
+<text x="656" y="460" font-size="16" text-anchor="middle" fill="#0f172a">2024</text>
+<text x="808" y="460" font-size="16" text-anchor="middle" fill="#0f172a">2027</text>
+<line x1="352" y1="100" x2="352" y2="430" stroke="#94a3b8" stroke-width="1"/>
+<line x1="504" y1="100" x2="504" y2="430" stroke="#94a3b8" stroke-width="1"/>
+<line x1="656" y1="100" x2="656" y2="430" stroke="#94a3b8" stroke-width="1"/>
+<text x="80" y="140" font-size="18" text-anchor="middle" fill="#0f172a">O1</text>
+<rect x="212" y="120" width="730" height="34" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="80" y="200" font-size="18" text-anchor="middle" fill="#0f172a">O6</text>
+<rect x="403" y="180" width="539" height="34" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="672" y="203" font-size="16" text-anchor="middle" fill="#0f172a">solapa con O1: mismo operador, mismo país</text>
+<text x="80" y="270" font-size="18" text-anchor="middle" fill="#0f172a">O2</text>
+<rect x="379" y="250" width="328" height="34" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="80" y="330" font-size="18" text-anchor="middle" fill="#0f172a">O3</text>
+<rect x="707" y="310" width="235" height="34" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="543" y="273" font-size="16" text-anchor="middle" fill="#0f172a">hasta 2024-12-31</text>
+<text x="824" y="333" font-size="16" text-anchor="middle" fill="#0f172a">desde 2025-01-01</text>
+<line x1="677" y1="100" x2="677" y2="430" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="677" y="90" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">consulta 2024-06-01</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Dos tramos del mismo operador no deben cubrir el mismo día; encadenar sin hueco sí es válido.</text>
+</svg>

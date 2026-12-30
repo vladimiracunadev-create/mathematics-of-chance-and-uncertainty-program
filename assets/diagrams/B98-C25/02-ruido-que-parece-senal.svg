@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ruido que parece señal</title>
+<desc>Dos paneles. Izquierda: probabilidad de que una serie de 24 valores independientes contenga una racha de 3, 4, 5 o 6 subidas seguidas: 0,55, 0,128, 0,024 y 0,003. Derecha: proporción de pares con correlación absoluta mayor que 0,5 entre series independientes: 0,004 si son ruido blanco y 0,404 si son caminatas aleatorias.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con ruido puro también salen rachas y correlaciones</text>
+<text x="270" y="95" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Series de 24 valores sin tendencia</text>
+<line x1="60" y1="420" x2="490" y2="420" stroke="#0f172a" stroke-width="2"/>
+<rect x="80" y="134" width="80" height="286" fill="#fde68a" stroke="#0f172a"/>
+<text x="120" y="126" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,55</text>
+<text x="120" y="446" font-size="15" text-anchor="middle" fill="#0f172a">3 subidas</text>
+<rect x="185" y="353" width="80" height="67" fill="#fde68a" stroke="#0f172a"/>
+<text x="225" y="345" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,128</text>
+<text x="225" y="446" font-size="15" text-anchor="middle" fill="#0f172a">4 subidas</text>
+<rect x="290" y="408" width="80" height="12" fill="#fde68a" stroke="#0f172a"/>
+<text x="330" y="400" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,024</text>
+<text x="330" y="446" font-size="15" text-anchor="middle" fill="#0f172a">5 subidas</text>
+<rect x="395" y="417" width="80" height="3" fill="#fde68a" stroke="#0f172a"/>
+<text x="435" y="409" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,003</text>
+<text x="435" y="446" font-size="15" text-anchor="middle" fill="#0f172a">6 subidas</text>
+<text x="270" y="478" font-size="15" text-anchor="middle" fill="#334155">proporción con una racha así</text>
+<text x="740" y="95" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Pares de series independientes con |r| &gt; 0,5</text>
+<line x1="540" y1="420" x2="960" y2="420" stroke="#0f172a" stroke-width="2"/>
+<rect x="590" y="417" width="120" height="3" fill="#fecaca" stroke="#0f172a"/>
+<text x="650" y="409" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,004</text>
+<text x="650" y="446" font-size="15" text-anchor="middle" fill="#0f172a">ruido blanco</text>
+<rect x="780" y="170" width="120" height="250" fill="#fecaca" stroke="#0f172a"/>
+<text x="840" y="162" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,404</text>
+<text x="840" y="446" font-size="15" text-anchor="middle" fill="#0f172a">caminatas</text>
+<text x="750" y="478" font-size="15" text-anchor="middle" fill="#334155">proporción de 5 000 pares de 30 puntos</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#334155">Datos sintéticos; sin ninguna relación real, la apariencia de patrón es frecuente</text>
+</svg>

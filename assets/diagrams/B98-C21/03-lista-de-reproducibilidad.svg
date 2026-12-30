@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Lista mínima para que un análisis se pueda reproducir</title>
+<desc>Seis casillas con lo que hay que registrar: semilla aleatoria, huella de los datos, versión del código, versiones del entorno, orden de las operaciones y huella del resultado. Al pie, el resultado del laboratorio: reproducido a partir del registro, verdadero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué registrar para poder repetir un análisis</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="40" y="75" width="290" height="140" rx="10" fill="#dbeafe"/>
+<rect x="355" y="75" width="290" height="140" rx="10" fill="#dcfce7"/>
+<rect x="670" y="75" width="290" height="140" rx="10" fill="#fef9c3"/>
+<rect x="40" y="235" width="290" height="140" rx="10" fill="#e9d5ff"/>
+<rect x="355" y="235" width="290" height="140" rx="10" fill="#fed7aa"/>
+<rect x="670" y="235" width="290" height="140" rx="10" fill="#fecaca"/>
+</g>
+<g font-size="20" font-weight="bold" fill="#0f172a" text-anchor="middle">
+<text x="185" y="110">1. Semilla</text><text x="500" y="110">2. Datos</text><text x="815" y="110">3. Código</text>
+<text x="185" y="270">4. Entorno</text><text x="500" y="270">5. Orden</text><text x="815" y="270">6. Resultado</text>
+</g>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="185" y="145">Semilla aleatoria escrita:</text><text x="185" y="170">98021 en el ejemplo.</text>
+<text x="500" y="145">Huella del archivo de datos,</text><text x="500" y="170">no solo su nombre.</text>
+<text x="815" y="145">Versión del código con</text><text x="815" y="170">control de versiones.</text>
+<text x="185" y="305">Versión del lenguaje y de</text><text x="185" y="330">las bibliotecas usadas.</text>
+<text x="500" y="305">Orden fijo de las sumas y</text><text x="500" y="330">de las salidas ordenadas.</text>
+<text x="815" y="305">Huella del resultado para</text><text x="815" y="330">comparar tras repetir.</text>
+</g>
+<rect x="40" y="400" width="920" height="75" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="432" font-size="18" font-weight="bold" text-anchor="middle" fill="#0f172a">Laboratorio: reproducido a partir del registro = True</text>
+<text x="500" y="457" font-size="16" text-anchor="middle" fill="#0f172a">Con otra semilla, la huella cambia: 71641f33399f en lugar de 7f5343ae36a3.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Anotar lo que se hizo también ayuda a quien lo hizo: dentro de seis meses es otra persona.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de riesgo: probabilidad por gravedad</title>
+<desc>Cuadrícula de tres por tres. Las filas son la probabilidad del daño (baja, media, alta) y las columnas su gravedad (leve, seria, grave). Los colores van de verde a rojo. Tres ejemplos de la clase están colocados en sus casillas y una nota recuerda que una gravedad extrema exige actuar aunque la probabilidad sea baja.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad por gravedad: dónde actuar primero</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="230" y="90" width="200" height="110" fill="#fde68a"/><rect x="430" y="90" width="200" height="110" fill="#fdba74"/><rect x="630" y="90" width="200" height="110" fill="#fca5a5"/>
+<rect x="230" y="200" width="200" height="110" fill="#d9f99d"/><rect x="430" y="200" width="200" height="110" fill="#fde68a"/><rect x="630" y="200" width="200" height="110" fill="#fdba74"/>
+<rect x="230" y="310" width="200" height="110" fill="#bbf7d0"/><rect x="430" y="310" width="200" height="110" fill="#d9f99d"/><rect x="630" y="310" width="200" height="110" fill="#fde68a"/>
+</g>
+<g font-size="18" fill="#0f172a" text-anchor="end" font-weight="bold">
+<text x="215" y="152">Alta</text><text x="215" y="262">Media</text><text x="215" y="372">Baja</text>
+</g>
+<text x="215" y="80" font-size="16" text-anchor="end" fill="#475569">Probabilidad</text>
+<g font-size="18" fill="#0f172a" text-anchor="middle" font-weight="bold">
+<text x="330" y="445">Leve</text><text x="530" y="445">Seria</text><text x="730" y="445">Grave</text>
+</g>
+<text x="530" y="470" font-size="16" text-anchor="middle" fill="#475569">Gravedad del daño</text>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="330" y="150">Molestia por</text><text x="330" y="172">un aviso erróneo</text>
+<text x="530" y="260">Falso positivo</text><text x="530" y="282">en un cribado</text>
+<text x="730" y="360">Reidentificación</text><text x="730" y="382">de una persona</text>
+</g>
+<rect x="150" y="490" width="700" height="50" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="521" font-size="17" text-anchor="middle" fill="#0f172a">Gravedad extrema pide actuar aunque la probabilidad sea baja.</text>
+</svg>

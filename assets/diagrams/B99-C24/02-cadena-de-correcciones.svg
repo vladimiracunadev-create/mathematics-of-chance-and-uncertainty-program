@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Registro de correcciones encadenado por huellas</title>
+<desc>Tres entradas del registro público con fecha, nota y tipo. Cada una guarda la huella de la anterior, de modo que cambiar una entrada intermedia rompe la cadena y se detecta.</desc>
+<defs>
+<marker id="t" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Cada entrada guarda la huella de la anterior</text>
+<rect x="30" y="80" width="290" height="250" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="175" y="114" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Entrada 1</text>
+<text x="48" y="154" font-size="16" fill="#0f172a">2026-03-02 · NI-0001</text>
+<text x="48" y="184" font-size="16" fill="#0f172a">Tipo: aclaración</text>
+<text x="48" y="224" font-size="16" fill="#0f172a">Previa: 000000000000</text>
+<text x="48" y="254" font-size="16" fill="#0f172a">Huella propia: calculada</text>
+<text x="48" y="294" font-size="16" fill="#0f172a">con todos los campos</text>
+<rect x="355" y="80" width="290" height="250" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="114" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Entrada 2</text>
+<text x="373" y="154" font-size="16" fill="#0f172a">2026-03-09 · NI-0004</text>
+<text x="373" y="184" font-size="16" fill="#0f172a">Tipo: corrección</text>
+<text x="373" y="224" font-size="16" fill="#0f172a">Previa: huella de 1</text>
+<text x="373" y="254" font-size="16" fill="#0f172a">Huella propia: calculada</text>
+<text x="373" y="294" font-size="16" fill="#0f172a">con todos los campos</text>
+<rect x="680" y="80" width="290" height="250" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="825" y="114" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Entrada 3</text>
+<text x="698" y="154" font-size="16" fill="#0f172a">2026-03-20 · NI-0007</text>
+<text x="698" y="184" font-size="16" fill="#0f172a">Tipo: retirada</text>
+<text x="698" y="224" font-size="16" fill="#0f172a">Previa: huella de 2</text>
+<text x="698" y="254" font-size="16" fill="#0f172a">Huella propia: calculada</text>
+<text x="698" y="294" font-size="16" fill="#0f172a">con todos los campos</text>
+<line x1="320" y1="205" x2="353" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#t)"/>
+<line x1="645" y1="205" x2="678" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#t)"/>
+<rect x="30" y="370" width="450" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="255" y="408" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Registro intacto</text>
+<text x="255" y="446" font-size="16" text-anchor="middle" fill="#0f172a">Se recalculan las tres huellas</text>
+<text x="255" y="472" font-size="16" text-anchor="middle" fill="#0f172a">y todas coinciden: válido</text>
+<rect x="520" y="370" width="450" height="150" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="745" y="408" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Edición silenciosa en la 2</text>
+<text x="745" y="446" font-size="16" text-anchor="middle" fill="#0f172a">La huella de la entrada 2 ya no</text>
+<text x="745" y="472" font-size="16" text-anchor="middle" fill="#0f172a">coincide con la anotada: inválido</text>
+</svg>
