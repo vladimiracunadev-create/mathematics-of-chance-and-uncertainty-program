@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Rotación con un estado de partida no uniforme</title>
+<desc>Círculo unidad con eje horizontal para la parte mala y eje vertical para la parte buena. Cuatro puntos marcan el estado tras cero, una, dos y tres iteraciones cuando el ángulo inicial es 40,2 grados: 40,2, 120,6, 201,0 y 281,4 grados. Un panel a la derecha lista las probabilidades 0,4167, 0,7407, 0,1286 y 0,9608.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El giro funciona aunque el estado inicial no sea uniforme</text>
+<circle cx="330" cy="300" r="200" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<line x1="110" y1="300" x2="550" y2="300" stroke="#0f172a" stroke-width="2"/>
+<line x1="330" y1="80" x2="330" y2="520" stroke="#0f172a" stroke-width="2"/>
+<text x="548" y="326" font-size="16" text-anchor="end" fill="#334155">parte mala</text>
+<text x="344" y="100" font-size="16" fill="#334155">parte buena</text>
+<line x1="330" y1="300" x2="483" y2="171" stroke="#64748b" stroke-width="4"/>
+<line x1="330" y1="300" x2="228" y2="128" stroke="#2563eb" stroke-width="4"/>
+<line x1="330" y1="300" x2="143" y2="372" stroke="#16a34a" stroke-width="4"/>
+<line x1="330" y1="300" x2="370" y2="496" stroke="#dc2626" stroke-width="4"/>
+<circle cx="483" cy="171" r="7" fill="#64748b"/>
+<circle cx="228" cy="128" r="7" fill="#2563eb"/>
+<circle cx="143" cy="372" r="7" fill="#16a34a"/>
+<circle cx="370" cy="496" r="7" fill="#dc2626"/>
+<text x="492" y="166" font-size="16" fill="#334155" font-weight="bold">k = 0</text>
+<text x="150" y="122" font-size="16" fill="#1d4ed8" font-weight="bold">k = 1</text>
+<text x="60" y="392" font-size="16" fill="#15803d" font-weight="bold">k = 2</text>
+<text x="384" y="516" font-size="16" fill="#b91c1c" font-weight="bold">k = 3</text>
+<rect x="620" y="100" width="340" height="360" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="790" y="132" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">a = 0,4167 (theta = 40,2°)</text>
+<text x="640" y="176" font-size="16" fill="#334155">k = 0: 40,2°   P = 0,4167</text>
+<text x="640" y="212" font-size="16" fill="#1d4ed8">k = 1: 120,6°  P = 0,7407</text>
+<text x="640" y="248" font-size="16" fill="#15803d">k = 2: 201,0°  P = 0,1286</text>
+<text x="640" y="284" font-size="16" fill="#b91c1c">k = 3: 281,4°  P = 0,9608</text>
+<text x="640" y="334" font-size="16" fill="#0f172a">Cada giro suma 80,4 grados.</text>
+<text x="640" y="364" font-size="16" fill="#0f172a">Como 90 no es múltiplo de</text>
+<text x="640" y="390" font-size="16" fill="#0f172a">80,4, nunca se llega a P = 1:</text>
+<text x="640" y="416" font-size="16" fill="#0f172a">el mejor valor es el de k = 3.</text>
+</svg>

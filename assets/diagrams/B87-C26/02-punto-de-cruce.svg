@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaño mínimo del problema para que Grover gane</title>
+<desc>Barras horizontales en escala logarítmica con el tamaño N a partir del cual Grover supera a la búsqueda clásica, con un oráculo de 10.000 operaciones. En el modelo de consultas N es 7,7; con puertas mil veces más lentas, 9,871 por diez a la seis; con corrección de errores que multiplica por cien, 9,871 por diez a la diez.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto debe crecer el problema para que Grover compense</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#334155">Tamaño N de cruce, escala logarítmica; oráculo de 10.000 operaciones clásicas</text>
+<rect x="100" y="110" width="62" height="56" fill="#2563eb"/>
+<text x="180" y="145" font-size="16" fill="#0f172a">Modelo de consultas: N = 7,7 (n = 2,95)</text>
+<rect x="100" y="210" width="489" height="56" fill="#d97706"/>
+<text x="110" y="245" font-size="16" fill="#0f172a">Puertas 1000 veces más lentas: N = 9,871·10^6 (n = 23,2)</text>
+<rect x="100" y="310" width="769" height="56" fill="#dc2626"/>
+<text x="110" y="345" font-size="16" fill="#ffffff">Y corrección de errores x100: N = 9,871·10^10 (n = 36,5)</text>
+<line x1="100" y1="400" x2="940" y2="400" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="426" font-size="14" text-anchor="middle" fill="#334155">1</text>
+<text x="310" y="426" font-size="14" text-anchor="middle" fill="#334155">10^3</text>
+<text x="520" y="426" font-size="14" text-anchor="middle" fill="#334155">10^6</text>
+<text x="730" y="426" font-size="14" text-anchor="middle" fill="#334155">10^9</text>
+<text x="500" y="474" font-size="18" text-anchor="middle" fill="#0f172a">Cada factor de costo desplaza el cruce hacia problemas mucho mayores.</text>
+<text x="500" y="502" font-size="16" text-anchor="middle" fill="#334155">Con el factor 100 de corrección, el cruce exige más de 36 qubits de búsqueda solo para empatar.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#334155">Sin contar la carga de los datos ni la conectividad del hardware.</text>
+</svg>

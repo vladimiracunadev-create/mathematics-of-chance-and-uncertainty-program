@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Circuito de Deutsch-Jozsa con tres qubits de entrada y un auxiliar</title>
+<desc>Tres qubits de entrada empiezan en cero, reciben Hadamard, atraviesan el oráculo Uf, reciben Hadamard otra vez y se miden. El qubit auxiliar empieza en uno, recibe Hadamard y entra al oráculo. Si los tres resultados son cero la función es constante; si no, es equilibrada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Deutsch-Jozsa: una sola consulta al oráculo</text>
+<line x1="150" y1="130" x2="880" y2="130" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="210" x2="880" y2="210" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="290" x2="880" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="400" x2="660" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="40" y="136" font-size="18" fill="#0f172a">|0⟩</text>
+<text x="40" y="216" font-size="18" fill="#0f172a">|0⟩</text>
+<text x="40" y="296" font-size="18" fill="#0f172a">|0⟩</text>
+<text x="40" y="406" font-size="18" fill="#0f172a">|1⟩</text>
+<rect x="196" y="108" width="44" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="218" y="137" font-size="18" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="196" y="188" width="44" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="218" y="217" font-size="18" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="196" y="268" width="44" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="218" y="297" font-size="18" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="196" y="378" width="44" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="218" y="407" font-size="18" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="340" y="96" width="120" height="340" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="400" y="250" font-size="22" text-anchor="middle" fill="#0f172a">Uf</text>
+<text x="400" y="278" font-size="14" text-anchor="middle" fill="#0f172a">|x,y⟩ → |x, y⊕f(x)⟩</text>
+<rect x="540" y="108" width="44" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="562" y="137" font-size="18" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="540" y="188" width="44" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="562" y="217" font-size="18" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="540" y="268" width="44" height="44" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="562" y="297" font-size="18" text-anchor="middle" fill="#0f172a">H</text>
+<rect x="680" y="108" width="80" height="44" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="720" y="136" font-size="16" text-anchor="middle" fill="#0f172a">medir</text>
+<rect x="680" y="188" width="80" height="44" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="720" y="216" font-size="16" text-anchor="middle" fill="#0f172a">medir</text>
+<rect x="680" y="268" width="80" height="44" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="720" y="296" font-size="16" text-anchor="middle" fill="#0f172a">medir</text>
+<text x="820" y="216" font-size="16" fill="#0f172a">000 → constante</text>
+<text x="820" y="246" font-size="16" fill="#0f172a">otro → equilibrada</text>
+<text x="700" y="410" font-size="14" fill="#334155">el auxiliar se descarta</text>
+<text x="500" y="486" font-size="18" text-anchor="middle" fill="#0f172a">El oráculo se consulta una sola vez, con todas las entradas en superposición</text>
+<text x="500" y="518" font-size="14" text-anchor="middle" fill="#334155">Con el auxiliar en |−⟩ el oráculo imprime el signo (−1)^f(x) en la amplitud de cada x</text>
+</svg>

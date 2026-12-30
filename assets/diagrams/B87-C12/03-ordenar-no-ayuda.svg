@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ordenar primero cuesta más que recorrer cuando solo se busca una vez</title>
+<desc>Gráfico de barras agrupadas en escala logarítmica. Para N igual a 1024, ordenar cuesta unas 10.240 comparaciones y recorrer cuesta 1.024. Para N igual a 1.048.576, ordenar cuesta unas 20.971.520 y recorrer 1.048.576. Ordenar para una sola búsqueda cuesta entre diez y veinte veces más que recorrer; solo compensa si se buscan muchas veces sobre los mismos datos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Para una sola búsqueda, ordenar sale más caro que recorrer</text>
+<line x1="110" y1="440" x2="930" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="440" x2="110" y2="100" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="446" font-size="14" text-anchor="end" fill="#334155">1</text>
+<text x="100" y="344" font-size="14" text-anchor="end" fill="#334155">100</text>
+<text x="100" y="248" font-size="14" text-anchor="end" fill="#334155">10.000</text>
+<text x="100" y="152" font-size="14" text-anchor="end" fill="#334155">1.000.000</text>
+<line x1="110" y1="344" x2="930" y2="344" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="248" x2="930" y2="248" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="152" x2="930" y2="152" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="230" y="296" width="120" height="144" fill="#60a5fa"/>
+<rect x="360" y="248" width="120" height="192" fill="#f87171"/>
+<rect x="580" y="152" width="120" height="288" fill="#60a5fa"/>
+<rect x="710" y="89" width="120" height="351" fill="#f87171"/>
+<text x="290" y="288" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1.024</text>
+<text x="420" y="240" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">10.240</text>
+<text x="640" y="144" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1.048.576</text>
+<text x="770" y="81" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">20.971.520</text>
+<text x="355" y="466" font-size="16" text-anchor="middle" fill="#0f172a">N = 1024</text>
+<text x="705" y="466" font-size="16" text-anchor="middle" fill="#0f172a">N = 1.048.576</text>
+<rect x="140" y="62" width="20" height="20" fill="#60a5fa"/>
+<text x="168" y="78" font-size="16" fill="#0f172a">recorrer una vez (N)</text>
+<rect x="400" y="62" width="20" height="20" fill="#f87171"/>
+<text x="428" y="78" font-size="16" fill="#0f172a">ordenar antes (N log2 N)</text>
+<text x="500" y="506" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ordenar se amortiza solo con muchas búsquedas sobre los mismos datos</text>
+<text x="500" y="534" font-size="16" text-anchor="middle" fill="#334155">Escala logarítmica; ordenar se estima como N log2 N comparaciones</text>
+</svg>

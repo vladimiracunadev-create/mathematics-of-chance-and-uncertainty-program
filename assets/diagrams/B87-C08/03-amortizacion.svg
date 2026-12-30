@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Búsquedas necesarias para amortizar el costo de cargar los datos</title>
+<desc>Gráfico de barras con el número de búsquedas sobre la misma tabla de 2 elevado a 20 entradas que hacen falta para que cargar una vez y consultar muchas veces gane a buscar sin índice. Para un costo de 1, 10 y 100 puertas por consulta bastan 3 búsquedas; para 500 puertas hacen falta 9; para 1000 puertas por consulta nunca se amortiza, y la barra se sustituye por una cruz.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La carga solo se amortiza si los datos se reutilizan</text>
+<line x1="110" y1="440" x2="930" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="440" x2="110" y2="80" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="446" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="100" y="326" font-size="14" text-anchor="end" fill="#334155">3</text>
+<text x="100" y="206" font-size="14" text-anchor="end" fill="#334155">6</text>
+<text x="100" y="86" font-size="14" text-anchor="end" fill="#334155">9</text>
+<line x1="110" y1="320" x2="930" y2="320" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="200" x2="930" y2="200" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="80" x2="930" y2="80" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="140" y="320" width="100" height="120" fill="#60a5fa"/>
+<rect x="290" y="320" width="100" height="120" fill="#60a5fa"/>
+<rect x="440" y="320" width="100" height="120" fill="#60a5fa"/>
+<rect x="590" y="80" width="100" height="360" fill="#f59e0b"/>
+<line x1="740" y1="200" x2="840" y2="400" stroke="#b91c1c" stroke-width="6"/>
+<line x1="840" y1="200" x2="740" y2="400" stroke="#b91c1c" stroke-width="6"/>
+<text x="190" y="310" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3</text>
+<text x="340" y="310" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3</text>
+<text x="490" y="310" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3</text>
+<text x="640" y="70" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">9</text>
+<text x="790" y="180" font-size="18" text-anchor="middle" fill="#b91c1c" font-weight="bold">nunca</text>
+<text x="190" y="466" font-size="16" text-anchor="middle" fill="#0f172a">c = 1</text>
+<text x="340" y="466" font-size="16" text-anchor="middle" fill="#0f172a">c = 10</text>
+<text x="490" y="466" font-size="16" text-anchor="middle" fill="#0f172a">c = 100</text>
+<text x="640" y="466" font-size="16" text-anchor="middle" fill="#0f172a">c = 500</text>
+<text x="790" y="466" font-size="16" text-anchor="middle" fill="#0f172a">c = 1000</text>
+<text x="500" y="506" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">c = puertas por cada consulta al oráculo (N = 2^20, 804 iteraciones)</text>
+<text x="500" y="534" font-size="16" text-anchor="middle" fill="#334155">Con c = 1000 las 804 iteraciones cuestan 804.000, más que los 524.288 pasos clásicos medios</text>
+</svg>

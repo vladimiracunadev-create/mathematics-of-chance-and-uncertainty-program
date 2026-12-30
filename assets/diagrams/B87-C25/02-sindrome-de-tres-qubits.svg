@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Síndromes del código cuántico de tres qubits</title>
+<desc>Tres qubits codifican alfa por ket 000 más beta por ket 111. Dos comprobaciones de paridad, entre los qubits 0 y 1 y entre los qubits 1 y 2, dan un síndrome de dos bits que indica qué qubit se invirtió sin revelar alfa ni beta. Síndromes: 00 sin error, 10 qubit 0, 11 qubit 1, 01 qubit 2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El síndrome dice dónde está el error, no qué dato hay</text>
+<text x="500" y="82" font-size="18" text-anchor="middle" fill="#0f172a">Estado codificado: α|000&gt; + β|111&gt;</text>
+<circle cx="200" cy="150" r="32" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<circle cx="500" cy="150" r="32" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<circle cx="800" cy="150" r="32" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+<text x="200" y="157" font-size="18" text-anchor="middle" fill="#0f172a">q0</text>
+<text x="500" y="157" font-size="18" text-anchor="middle" fill="#0f172a">q1</text>
+<text x="800" y="157" font-size="18" text-anchor="middle" fill="#0f172a">q2</text>
+<rect x="290" y="215" width="120" height="50" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="350" y="247" font-size="16" text-anchor="middle" fill="#0f172a">paridad q0,q1</text>
+<rect x="590" y="215" width="120" height="50" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="650" y="247" font-size="16" text-anchor="middle" fill="#0f172a">paridad q1,q2</text>
+<line x1="220" y1="178" x2="320" y2="215" stroke="#334155" stroke-width="2"/>
+<line x1="480" y1="178" x2="380" y2="215" stroke="#334155" stroke-width="2"/>
+<line x1="520" y1="178" x2="620" y2="215" stroke="#334155" stroke-width="2"/>
+<line x1="780" y1="178" x2="680" y2="215" stroke="#334155" stroke-width="2"/>
+<rect x="150" y="310" width="700" height="190" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="260" y="345" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error en</text>
+<text x="500" y="345" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Síndrome</text>
+<text x="740" y="345" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Corrección</text>
+<text x="260" y="378" font-size="16" text-anchor="middle" fill="#1e293b">ninguno</text>
+<text x="500" y="378" font-size="16" text-anchor="middle" fill="#1e293b">(0, 0)</text>
+<text x="740" y="378" font-size="16" text-anchor="middle" fill="#1e293b">no hacer nada</text>
+<text x="260" y="410" font-size="16" text-anchor="middle" fill="#1e293b">qubit 0</text>
+<text x="500" y="410" font-size="16" text-anchor="middle" fill="#1e293b">(1, 0)</text>
+<text x="740" y="410" font-size="16" text-anchor="middle" fill="#1e293b">invertir q0</text>
+<text x="260" y="442" font-size="16" text-anchor="middle" fill="#1e293b">qubit 1</text>
+<text x="500" y="442" font-size="16" text-anchor="middle" fill="#1e293b">(1, 1)</text>
+<text x="740" y="442" font-size="16" text-anchor="middle" fill="#1e293b">invertir q1</text>
+<text x="260" y="474" font-size="16" text-anchor="middle" fill="#1e293b">qubit 2</text>
+<text x="500" y="474" font-size="16" text-anchor="middle" fill="#1e293b">(0, 1)</text>
+<text x="740" y="474" font-size="16" text-anchor="middle" fill="#1e293b">invertir q2</text>
+<text x="500" y="532" font-size="16" text-anchor="middle" fill="#334155">El mismo síndrome sale con α = 1, con α = 0,6 y con α = 0,7071: no hay información del dato.</text>
+</svg>

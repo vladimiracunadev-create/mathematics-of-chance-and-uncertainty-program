@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Consultas al oráculo: determinista, aleatorio y cuántico para N igual a 16, 1024 y 1048576</title>
+<desc>Tres grupos de tres barras en escala logarítmica. Para N igual a 16 las consultas son 9 deterministas, 9 aleatorias con error menor que una millonésima y 1 cuántica. Para N igual a 1024 son 513, 21 y 1. Para N igual a 1048576 son 524289, 21 y 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El rival justo de la consulta cuántica es el algoritmo aleatorio</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#334155">Escala logarítmica: 100 píxeles por década; error aleatorio menor que 1e-6</text>
+<line x1="250" y1="90" x2="250" y2="480" stroke="#334155" stroke-width="2"/>
+<text x="240" y="150" font-size="18" text-anchor="end" fill="#0f172a">N = 16</text>
+<rect x="250" y="104" width="95" height="24" fill="#b45309"/>
+<rect x="250" y="130" width="95" height="24" fill="#2563eb"/>
+<rect x="250" y="156" width="6" height="24" fill="#15803d"/>
+<text x="353" y="122" font-size="14" fill="#0f172a">9 deterministas</text>
+<text x="353" y="148" font-size="14" fill="#0f172a">9 aleatorias</text>
+<text x="264" y="174" font-size="14" fill="#0f172a">1 cuántica</text>
+<text x="240" y="290" font-size="18" text-anchor="end" fill="#0f172a">N = 1024</text>
+<rect x="250" y="244" width="271" height="24" fill="#b45309"/>
+<rect x="250" y="270" width="132" height="24" fill="#2563eb"/>
+<rect x="250" y="296" width="6" height="24" fill="#15803d"/>
+<text x="529" y="262" font-size="14" fill="#0f172a">513 deterministas</text>
+<text x="390" y="288" font-size="14" fill="#0f172a">21 aleatorias</text>
+<text x="264" y="314" font-size="14" fill="#0f172a">1 cuántica</text>
+<text x="240" y="430" font-size="18" text-anchor="end" fill="#0f172a">N = 2²⁰</text>
+<rect x="250" y="384" width="572" height="24" fill="#b45309"/>
+<rect x="250" y="410" width="132" height="24" fill="#2563eb"/>
+<rect x="250" y="436" width="6" height="24" fill="#15803d"/>
+<text x="830" y="402" font-size="14" fill="#0f172a">524 289 deterministas</text>
+<text x="390" y="428" font-size="14" fill="#0f172a">21 aleatorias</text>
+<text x="264" y="454" font-size="14" fill="#0f172a">1 cuántica</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">La separación frente al algoritmo determinista es enorme; frente al aleatorio es de 21 a 1</text>
+<text x="500" y="534" font-size="14" text-anchor="middle" fill="#334155">Y el oráculo cuántico debe construirse como circuito reversible, con su propio costo</text>
+</svg>

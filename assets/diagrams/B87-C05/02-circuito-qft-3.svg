@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Circuito de la transformada de Fourier cuántica con tres qubits</title>
+<desc>Circuito de tres cables. El primer qubit recibe una puerta Hadamard, una fase controlada R2 controlada por el segundo qubit y una fase R3 controlada por el tercero. El segundo qubit recibe una Hadamard y una fase R2 controlada por el tercero. El tercero recibe una Hadamard. Al final, un intercambio entre el primero y el tercer qubit. Un recuadro resume que son 7 puertas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La QFT de tres qubits usa siete puertas</text>
+<line x1="90" y1="140" x2="920" y2="140" stroke="#0f172a" stroke-width="3"/>
+<line x1="90" y1="230" x2="920" y2="230" stroke="#0f172a" stroke-width="3"/>
+<line x1="90" y1="320" x2="920" y2="320" stroke="#0f172a" stroke-width="3"/>
+<text x="20" y="146" font-size="18" fill="#0f172a" font-weight="bold">|j₁⟩</text>
+<text x="20" y="236" font-size="18" fill="#0f172a" font-weight="bold">|j₂⟩</text>
+<text x="20" y="326" font-size="18" fill="#0f172a" font-weight="bold">|j₃⟩</text>
+<rect x="120" y="118" width="46" height="44" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="143" y="147" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">H</text>
+<circle cx="250" cy="230" r="7" fill="#0f172a"/><line x1="250" y1="230" x2="250" y2="162" stroke="#0f172a" stroke-width="2"/>
+<rect x="224" y="118" width="52" height="44" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="250" y="147" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">R₂</text>
+<circle cx="350" cy="320" r="7" fill="#0f172a"/><line x1="350" y1="320" x2="350" y2="162" stroke="#0f172a" stroke-width="2"/>
+<rect x="324" y="118" width="52" height="44" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="350" y="147" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">R₃</text>
+<rect x="430" y="208" width="46" height="44" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="453" y="237" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">H</text>
+<circle cx="560" cy="320" r="7" fill="#0f172a"/><line x1="560" y1="320" x2="560" y2="252" stroke="#0f172a" stroke-width="2"/>
+<rect x="534" y="208" width="52" height="44" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="560" y="237" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">R₂</text>
+<rect x="640" y="298" width="46" height="44" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="663" y="327" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">H</text>
+<line x1="780" y1="140" x2="780" y2="320" stroke="#7c3aed" stroke-width="3"/>
+<text x="780" y="148" font-size="26" text-anchor="middle" fill="#7c3aed" font-weight="bold">×</text>
+<text x="780" y="328" font-size="26" text-anchor="middle" fill="#7c3aed" font-weight="bold">×</text>
+<text x="780" y="176" font-size="16" text-anchor="middle" fill="#5b21b6">SWAP</text>
+<rect x="90" y="380" width="830" height="165" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="505" y="412" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Conteo de puertas con n qubits</text>
+<text x="110" y="446" font-size="16" fill="#0f172a">3 Hadamard + 3 fases controladas, n(n−1)/2 + 1 intercambio (parte entera de n/2).</text>
+<text x="110" y="476" font-size="16" fill="#0f172a">R_k aplica la fase e^(2πi/2^k) solo si el qubit de control vale 1.</text>
+<text x="110" y="506" font-size="16" fill="#0f172a">Total: 3 + 3 + 1 = 7 puertas. Con n = 30 qubits son 480 puertas,</text>
+<text x="110" y="532" font-size="16" fill="#0f172a">para un vector de unos mil millones de entradas.</text>
+</svg>

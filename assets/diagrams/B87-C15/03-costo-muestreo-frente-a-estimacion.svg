@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Muestras clásicas frente a usos de Q para la misma cota de error</title>
+<desc>Seis pares de barras horizontales para M igual a 8, 16, 32, 64, 128 y 256. Cada par compara el número de usos de Q, que es M menos uno, con el número de muestras clásicas que dan la misma cota y la misma confianza para a igual a 0,3: 2, 8, 37, 161, 678 y 2784.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Mismo error, distinto costo: M−1 usos de Q frente a muestras</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#334155">a = 0,3, cota 2π√(a(1−a))/M + π²/M² y confianza 8/π²; escala horizontal: 1 px = 4 unidades</text>
+<line x1="180" y1="90" x2="180" y2="500" stroke="#334155" stroke-width="2"/>
+<text x="170" y="128" font-size="16" text-anchor="end" fill="#0f172a">M = 8</text>
+<rect x="180" y="104" width="2" height="22" fill="#15803d"/>
+<rect x="180" y="128" width="2" height="22" fill="#b45309"/>
+<text x="196" y="121" font-size="14" fill="#0f172a">7 usos de Q</text>
+<text x="196" y="145" font-size="14" fill="#0f172a">2 muestras</text>
+<text x="170" y="195" font-size="16" text-anchor="end" fill="#0f172a">M = 16</text>
+<rect x="180" y="171" width="4" height="22" fill="#15803d"/>
+<rect x="180" y="195" width="2" height="22" fill="#b45309"/>
+<text x="198" y="188" font-size="14" fill="#0f172a">15 usos de Q</text>
+<text x="196" y="212" font-size="14" fill="#0f172a">8 muestras</text>
+<text x="170" y="262" font-size="16" text-anchor="end" fill="#0f172a">M = 32</text>
+<rect x="180" y="238" width="8" height="22" fill="#15803d"/>
+<rect x="180" y="262" width="9" height="22" fill="#b45309"/>
+<text x="202" y="255" font-size="14" fill="#0f172a">31 usos de Q</text>
+<text x="203" y="279" font-size="14" fill="#0f172a">37 muestras</text>
+<text x="170" y="329" font-size="16" text-anchor="end" fill="#0f172a">M = 64</text>
+<rect x="180" y="305" width="16" height="22" fill="#15803d"/>
+<rect x="180" y="329" width="40" height="22" fill="#b45309"/>
+<text x="210" y="322" font-size="14" fill="#0f172a">63 usos de Q</text>
+<text x="234" y="346" font-size="14" fill="#0f172a">161 muestras</text>
+<text x="170" y="396" font-size="16" text-anchor="end" fill="#0f172a">M = 128</text>
+<rect x="180" y="372" width="32" height="22" fill="#15803d"/>
+<rect x="180" y="396" width="170" height="22" fill="#b45309"/>
+<text x="226" y="389" font-size="14" fill="#0f172a">127 usos de Q</text>
+<text x="364" y="413" font-size="14" fill="#0f172a">678 muestras</text>
+<text x="170" y="463" font-size="16" text-anchor="end" fill="#0f172a">M = 256</text>
+<rect x="180" y="439" width="64" height="22" fill="#15803d"/>
+<rect x="180" y="463" width="696" height="22" fill="#b45309"/>
+<text x="258" y="456" font-size="14" fill="#0f172a">255 usos de Q</text>
+<text x="728" y="480" font-size="14" fill="#ffffff">2784 muestras</text>
+<rect x="640" y="104" width="16" height="16" fill="#15803d"/>
+<text x="664" y="118" font-size="14" fill="#0f172a">usos de Q (cuántico)</text>
+<rect x="640" y="130" width="16" height="16" fill="#b45309"/>
+<text x="664" y="144" font-size="14" fill="#0f172a">muestras (clásico)</text>
+<text x="500" y="525" font-size="14" text-anchor="middle" fill="#334155">Con M pequeño no hay ventaja; la ventaja aparece cuando se pide mucha precisión</text>
+</svg>

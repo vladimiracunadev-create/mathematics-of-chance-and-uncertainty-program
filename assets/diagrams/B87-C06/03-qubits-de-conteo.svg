@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de éxito en el peor caso según los qubits de conteo</title>
+<desc>Cuatro barras con la probabilidad mínima de obtener n bits correctos para cuatro configuraciones. Para n igual a 3 y fallo 0,1 con 6 qubits el mínimo es 0,9761; para n igual a 3 y fallo 0,01 con 9 qubits es 0,9970; para n igual a 5 y fallo 0,1 con 8 qubits es 0,9748; para n igual a 5 y fallo 0,01 con 11 qubits es 0,9968. Dos líneas marcan los objetivos 0,90 y 0,99.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Los qubits extra compran confianza</text>
+<line x1="90" y1="450" x2="940" y2="450" stroke="#0f172a" stroke-width="2"/>
+<line x1="90" y1="450" x2="90" y2="120" stroke="#0f172a" stroke-width="2"/>
+<text x="82" y="456" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="82" y="306" font-size="14" text-anchor="end" fill="#334155">0,5</text>
+<text x="82" y="156" font-size="14" text-anchor="end" fill="#334155">1,0</text>
+<line x1="90" y1="180" x2="940" y2="180" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<line x1="90" y1="153" x2="940" y2="153" stroke="#15803d" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="936" y="172" font-size="14" text-anchor="end" fill="#b91c1c">objetivo 0,90</text>
+<text x="936" y="146" font-size="14" text-anchor="end" fill="#15803d">objetivo 0,99</text>
+<rect x="130" y="157.2" width="120" height="292.8" fill="#2563eb"/>
+<rect x="320" y="150.9" width="120" height="299.1" fill="#2563eb"/>
+<rect x="510" y="157.6" width="120" height="292.4" fill="#2563eb"/>
+<rect x="700" y="151" width="120" height="299" fill="#2563eb"/>
+<text x="190" y="300" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">0,9761</text>
+<text x="380" y="300" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">0,9970</text>
+<text x="570" y="300" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">0,9748</text>
+<text x="760" y="300" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">0,9968</text>
+<text x="190" y="480" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 3, fallo 0,1</text>
+<text x="190" y="502" font-size="16" text-anchor="middle" fill="#0f172a">m = 6 qubits</text>
+<text x="380" y="480" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 3, fallo 0,01</text>
+<text x="380" y="502" font-size="16" text-anchor="middle" fill="#0f172a">m = 9 qubits</text>
+<text x="570" y="480" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 5, fallo 0,1</text>
+<text x="570" y="502" font-size="16" text-anchor="middle" fill="#0f172a">m = 8 qubits</text>
+<text x="760" y="480" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">n = 5, fallo 0,01</text>
+<text x="760" y="502" font-size="16" text-anchor="middle" fill="#0f172a">m = 11 qubits</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#334155">m = n + ⌈log₂(2 + 1/(2·fallo))⌉. Mínimo exacto sobre una malla de 200 fases.</text>
+</svg>

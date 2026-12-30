@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de las potencias de 7 módulo 15 y factorización de 15</title>
+<desc>Cuatro nodos en un ciclo: 7 a la 0 es 1, 7 a la 1 es 7, 7 a la 2 es 4 y 7 a la 3 es 13; luego se vuelve a 1. El orden es 4. Con a elevado a r medios igual a 4, los máximos comunes divisores de 3 y 5 con 15 son 3 y 5, y 15 es 3 por 5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El orden de 7 módulo 15 es 4: el ciclo se cierra</text>
+<defs><marker id="g" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#334155"/></marker></defs>
+<circle cx="500" cy="140" r="46" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="500" y="136" font-size="14" text-anchor="middle" fill="#334155">7⁰</text>
+<text x="500" y="158" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">1</text>
+<circle cx="700" cy="250" r="46" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="700" y="246" font-size="14" text-anchor="middle" fill="#334155">7¹</text>
+<text x="700" y="268" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">7</text>
+<circle cx="500" cy="360" r="46" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="356" font-size="14" text-anchor="middle" fill="#334155">7²</text>
+<text x="500" y="378" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">4</text>
+<circle cx="300" cy="250" r="46" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="300" y="246" font-size="14" text-anchor="middle" fill="#334155">7³</text>
+<text x="300" y="268" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">13</text>
+<line x1="538" y1="166" x2="664" y2="224" stroke="#334155" stroke-width="3" marker-end="url(#g)"/>
+<line x1="672" y1="288" x2="530" y2="334" stroke="#334155" stroke-width="3" marker-end="url(#g)"/>
+<line x1="470" y1="334" x2="328" y2="288" stroke="#334155" stroke-width="3" marker-end="url(#g)"/>
+<line x1="336" y1="224" x2="462" y2="166" stroke="#334155" stroke-width="3" marker-end="url(#g)"/>
+<text x="610" y="176" font-size="14" fill="#0f172a">×7</text>
+<text x="620" y="330" font-size="14" fill="#0f172a">×7</text>
+<text x="372" y="330" font-size="14" fill="#0f172a">×7</text>
+<text x="376" y="176" font-size="14" fill="#0f172a">×7</text>
+<text x="500" y="262" font-size="16" text-anchor="middle" fill="#0f172a">todo módulo 15</text>
+<text x="500" y="284" font-size="16" text-anchor="middle" fill="#0f172a">r = 4</text>
+<text x="500" y="452" font-size="18" text-anchor="middle" fill="#0f172a">r es par, y 7² = 49 ≡ 4 (mod 15), distinto de −1 ≡ 14</text>
+<text x="500" y="484" font-size="18" text-anchor="middle" fill="#0f172a">mcd(4 − 1, 15) = 3 y mcd(4 + 1, 15) = 5, así que 15 = 3 · 5</text>
+<text x="500" y="520" font-size="14" text-anchor="middle" fill="#334155">El computador cuántico solo hace falta para hallar r cuando N es grande</text>
+</svg>

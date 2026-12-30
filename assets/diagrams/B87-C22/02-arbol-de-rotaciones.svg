@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de rotaciones para cargar ocho amplitudes</title>
+<desc>Un árbol binario de tres niveles con siete nodos, cada uno con un ángulo. En el caso general los siete ángulos son distintos; en una distribución producto solo hay tres ángulos distintos, uno por nivel.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cargar ocho amplitudes: un árbol de siete ángulos</text>
+<rect x="445" y="70" width="110" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="500" y="100" font-size="18" text-anchor="middle" fill="#0f172a">raíz: θ1</text>
+<line x1="470" y1="116" x2="300" y2="190" stroke="#334155" stroke-width="2"/>
+<line x1="530" y1="116" x2="700" y2="190" stroke="#334155" stroke-width="2"/>
+<rect x="245" y="190" width="110" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="300" y="220" font-size="18" text-anchor="middle" fill="#0f172a">θ2</text>
+<rect x="645" y="190" width="110" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="700" y="220" font-size="18" text-anchor="middle" fill="#0f172a">θ3</text>
+<line x1="275" y1="236" x2="170" y2="310" stroke="#334155" stroke-width="2"/>
+<line x1="325" y1="236" x2="400" y2="310" stroke="#334155" stroke-width="2"/>
+<line x1="675" y1="236" x2="600" y2="310" stroke="#334155" stroke-width="2"/>
+<line x1="725" y1="236" x2="830" y2="310" stroke="#334155" stroke-width="2"/>
+<rect x="115" y="310" width="110" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="170" y="340" font-size="18" text-anchor="middle" fill="#0f172a">θ4</text>
+<rect x="345" y="310" width="110" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="400" y="340" font-size="18" text-anchor="middle" fill="#0f172a">θ5</text>
+<rect x="545" y="310" width="110" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="600" y="340" font-size="18" text-anchor="middle" fill="#0f172a">θ6</text>
+<rect x="775" y="310" width="110" height="46" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="830" y="340" font-size="18" text-anchor="middle" fill="#0f172a">θ7</text>
+<text x="170" y="395" font-size="16" text-anchor="middle" fill="#334155">hojas: p0, p1</text>
+<text x="400" y="395" font-size="16" text-anchor="middle" fill="#334155">p2, p3</text>
+<text x="600" y="395" font-size="16" text-anchor="middle" fill="#334155">p4, p5</text>
+<text x="830" y="395" font-size="16" text-anchor="middle" fill="#334155">p6, p7</text>
+<rect x="60" y="430" width="400" height="100" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="260" y="462" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Datos arbitrarios</text>
+<text x="260" y="490" font-size="16" text-anchor="middle" fill="#1e293b">7 ángulos distintos: N - 1 en general</text>
+<text x="260" y="514" font-size="16" text-anchor="middle" fill="#1e293b">el costo crece como N</text>
+<rect x="540" y="430" width="400" height="100" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="740" y="462" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Distribución producto</text>
+<text x="740" y="490" font-size="16" text-anchor="middle" fill="#1e293b">solo 3 ángulos distintos: uno por nivel</text>
+<text x="740" y="514" font-size="16" text-anchor="middle" fill="#1e293b">el costo crece como n = log2 de N</text>
+</svg>

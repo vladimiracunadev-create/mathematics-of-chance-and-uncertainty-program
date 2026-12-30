@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de Grover frente a la cota (2k+1)^2 sobre N</title>
+<desc>Gráfico de barras agrupadas para N igual a 1024. Para 1, 5, 10, 15 y 25 iteraciones se comparan la probabilidad real de Grover, 0,0088, 0,1136, 0,3724, 0,6794 y 0,9995, con la cota (2k+1) al cuadrado dividido entre N, que vale 0,0088, 0,1182, 0,4307, 0,9385 y 1,0000. La probabilidad nunca supera la cota, y las dos solo se tocan en los extremos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La probabilidad crece como máximo con el cuadrado de las consultas</text>
+<line x1="110" y1="440" x2="930" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="440" x2="110" y2="110" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="446" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="100" y="296" font-size="14" text-anchor="end" fill="#334155">0,5</text>
+<text x="100" y="146" font-size="14" text-anchor="end" fill="#334155">1,0</text>
+<line x1="110" y1="290" x2="930" y2="290" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="140" x2="930" y2="140" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="140" y="437" width="60" height="3" fill="#60a5fa"/>
+<rect x="200" y="437" width="60" height="3" fill="#f59e0b"/>
+<rect x="300" y="406" width="60" height="34" fill="#60a5fa"/>
+<rect x="360" y="404" width="60" height="36" fill="#f59e0b"/>
+<rect x="460" y="328" width="60" height="112" fill="#60a5fa"/>
+<rect x="520" y="311" width="60" height="129" fill="#f59e0b"/>
+<rect x="620" y="236" width="60" height="204" fill="#60a5fa"/>
+<rect x="680" y="158" width="60" height="282" fill="#f59e0b"/>
+<rect x="780" y="140" width="60" height="300" fill="#60a5fa"/>
+<rect x="840" y="140" width="60" height="300" fill="#f59e0b"/>
+<text x="170" y="428" font-size="14" text-anchor="middle" fill="#0f172a">0,0088</text>
+<text x="230" y="428" font-size="14" text-anchor="middle" fill="#0f172a">0,0088</text>
+<text x="330" y="397" font-size="14" text-anchor="middle" fill="#0f172a">0,1136</text>
+<text x="390" y="395" font-size="14" text-anchor="middle" fill="#0f172a">0,1182</text>
+<text x="490" y="319" font-size="14" text-anchor="middle" fill="#0f172a">0,3724</text>
+<text x="550" y="302" font-size="14" text-anchor="middle" fill="#0f172a">0,4307</text>
+<text x="650" y="227" font-size="14" text-anchor="middle" fill="#0f172a">0,6794</text>
+<text x="710" y="149" font-size="14" text-anchor="middle" fill="#0f172a">0,9385</text>
+<text x="810" y="131" font-size="14" text-anchor="middle" fill="#0f172a">0,9995</text>
+<text x="870" y="131" font-size="14" text-anchor="middle" fill="#0f172a">1,0000</text>
+<text x="200" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 1</text>
+<text x="360" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 5</text>
+<text x="520" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 10</text>
+<text x="680" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 15</text>
+<text x="840" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 25</text>
+<rect x="140" y="64" width="20" height="20" fill="#60a5fa"/>
+<text x="168" y="80" font-size="16" fill="#0f172a">probabilidad de Grover</text>
+<rect x="400" y="64" width="20" height="20" fill="#f59e0b"/>
+<text x="428" y="80" font-size="16" fill="#0f172a">cota (2k+1)² / N, tope 1</text>
+<text x="500" y="506" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con k consultas no se puede pasar de (2k+1)² / N: de ahí sale el orden raíz de N</text>
+<text x="500" y="534" font-size="16" text-anchor="middle" fill="#334155">Datos del laboratorio: N = 1024, una solución marcada</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Consultas para acertar con probabilidad dos tercios, aleatorio frente a cuántico</title>
+<desc>Barras horizontales por pares en escala logarítmica. Para N igual a 16, 64, 256, 1024 y 4096, un algoritmo aleatorio necesita 11, 43, 171, 683 y 2731 consultas para acertar con probabilidad de al menos dos tercios; el algoritmo cuántico necesita 2, 4, 8, 15 y 31.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Consultas para tener éxito con probabilidad de al menos 2/3</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#334155">Longitud proporcional al logaritmo del número de consultas</text>
+<line x1="230" y1="90" x2="230" y2="470" stroke="#0f172a" stroke-width="2"/>
+<text x="130" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 16</text>
+<text x="130" y="210" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 64</text>
+<text x="130" y="280" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 256</text>
+<text x="130" y="350" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 1024</text>
+<text x="130" y="420" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 4096</text>
+<rect x="232" y="108" width="135" height="22" fill="#94a3b8"/>
+<rect x="232" y="134" width="39" height="22" fill="#2563eb"/>
+<rect x="232" y="178" width="212" height="22" fill="#94a3b8"/>
+<rect x="232" y="204" width="78" height="22" fill="#2563eb"/>
+<rect x="232" y="248" width="290" height="22" fill="#94a3b8"/>
+<rect x="232" y="274" width="117" height="22" fill="#2563eb"/>
+<rect x="232" y="318" width="368" height="22" fill="#94a3b8"/>
+<rect x="232" y="344" width="153" height="22" fill="#2563eb"/>
+<rect x="232" y="388" width="447" height="22" fill="#94a3b8"/>
+<rect x="232" y="414" width="194" height="22" fill="#2563eb"/>
+<text x="377" y="125" font-size="16" fill="#0f172a">11</text>
+<text x="281" y="151" font-size="16" fill="#0f172a">2</text>
+<text x="454" y="195" font-size="16" fill="#0f172a">43</text>
+<text x="320" y="221" font-size="16" fill="#0f172a">4</text>
+<text x="532" y="265" font-size="16" fill="#0f172a">171</text>
+<text x="359" y="291" font-size="16" fill="#0f172a">8</text>
+<text x="610" y="335" font-size="16" fill="#0f172a">683</text>
+<text x="395" y="361" font-size="16" fill="#0f172a">15</text>
+<text x="689" y="405" font-size="16" fill="#0f172a">2731</text>
+<text x="436" y="431" font-size="16" fill="#0f172a">31</text>
+<rect x="790" y="110" width="22" height="22" fill="#94a3b8"/>
+<text x="822" y="128" font-size="16" fill="#0f172a">aleatorizado</text>
+<rect x="790" y="146" width="22" height="22" fill="#2563eb"/>
+<text x="822" y="164" font-size="16" fill="#0f172a">cuántico</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#334155">Una solución entre N. Aleatorizado: ⌈2N/3⌉. Cuántico: menor k con sen²((2k+1)θ) ≥ 2/3.</text>
+<text x="500" y="532" font-size="16" text-anchor="middle" fill="#334155">El cociente crece de 5,5 con N = 16 a 88,1 con N = 4096.</text>
+</svg>

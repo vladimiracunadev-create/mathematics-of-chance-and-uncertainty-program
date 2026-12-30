@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Puertas de la QFT frente al orden de operaciones de la FFT clásica</title>
+<desc>Para n igual a 4, 8, 12, 16 y 20 qubits se comparan las puertas de la QFT, 12, 40, 84, 144 y 220, con N por n, que es el orden de operaciones de la transformada rápida clásica: 64, 2048, 49152, 1048576 y 20971520. Las barras están en escala logarítmica, 90 píxeles por década.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Pocas puertas, pero la salida no se puede leer completa</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#334155">Escala logarítmica: cada 90 píxeles multiplican por 10</text>
+<line x1="200" y1="90" x2="200" y2="490" stroke="#334155" stroke-width="2"/>
+<text x="190" y="136" font-size="16" text-anchor="end" fill="#0f172a">n = 4</text>
+<rect x="200" y="104" width="97" height="24" fill="#15803d"/>
+<rect x="200" y="130" width="163" height="24" fill="#b45309"/>
+<text x="305" y="122" font-size="14" fill="#0f172a">12 puertas</text>
+<text x="371" y="148" font-size="14" fill="#0f172a">64</text>
+<text x="190" y="216" font-size="16" text-anchor="end" fill="#0f172a">n = 8</text>
+<rect x="200" y="184" width="144" height="24" fill="#15803d"/>
+<rect x="200" y="210" width="298" height="24" fill="#b45309"/>
+<text x="352" y="202" font-size="14" fill="#0f172a">40 puertas</text>
+<text x="506" y="228" font-size="14" fill="#0f172a">2048</text>
+<text x="190" y="296" font-size="16" text-anchor="end" fill="#0f172a">n = 12</text>
+<rect x="200" y="264" width="173" height="24" fill="#15803d"/>
+<rect x="200" y="290" width="422" height="24" fill="#b45309"/>
+<text x="381" y="282" font-size="14" fill="#0f172a">84 puertas</text>
+<text x="630" y="308" font-size="14" fill="#0f172a">49 152</text>
+<text x="190" y="376" font-size="16" text-anchor="end" fill="#0f172a">n = 16</text>
+<rect x="200" y="344" width="194" height="24" fill="#15803d"/>
+<rect x="200" y="370" width="542" height="24" fill="#b45309"/>
+<text x="402" y="362" font-size="14" fill="#0f172a">144 puertas</text>
+<text x="750" y="388" font-size="14" fill="#0f172a">1 048 576</text>
+<text x="190" y="456" font-size="16" text-anchor="end" fill="#0f172a">n = 20</text>
+<rect x="200" y="424" width="211" height="24" fill="#15803d"/>
+<rect x="200" y="450" width="659" height="24" fill="#b45309"/>
+<text x="419" y="442" font-size="14" fill="#0f172a">220 puertas</text>
+<text x="867" y="468" font-size="14" fill="#0f172a">20 971 520</text>
+<rect x="700" y="110" width="16" height="16" fill="#15803d"/>
+<text x="724" y="124" font-size="14" fill="#0f172a">puertas de la QFT</text>
+<rect x="700" y="136" width="16" height="16" fill="#b45309"/>
+<text x="724" y="150" font-size="14" fill="#0f172a">N por n (orden de la FFT)</text>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#0f172a">El ahorro es de puertas, no de lectura: medir da un solo y por ejecución</text>
+<text x="500" y="540" font-size="14" text-anchor="middle" fill="#334155">Las 2^n amplitudes de salida existen, pero no se pueden leer una a una</text>
+</svg>

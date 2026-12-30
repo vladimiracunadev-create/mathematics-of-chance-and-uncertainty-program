@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Bloques de la iteración de amplificación de amplitud</title>
+<desc>Diagrama de bloques de una iteración Q formada por cuatro etapas en orden: marcar los buenos con S sub chi, deshacer el algoritmo con A inversa, reflejar respecto del estado de ceros con S sub cero, y volver a aplicar A. Debajo, una nota indica que cada Q usa A dos veces y el oráculo una vez.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una iteración Q reutiliza el algoritmo A como pieza</text>
+<line x1="40" y1="200" x2="960" y2="200" stroke="#0f172a" stroke-width="3"/>
+<rect x="70" y="140" width="170" height="120" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="155" y="192" font-size="22" text-anchor="middle" fill="#78350f" font-weight="bold">S_χ</text>
+<text x="155" y="220" font-size="16" text-anchor="middle" fill="#78350f">marca los buenos</text>
+<text x="155" y="242" font-size="16" text-anchor="middle" fill="#78350f">(cambia el signo)</text>
+<rect x="290" y="140" width="170" height="120" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="375" y="192" font-size="22" text-anchor="middle" fill="#1e3a8a" font-weight="bold">A⁻¹</text>
+<text x="375" y="220" font-size="16" text-anchor="middle" fill="#1e3a8a">deshace el</text>
+<text x="375" y="242" font-size="16" text-anchor="middle" fill="#1e3a8a">algoritmo</text>
+<rect x="510" y="140" width="170" height="120" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="595" y="192" font-size="22" text-anchor="middle" fill="#78350f" font-weight="bold">S_0</text>
+<text x="595" y="220" font-size="16" text-anchor="middle" fill="#78350f">cambia el signo</text>
+<text x="595" y="242" font-size="16" text-anchor="middle" fill="#78350f">del estado de ceros</text>
+<rect x="730" y="140" width="170" height="120" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="815" y="192" font-size="22" text-anchor="middle" fill="#1e3a8a" font-weight="bold">A</text>
+<text x="815" y="220" font-size="16" text-anchor="middle" fill="#1e3a8a">vuelve a ejecutar</text>
+<text x="815" y="242" font-size="16" text-anchor="middle" fill="#1e3a8a">el algoritmo</text>
+<text x="500" y="114" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Q = −A S_0 A⁻¹ S_χ (se lee de derecha a izquierda; aquí, de izquierda a derecha)</text>
+<rect x="70" y="320" width="830" height="190" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="485" y="352" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué cuesta cada iteración</text>
+<text x="100" y="388" font-size="16" fill="#0f172a">1. Una aplicación del oráculo S_χ, que solo reconoce a los buenos.</text>
+<text x="100" y="418" font-size="16" fill="#0f172a">2. Dos usos del algoritmo: una vez al revés (A⁻¹) y una vez al derecho (A).</text>
+<text x="100" y="448" font-size="16" fill="#0f172a">3. Un reflejo S_0 sobre el estado de ceros, barato: una puerta controlada.</text>
+<text x="100" y="478" font-size="16" fill="#0f172a">Con k iteraciones, más la preparación inicial, se usa A un total de 2k + 1 veces.</text>
+</svg>

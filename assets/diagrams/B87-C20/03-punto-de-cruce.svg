@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Punto de cruce entre la búsqueda clásica y la de Grover según el costo relativo de cada paso</title>
+<desc>Cuatro barras en escala logarítmica con el tamaño N a partir del cual Grover gana si cada paso cuántico cuesta c veces un paso clásico. Con c igual a 1 el cruce está en 2,5; con c igual a 10, en 247; con c igual a mil, en 2,5 millones; con c igual a un millón, en 2,5 billones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Grover solo gana por encima de N* = (c·π/2)²</text>
+<text x="500" y="64" font-size="14" text-anchor="middle" fill="#334155">Escala logarítmica: 50 píxeles por década; c es cuánto más caro es un paso cuántico</text>
+<line x1="220" y1="90" x2="220" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="210" y="142" font-size="18" text-anchor="end" fill="#0f172a">c = 1</text>
+<rect x="220" y="116" width="20" height="40" fill="#2563eb"/>
+<text x="250" y="142" font-size="16" fill="#0f172a">N* ≈ 2,5</text>
+<text x="210" y="222" font-size="18" text-anchor="end" fill="#0f172a">c = 10</text>
+<rect x="220" y="196" width="120" height="40" fill="#2563eb"/>
+<text x="350" y="222" font-size="16" fill="#0f172a">N* ≈ 247</text>
+<text x="210" y="302" font-size="18" text-anchor="end" fill="#0f172a">c = 1 000</text>
+<rect x="220" y="276" width="320" height="40" fill="#2563eb"/>
+<text x="550" y="302" font-size="16" fill="#0f172a">N* ≈ 2,5 millones</text>
+<text x="210" y="382" font-size="18" text-anchor="end" fill="#0f172a">c = 10⁶</text>
+<rect x="220" y="356" width="620" height="40" fill="#2563eb"/>
+<text x="850" y="382" font-size="16" fill="#0f172a">≈ 2,5 · 10¹²</text>
+<text x="500" y="476" font-size="18" text-anchor="middle" fill="#0f172a">Por debajo de N* conviene el algoritmo clásico, aunque Grover tenga menos pasos</text>
+<text x="500" y="506" font-size="14" text-anchor="middle" fill="#334155">Modelo simplificado: N/2 pasos clásicos frente a c·(π/4)·√N pasos cuánticos, una solución</text>
+<text x="500" y="532" font-size="14" text-anchor="middle" fill="#334155">No incluye corrección de errores, que encarece mucho c, ni el costo de construir el oráculo</text>
+</svg>

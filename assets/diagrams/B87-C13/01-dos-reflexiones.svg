@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos reflexiones componen un giro: oráculo y difusión sobre el plano de Grover</title>
+<desc>Plano con el eje horizontal del estado s' (la mezcla de los elementos no marcados) y el eje vertical del estado w (la solución). El estado inicial s forma un ángulo theta con el eje horizontal, 14,48 grados para dieciséis elementos. El oráculo lo refleja respecto del eje horizontal y lo lleva a menos theta. La difusión lo refleja respecto de la dirección de s y lo lleva a tres theta, 43,43 grados. El resultado neto es un giro de dos theta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una iteración de Grover son dos reflexiones, es decir, un giro</text>
+<line x1="40" y1="420" x2="640" y2="420" stroke="#0f172a" stroke-width="2"/>
+<line x1="300" y1="530" x2="300" y2="100" stroke="#0f172a" stroke-width="2"/>
+<path d="M 600 420 A 300 300 0 0 0 300 120" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="650" y="426" font-size="16" fill="#0f172a" font-weight="bold">|s'⟩</text>
+<text x="312" y="108" font-size="16" fill="#0f172a" font-weight="bold">|w⟩</text>
+<line x1="300" y1="420" x2="590.5" y2="345" stroke="#1d4ed8" stroke-width="4"/>
+<line x1="300" y1="420" x2="590.5" y2="495" stroke="#b45309" stroke-width="4"/>
+<line x1="300" y1="420" x2="517.9" y2="213.8" stroke="#15803d" stroke-width="4"/>
+<circle cx="590.5" cy="345" r="6" fill="#1d4ed8"/>
+<circle cx="590.5" cy="495" r="6" fill="#b45309"/>
+<circle cx="517.9" cy="213.8" r="6" fill="#15803d"/>
+<text x="604" y="336" font-size="16" fill="#1d4ed8" font-weight="bold">s</text>
+<text x="604" y="508" font-size="16" fill="#b45309" font-weight="bold">O(s)</text>
+<text x="532" y="204" font-size="16" fill="#15803d" font-weight="bold">D(O(s))</text>
+<path d="M 450 420 A 150 150 0 0 0 445 380" fill="none" stroke="#1d4ed8" stroke-width="2"/>
+<text x="460" y="402" font-size="16" fill="#1d4ed8" font-weight="bold">θ</text>
+<text x="205" y="470" font-size="16" fill="#334155">eje del oráculo</text>
+<rect x="690" y="90" width="290" height="430" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="835" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Paso a paso (N = 16)</text>
+<text x="710" y="158" font-size="16" fill="#1d4ed8" font-weight="bold">1. Estado inicial s</text>
+<text x="710" y="182" font-size="16" fill="#0f172a">a θ = 14,48° del eje |s'⟩.</text>
+<text x="710" y="216" font-size="16" fill="#b45309" font-weight="bold">2. Oráculo O</text>
+<text x="710" y="240" font-size="16" fill="#0f172a">cambia el signo de |w⟩:</text>
+<text x="710" y="264" font-size="16" fill="#0f172a">refleja respecto de |s'⟩.</text>
+<text x="710" y="288" font-size="16" fill="#0f172a">Ángulo: −θ.</text>
+<text x="710" y="322" font-size="16" fill="#15803d" font-weight="bold">3. Difusión D</text>
+<text x="710" y="346" font-size="16" fill="#0f172a">refleja respecto de |s⟩.</text>
+<text x="710" y="370" font-size="16" fill="#0f172a">Ángulo: θ + (θ − (−θ))</text>
+<text x="710" y="394" font-size="16" fill="#0f172a">= 3θ = 43,43°.</text>
+<text x="710" y="428" font-size="16" fill="#0f172a" font-weight="bold">Neto: giro de 2θ = 28,96°</text>
+<text x="710" y="452" font-size="16" fill="#0f172a">por iteración, siempre en</text>
+<text x="710" y="476" font-size="16" fill="#0f172a">el mismo sentido y dentro</text>
+<text x="710" y="500" font-size="16" fill="#0f172a">del plano.</text>
+</svg>

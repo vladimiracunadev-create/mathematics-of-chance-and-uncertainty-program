@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de decisión: qué método de búsqueda usar según la estructura del problema</title>
+<desc>Árbol de decisión con tres preguntas. Primera: si los datos tienen orden, se usa la bisección con del orden de logaritmo de N consultas. Segunda: si se pueden indexar y se consultan muchas veces, se prepara un índice o una tabla de dispersión. Tercera: si la condición se puede resolver aprovechando su forma, se usa un método específico. Solo si ninguna estructura se puede explotar queda la búsqueda sin estructura, donde Grover da una mejora cuadrática y cuenta el costo del oráculo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Primero se busca la estructura, después se piensa en Grover</text>
+<rect x="60" y="70" width="330" height="70" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
+<text x="225" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Los datos tienen orden?</text>
+<text x="225" y="126" font-size="16" text-anchor="middle" fill="#0f172a">alfabético, numérico, jerárquico</text>
+<rect x="620" y="70" width="320" height="70" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="780" y="100" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Sí: bisección</text>
+<text x="780" y="126" font-size="16" text-anchor="middle" fill="#14532d">log2 de N consultas</text>
+<line x1="392" y1="105" x2="616" y2="105" stroke="#0f172a" stroke-width="3"/>
+<polygon points="618,105 606,98 606,112" fill="#0f172a"/>
+<text x="504" y="96" font-size="16" text-anchor="middle" fill="#0f172a">sí</text>
+<line x1="225" y1="142" x2="225" y2="180" stroke="#0f172a" stroke-width="3"/>
+<polygon points="225,182 218,170 232,170" fill="#0f172a"/>
+<text x="250" y="166" font-size="16" fill="#0f172a">no</text>
+<rect x="60" y="184" width="330" height="70" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
+<text x="225" y="214" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Se puede indexar y reutilizar?</text>
+<text x="225" y="240" font-size="16" text-anchor="middle" fill="#0f172a">muchas búsquedas, mismos datos</text>
+<rect x="620" y="184" width="320" height="70" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="780" y="214" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Sí: ordenar o dispersar</text>
+<text x="780" y="240" font-size="16" text-anchor="middle" fill="#14532d">se paga una vez, luego es barato</text>
+<line x1="392" y1="219" x2="616" y2="219" stroke="#0f172a" stroke-width="3"/>
+<polygon points="618,219 606,212 606,226" fill="#0f172a"/>
+<text x="504" y="210" font-size="16" text-anchor="middle" fill="#0f172a">sí</text>
+<line x1="225" y1="256" x2="225" y2="294" stroke="#0f172a" stroke-width="3"/>
+<polygon points="225,296 218,284 232,284" fill="#0f172a"/>
+<text x="250" y="280" font-size="16" fill="#0f172a">no</text>
+<rect x="60" y="298" width="330" height="70" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="3"/>
+<text x="225" y="328" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿La condición tiene forma?</text>
+<text x="225" y="354" font-size="16" text-anchor="middle" fill="#0f172a">ecuación, restricciones, estructura</text>
+<rect x="620" y="298" width="320" height="70" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="780" y="328" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Sí: método específico</text>
+<text x="780" y="354" font-size="16" text-anchor="middle" fill="#14532d">resolver, no probar candidatos</text>
+<line x1="392" y1="333" x2="616" y2="333" stroke="#0f172a" stroke-width="3"/>
+<polygon points="618,333 606,326 606,340" fill="#0f172a"/>
+<text x="504" y="324" font-size="16" text-anchor="middle" fill="#0f172a">sí</text>
+<line x1="225" y1="370" x2="225" y2="408" stroke="#0f172a" stroke-width="3"/>
+<polygon points="225,410 218,398 232,398" fill="#0f172a"/>
+<text x="250" y="394" font-size="16" fill="#0f172a">no</text>
+<rect x="60" y="412" width="880" height="120" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="500" y="446" font-size="20" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Búsqueda sin estructura aprovechable</text>
+<text x="500" y="476" font-size="16" text-anchor="middle" fill="#1e3a8a">Clásico: del orden de N verificaciones. Cuántico: del orden de raíz de N consultas,</text>
+<text x="500" y="502" font-size="16" text-anchor="middle" fill="#1e3a8a">más el costo de construir el oráculo, con un verificador compacto y sin carga de datos.</text>
+</svg>

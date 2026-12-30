@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de éxito de Grover con 64 elementos, de 0 a 12 iteraciones</title>
+<desc>Gráfico de barras con la probabilidad de medir la solución tras 0 a 12 iteraciones para 64 elementos: 0,016; 0,135; 0,344; 0,591; 0,816; 0,964; 0,997; 0,907; 0,718; 0,475; 0,238; 0,066 y 0,000. El máximo está en 6 iteraciones, resaltado en verde. Después la probabilidad baja hasta casi cero en 12 iteraciones, el doble del óptimo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La probabilidad sube, llega a su máximo y vuelve a bajar</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="100" y1="440" x2="100" y2="110" stroke="#0f172a" stroke-width="2"/>
+<text x="90" y="446" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="90" y="296" font-size="14" text-anchor="end" fill="#334155">0,5</text>
+<text x="90" y="146" font-size="14" text-anchor="end" fill="#334155">1,0</text>
+<line x1="100" y1="290" x2="940" y2="290" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="100" y1="140" x2="940" y2="140" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="120" y="435" width="50" height="5" fill="#94a3b8"/>
+<rect x="182" y="400" width="50" height="40" fill="#60a5fa"/>
+<rect x="244" y="337" width="50" height="103" fill="#60a5fa"/>
+<rect x="306" y="263" width="50" height="177" fill="#60a5fa"/>
+<rect x="368" y="195" width="50" height="245" fill="#60a5fa"/>
+<rect x="430" y="151" width="50" height="289" fill="#60a5fa"/>
+<rect x="492" y="141" width="50" height="299" fill="#16a34a"/>
+<rect x="554" y="168" width="50" height="272" fill="#60a5fa"/>
+<rect x="616" y="225" width="50" height="215" fill="#60a5fa"/>
+<rect x="678" y="297" width="50" height="143" fill="#60a5fa"/>
+<rect x="740" y="369" width="50" height="71" fill="#94a3b8"/>
+<rect x="802" y="420" width="50" height="20" fill="#94a3b8"/>
+<rect x="864" y="439" width="50" height="1" fill="#94a3b8"/>
+<text x="145" y="427" font-size="14" text-anchor="middle" fill="#0f172a">0,016</text>
+<text x="207" y="392" font-size="14" text-anchor="middle" fill="#0f172a">0,135</text>
+<text x="269" y="329" font-size="14" text-anchor="middle" fill="#0f172a">0,344</text>
+<text x="331" y="255" font-size="14" text-anchor="middle" fill="#0f172a">0,591</text>
+<text x="393" y="187" font-size="14" text-anchor="middle" fill="#0f172a">0,816</text>
+<text x="455" y="143" font-size="14" text-anchor="middle" fill="#0f172a">0,964</text>
+<text x="517" y="133" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">0,997</text>
+<text x="579" y="160" font-size="14" text-anchor="middle" fill="#0f172a">0,907</text>
+<text x="641" y="217" font-size="14" text-anchor="middle" fill="#0f172a">0,718</text>
+<text x="703" y="289" font-size="14" text-anchor="middle" fill="#0f172a">0,475</text>
+<text x="765" y="361" font-size="14" text-anchor="middle" fill="#0f172a">0,238</text>
+<text x="827" y="412" font-size="14" text-anchor="middle" fill="#0f172a">0,066</text>
+<text x="889" y="431" font-size="14" text-anchor="middle" fill="#0f172a">0,000</text>
+<text x="145" y="466" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="207" y="466" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<text x="269" y="466" font-size="14" text-anchor="middle" fill="#0f172a">2</text>
+<text x="331" y="466" font-size="14" text-anchor="middle" fill="#0f172a">3</text>
+<text x="393" y="466" font-size="14" text-anchor="middle" fill="#0f172a">4</text>
+<text x="455" y="466" font-size="14" text-anchor="middle" fill="#0f172a">5</text>
+<text x="517" y="466" font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">6</text>
+<text x="579" y="466" font-size="14" text-anchor="middle" fill="#0f172a">7</text>
+<text x="641" y="466" font-size="14" text-anchor="middle" fill="#0f172a">8</text>
+<text x="703" y="466" font-size="14" text-anchor="middle" fill="#0f172a">9</text>
+<text x="765" y="466" font-size="14" text-anchor="middle" fill="#0f172a">10</text>
+<text x="827" y="466" font-size="14" text-anchor="middle" fill="#0f172a">11</text>
+<text x="889" y="466" font-size="14" text-anchor="middle" fill="#0f172a">12</text>
+<text x="520" y="490" font-size="16" text-anchor="middle" fill="#0f172a">número de iteraciones k</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#15803d" font-weight="bold">k* = 6 es el óptimo; con k = 12, el doble, la probabilidad cae casi a cero</text>
+<text x="500" y="546" font-size="16" text-anchor="middle" fill="#334155">Datos: N = 64, una solución marcada; probabilidad = seno al cuadrado de (2k + 1) theta</text>
+</svg>

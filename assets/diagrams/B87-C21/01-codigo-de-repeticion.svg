@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Código de repetición de tres qubits con dos comprobaciones de paridad</title>
+<desc>Tres qubits físicos, q1, q2 y q3, forman un qubit lógico. Dos comprobaciones de paridad, entre q1 y q2 y entre q2 y q3, dan un síndrome de dos bits. Un error de bit en q2 produce el síndrome 1 1, y se corrige invirtiendo q2. Una tabla resume los cuatro síndromes y su corrección.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Tres qubits físicos hacen un qubit lógico (contra errores de bit)</text>
+<circle cx="200" cy="170" r="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="200" y="176" font-size="18" text-anchor="middle" fill="#0f172a">q1</text>
+<circle cx="400" cy="170" r="42" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<text x="400" y="176" font-size="18" text-anchor="middle" fill="#0f172a">q2</text>
+<circle cx="600" cy="170" r="42" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="600" y="176" font-size="18" text-anchor="middle" fill="#0f172a">q3</text>
+<text x="400" y="110" font-size="16" text-anchor="middle" fill="#b91c1c">error de bit</text>
+<rect x="270" y="290" width="60" height="44" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="300" y="318" font-size="16" text-anchor="middle" fill="#0f172a">c1</text>
+<rect x="470" y="290" width="60" height="44" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="318" font-size="16" text-anchor="middle" fill="#0f172a">c2</text>
+<line x1="215" y1="208" x2="285" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="385" y1="208" x2="315" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="415" y1="208" x2="485" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="585" y1="208" x2="515" y2="290" stroke="#334155" stroke-width="2"/>
+<text x="300" y="362" font-size="14" text-anchor="middle" fill="#0f172a">¿q1 = q2?</text>
+<text x="500" y="362" font-size="14" text-anchor="middle" fill="#0f172a">¿q2 = q3?</text>
+<text x="300" y="386" font-size="14" text-anchor="middle" fill="#b91c1c">distintos: 1</text>
+<text x="500" y="386" font-size="14" text-anchor="middle" fill="#b91c1c">distintos: 1</text>
+<text x="400" y="430" font-size="18" text-anchor="middle" fill="#0f172a">Síndrome (1, 1): el culpable es q2, se invierte</text>
+<rect x="680" y="100" width="290" height="250" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="825" y="130" font-size="16" text-anchor="middle" font-weight="bold" fill="#0f172a">Síndrome → corrección</text>
+<text x="700" y="170" font-size="16" fill="#0f172a">(0, 0)  →  nada</text>
+<text x="700" y="206" font-size="16" fill="#0f172a">(1, 0)  →  invertir q1</text>
+<text x="700" y="242" font-size="16" fill="#0f172a">(1, 1)  →  invertir q2</text>
+<text x="700" y="278" font-size="16" fill="#0f172a">(0, 1)  →  invertir q3</text>
+<text x="700" y="324" font-size="14" fill="#334155">se mide la paridad, no el qubit</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">Falla solo si se invierten dos o más qubits: error lógico 3p² − 2p³</text>
+<text x="500" y="518" font-size="14" text-anchor="middle" fill="#334155">No protege contra errores de fase: para eso hace falta un código más completo, como el de superficie</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Resultados posibles de una ejecución para n igual a 3 y s igual a 110</title>
+<desc>Ocho casillas, una por cada cadena y de tres bits. Solo 000, 001, 110 y 111 tienen probabilidad 0,25, porque son las que cumplen y·s igual a cero módulo 2. Las otras cuatro, 010, 011, 100 y 101, tienen probabilidad cero. Dos muestras independientes, 001 y 110, bastan para fijar s igual a 110.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Con s = 110 solo salen las y que cumplen y·s = 0 (mod 2)</text>
+<line x1="80" y1="360" x2="930" y2="360" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="160" width="70" height="200" fill="#2563eb" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="210" y="160" width="70" height="200" fill="#2563eb" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="320" y="358" width="70" height="2" fill="#dc2626"/>
+<rect x="430" y="358" width="70" height="2" fill="#dc2626"/>
+<rect x="540" y="358" width="70" height="2" fill="#dc2626"/>
+<rect x="650" y="358" width="70" height="2" fill="#dc2626"/>
+<rect x="760" y="160" width="70" height="200" fill="#2563eb" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="870" y="160" width="60" height="200" fill="#2563eb" stroke="#1d4ed8" stroke-width="2"/>
+<text x="135" y="150" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="245" y="150" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="355" y="346" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="465" y="346" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="575" y="346" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="685" y="346" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="795" y="150" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="900" y="150" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="135" y="388" font-size="18" text-anchor="middle" fill="#0f172a">000</text>
+<text x="245" y="388" font-size="18" text-anchor="middle" fill="#0f172a">001</text>
+<text x="355" y="388" font-size="18" text-anchor="middle" fill="#0f172a">010</text>
+<text x="465" y="388" font-size="18" text-anchor="middle" fill="#0f172a">011</text>
+<text x="575" y="388" font-size="18" text-anchor="middle" fill="#0f172a">100</text>
+<text x="685" y="388" font-size="18" text-anchor="middle" fill="#0f172a">101</text>
+<text x="795" y="388" font-size="18" text-anchor="middle" fill="#0f172a">110</text>
+<text x="900" y="388" font-size="18" text-anchor="middle" fill="#0f172a">111</text>
+<text x="135" y="414" font-size="14" text-anchor="middle" fill="#334155">y·s = 0</text>
+<text x="245" y="414" font-size="14" text-anchor="middle" fill="#334155">y·s = 0</text>
+<text x="355" y="414" font-size="14" text-anchor="middle" fill="#334155">y·s = 1</text>
+<text x="465" y="414" font-size="14" text-anchor="middle" fill="#334155">y·s = 1</text>
+<text x="575" y="414" font-size="14" text-anchor="middle" fill="#334155">y·s = 1</text>
+<text x="685" y="414" font-size="14" text-anchor="middle" fill="#334155">y·s = 1</text>
+<text x="795" y="414" font-size="14" text-anchor="middle" fill="#334155">y·s = 0</text>
+<text x="900" y="414" font-size="14" text-anchor="middle" fill="#334155">y·s = 0</text>
+<text x="500" y="90" font-size="18" text-anchor="middle" fill="#0f172a">Cada ejecución elige una de las cuatro cadenas azules con la misma probabilidad</text>
+<text x="500" y="468" font-size="18" text-anchor="middle" fill="#0f172a">Muestras 001 y 110: 001 da s₃ = 0; 110 da s₁ ⊕ s₂ = 0; con s ≠ 000 queda s = 110</text>
+<text x="500" y="500" font-size="14" text-anchor="middle" fill="#334155">La muestra 000 no aporta ecuación alguna; hay que descartarla y repetir</text>
+</svg>

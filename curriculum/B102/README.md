@@ -3,9 +3,9 @@
 
 # 📘 Bloque 102 — Legislación, impuestos y protección jurídica internacional
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2123 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2150 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2123-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2150-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -128,31 +128,31 @@ Las clases se numeran de forma consecutiva, de C01 a C38, en el mismo orden en q
 | [B102-C11 — América Latina: comparación normativa por país](B102-C11.md) | ✅ desarrollada | B96, B101 |
 | [B102-C12 — Asia y Oceanía: comparación normativa por país](B102-C12.md) | ✅ desarrollada | B96, B101 |
 | [B102-C13 — Tributación de intereses, dividendos y ganancias de capital](B102-C13.md) | ✅ desarrollada | B96, B101 |
-| [B102-C14 — Donaciones y regalos: obligaciones e impuestos](B102-C14.md) | 📝 ficha (por desarrollar) | B96, B101 |
+| [B102-C14 — Donaciones y regalos: obligaciones e impuestos](B102-C14.md) | ✅ desarrollada | B96, B101 |
 | [B102-C15 — Sucesión, herencias y testamentos](B102-C15.md) | ✅ desarrollada | B96, B101 |
 | [B102-C16 — Regímenes matrimoniales y derechos de terceros](B102-C16.md) | ✅ desarrollada | B96, B101 |
 | [B102-C17 — Persona natural, sociedades y estructuras patrimoniales lícitas](B102-C17.md) | ✅ desarrollada | B96, B101 |
 | [B102-C18 — Reportes internacionales CRS, FATCA y CARF según aplicabilidad](B102-C18.md) | ✅ desarrollada | B96, B101 |
 | [B102-C19 — Documentación, auditoría tributaria y plazos de conservación](B102-C19.md) | ✅ desarrollada | B96, B101 |
 | [B102-C20 — Matriz jurídica comparada y revisión profesional](B102-C20.md) | ✅ desarrollada | B96, B101 |
-| [B102-C21 — Jerarquía y vigencia de normas tributarias](B102-C21.md) | 📝 ficha (por desarrollar) | B96, B101 |
+| [B102-C21 — Jerarquía y vigencia de normas tributarias](B102-C21.md) | ✅ desarrollada | B96, B101 |
 | [B102-C22 — Diferencia entre impuesto único, retención y declaración](B102-C22.md) | ✅ desarrollada | B96, B101 |
 | [B102-C23 — Premios compartidos y atribución fiscal](B102-C23.md) | ✅ desarrollada | B96, B101 |
 | [B102-C24 — Premios en especie, valoración y liquidez fiscal](B102-C24.md) | ✅ desarrollada | B96, B101 |
 | [B102-C25 — Convenios tributarios y crédito por impuestos extranjeros](B102-C25.md) | ✅ desarrollada | B96, B101 |
-| [B102-C26 — Residencia múltiple y cambio de residencia](B102-C26.md) | 📝 ficha (por desarrollar) | B96, B101 |
-| [B102-C27 — Chile: tributación de donaciones y herencias](B102-C27.md) | 📝 ficha (por desarrollar) | B96, B101 |
-| [B102-C28 — Chile: documentación de inversiones y ganancias](B102-C28.md) | 📝 ficha (por desarrollar) | B96, B101 |
+| [B102-C26 — Residencia múltiple y cambio de residencia](B102-C26.md) | ✅ desarrollada | B96, B101 |
+| [B102-C27 — Chile: tributación de donaciones y herencias](B102-C27.md) | ✅ desarrollada | B96, B101 |
+| [B102-C28 — Chile: documentación de inversiones y ganancias](B102-C28.md) | ✅ desarrollada | B96, B101 |
 | [B102-C29 — Estados Unidos: diferencias estatales y no residentes](B102-C29.md) | ✅ desarrollada | B96, B101 |
 | [B102-C30 — Canadá y Australia: comparar tratamiento de premio y rentas posteriores](B102-C30.md) | ✅ desarrollada | B96, B101 |
 | [B102-C31 — España: premios sujetos a regímenes especiales](B102-C31.md) | ✅ desarrollada | B96, B101 |
-| [B102-C32 — Alemania, Francia y Portugal: fuentes oficiales comparadas](B102-C32.md) | 📝 ficha (por desarrollar) | B96, B101 |
-| [B102-C33 — América Latina: modelos nacionales y subnacionales](B102-C33.md) | 📝 ficha (por desarrollar) | B96, B101 |
-| [B102-C34 — Sucesiones internacionales y ley aplicable](B102-C34.md) | 📝 ficha (por desarrollar) | B96, B101 |
+| [B102-C32 — Alemania, Francia y Portugal: fuentes oficiales comparadas](B102-C32.md) | ✅ desarrollada | B96, B101 |
+| [B102-C33 — América Latina: modelos nacionales y subnacionales](B102-C33.md) | ✅ desarrollada | B96, B101 |
+| [B102-C34 — Sucesiones internacionales y ley aplicable](B102-C34.md) | ✅ desarrollada | B96, B101 |
 | [B102-C35 — Beneficiarios efectivos y estructuras lícitas](B102-C35.md) | ✅ desarrollada | B96, B101 |
 | [B102-C36 — Prevención de evasión y declaraciones incorrectas](B102-C36.md) | ✅ desarrollada | B96, B101 |
-| [B102-C37 — Controversias, reclamaciones y asistencia profesional](B102-C37.md) | 📝 ficha (por desarrollar) | B96, B101 |
-| [B102-C38 — Simulador de impuestos parametrizado por vigencia y supuestos](B102-C38.md) | 📝 ficha (por desarrollar) | B96, B101 |
+| [B102-C37 — Controversias, reclamaciones y asistencia profesional](B102-C37.md) | ✅ desarrollada | B96, B101 |
+| [B102-C38 — Simulador de impuestos parametrizado por vigencia y supuestos](B102-C38.md) | ✅ desarrollada | B96, B101 |
 <!-- clases:fin -->
 
 ## Clase por clase

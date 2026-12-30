@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Presupuesto de puertas de una búsqueda de Grover con veinte qubits</title>
+<desc>Cadena de cuatro cajas: 804 iteraciones, 59.496 puertas Toffoli, 892.440 puertas elementales con quince por Toffoli, y una probabilidad de éxito sin corrección de errores del orden de diez elevado a menos 387,8 si cada puerta falla con probabilidad 0,001. Se necesita una tasa de error por puerta de unos 7,77 por diez elevado a menos 7 para superar el 50 % de éxito.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una búsqueda de 2^20 elementos, convertida en puertas</text>
+<rect x="30" y="100" width="205" height="170" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="132" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Iteraciones</text>
+<text x="132" y="190" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">804</text>
+<text x="132" y="230" font-size="16" text-anchor="middle" fill="#334155">(π/4)·√N</text>
+<rect x="270" y="100" width="205" height="170" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="372" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Puertas Toffoli</text>
+<text x="372" y="190" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">59.496</text>
+<text x="372" y="230" font-size="16" text-anchor="middle" fill="#334155">74 por iteración</text>
+<rect x="510" y="100" width="205" height="170" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="612" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Puertas elementales</text>
+<text x="612" y="190" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">892.440</text>
+<text x="612" y="230" font-size="16" text-anchor="middle" fill="#334155">15 por Toffoli</text>
+<rect x="750" y="100" width="220" height="170" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="860" y="140" font-size="16" text-anchor="middle" fill="#0f172a">Éxito sin corrección</text>
+<text x="860" y="190" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">10^-387,8</text>
+<text x="860" y="230" font-size="16" text-anchor="middle" fill="#334155">con p = 0,001</text>
+<line x1="235" y1="185" x2="268" y2="185" stroke="#0f172a" stroke-width="3"/>
+<line x1="475" y1="185" x2="508" y2="185" stroke="#0f172a" stroke-width="3"/>
+<line x1="715" y1="185" x2="748" y2="185" stroke="#0f172a" stroke-width="3"/>
+<rect x="130" y="320" width="740" height="150" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="500" y="360" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Qué tasa de error por puerta se necesita?</text>
+<text x="500" y="398" font-size="16" text-anchor="middle" fill="#1e293b">Para superar el 50 % de éxito sin corrección: p menor que 7,77·10^-7</text>
+<text x="500" y="428" font-size="16" text-anchor="middle" fill="#1e293b">Con p = 10^-6 el éxito es del orden de 0,4 (10^-0,4)</text>
+<text x="500" y="458" font-size="16" text-anchor="middle" fill="#1e293b">Cada puerta que se añade al circuito baja esa cifra.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">El factor 15 por Toffoli es la descomposición habitual de libro de texto; cambia con el hardware.</text>
+</svg>

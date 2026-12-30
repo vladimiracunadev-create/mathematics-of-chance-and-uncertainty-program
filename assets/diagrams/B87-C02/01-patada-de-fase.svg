@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Oráculo de bit con ancilla en menos y patada de fase</title>
+<desc>Circuito con un registro de entrada x y un qubit auxiliar preparado en el estado menos. Una caja U sub f actúa sobre ambos. A la salida el registro x lleva el signo menos uno elevado a f de x y el qubit auxiliar queda sin cambio. Un panel a la derecha resume el cálculo para f de x igual a cero y igual a uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un oráculo de bit se convierte en oráculo de fase</text>
+<line x1="70" y1="190" x2="560" y2="190" stroke="#0f172a" stroke-width="3"/>
+<line x1="70" y1="330" x2="560" y2="330" stroke="#0f172a" stroke-width="3"/>
+<rect x="250" y="140" width="120" height="240" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="310" y="262" font-size="26" text-anchor="middle" fill="#1e3a8a" font-weight="bold">U_f</text>
+<text x="310" y="292" font-size="16" text-anchor="middle" fill="#1e3a8a">y se cambia</text>
+<text x="310" y="314" font-size="16" text-anchor="middle" fill="#1e3a8a">por y ⊕ f(x)</text>
+<text x="70" y="170" font-size="18" fill="#0f172a" font-weight="bold">|x⟩</text>
+<text x="70" y="310" font-size="18" fill="#0f172a" font-weight="bold">|−⟩</text>
+<text x="565" y="170" font-size="18" fill="#0f172a" font-weight="bold">(−1)^f(x) |x⟩</text>
+<text x="565" y="310" font-size="18" fill="#0f172a" font-weight="bold">|−⟩</text>
+<text x="160" y="226" font-size="16" text-anchor="middle" fill="#334155">registro de</text>
+<text x="160" y="248" font-size="16" text-anchor="middle" fill="#334155">n qubits</text>
+<text x="160" y="366" font-size="16" text-anchor="middle" fill="#334155">qubit auxiliar</text>
+<text x="160" y="388" font-size="16" text-anchor="middle" fill="#334155">(ancilla)</text>
+<rect x="70" y="430" width="860" height="100" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="462" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué funciona</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Si f(x) = 0, la ancilla no cambia. Si f(x) = 1, |0⟩ y |1⟩ se intercambian y |−⟩ pasa a −|−⟩.</text>
+<text x="500" y="516" font-size="16" text-anchor="middle" fill="#0f172a">El signo no se queda en la ancilla: se atribuye al registro x, y la ancilla vuelve limpia.</text>
+<rect x="700" y="130" width="250" height="230" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="825" y="160" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Con |−⟩ = (|0⟩ − |1⟩)/√2</text>
+<text x="715" y="200" font-size="16" fill="#0f172a">f(x) = 0: |x⟩|−⟩ queda igual</text>
+<text x="715" y="232" font-size="16" fill="#0f172a">f(x) = 1: |x⟩|−⟩ pasa a</text>
+<text x="715" y="258" font-size="16" fill="#0f172a">   −|x⟩|−⟩</text>
+<text x="715" y="300" font-size="16" fill="#0f172a">En ambos casos: factor</text>
+<text x="715" y="326" font-size="16" fill="#0f172a">(−1)^f(x) delante de |x⟩.</text>
+</svg>

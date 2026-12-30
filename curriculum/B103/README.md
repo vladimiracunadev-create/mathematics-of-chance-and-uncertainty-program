@@ -3,9 +3,9 @@
 
 # 📘 Bloque 103 — Banca nacional, internacional y gestión financiera
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2123 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2150 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2123-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2150-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -118,38 +118,38 @@ A la izquierda hay una sola columna: una parte verde, cubierta hasta el tope, y 
 |---|---|---|
 | [B103-C01 — Qué es un depósito y qué es un activo custodiado](B103-C01.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C02 — Cuentas corrientes, vista y ahorro](B103-C02.md) | ✅ desarrollada | B01, B63, B101 |
-| [B103-C03 — Depósitos a plazo y certificados de depósito](B103-C03.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C04 — Garantía estatal y cobertura según producto y titular](B103-C04.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C05 — Riesgo de concentración bancaria](B103-C05.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C06 — Banca privada y servicios de gestión patrimonial](B103-C06.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C07 — Debida diligencia KYC y prevención de lavado AML](B103-C07.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C08 — Origen de fondos, trazabilidad y comprobantes](B103-C08.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C09 — Transferencias nacionales, límites y autorización](B103-C09.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C10 — Transferencias internacionales, SWIFT y costos](B103-C10.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C11 — Divisas, spread cambiario y riesgo de moneda](B103-C11.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C12 — UF, inflación y poder adquisitivo](B103-C12.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
+| [B103-C03 — Depósitos a plazo y certificados de depósito](B103-C03.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C04 — Garantía estatal y cobertura según producto y titular](B103-C04.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C05 — Riesgo de concentración bancaria](B103-C05.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C06 — Banca privada y servicios de gestión patrimonial](B103-C06.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C07 — Debida diligencia KYC y prevención de lavado AML](B103-C07.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C08 — Origen de fondos, trazabilidad y comprobantes](B103-C08.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C09 — Transferencias nacionales, límites y autorización](B103-C09.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C10 — Transferencias internacionales, SWIFT y costos](B103-C10.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C11 — Divisas, spread cambiario y riesgo de moneda](B103-C11.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C12 — UF, inflación y poder adquisitivo](B103-C12.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C13 — Bancos corresponsales y tiempos de liquidación](B103-C13.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
 | [B103-C14 — Cuentas en el extranjero y obligaciones de reporte](B103-C14.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C15 — Riesgo de contraparte e insolvencia bancaria](B103-C15.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C16 — Conciliación y control de movimientos](B103-C16.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C17 — Tarifas bancarias y costos totales](B103-C17.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C18 — Mandatos, poderes y límites de autorización](B103-C18.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C19 — Liquidez, presupuesto y compromisos familiares](B103-C19.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C20 — Plan bancario documentado bajo escenarios adversos](B103-C20.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C21 — Balance bancario y creación de dinero](B103-C21.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C22 — Depósitos frente a fondos de inversión y custodia segregada](B103-C22.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C23 — Garantía de depósitos en Chile: productos, titulares y condiciones](B103-C23.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C24 — Garantías de depósitos extranjeras y diferencias de cobertura](B103-C24.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C25 — Resolución bancaria y prelación de acreedores](B103-C25.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C26 — Riesgo sistémico y contagio financiero](B103-C26.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C27 — Concentración por entidad y grupo económico](B103-C27.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C28 — Banca privada frente a asesoría independiente](B103-C28.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C29 — Verificación de bancos e intermediarios regulados](B103-C29.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C30 — Banca digital y fintech: derechos y riesgos](B103-C30.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C31 — Costos de conversión y transferencias](B103-C31.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C32 — Controles de doble autorización](B103-C32.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C33 — Prevención de errores y fraude en transferencias](B103-C33.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
-| [B103-C34 — Auditoría de estados de cuenta](B103-C34.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
+| [B103-C15 — Riesgo de contraparte e insolvencia bancaria](B103-C15.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C16 — Conciliación y control de movimientos](B103-C16.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C17 — Tarifas bancarias y costos totales](B103-C17.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C18 — Mandatos, poderes y límites de autorización](B103-C18.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C19 — Liquidez, presupuesto y compromisos familiares](B103-C19.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C20 — Plan bancario documentado bajo escenarios adversos](B103-C20.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C21 — Balance bancario y creación de dinero](B103-C21.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C22 — Depósitos frente a fondos de inversión y custodia segregada](B103-C22.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C23 — Garantía de depósitos en Chile: productos, titulares y condiciones](B103-C23.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C24 — Garantías de depósitos extranjeras y diferencias de cobertura](B103-C24.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C25 — Resolución bancaria y prelación de acreedores](B103-C25.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C26 — Riesgo sistémico y contagio financiero](B103-C26.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C27 — Concentración por entidad y grupo económico](B103-C27.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C28 — Banca privada frente a asesoría independiente](B103-C28.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C29 — Verificación de bancos e intermediarios regulados](B103-C29.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C30 — Banca digital y fintech: derechos y riesgos](B103-C30.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C31 — Costos de conversión y transferencias](B103-C31.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C32 — Controles de doble autorización](B103-C32.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C33 — Prevención de errores y fraude en transferencias](B103-C33.md) | ✅ desarrollada | B01, B63, B101 |
+| [B103-C34 — Auditoría de estados de cuenta](B103-C34.md) | ✅ desarrollada | B01, B63, B101 |
 | [B103-C35 — Riesgo de inflación y moneda en reservas](B103-C35.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
 | [B103-C36 — Plan de contingencia ante caída de servicios](B103-C36.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |
 | [B103-C37 — Comparación documental de productos y comisiones](B103-C37.md) | 📝 ficha (por desarrollar) | B01, B63, B101 |

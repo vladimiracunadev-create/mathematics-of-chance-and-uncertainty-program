@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Consultas clásicas y cuánticas en cuatro problemas con N igual a 2 elevado a 20</title>
+<desc>Tabla con cuatro filas. Búsqueda no estructurada: unas 524288 consultas clásicas y 804 iteraciones de Grover, ventaja cuadrática. Deutsch-Jozsa frente a un algoritmo aleatorio: 21 consultas y 1, ventaja constante. Bernstein-Vazirani: 20 consultas y 1, ventaja lineal. Simon: más de 1206 consultas clásicas con 50 por ciento de acierto y unas 20 ejecuciones cuánticas, ventaja exponencial relativa a un oráculo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuatro problemas, cuatro tipos de ventaja (n = 20)</text>
+<rect x="30" y="70" width="940" height="52" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+<text x="50" y="102" font-size="18" font-weight="bold" fill="#0f172a">Problema</text>
+<text x="400" y="102" font-size="18" font-weight="bold" fill="#0f172a">Clásico</text>
+<text x="620" y="102" font-size="18" font-weight="bold" fill="#0f172a">Cuántico</text>
+<text x="780" y="102" font-size="18" font-weight="bold" fill="#0f172a">Tipo de ventaja</text>
+<rect x="30" y="122" width="940" height="88" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="50" y="160" font-size="18" fill="#0f172a">Búsqueda sin estructura</text>
+<text x="50" y="186" font-size="14" fill="#334155">una solución entre N = 2²⁰</text>
+<text x="400" y="170" font-size="16" fill="#0f172a">≈ 524 288</text>
+<text x="620" y="170" font-size="16" fill="#0f172a">≈ 804</text>
+<text x="780" y="160" font-size="16" fill="#0f172a">cuadrática,</text>
+<text x="780" y="184" font-size="16" fill="#0f172a">demostrada óptima</text>
+<rect x="30" y="210" width="940" height="88" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<text x="50" y="248" font-size="18" fill="#0f172a">Deutsch-Jozsa</text>
+<text x="50" y="274" font-size="14" fill="#334155">frente a un algoritmo aleatorio</text>
+<text x="400" y="258" font-size="16" fill="#0f172a">21 (error &lt; 1e-6)</text>
+<text x="620" y="258" font-size="16" fill="#0f172a">1</text>
+<text x="780" y="248" font-size="16" fill="#0f172a">constante;</text>
+<text x="780" y="272" font-size="16" fill="#0f172a">frente al determinista</text>
+<text x="780" y="292" font-size="14" fill="#334155">524 289 a 1</text>
+<rect x="30" y="298" width="940" height="88" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<text x="50" y="336" font-size="18" fill="#0f172a">Bernstein-Vazirani</text>
+<text x="50" y="362" font-size="14" fill="#334155">hallar una cadena secreta de n bits</text>
+<text x="400" y="346" font-size="16" fill="#0f172a">20</text>
+<text x="620" y="346" font-size="16" fill="#0f172a">1</text>
+<text x="780" y="346" font-size="16" fill="#0f172a">lineal (n a 1)</text>
+<rect x="30" y="386" width="940" height="88" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<text x="50" y="424" font-size="18" fill="#0f172a">Simon</text>
+<text x="50" y="450" font-size="14" fill="#334155">hallar el periodo oculto</text>
+<text x="400" y="424" font-size="16" fill="#0f172a">≥ 1 206</text>
+<text x="400" y="446" font-size="14" fill="#334155">(50 % de acierto)</text>
+<text x="620" y="434" font-size="16" fill="#0f172a">≈ 20</text>
+<text x="780" y="424" font-size="16" fill="#0f172a">exponencial,</text>
+<text x="780" y="446" font-size="16" fill="#0f172a">relativa a un oráculo</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Contar consultas no es contar tiempo: falta el costo de construir cada oráculo</text>
+<text x="500" y="536" font-size="14" text-anchor="middle" fill="#334155">Cifras de los laboratorios de las clases de Grover, Deutsch-Jozsa y Simon</text>
+</svg>

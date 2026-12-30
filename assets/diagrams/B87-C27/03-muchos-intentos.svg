@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Con muchos predictores sin información, alguno parece acertar</title>
+<desc>Barras con la probabilidad de que al menos un predictor sin información acierte 550 o más de 1000 lanzamientos: 0,0009 con un predictor, 0,0829 con cien y 0,5792 con mil. El mejor de mil predictores aleatorios llegó a 0,545 en entrenamiento y a 0,496 en datos nuevos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Probar muchas reglas fabrica aciertos que no existen</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#334155">Probabilidad de que al menos un predictor sin información acierte 550 de 1000 o más</text>
+<line x1="100" y1="420" x2="560" y2="420" stroke="#0f172a" stroke-width="2"/>
+<line x1="100" y1="420" x2="100" y2="110" stroke="#0f172a" stroke-width="2"/>
+<text x="90" y="426" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="90" y="270" font-size="14" text-anchor="end" fill="#334155">0,5</text>
+<text x="90" y="126" font-size="14" text-anchor="end" fill="#334155">1,0</text>
+<line x1="100" y1="274" x2="560" y2="274" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="130" y="418" width="80" height="2" fill="#2563eb"/>
+<rect x="260" y="395" width="80" height="25" fill="#d97706"/>
+<rect x="390" y="246" width="80" height="174" fill="#dc2626"/>
+<text x="170" y="408" font-size="16" text-anchor="middle" fill="#0f172a">0,0009</text>
+<text x="300" y="385" font-size="16" text-anchor="middle" fill="#0f172a">0,0829</text>
+<text x="430" y="238" font-size="16" text-anchor="middle" fill="#0f172a">0,5792</text>
+<text x="170" y="450" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">K = 1</text>
+<text x="300" y="450" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">K = 100</text>
+<text x="430" y="450" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">K = 1000</text>
+<rect x="610" y="150" width="350" height="250" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<text x="785" y="188" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">El mejor de 1000 al azar</text>
+<text x="785" y="232" font-size="16" text-anchor="middle" fill="#1e293b">Entrenamiento: 0,545</text>
+<text x="785" y="268" font-size="16" text-anchor="middle" fill="#1e293b">Datos nuevos: 0,496</text>
+<text x="785" y="318" font-size="16" text-anchor="middle" fill="#334155">El acierto era un premio al</text>
+<text x="785" y="344" font-size="16" text-anchor="middle" fill="#334155">mejor de mil intentos,</text>
+<text x="785" y="370" font-size="16" text-anchor="middle" fill="#334155">no una capacidad de predecir</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#334155">Corregir por comparaciones múltiples y validar siempre con datos que no se usaron para elegir.</text>
+<text x="500" y="531" font-size="16" text-anchor="middle" fill="#334155">Ninguna estrategia cambia la probabilidad de un sorteo aleatorio.</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Memoria necesaria para simular qubits con un vector de estado completo</title>
+<desc>Barras horizontales en escala logarítmica con la memoria de un simulador de vector completo, a 16 bytes por amplitud: 0,0156 GiB con 20 qubits, 16 GiB con 30, unos 16.384 GiB con 40 y unos 16.777.216 GiB con 50.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada qubit duplica la memoria del simulador completo</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#334155">16 bytes por amplitud compleja; escala logarítmica en GiB</text>
+<rect x="100" y="100" width="17" height="48" fill="#2563eb"/>
+<text x="130" y="130" font-size="16" fill="#0f172a">n = 20: 0,0156 GiB (16 MiB)</text>
+<rect x="100" y="180" width="288" height="48" fill="#16a34a"/>
+<text x="400" y="210" font-size="16" fill="#0f172a">n = 30: 16 GiB</text>
+<rect x="100" y="260" width="559" height="48" fill="#d97706"/>
+<text x="110" y="290" font-size="16" fill="#0f172a">n = 40: unos 16.384 GiB (16 TiB)</text>
+<rect x="100" y="340" width="830" height="48" fill="#dc2626"/>
+<text x="110" y="370" font-size="16" fill="#ffffff">n = 50: unos 16.777.216 GiB (16 PiB)</text>
+<line x1="100" y1="420" x2="940" y2="420" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="446" font-size="14" text-anchor="middle" fill="#334155">0,01</text>
+<text x="280" y="446" font-size="14" text-anchor="middle" fill="#334155">1</text>
+<text x="460" y="446" font-size="14" text-anchor="middle" fill="#334155">100</text>
+<text x="640" y="446" font-size="14" text-anchor="middle" fill="#334155">10.000</text>
+<text x="820" y="446" font-size="14" text-anchor="middle" fill="#334155">1.000.000</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Veinte qubits caben en un teléfono; cincuenta, en ningún centro de datos.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#334155">Es el costo de guardar todas las amplitudes; hay circuitos que no lo necesitan.</text>
+</svg>

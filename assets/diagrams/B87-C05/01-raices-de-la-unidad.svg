@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Raíces octavas de la unidad, base de la transformada de Fourier para N igual a 8</title>
+<desc>Círculo unitario con los ocho puntos omega a la k, con k de 0 a 7, separados 45 grados. El punto omega a la cero vale 1, omega al cuadrado vale i, omega a la cuatro vale menos 1 y omega a la seis vale menos i. Un panel a la derecha define cada entrada de la matriz de la transformada como omega elevada a j por k, dividida entre la raíz de 8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La matriz de Fourier está hecha de ocho giros iguales</text>
+<circle cx="300" cy="300" r="200" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<line x1="80" y1="300" x2="520" y2="300" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="300" y1="80" x2="300" y2="520" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="300" y1="300" x2="500" y2="300" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="300" x2="441" y2="159" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="300" x2="300" y2="100" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="300" x2="159" y2="159" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="300" x2="100" y2="300" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="300" x2="159" y2="441" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="300" x2="300" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="300" y1="300" x2="441" y2="441" stroke="#334155" stroke-width="2"/>
+<circle cx="500" cy="300" r="8" fill="#2563eb"/>
+<circle cx="441" cy="159" r="8" fill="#2563eb"/>
+<circle cx="300" cy="100" r="8" fill="#2563eb"/>
+<circle cx="159" cy="159" r="8" fill="#2563eb"/>
+<circle cx="100" cy="300" r="8" fill="#2563eb"/>
+<circle cx="159" cy="441" r="8" fill="#2563eb"/>
+<circle cx="300" cy="500" r="8" fill="#2563eb"/>
+<circle cx="441" cy="441" r="8" fill="#2563eb"/>
+<text x="515" y="296" font-size="16" fill="#0f172a" font-weight="bold">ω⁰ = 1</text>
+<text x="452" y="146" font-size="16" fill="#0f172a">ω¹</text>
+<text x="312" y="92" font-size="16" fill="#0f172a" font-weight="bold">ω² = i</text>
+<text x="118" y="146" font-size="16" fill="#0f172a">ω³</text>
+<text x="20" y="296" font-size="16" fill="#0f172a" font-weight="bold">ω⁴ = −1</text>
+<text x="118" y="466" font-size="16" fill="#0f172a">ω⁵</text>
+<text x="312" y="526" font-size="16" fill="#0f172a" font-weight="bold">ω⁶ = −i</text>
+<text x="452" y="466" font-size="16" fill="#0f172a">ω⁷</text>
+<rect x="590" y="110" width="380" height="380" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="780" y="144" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 8,  ω = e^(2πi/8)</text>
+<text x="610" y="190" font-size="16" fill="#0f172a">Entrada de la matriz:</text>
+<text x="610" y="222" font-size="18" fill="#1d4ed8" font-weight="bold">F[k][j] = ω^(j·k) / √8</text>
+<text x="610" y="268" font-size="16" fill="#0f172a">Cada columna j es una onda:</text>
+<text x="610" y="298" font-size="16" fill="#0f172a">j = 1 da una vuelta completa,</text>
+<text x="610" y="324" font-size="16" fill="#0f172a">j = 2 da dos vueltas,</text>
+<text x="610" y="350" font-size="16" fill="#0f172a">j = 3 salta de tres en tres puntos.</text>
+<text x="610" y="396" font-size="16" fill="#0f172a">Como ω⁸ = 1, los exponentes se</text>
+<text x="610" y="422" font-size="16" fill="#0f172a">cuentan módulo 8: ω¹⁰ = ω².</text>
+<text x="610" y="460" font-size="16" fill="#0f172a">Las columnas son ortogonales.</text>
+</svg>

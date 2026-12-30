@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres formas de codificar datos clásicos en qubits</title>
+<desc>Tres columnas comparan la codificación por base, por ángulos y por amplitudes: qué guarda cada una, cuántos qubits usa y cuánto cuesta cargarla para N datos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres maneras de meter números en qubits</text>
+<rect x="30" y="70" width="300" height="400" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="350" y="70" width="300" height="400" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<rect x="670" y="70" width="300" height="400" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+<text x="180" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Por base</text>
+<text x="500" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Por ángulos</text>
+<text x="820" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Por amplitudes</text>
+<text x="180" y="145" font-size="16" text-anchor="middle" fill="#1e293b">Un dato de n bits</text>
+<text x="180" y="168" font-size="16" text-anchor="middle" fill="#1e293b">es un estado de base</text>
+<text x="180" y="205" font-size="16" text-anchor="middle" fill="#1e293b">|1011&gt; guarda el 11</text>
+<text x="180" y="260" font-size="16" text-anchor="middle" fill="#334155" font-weight="bold">Qubits: n por dato</text>
+<text x="180" y="300" font-size="16" text-anchor="middle" fill="#334155" font-weight="bold">Carga: unas M puertas</text>
+<text x="180" y="323" font-size="16" text-anchor="middle" fill="#334155">para M datos en superposición</text>
+<text x="180" y="380" font-size="16" text-anchor="middle" fill="#1e293b">Sirve para: tablas</text>
+<text x="180" y="403" font-size="16" text-anchor="middle" fill="#1e293b">y búsqueda</text>
+<text x="500" y="145" font-size="16" text-anchor="middle" fill="#1e293b">Cada característica real</text>
+<text x="500" y="168" font-size="16" text-anchor="middle" fill="#1e293b">fija el ángulo de un qubit</text>
+<text x="500" y="205" font-size="16" text-anchor="middle" fill="#1e293b">cos(x/2)|0&gt; + sen(x/2)|1&gt;</text>
+<text x="500" y="260" font-size="16" text-anchor="middle" fill="#334155" font-weight="bold">Qubits: uno por característica</text>
+<text x="500" y="300" font-size="16" text-anchor="middle" fill="#334155" font-weight="bold">Carga: una rotación</text>
+<text x="500" y="323" font-size="16" text-anchor="middle" fill="#334155">por característica</text>
+<text x="500" y="380" font-size="16" text-anchor="middle" fill="#1e293b">Sirve para: modelos con</text>
+<text x="500" y="403" font-size="16" text-anchor="middle" fill="#1e293b">pocas características</text>
+<text x="820" y="145" font-size="16" text-anchor="middle" fill="#1e293b">N números son las N</text>
+<text x="820" y="168" font-size="16" text-anchor="middle" fill="#1e293b">amplitudes del estado</text>
+<text x="820" y="205" font-size="16" text-anchor="middle" fill="#1e293b">Normalizadas: suma = 1</text>
+<text x="820" y="260" font-size="16" text-anchor="middle" fill="#334155" font-weight="bold">Qubits: log2 de N</text>
+<text x="820" y="300" font-size="16" text-anchor="middle" fill="#334155" font-weight="bold">Carga: N-1 ángulos</text>
+<text x="820" y="323" font-size="16" text-anchor="middle" fill="#334155">en el caso general</text>
+<text x="820" y="380" font-size="16" text-anchor="middle" fill="#1e293b">Sirve para: álgebra lineal</text>
+<text x="820" y="403" font-size="16" text-anchor="middle" fill="#1e293b">si la carga es barata</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Pocos qubits no significan pocas puertas: la carga manda.</text>
+<text x="500" y="537" font-size="16" text-anchor="middle" fill="#334155">Cifras de esta clase: N = 2^20 exige 1.048.575 ángulos en el caso general.</text>
+</svg>

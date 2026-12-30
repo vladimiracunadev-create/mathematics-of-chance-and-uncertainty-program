@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Consultas esperadas clásicas frente a iteraciones de Grover en escala logarítmica</title>
+<desc>Barras horizontales por pares para cinco tamaños. Para N igual a 16, 64, 256, 1024 y 4096, las consultas clásicas esperadas son 8,5, 32,5, 128,5, 512,5 y 2048,5, y las iteraciones óptimas de Grover son 3, 6, 12, 25 y 50. La longitud de cada barra es proporcional al logaritmo decimal del número de consultas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una ventaja cuadrática, medida en consultas al oráculo</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#334155">Longitud de barra proporcional al logaritmo de las consultas (una división equivale a una potencia de diez)</text>
+<line x1="230" y1="90" x2="230" y2="470" stroke="#0f172a" stroke-width="2"/>
+<text x="130" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 16</text>
+<text x="130" y="210" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 64</text>
+<text x="130" y="280" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 256</text>
+<text x="130" y="350" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 1024</text>
+<text x="130" y="420" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">N = 4096</text>
+<rect x="232" y="108" width="140" height="22" fill="#94a3b8"/>
+<rect x="232" y="134" width="72" height="22" fill="#2563eb"/>
+<rect x="232" y="178" width="227" height="22" fill="#94a3b8"/>
+<rect x="232" y="204" width="117" height="22" fill="#2563eb"/>
+<rect x="232" y="248" width="317" height="22" fill="#94a3b8"/>
+<rect x="232" y="274" width="162" height="22" fill="#2563eb"/>
+<rect x="232" y="318" width="407" height="22" fill="#94a3b8"/>
+<rect x="232" y="344" width="210" height="22" fill="#2563eb"/>
+<rect x="232" y="388" width="497" height="22" fill="#94a3b8"/>
+<rect x="232" y="414" width="255" height="22" fill="#2563eb"/>
+<text x="380" y="125" font-size="16" fill="#0f172a">8,5</text>
+<text x="312" y="151" font-size="16" fill="#0f172a">3</text>
+<text x="467" y="195" font-size="16" fill="#0f172a">32,5</text>
+<text x="357" y="221" font-size="16" fill="#0f172a">6</text>
+<text x="557" y="265" font-size="16" fill="#0f172a">128,5</text>
+<text x="402" y="291" font-size="16" fill="#0f172a">12</text>
+<text x="647" y="335" font-size="16" fill="#0f172a">512,5</text>
+<text x="450" y="361" font-size="16" fill="#0f172a">25</text>
+<text x="737" y="405" font-size="16" fill="#0f172a">2048,5</text>
+<text x="495" y="431" font-size="16" fill="#0f172a">50</text>
+<rect x="790" y="110" width="22" height="22" fill="#94a3b8"/>
+<text x="822" y="128" font-size="16" fill="#0f172a">clásico</text>
+<rect x="790" y="146" width="22" height="22" fill="#2563eb"/>
+<text x="822" y="164" font-size="16" fill="#0f172a">Grover</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#334155">Cada cuadruplicación de N duplica las iteraciones de Grover y cuadruplica las consultas clásicas.</text>
+<text x="500" y="534" font-size="16" text-anchor="middle" fill="#334155">Se cuentan consultas al oráculo, no segundos ni puertas totales.</text>
+</svg>

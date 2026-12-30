@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Argumento híbrido: la distancia entre la ejecución con solución y sin solución crece despacio</title>
+<desc>Gráfico de dos curvas para N igual a 16 con k de 0 a 5 consultas. La cota de la teoría, 2k entre raíz de N, es una recta con valores 0, 0,5, 1, 1,5, 2 y 2,5. La distancia real tras k iteraciones de Grover es 0, 0,5, 0,9682, 1,375, 1,6944 y 1,9062, siempre por debajo de la recta. Una distancia de raíz de 2, cerca de 1,41, corresponde a estados ortogonales, perfectamente distinguibles.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada consulta separa los dos mundos solo un poco</text>
+<line x1="110" y1="450" x2="900" y2="450" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="450" x2="110" y2="70" stroke="#0f172a" stroke-width="2"/>
+<text x="102" y="456" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="102" y="306" font-size="14" text-anchor="end" fill="#334155">1,0</text>
+<text x="102" y="156" font-size="14" text-anchor="end" fill="#334155">2,0</text>
+<line x1="110" y1="300" x2="900" y2="300" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="150" x2="900" y2="150" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="240" x2="900" y2="240" stroke="#dc2626" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="896" y="232" font-size="14" text-anchor="end" fill="#b91c1c">√2 ≈ 1,41: estados ortogonales</text>
+<polyline points="150,450 290,375 430,300 570,225 710,150 850,75" fill="none" stroke="#94a3b8" stroke-width="4"/>
+<polyline points="150,450 290,375 430,304.8 570,243.8 710,195.8 850,164.1" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="150" cy="450" r="6" fill="#2563eb"/><circle cx="290" cy="375" r="6" fill="#2563eb"/><circle cx="430" cy="304.8" r="6" fill="#2563eb"/><circle cx="570" cy="243.8" r="6" fill="#2563eb"/><circle cx="710" cy="195.8" r="6" fill="#2563eb"/><circle cx="850" cy="164.1" r="6" fill="#2563eb"/>
+<circle cx="290" cy="375" r="6" fill="#64748b"/><circle cx="430" cy="300" r="6" fill="#64748b"/><circle cx="570" cy="225" r="6" fill="#64748b"/><circle cx="710" cy="150" r="6" fill="#64748b"/><circle cx="850" cy="75" r="6" fill="#64748b"/>
+<text x="150" y="476" font-size="16" text-anchor="middle" fill="#0f172a">k = 0</text>
+<text x="290" y="476" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="430" y="476" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<text x="570" y="476" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<text x="710" y="476" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<text x="850" y="476" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="150" y="96" width="22" height="22" fill="#94a3b8"/>
+<text x="180" y="114" font-size="16" fill="#0f172a">cota 2k/√N</text>
+<rect x="150" y="128" width="22" height="22" fill="#2563eb"/>
+<text x="180" y="146" font-size="16" fill="#0f172a">distancia real (Grover)</text>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#334155">N = 16, solución en la posición 0. Con 3 consultas la distancia real es 1,375 y la cota es 1,5.</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#334155">Como la cota crece como k/√N, hacen falta del orden de √N consultas para alcanzar el umbral.</text>
+</svg>

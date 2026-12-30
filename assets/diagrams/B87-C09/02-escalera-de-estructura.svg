@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Escalera de estructura: cuánto cuesta simular cada familia de circuitos</title>
+<desc>Tres peldaños. El primero reúne los circuitos que solo producen estados producto, que se simulan con trabajo lineal en el número de qubits. El segundo reúne los circuitos de puertas de Clifford sobre estados de base y los circuitos con poco entrelazamiento, que se simulan en tiempo polinómico. El tercero es el caso general, con entrelazamiento abundante, donde el método directo guarda 2 elevado a n amplitudes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La estructura del circuito decide cuánto cuesta simularlo</text>
+<rect x="60" y="360" width="880" height="150" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<text x="90" y="396" font-size="20" fill="#7f1d1d" font-weight="bold">Caso general: entrelazamiento abundante</text>
+<text x="90" y="428" font-size="16" fill="#7f1d1d">Se guardan las 2^n amplitudes. Cada puerta toca la mayoría de ellas.</text>
+<text x="90" y="454" font-size="16" fill="#7f1d1d">Memoria y tiempo crecen como 2^n. Es el territorio donde puede haber ventaja.</text>
+<text x="90" y="480" font-size="16" fill="#7f1d1d">Ejemplo: Grover con n = 30 pide 16 GiB solo para el vector.</text>
+<rect x="60" y="210" width="880" height="130" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="90" y="246" font-size="20" fill="#78350f" font-weight="bold">Con estructura: puertas de Clifford o poco entrelazamiento</text>
+<text x="90" y="278" font-size="16" fill="#78350f">Los circuitos de Hadamard, CNOT y fase sobre estados de base se simulan</text>
+<text x="90" y="304" font-size="16" fill="#78350f">con trabajo polinómico en n (teorema de Gottesman y Knill). Los estados poco</text>
+<text x="90" y="330" font-size="16" fill="#78350f">entrelazados se guardan comprimidos, por ejemplo como cadenas de matrices.</text>
+<rect x="60" y="70" width="880" height="120" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="90" y="106" font-size="20" fill="#14532d" font-weight="bold">Estados producto: ningún entrelazamiento</text>
+<text x="90" y="138" font-size="16" fill="#14532d">Cada qubit se guarda por separado: 2 amplitudes por qubit. Trabajo lineal en n.</text>
+<text x="90" y="164" font-size="16" fill="#14532d">Treinta Hadamard sobre treinta qubits cuestan 60 toques, no 32.212.254.720.</text>
+</svg>

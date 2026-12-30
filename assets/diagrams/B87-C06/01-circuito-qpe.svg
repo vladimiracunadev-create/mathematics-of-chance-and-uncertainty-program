@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Circuito de estimación de fase con tres qubits de conteo</title>
+<desc>Tres qubits de conteo reciben puertas Hadamard y controlan, respectivamente, U a la cuatro, U al cuadrado y U sobre un registro que contiene un autovector u de U. Después una transformada de Fourier inversa y la medición del entero y. El registro del autovector no cambia. Un panel explica la patada de fase: el estado k del conteo recibe el factor e a la 2 pi i fi k.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La fase del autovector se escribe en el registro de conteo</text>
+<line x1="60" y1="130" x2="900" y2="130" stroke="#0f172a" stroke-width="3"/>
+<line x1="60" y1="200" x2="900" y2="200" stroke="#0f172a" stroke-width="3"/>
+<line x1="60" y1="270" x2="900" y2="270" stroke="#0f172a" stroke-width="3"/>
+<line x1="60" y1="360" x2="560" y2="360" stroke="#0f172a" stroke-width="3"/>
+<text x="60" y="118" font-size="16" fill="#0f172a">|0⟩</text>
+<text x="60" y="188" font-size="16" fill="#0f172a">|0⟩</text>
+<text x="60" y="258" font-size="16" fill="#0f172a">|0⟩</text>
+<text x="60" y="348" font-size="16" fill="#0f172a">|u⟩</text>
+<text x="570" y="366" font-size="16" fill="#0f172a">|u⟩ (sin cambio)</text>
+<rect x="110" y="108" width="46" height="44" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="133" y="137" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">H</text>
+<rect x="110" y="178" width="46" height="44" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="133" y="207" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">H</text>
+<rect x="110" y="248" width="46" height="44" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2"/><text x="133" y="277" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">H</text>
+<circle cx="250" cy="130" r="7" fill="#0f172a"/><line x1="250" y1="130" x2="250" y2="338" stroke="#0f172a" stroke-width="2"/>
+<circle cx="340" cy="200" r="7" fill="#0f172a"/><line x1="340" y1="200" x2="340" y2="338" stroke="#0f172a" stroke-width="2"/>
+<circle cx="430" cy="270" r="7" fill="#0f172a"/><line x1="430" y1="270" x2="430" y2="338" stroke="#0f172a" stroke-width="2"/>
+<rect x="215" y="338" width="70" height="44" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="250" y="367" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">U⁴</text>
+<rect x="305" y="338" width="70" height="44" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="340" y="367" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">U²</text>
+<rect x="395" y="338" width="70" height="44" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/><text x="430" y="367" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">U</text>
+<rect x="590" y="108" width="130" height="184" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="3"/>
+<text x="655" y="196" font-size="18" text-anchor="middle" fill="#4c1d95" font-weight="bold">QFT⁻¹</text>
+<text x="655" y="222" font-size="14" text-anchor="middle" fill="#4c1d95">Fourier inversa</text>
+<rect x="780" y="108" width="100" height="184" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="830" y="196" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">mide y</text>
+<text x="830" y="222" font-size="14" text-anchor="middle" fill="#0f172a">0 ≤ y &lt; 8</text>
+<rect x="60" y="420" width="840" height="120" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="480" y="450" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Patada de fase</text>
+<text x="80" y="480" font-size="16" fill="#0f172a">Si U|u⟩ = e^(2πiφ)|u⟩, cada U controlada deja |u⟩ igual y multiplica el conteo por una fase.</text>
+<text x="80" y="508" font-size="16" fill="#0f172a">El conteo queda en (1/√8) Σ e^(2πiφk)|k⟩, una onda de frecuencia φ; la Fourier inversa la lee.</text>
+</svg>

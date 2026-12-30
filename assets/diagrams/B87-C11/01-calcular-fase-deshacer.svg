@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Oráculo reversible en tres tiempos: calcular, marcar la fase y deshacer</title>
+<desc>Esquema de un oráculo construido a partir de un verificador. Tres bloques en fila sobre cuatro líneas de registros: las variables de entrada x, las ancillas de cláusulas, las ancillas de la cadena AND y el qubit de resultado r. El primer bloque calcula las cláusulas y el AND. El segundo aplica una puerta Z al qubit de resultado. El tercero ejecuta el primer bloque al revés y deja todas las ancillas en cero. El efecto neto es multiplicar por menos uno la amplitud de las soluciones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un oráculo hay que calcularlo y luego deshacerlo</text>
+<text x="40" y="118" font-size="16" fill="#0f172a" font-weight="bold">variables x</text>
+<text x="40" y="188" font-size="16" fill="#0f172a" font-weight="bold">cláusulas</text>
+<text x="40" y="258" font-size="16" fill="#0f172a" font-weight="bold">cadena AND</text>
+<text x="40" y="328" font-size="16" fill="#0f172a" font-weight="bold">resultado r</text>
+<line x1="170" y1="112" x2="960" y2="112" stroke="#334155" stroke-width="2"/>
+<line x1="170" y1="182" x2="960" y2="182" stroke="#334155" stroke-width="2"/>
+<line x1="170" y1="252" x2="960" y2="252" stroke="#334155" stroke-width="2"/>
+<line x1="170" y1="322" x2="960" y2="322" stroke="#334155" stroke-width="2"/>
+<rect x="200" y="80" width="230" height="270" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<text x="315" y="112" font-size="18" text-anchor="middle" fill="#1e3a8a" font-weight="bold">1. Calcular</text>
+<text x="315" y="205" font-size="16" text-anchor="middle" fill="#1e3a8a">m cláusulas en</text>
+<text x="315" y="229" font-size="16" text-anchor="middle" fill="#1e3a8a">ancillas, luego AND</text>
+<text x="315" y="253" font-size="16" text-anchor="middle" fill="#1e3a8a">de todas ellas</text>
+<text x="315" y="320" font-size="16" text-anchor="middle" fill="#1e3a8a">r vale f(x)</text>
+<rect x="450" y="290" width="110" height="60" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+<text x="505" y="327" font-size="20" text-anchor="middle" fill="#78350f" font-weight="bold">Z</text>
+<text x="505" y="278" font-size="16" text-anchor="middle" fill="#78350f" font-weight="bold">2. Fase</text>
+<rect x="580" y="80" width="230" height="270" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+<text x="695" y="112" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">3. Deshacer</text>
+<text x="695" y="205" font-size="16" text-anchor="middle" fill="#14532d">el mismo cálculo</text>
+<text x="695" y="229" font-size="16" text-anchor="middle" fill="#14532d">en orden inverso</text>
+<text x="695" y="253" font-size="16" text-anchor="middle" fill="#14532d">limpia las ancillas</text>
+<text x="695" y="320" font-size="16" text-anchor="middle" fill="#14532d">r vuelve a 0</text>
+<text x="880" y="102" font-size="16" text-anchor="middle" fill="#0f172a">x intacto</text>
+<text x="880" y="172" font-size="16" text-anchor="middle" fill="#0f172a">todo en 0</text>
+<text x="880" y="242" font-size="16" text-anchor="middle" fill="#0f172a">todo en 0</text>
+<text x="880" y="312" font-size="16" text-anchor="middle" fill="#0f172a">r en 0</text>
+<rect x="60" y="390" width="880" height="140" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="424" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué hay que deshacer</text>
+<text x="500" y="454" font-size="16" text-anchor="middle" fill="#0f172a">Si las ancillas quedaran con resultados intermedios, quedarían entrelazadas con x</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">y la interferencia de Grover se estropearía. Efecto neto: la amplitud de cada solución</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#0f172a">cambia de signo y todo lo demás queda igual. El costo es dos veces el cálculo.</text>
+</svg>

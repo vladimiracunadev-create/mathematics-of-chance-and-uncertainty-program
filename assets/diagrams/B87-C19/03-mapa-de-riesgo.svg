@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mapa de riesgo criptográfico frente a un computador cuántico grande</title>
+<desc>Tres columnas. A la izquierda lo que Shor rompería en un computador cuántico grande y tolerante a fallos: RSA, Diffie-Hellman y curvas elípticas. En el centro lo que Grover debilita de forma cuadrática: claves simétricas y funciones hash. A la derecha lo que se diseña para resistir: la criptografía poscuántica estandarizada por el NIST. Abajo, la amenaza de cosechar ahora y descifrar después.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué cambia y qué no con una máquina cuántica grande</text>
+<rect x="30" y="80" width="300" height="330" rx="12" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+<text x="180" y="112" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Se rompe (Shor)</text>
+<text x="180" y="148" font-size="16" text-anchor="middle" fill="#0f172a">RSA</text>
+<text x="180" y="176" font-size="14" text-anchor="middle" fill="#0f172a">basado en factorizar</text>
+<text x="180" y="212" font-size="16" text-anchor="middle" fill="#0f172a">Diffie-Hellman</text>
+<text x="180" y="240" font-size="14" text-anchor="middle" fill="#0f172a">logaritmo discreto</text>
+<text x="180" y="276" font-size="16" text-anchor="middle" fill="#0f172a">Curvas elípticas</text>
+<text x="180" y="304" font-size="14" text-anchor="middle" fill="#0f172a">ECDH y ECDSA</text>
+<text x="180" y="350" font-size="14" text-anchor="middle" fill="#0f172a">tiempo polinomial en el</text>
+<text x="180" y="374" font-size="14" text-anchor="middle" fill="#0f172a">tamaño de la clave</text>
+<rect x="350" y="80" width="300" height="330" rx="12" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="112" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Se debilita (Grover)</text>
+<text x="500" y="148" font-size="16" text-anchor="middle" fill="#0f172a">Cifrados simétricos</text>
+<text x="500" y="176" font-size="14" text-anchor="middle" fill="#0f172a">clave de k bits: 2^(k/2) pasos</text>
+<text x="500" y="212" font-size="16" text-anchor="middle" fill="#0f172a">Funciones hash</text>
+<text x="500" y="240" font-size="14" text-anchor="middle" fill="#0f172a">búsqueda de preimagen</text>
+<text x="500" y="276" font-size="16" text-anchor="middle" fill="#0f172a">Claves de 128 bits</text>
+<text x="500" y="304" font-size="14" text-anchor="middle" fill="#0f172a">pasan a ~64 bits de esfuerzo</text>
+<text x="500" y="350" font-size="14" text-anchor="middle" fill="#0f172a">mitigación: duplicar el</text>
+<text x="500" y="374" font-size="14" text-anchor="middle" fill="#0f172a">tamaño de la clave</text>
+<rect x="670" y="80" width="300" height="330" rx="12" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="820" y="112" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Se diseña para resistir</text>
+<text x="820" y="148" font-size="16" text-anchor="middle" fill="#0f172a">Criptografía poscuántica</text>
+<text x="820" y="176" font-size="14" text-anchor="middle" fill="#0f172a">estándares del NIST de 2024</text>
+<text x="820" y="212" font-size="16" text-anchor="middle" fill="#0f172a">Intercambio de claves</text>
+<text x="820" y="240" font-size="14" text-anchor="middle" fill="#0f172a">FIPS 203</text>
+<text x="820" y="276" font-size="16" text-anchor="middle" fill="#0f172a">Firmas digitales</text>
+<text x="820" y="304" font-size="14" text-anchor="middle" fill="#0f172a">FIPS 204 y FIPS 205</text>
+<text x="820" y="350" font-size="14" text-anchor="middle" fill="#0f172a">sin algoritmo cuántico eficiente</text>
+<text x="820" y="374" font-size="14" text-anchor="middle" fill="#0f172a">conocido (no es una prueba)</text>
+<rect x="30" y="430" width="940" height="70" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="500" y="460" font-size="18" text-anchor="middle" fill="#0f172a">Cosechar ahora, descifrar después</text>
+<text x="500" y="486" font-size="14" text-anchor="middle" fill="#334155">Lo que se cifra hoy y debe seguir secreto durante décadas ya está expuesto a esta amenaza futura</text>
+<text x="500" y="530" font-size="14" text-anchor="middle" fill="#334155">Los estándares se citan de memoria: consulta en línea no verificada</text>
+</svg>

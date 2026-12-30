@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Acierto en entrenamiento y en datos nuevos sobre una moneda justa</title>
+<desc>Barras agrupadas con el acierto medio de 200 repeticiones para predictores por contexto de 1, 3, 5 y 8 lanzamientos. En entrenamiento: 0,517, 0,535, 0,570 y 0,696. En datos nuevos: 0,502, 0,501, 0,498 y 0,502. Una línea marca el 0,5 del azar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más contextos, más acierto aparente, el mismo azar</text>
+<line x1="90" y1="440" x2="940" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="90" y1="440" x2="90" y2="110" stroke="#0f172a" stroke-width="2"/>
+<text x="80" y="446" font-size="14" text-anchor="end" fill="#334155">0,4</text>
+<text x="80" y="371" font-size="14" text-anchor="end" fill="#334155">0,5</text>
+<text x="80" y="296" font-size="14" text-anchor="end" fill="#334155">0,6</text>
+<text x="80" y="221" font-size="14" text-anchor="end" fill="#334155">0,7</text>
+<line x1="90" y1="365" x2="940" y2="365" stroke="#dc2626" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="930" y="355" font-size="16" text-anchor="end" fill="#dc2626">0,5: el azar</text>
+<rect x="130" y="352" width="70" height="88" fill="#2563eb"/>
+<rect x="205" y="364" width="70" height="76" fill="#f59e0b"/>
+<rect x="340" y="339" width="70" height="101" fill="#2563eb"/>
+<rect x="415" y="364" width="70" height="76" fill="#f59e0b"/>
+<rect x="550" y="313" width="70" height="127" fill="#2563eb"/>
+<rect x="625" y="367" width="70" height="73" fill="#f59e0b"/>
+<rect x="760" y="218" width="70" height="222" fill="#2563eb"/>
+<rect x="835" y="364" width="70" height="76" fill="#f59e0b"/>
+<text x="165" y="344" font-size="16" text-anchor="middle" fill="#0f172a">0,517</text>
+<text x="240" y="394" font-size="16" text-anchor="middle" fill="#ffffff">0,502</text>
+<text x="375" y="331" font-size="16" text-anchor="middle" fill="#0f172a">0,535</text>
+<text x="450" y="394" font-size="16" text-anchor="middle" fill="#ffffff">0,501</text>
+<text x="585" y="305" font-size="16" text-anchor="middle" fill="#0f172a">0,570</text>
+<text x="660" y="394" font-size="16" text-anchor="middle" fill="#ffffff">0,498</text>
+<text x="795" y="210" font-size="16" text-anchor="middle" fill="#0f172a">0,696</text>
+<text x="870" y="394" font-size="16" text-anchor="middle" fill="#ffffff">0,502</text>
+<text x="203" y="470" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1 lanzamiento</text>
+<text x="413" y="470" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3 lanzamientos</text>
+<text x="623" y="470" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5 lanzamientos</text>
+<text x="833" y="470" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">8 lanzamientos</text>
+<rect x="260" y="70" width="20" height="20" fill="#2563eb"/>
+<text x="288" y="86" font-size="16" fill="#0f172a">entrenamiento (1.000 datos)</text>
+<rect x="560" y="70" width="20" height="20" fill="#f59e0b"/>
+<text x="588" y="86" font-size="16" fill="#0f172a">datos nuevos (1.000 datos)</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#334155">Promedio de 200 repeticiones con monedas sintéticas. Con 256 contextos, el modelo memoriza el ruido.</text>
+</svg>

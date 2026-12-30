@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Factorizar con Shor: tubería clásica, cuántica y clásica</title>
+<desc>Cuatro etapas: elegir un número a coprimo con N y comprobar con el máximo común divisor, encontrar el orden r de a módulo N con estimación de fase en un computador cuántico, procesar la medición con fracciones continuas para obtener r, y calcular los máximos comunes divisores de a elevado a r medios más y menos uno con N. Solo la segunda etapa es cuántica.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Shor: una sola etapa es cuántica</text>
+<defs><marker id="f" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#334155"/></marker></defs>
+<rect x="30" y="110" width="200" height="190" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="130" y="145" font-size="16" text-anchor="middle" fill="#334155">Etapa 1 · clásica</text>
+<text x="130" y="180" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Elegir a</text>
+<text x="130" y="212" font-size="14" text-anchor="middle" fill="#0f172a">a al azar, 1 &lt; a &lt; N</text>
+<text x="130" y="236" font-size="14" text-anchor="middle" fill="#0f172a">si mcd(a, N) &gt; 1</text>
+<text x="130" y="260" font-size="14" text-anchor="middle" fill="#0f172a">ya hay un factor</text>
+<line x1="232" y1="205" x2="268" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="270" y="110" width="220" height="190" rx="12" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="380" y="145" font-size="16" text-anchor="middle" fill="#334155">Etapa 2 · cuántica</text>
+<text x="380" y="180" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Hallar el orden r</text>
+<text x="380" y="212" font-size="14" text-anchor="middle" fill="#0f172a">estimación de fase de</text>
+<text x="380" y="236" font-size="14" text-anchor="middle" fill="#0f172a">x → a·x mod N</text>
+<text x="380" y="260" font-size="14" text-anchor="middle" fill="#0f172a">mide y, con y/M ≈ c/r</text>
+<line x1="492" y1="205" x2="528" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="530" y="110" width="200" height="190" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="630" y="145" font-size="16" text-anchor="middle" fill="#334155">Etapa 3 · clásica</text>
+<text x="630" y="180" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Fracciones continuas</text>
+<text x="630" y="212" font-size="14" text-anchor="middle" fill="#0f172a">de y/M se saca d</text>
+<text x="630" y="236" font-size="14" text-anchor="middle" fill="#0f172a">se comprueba a^d ≡ 1</text>
+<text x="630" y="260" font-size="14" text-anchor="middle" fill="#0f172a">entonces r = d</text>
+<line x1="732" y1="205" x2="768" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="770" y="110" width="200" height="190" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="870" y="145" font-size="16" text-anchor="middle" fill="#334155">Etapa 4 · clásica</text>
+<text x="870" y="180" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Máximo común divisor</text>
+<text x="870" y="212" font-size="14" text-anchor="middle" fill="#0f172a">mcd(a^(r/2) ± 1, N)</text>
+<text x="870" y="236" font-size="14" text-anchor="middle" fill="#0f172a">si r es par y</text>
+<text x="870" y="260" font-size="14" text-anchor="middle" fill="#0f172a">a^(r/2) ≢ −1 (mod N)</text>
+<rect x="30" y="350" width="940" height="70" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="500" y="380" font-size="18" text-anchor="middle" fill="#0f172a">Si r es impar o a^(r/2) ≡ −1, se elige otro a y se repite</text>
+<text x="500" y="406" font-size="14" text-anchor="middle" fill="#334155">Para N = 15 esto ocurre con a = 14 (r = 2 y 14 ≡ −1); para N = 21 con a = 4 y a = 5</text>
+<text x="500" y="468" font-size="18" text-anchor="middle" fill="#0f172a">La ventaja está en la etapa 2; las demás son aritmética de colegio</text>
+<text x="500" y="500" font-size="14" text-anchor="middle" fill="#334155">Lo costoso es hacer la etapa 2 con números de 2048 bits y sin que el ruido destruya la fase</text>
+</svg>

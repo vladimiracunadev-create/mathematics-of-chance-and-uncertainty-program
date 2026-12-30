@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Consultas medias cuando no se conoce el número de soluciones, frente a la raíz de N sobre M</title>
+<desc>Gráfico de barras agrupadas para 4096 elementos y 1, 4 y 64 soluciones. Las consultas medias medidas con el procedimiento de elegir el número de iteraciones al azar en un rango creciente son 98,8; 52,5 y 12,8. La referencia raíz de N sobre M vale 64; 32 y 8. El cociente es de unas 1,5 a 1,6 veces: el orden es el correcto aunque haya una constante.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin conocer M, el costo sigue el orden de la raíz de N sobre M</text>
+<line x1="110" y1="440" x2="930" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="440" x2="110" y2="100" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="446" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="100" y="326" font-size="14" text-anchor="end" fill="#334155">50</text>
+<text x="100" y="206" font-size="14" text-anchor="end" fill="#334155">100</text>
+<line x1="110" y1="320" x2="930" y2="320" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="200" x2="930" y2="200" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="170" y="203" width="90" height="237" fill="#60a5fa"/>
+<rect x="270" y="286" width="90" height="154" fill="#cbd5e1"/>
+<rect x="450" y="314" width="90" height="126" fill="#60a5fa"/>
+<rect x="550" y="363" width="90" height="77" fill="#cbd5e1"/>
+<rect x="730" y="409" width="90" height="31" fill="#60a5fa"/>
+<rect x="830" y="421" width="90" height="19" fill="#cbd5e1"/>
+<text x="215" y="195" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">98,8</text>
+<text x="315" y="278" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">64</text>
+<text x="495" y="306" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">52,5</text>
+<text x="595" y="355" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">32</text>
+<text x="775" y="401" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">12,8</text>
+<text x="875" y="413" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">8</text>
+<text x="265" y="466" font-size="16" text-anchor="middle" fill="#0f172a">M = 1</text>
+<text x="545" y="466" font-size="16" text-anchor="middle" fill="#0f172a">M = 4</text>
+<text x="825" y="466" font-size="16" text-anchor="middle" fill="#0f172a">M = 64</text>
+<rect x="140" y="62" width="20" height="20" fill="#60a5fa"/>
+<text x="168" y="78" font-size="16" fill="#0f172a">consultas medias, M desconocido</text>
+<rect x="560" y="62" width="20" height="20" fill="#cbd5e1"/>
+<text x="588" y="78" font-size="16" fill="#0f172a">referencia: raíz de N / M</text>
+<text x="500" y="506" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">El precio de no conocer M es una constante de 1,5 a 1,6, no un cambio de orden</text>
+<text x="500" y="534" font-size="16" text-anchor="middle" fill="#334155">Simulación del laboratorio: 2000 pruebas por caso, N = 4096, semillas fijas</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error lógico frente a error físico del código de repetición para distancias 1, 3, 5 y 7</title>
+<desc>Gráfico logarítmico con el error físico p de 0,001 a 0,1 en el eje horizontal y el error lógico de 1e-12 a 1e-1 en el vertical. La distancia 1 es la diagonal. Las distancias 3, 5 y 7 quedan por debajo de ella y se separan más cuanto menor es p: con p igual a 0,001 el error lógico es 3,0e-6, 1,0e-8 y 3,5e-11.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Cuanto menor es p, más compensa añadir qubits</text>
+<line x1="150" y1="430" x2="750" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="430" x2="150" y2="100" stroke="#334155" stroke-width="2"/>
+<line x1="450" y1="426" x2="450" y2="434" stroke="#334155" stroke-width="2"/>
+<line x1="750" y1="426" x2="750" y2="434" stroke="#334155" stroke-width="2"/>
+<text x="150" y="454" font-size="14" text-anchor="middle" fill="#334155">0,001</text>
+<text x="450" y="454" font-size="14" text-anchor="middle" fill="#334155">0,01</text>
+<text x="750" y="454" font-size="14" text-anchor="middle" fill="#334155">0,1</text>
+<text x="450" y="482" font-size="16" text-anchor="middle" fill="#0f172a">error físico p</text>
+<text x="140" y="106" font-size="14" text-anchor="end" fill="#334155">1e-1</text>
+<text x="140" y="196" font-size="14" text-anchor="end" fill="#334155">1e-4</text>
+<text x="140" y="286" font-size="14" text-anchor="end" fill="#334155">1e-7</text>
+<text x="140" y="376" font-size="14" text-anchor="end" fill="#334155">1e-10</text>
+<text x="140" y="436" font-size="14" text-anchor="end" fill="#334155">1e-12</text>
+<line x1="146" y1="100" x2="154" y2="100" stroke="#334155" stroke-width="2"/>
+<line x1="146" y1="190" x2="154" y2="190" stroke="#334155" stroke-width="2"/>
+<line x1="146" y1="280" x2="154" y2="280" stroke="#334155" stroke-width="2"/>
+<line x1="146" y1="370" x2="154" y2="370" stroke="#334155" stroke-width="2"/>
+<polyline points="150,160 450,130 750,100" fill="none" stroke="#64748b" stroke-width="3"/>
+<polyline points="150,235.7 450,175.8 750,116.6" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="150,310 450,220.2 750,132" fill="none" stroke="#15803d" stroke-width="3"/>
+<polyline points="150,383.7 450,264 750,146.9" fill="none" stroke="#b91c1c" stroke-width="3"/>
+<rect x="780" y="120" width="190" height="150" rx="10" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+<line x1="795" y1="148" x2="835" y2="148" stroke="#64748b" stroke-width="4"/>
+<text x="845" y="153" font-size="16" fill="#0f172a">d = 1</text>
+<line x1="795" y1="180" x2="835" y2="180" stroke="#2563eb" stroke-width="4"/>
+<text x="845" y="185" font-size="16" fill="#0f172a">d = 3</text>
+<line x1="795" y1="212" x2="835" y2="212" stroke="#15803d" stroke-width="4"/>
+<text x="845" y="217" font-size="16" fill="#0f172a">d = 5</text>
+<line x1="795" y1="244" x2="835" y2="244" stroke="#b91c1c" stroke-width="4"/>
+<text x="845" y="249" font-size="16" fill="#0f172a">d = 7</text>
+<text x="500" y="520" font-size="14" text-anchor="middle" fill="#334155">Modelo ideal: solo errores de bit, independientes, con síndrome perfecto; el umbral de este código es p = 0,5</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo esperado de iterar y medir, dividido por la probabilidad de éxito, con 64 elementos</title>
+<desc>Gráfico de barras con el cociente k dividido entre la probabilidad de éxito, para k de 1 a 8 con 64 elementos: 7,42; 5,82; 5,07; 4,90; 5,19; 6,02; 7,71 y 11,14. El mínimo está en k igual a 4, resaltado en verde, y es menor que el valor de 6,02 que corresponde al número de iteraciones que maximiza la probabilidad. Repetir con menos iteraciones y reiniciar es más barato en promedio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Parar antes y repetir puede costar menos que llegar al máximo</text>
+<line x1="110" y1="440" x2="930" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="440" x2="110" y2="90" stroke="#0f172a" stroke-width="2"/>
+<text x="100" y="446" font-size="14" text-anchor="end" fill="#334155">0</text>
+<text x="100" y="326" font-size="14" text-anchor="end" fill="#334155">5</text>
+<text x="100" y="206" font-size="14" text-anchor="end" fill="#334155">10</text>
+<line x1="110" y1="320" x2="930" y2="320" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="200" x2="930" y2="200" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="140" y="262" width="70" height="178" fill="#60a5fa"/>
+<rect x="240" y="300" width="70" height="140" fill="#60a5fa"/>
+<rect x="340" y="318" width="70" height="122" fill="#60a5fa"/>
+<rect x="440" y="322" width="70" height="118" fill="#16a34a"/>
+<rect x="540" y="315" width="70" height="125" fill="#60a5fa"/>
+<rect x="640" y="296" width="70" height="144" fill="#f59e0b"/>
+<rect x="740" y="255" width="70" height="185" fill="#60a5fa"/>
+<rect x="840" y="173" width="70" height="267" fill="#60a5fa"/>
+<text x="175" y="254" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">7,42</text>
+<text x="275" y="292" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5,82</text>
+<text x="375" y="310" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5,07</text>
+<text x="475" y="314" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4,90</text>
+<text x="575" y="307" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">5,19</text>
+<text x="675" y="288" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">6,02</text>
+<text x="775" y="247" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">7,71</text>
+<text x="875" y="165" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">11,14</text>
+<text x="175" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 1</text>
+<text x="275" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 2</text>
+<text x="375" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 3</text>
+<text x="475" y="466" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">k = 4</text>
+<text x="575" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 5</text>
+<text x="675" y="466" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">k = 6</text>
+<text x="775" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 7</text>
+<text x="875" y="466" font-size="16" text-anchor="middle" fill="#0f172a">k = 8</text>
+<text x="500" y="504" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Verde: mínimo de k / P (k = 4). Naranja: el k* = 6 que maximiza la probabilidad</text>
+<text x="500" y="532" font-size="16" text-anchor="middle" fill="#334155">Costo esperado de repetir hasta acertar, contando solo iteraciones; N = 64, una solución</text>
+</svg>
