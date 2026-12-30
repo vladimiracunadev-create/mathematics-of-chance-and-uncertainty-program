@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Coste de recuperar el exponente: fuerza bruta frente a raíz cuadrada</title>
+<desc>Barras horizontales con el exponente de dos del número de pasos: la fuerza bruta necesita del orden del tamaño del grupo y los métodos genéricos del orden de su raíz cuadrada, la mitad de los bits. Se muestran grupos de 20, 40, 80, 128 y 256 bits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Pasos necesarios, medidos como potencia de dos</text>
+<rect x="640" y="62" width="22" height="16" fill="#94a3b8"/>
+<text x="670" y="76" font-size="16" fill="#0f172a">fuerza bruta (2^n)</text>
+<rect x="640" y="88" width="22" height="16" fill="#2563eb"/>
+<text x="670" y="102" font-size="16" fill="#0f172a">método genérico (2^(n/2))</text>
+<text x="40" y="148" font-size="18" fill="#0f172a">Orden de 20 bits</text>
+<rect x="230" y="128" width="40" height="18" fill="#94a3b8"/>
+<rect x="230" y="150" width="20" height="18" fill="#2563eb"/>
+<text x="285" y="143" font-size="16" fill="#0f172a">2^20</text>
+<text x="265" y="165" font-size="16" fill="#0f172a">2^10</text>
+<text x="40" y="228" font-size="18" fill="#0f172a">Orden de 40 bits</text>
+<rect x="230" y="208" width="80" height="18" fill="#94a3b8"/>
+<rect x="230" y="230" width="40" height="18" fill="#2563eb"/>
+<text x="325" y="223" font-size="16" fill="#0f172a">2^40</text>
+<text x="285" y="245" font-size="16" fill="#0f172a">2^20</text>
+<text x="40" y="308" font-size="18" fill="#0f172a">Orden de 80 bits</text>
+<rect x="230" y="288" width="160" height="18" fill="#94a3b8"/>
+<rect x="230" y="310" width="80" height="18" fill="#2563eb"/>
+<text x="405" y="303" font-size="16" fill="#0f172a">2^80</text>
+<text x="325" y="325" font-size="16" fill="#0f172a">2^40</text>
+<text x="40" y="388" font-size="18" fill="#0f172a">Orden de 128 bits</text>
+<rect x="230" y="368" width="256" height="18" fill="#94a3b8"/>
+<rect x="230" y="390" width="128" height="18" fill="#2563eb"/>
+<text x="501" y="383" font-size="16" fill="#0f172a">2^128</text>
+<text x="373" y="405" font-size="16" fill="#0f172a">2^64</text>
+<text x="40" y="468" font-size="18" fill="#0f172a">Orden de 256 bits</text>
+<rect x="230" y="448" width="512" height="18" fill="#94a3b8"/>
+<rect x="230" y="470" width="256" height="18" fill="#2563eb"/>
+<text x="757" y="463" font-size="16" fill="#0f172a">2^256</text>
+<text x="501" y="485" font-size="16" fill="#0f172a">2^128</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">Longitud de barra = exponente de dos. Medio exponente es una raíz cuadrada.</text>
+</svg>

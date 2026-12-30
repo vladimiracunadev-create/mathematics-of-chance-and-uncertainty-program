@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Coste de rotar la clave maestra frente a rotar la clave de los datos</title>
+<desc>Con un millón de registros de 1 KiB, rotar la clave maestra obliga a reenvolver un millón de claves de datos, 48 megabytes; rotar la clave de los datos obliga a recifrar 1,0 gigabytes. La segunda cantidad es unas veintiuna veces mayor.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un millón de registros de 1 KiB cada uno</text>
+<text x="40" y="150" font-size="20" fill="#0f172a" font-weight="bold">Rotar la clave maestra</text>
+<text x="40" y="178" font-size="16" fill="#0f172a">solo se reenvuelven las claves de datos</text>
+<rect x="40" y="195" width="28" height="50" fill="#16a34a"/>
+<text x="84" y="228" font-size="20" fill="#0f172a" font-weight="bold">48 MB</text>
+<text x="40" y="320" font-size="20" fill="#0f172a" font-weight="bold">Rotar la clave de los datos</text>
+<text x="40" y="348" font-size="16" fill="#0f172a">hay que recifrar todo el contenido</text>
+<rect x="40" y="365" width="600" height="50" fill="#dc2626"/>
+<text x="660" y="398" font-size="20" fill="#0f172a" font-weight="bold">1,0 GB</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">La escala es lineal: 600 píxeles representan 1,0 GB.</text>
+<text x="500" y="502" font-size="18" text-anchor="middle" fill="#0f172a">La jerarquía de claves hace barata la rotación de lo alto de la jerarquía.</text>
+<text x="500" y="532" font-size="16" text-anchor="middle" fill="#0f172a">Cada clave de datos envuelta ocupa 48 bytes en este laboratorio.</text>
+</svg>

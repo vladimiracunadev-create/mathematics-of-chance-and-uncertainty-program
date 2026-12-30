@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Caminos desde internet hasta la base de datos</title>
+<desc>Tres caminos del cliente a la base de datos en el laboratorio: uno de tres saltos por el atajo web a bd, otro de cuatro saltos por la API y otro de cinco por el worker. Al cerrar el atajo quedan dos caminos y el más corto pasa a cuatro saltos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada flujo extra es un camino más</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Desde el cliente hasta la base de datos, siguiendo flujos dirigidos</text>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="105" y="104" font-weight="bold">Camino A: 3 saltos</text>
+<text x="105" y="224" font-weight="bold">Camino B: 4 saltos</text>
+<text x="105" y="344" font-weight="bold">Camino C: 5 saltos</text>
+</g>
+<g fill="#ffffff" stroke="#334155" stroke-width="1.5">
+<rect x="210" y="75" width="120" height="44" rx="6"/><rect x="360" y="75" width="120" height="44" rx="6"/><rect x="510" y="75" width="120" height="44" rx="6"/><rect x="660" y="75" width="120" height="44" rx="6"/>
+<rect x="210" y="195" width="120" height="44" rx="6"/><rect x="360" y="195" width="120" height="44" rx="6"/><rect x="510" y="195" width="120" height="44" rx="6"/><rect x="660" y="195" width="120" height="44" rx="6"/><rect x="810" y="195" width="120" height="44" rx="6"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="270" y="104">cliente</text><text x="420" y="104">cdn</text><text x="570" y="104">web</text><text x="720" y="104">bd</text>
+<text x="270" y="224">cliente</text><text x="420" y="224">cdn</text><text x="570" y="224">web</text><text x="720" y="224">api</text><text x="870" y="224">bd</text>
+</g>
+<path d="M330 97 L360 97 M480 97 L510 97 M630 97 L660 97 M330 217 L360 217 M480 217 L510 217 M630 217 L660 217 M780 217 L810 217" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="190" y="315" width="95" height="44" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="305" y="315" width="95" height="44" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="420" y="315" width="95" height="44" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="535" y="315" width="95" height="44" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="650" y="315" width="95" height="44" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="765" y="315" width="95" height="44" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="237" y="343">cliente</text><text x="352" y="343">cdn</text><text x="467" y="343">web</text><text x="582" y="343">api</text><text x="697" y="343">worker</text><text x="812" y="343">bd</text>
+</g>
+<path d="M285 337 L305 337 M400 337 L420 337 M515 337 L535 337 M630 337 L650 337 M745 337 L765 337" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="60" y="400" width="880" height="110" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="432" font-size="16" text-anchor="middle" fill="#0f172a">Con el atajo web a bd hay 3 caminos y el más corto tiene 3 saltos, sin pasar por la API.</text>
+<text x="500" y="460" font-size="16" text-anchor="middle" fill="#0f172a">Al cerrar ese flujo quedan 2 caminos y el más corto tiene 4 saltos, todos por la aplicación.</text>
+<text x="500" y="488" font-size="16" text-anchor="middle" fill="#475569">Quitar un flujo innecesario reduce la superficie sin añadir ningún control.</text>
+</svg>

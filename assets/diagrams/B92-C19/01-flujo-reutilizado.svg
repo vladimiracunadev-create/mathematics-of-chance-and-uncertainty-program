@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reutilizar clave y nonce: la suma de los cifrados es la suma de los mensajes</title>
+<desc>Dos mensajes cifrados con el mismo flujo de clave K producen c1 igual a m1 xor K y c2 igual a m2 xor K. Al combinar c1 con c2 el flujo desaparece y queda m1 xor m2. Si m1 es conocido, se despeja m2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un flujo de clave usado dos veces deja de ser secreto</text>
+<rect x="30" y="80" width="440" height="130" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="250" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Mensaje 1</text>
+<text x="250" y="150" font-size="18" text-anchor="middle" fill="#0f172a">c1 = m1 xor K</text>
+<text x="250" y="185" font-size="16" text-anchor="middle" fill="#0f172a">K sale de (clave, nonce N1)</text>
+<rect x="530" y="80" width="440" height="130" rx="10" fill="#fee2e2" stroke="#7f1d1d" stroke-width="2"/>
+<text x="750" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Mensaje 2 (mismo nonce)</text>
+<text x="750" y="150" font-size="18" text-anchor="middle" fill="#0f172a">c2 = m2 xor K</text>
+<text x="750" y="185" font-size="16" text-anchor="middle" fill="#0f172a">K sale de (clave, nonce N1)</text>
+<rect x="30" y="250" width="940" height="130" rx="10" fill="#fef9c3" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="285" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien ve los dos cifrados combina c1 con c2</text>
+<text x="500" y="322" font-size="18" text-anchor="middle" fill="#0f172a">c1 xor c2 = (m1 xor K) xor (m2 xor K) = m1 xor m2</text>
+<text x="500" y="355" font-size="16" text-anchor="middle" fill="#0f172a">K se cancela sin conocer la clave. Queda la relación entre los dos textos.</text>
+<rect x="30" y="420" width="940" height="110" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="455" font-size="18" text-anchor="middle" fill="#0f172a">Si se conoce o se adivina parte de m1, se obtiene la parte correspondiente de m2.</text>
+<text x="500" y="487" font-size="18" text-anchor="middle" fill="#0f172a">Con un nonce distinto para cada mensaje, K cambia y la cancelación no ocurre.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">El cifrado sigue siendo el mismo: lo que falló fue la regla de no reutilización.</text>
+</svg>

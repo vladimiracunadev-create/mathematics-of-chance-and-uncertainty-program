@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de alguna falsa alarma según el número de pruebas</title>
+<desc>Curva de uno menos 0,95 elevado a m para m de 0 a 60 pruebas independientes al nivel 0,05. Puntos marcados: 5,0 por ciento con una prueba, 22,6 con cinco, 40,1 con diez, 51,2 con catorce, 64,2 con veinte y 92,3 con cincuenta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuantas más pruebas, más falsas alarmas</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Generador perfecto; cada prueba tiene nivel 0,05 y las pruebas son independientes</text>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="270" x2="900" y2="270" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="90" y="445" font-size="16" text-anchor="end" fill="#0f172a">0 %</text>
+<text x="90" y="275" font-size="16" text-anchor="end" fill="#0f172a">50 %</text>
+<text x="90" y="110" font-size="16" text-anchor="end" fill="#0f172a">100 %</text>
+<text x="100" y="466" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="230" y="466" font-size="16" text-anchor="middle" fill="#0f172a">10</text>
+<text x="360" y="466" font-size="16" text-anchor="middle" fill="#0f172a">20</text>
+<text x="490" y="466" font-size="16" text-anchor="middle" fill="#0f172a">30</text>
+<text x="620" y="466" font-size="16" text-anchor="middle" fill="#0f172a">40</text>
+<text x="750" y="466" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<text x="880" y="466" font-size="16" text-anchor="middle" fill="#0f172a">60</text>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#334155">número de pruebas aplicadas (m)</text>
+<path d="M100,440 L113,423 L126,407 L139,392 L152,377 L165,363 L178,350 L191,337 L204,326 L217,314 L230,304 L243,293 L256,284 L269,275 L282,266 L295,258 L308,250 L321,242 L334,235 L347,228 L360,222 L373,216 L386,210 L399,205 L412,199 L425,194 L438,190 L451,185 L464,181 L477,177 L490,173 L503,169 L516,166 L529,163 L542,159 L555,156 L568,154 L581,151 L594,148 L607,146 L620,144 L633,142 L646,139 L659,137 L672,136 L685,134 L698,132 L711,131 L724,129 L737,128 L750,126 L763,125 L776,124 L789,122 L802,121 L815,120 L828,119 L841,118 L854,117 L867,116 L880,116" fill="none" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="113" cy="423" r="6" fill="#b45309"/>
+<circle cx="165" cy="363" r="6" fill="#b45309"/>
+<circle cx="230" cy="304" r="6" fill="#b45309"/>
+<circle cx="282" cy="266" r="6" fill="#b45309"/>
+<circle cx="360" cy="222" r="6" fill="#b45309"/>
+<circle cx="750" cy="126" r="6" fill="#b45309"/>
+<text x="135" y="430" font-size="16" fill="#92400e">1 prueba: 5,0 %</text>
+<text x="183" y="385" font-size="16" fill="#92400e">5: 22,6 %</text>
+<text x="245" y="326" font-size="16" fill="#92400e">10: 40,1 %</text>
+<text x="297" y="289" font-size="16" fill="#92400e">14: 51,2 %</text>
+<text x="375" y="238" font-size="16" fill="#92400e">20: 64,2 %</text>
+<text x="740" y="152" font-size="16" text-anchor="end" fill="#92400e">50: 92,3 %</text>
+<rect x="520" y="300" width="360" height="86" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="700" y="328" font-size="16" text-anchor="middle" fill="#78350f">Fórmula: 1 − (1 − 0,05)^m</text>
+<text x="700" y="352" font-size="16" text-anchor="middle" fill="#78350f">Con 14 pruebas ya es más probable</text>
+<text x="700" y="374" font-size="16" text-anchor="middle" fill="#78350f">tener alguna alarma que no tenerla.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Una alarma entre muchas pruebas no es una condena: es lo esperado.</text>
+</svg>

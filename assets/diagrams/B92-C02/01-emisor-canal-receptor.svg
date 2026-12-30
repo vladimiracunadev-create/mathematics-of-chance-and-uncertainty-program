@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>MAC: emisor y receptor comparten una clave, el atacante no la tiene</title>
+<desc>El emisor calcula una etiqueta con mensaje y clave compartida y envía ambos por un canal inseguro. Un atacante en el canal cambia el mensaje pero no puede calcular la etiqueta correcta sin la clave. El receptor recalcula y rechaza.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien no tiene la clave no puede fabricar una etiqueta válida</text>
+<rect x="30" y="110" width="250" height="150" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="155" y="145" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Emisor</text>
+<text x="155" y="180" font-size="16" text-anchor="middle" fill="#0f172a">tiene la clave K</text>
+<text x="155" y="210" font-size="16" text-anchor="middle" fill="#0f172a">etiqueta = MAC(K, m)</text>
+<text x="155" y="240" font-size="16" text-anchor="middle" fill="#0f172a">envía m y etiqueta</text>
+<rect x="720" y="110" width="250" height="150" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="845" y="145" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Receptor</text>
+<text x="845" y="180" font-size="16" text-anchor="middle" fill="#0f172a">tiene la misma clave K</text>
+<text x="845" y="210" font-size="16" text-anchor="middle" fill="#0f172a">recalcula MAC(K, m')</text>
+<text x="845" y="240" font-size="16" text-anchor="middle" fill="#0f172a">compara con la etiqueta</text>
+<line x1="280" y1="185" x2="720" y2="185" stroke="#334155" stroke-width="3"/>
+<polygon points="720,185 700,175 700,195" fill="#334155"/>
+<text x="500" y="170" font-size="18" text-anchor="middle" fill="#0f172a">canal no confiable</text>
+<rect x="350" y="300" width="300" height="110" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Atacante</text>
+<text x="500" y="365" font-size="16" text-anchor="middle" fill="#0f172a">cambia m por m' en el canal</text>
+<text x="500" y="392" font-size="16" text-anchor="middle" fill="#0f172a">no conoce K: no sabe la etiqueta</text>
+<line x1="500" y1="300" x2="500" y2="190" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="8 6"/>
+<rect x="640" y="455" width="330" height="60" rx="8" fill="#fef9c3" stroke="#92400e" stroke-width="2"/>
+<text x="805" y="492" font-size="18" text-anchor="middle" fill="#0f172a">etiqueta no coincide: rechazar</text>
+<line x1="845" y1="260" x2="845" y2="455" stroke="#334155" stroke-width="2"/>
+<text x="400" y="495" font-size="18" text-anchor="middle" fill="#0f172a">Un hash sin clave no frena esto.</text>
+</svg>

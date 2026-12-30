@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Dos generadores frente a un observador de salidas</title>
+<desc>A la izquierda un generador congruencial lineal cuyo estado se puede reconstruir a partir de pocas salidas; a la derecha un generador con clave secreta y función hash, del que las salidas no revelan el estado.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Qué ve un observador y qué puede deducir</text>
+<rect x="30" y="64" width="450" height="440" rx="10" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="255" y="96" font-size="18" font-weight="bold" text-anchor="middle" fill="#b45f06">Generador común (LCG de juguete)</text>
+<rect x="60" y="120" width="170" height="64" rx="8" fill="#ffffff" stroke="#b45f06" stroke-width="2"/>
+<text x="145" y="148" font-size="16" text-anchor="middle" fill="#222">Estado x</text>
+<text x="145" y="170" font-size="14" text-anchor="middle" fill="#222">31 bits</text>
+<rect x="280" y="120" width="170" height="64" rx="8" fill="#ffffff" stroke="#b45f06" stroke-width="2"/>
+<text x="365" y="148" font-size="16" text-anchor="middle" fill="#222">Salida</text>
+<text x="365" y="170" font-size="14" text-anchor="middle" fill="#222">15 bits altos</text>
+<line x1="230" y1="152" x2="278" y2="152" stroke="#b45f06" stroke-width="3"/>
+<polygon points="278,152 266,145 266,159" fill="#b45f06"/>
+<text x="255" y="232" font-size="15" text-anchor="middle" fill="#222">Regla pública: x siguiente = (a·x + c) mod m</text>
+<rect x="60" y="260" width="390" height="70" rx="8" fill="#ffffff" stroke="#b45f06" stroke-width="2"/>
+<text x="255" y="290" font-size="16" text-anchor="middle" fill="#222">El observador conoce a, c y m</text>
+<text x="255" y="314" font-size="16" text-anchor="middle" fill="#222">y ve tres salidas seguidas</text>
+<rect x="60" y="350" width="390" height="70" rx="8" fill="#ffe3d6" stroke="#b45f06" stroke-width="2"/>
+<text x="255" y="380" font-size="16" text-anchor="middle" fill="#222">Prueba 65.536 estados posibles:</text>
+<text x="255" y="404" font-size="16" text-anchor="middle" fill="#222">queda 1 y predice todo lo demás</text>
+<text x="255" y="462" font-size="15" font-weight="bold" text-anchor="middle" fill="#b45f06">Pasa la prueba de frecuencia y aun así es predecible</text>
+<rect x="520" y="64" width="450" height="440" rx="10" fill="#e8f3ee" stroke="#2e7d5b" stroke-width="2"/>
+<text x="745" y="96" font-size="18" font-weight="bold" text-anchor="middle" fill="#2e7d5b">Generador con clave y función hash</text>
+<rect x="550" y="120" width="170" height="64" rx="8" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+<text x="635" y="148" font-size="16" text-anchor="middle" fill="#222">Clave secreta</text>
+<text x="635" y="170" font-size="14" text-anchor="middle" fill="#222">más un contador</text>
+<rect x="770" y="120" width="170" height="64" rx="8" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+<text x="855" y="148" font-size="16" text-anchor="middle" fill="#222">Salida</text>
+<text x="855" y="170" font-size="14" text-anchor="middle" fill="#222">bloque de 256 bits</text>
+<line x1="720" y1="152" x2="768" y2="152" stroke="#2e7d5b" stroke-width="3"/>
+<polygon points="768,152 756,145 756,159" fill="#2e7d5b"/>
+<text x="745" y="232" font-size="15" text-anchor="middle" fill="#222">Salida = SHA-256(clave, contador)</text>
+<rect x="550" y="260" width="390" height="70" rx="8" fill="#ffffff" stroke="#2e7d5b" stroke-width="2"/>
+<text x="745" y="290" font-size="16" text-anchor="middle" fill="#222">El observador conoce el algoritmo</text>
+<text x="745" y="314" font-size="16" text-anchor="middle" fill="#222">y ve miles de salidas</text>
+<rect x="550" y="350" width="390" height="70" rx="8" fill="#d6ece1" stroke="#2e7d5b" stroke-width="2"/>
+<text x="745" y="380" font-size="16" text-anchor="middle" fill="#222">No hay atajo conocido hacia la clave:</text>
+<text x="745" y="404" font-size="16" text-anchor="middle" fill="#222">acierta cerca de la mitad de los bits</text>
+<text x="745" y="462" font-size="15" font-weight="bold" text-anchor="middle" fill="#2e7d5b">Imprevisible mientras la clave siga secreta</text>
+<text x="500" y="536" font-size="15" text-anchor="middle" fill="#444">Ejemplos sintéticos del laboratorio; no son un diseño certificado.</text>
+</svg>

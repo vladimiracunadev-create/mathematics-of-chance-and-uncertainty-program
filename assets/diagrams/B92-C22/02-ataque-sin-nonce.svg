@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Por qué el nonce es obligatorio cuando hay pocos valores posibles</title>
+<desc>Comparación de dos compromisos de un dado: sin nonce se prueban seis valores y se descubre el secreto; con nonce de 128 bits el espacio de búsqueda es enorme.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin nonce, pocos valores se adivinan probando</text>
+<rect x="30" y="80" width="450" height="420" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="255" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Compromiso sin nonce: c = H(v)</text>
+<text x="255" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Valores posibles: 1, 2, 3, 4, 5, 6</text>
+<rect x="70" y="180" width="370" height="40" fill="#ffffff" stroke="#334155"/>
+<text x="255" y="207" font-size="16" text-anchor="middle" fill="#0f172a">Se calcula H(1) y se compara con c</text>
+<rect x="70" y="230" width="370" height="40" fill="#ffffff" stroke="#334155"/>
+<text x="255" y="257" font-size="16" text-anchor="middle" fill="#0f172a">Se calcula H(2), H(3) y se compara</text>
+<rect x="70" y="280" width="370" height="40" fill="#fde68a" stroke="#334155"/>
+<text x="255" y="307" font-size="16" text-anchor="middle" fill="#0f172a">H(4) coincide con c: cuarto intento</text>
+<text x="255" y="360" font-size="16" text-anchor="middle" fill="#0f172a">Ocultación perdida: el valor 4</text>
+<text x="255" y="385" font-size="16" text-anchor="middle" fill="#0f172a">se descubre con a lo sumo 6 hashes.</text>
+<text x="255" y="430" font-size="16" text-anchor="middle" fill="#0f172a">El hash por sí solo no oculta</text>
+<text x="255" y="455" font-size="16" text-anchor="middle" fill="#0f172a">cuando el espacio de valores es chico.</text>
+<rect x="520" y="80" width="450" height="420" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="745" y="115" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Con nonce de 128 bits: c = H(v, n)</text>
+<text x="745" y="155" font-size="16" text-anchor="middle" fill="#0f172a">Pares (v, n) posibles: 6 por 2^128</text>
+<rect x="560" y="180" width="370" height="40" fill="#ffffff" stroke="#334155"/>
+<text x="745" y="207" font-size="16" text-anchor="middle" fill="#0f172a">Hay que probar v y n a la vez</text>
+<rect x="560" y="230" width="370" height="40" fill="#ffffff" stroke="#334155"/>
+<text x="745" y="257" font-size="16" text-anchor="middle" fill="#0f172a">Cada v admite 2^128 nonces posibles</text>
+<rect x="560" y="280" width="370" height="40" fill="#ffffff" stroke="#334155"/>
+<text x="745" y="307" font-size="16" text-anchor="middle" fill="#0f172a">Con nonce de 2 bytes: 238.003 intentos</text>
+<text x="745" y="360" font-size="16" text-anchor="middle" fill="#0f172a">Ocultación razonable si el nonce</text>
+<text x="745" y="385" font-size="16" text-anchor="middle" fill="#0f172a">es secreto, largo e impredecible.</text>
+<text x="745" y="430" font-size="16" text-anchor="middle" fill="#0f172a">El nonce sale de un CSPRNG y se</text>
+<text x="745" y="455" font-size="16" text-anchor="middle" fill="#0f172a">usa una sola vez por compromiso.</text>
+</svg>

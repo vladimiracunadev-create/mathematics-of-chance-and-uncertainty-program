@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Prueba de proporción adaptativa: probabilidad de alarma por ventana</title>
+<desc>Barras con la probabilidad de alarma por ventana de 512 bits y corte 292 según la probabilidad de uno. Con 0,50: 0,001 teórica. Con 0,55: 0,110 teórica y 0,116 simulada. Con 0,60: 0,556 y 0,572. Con 0,70: 0,700 y 0,694. El retraso medio de detección es unas 983 muestras con 0,60 y 739 con 0,70.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Ventana de 512 bits, corte 292: cuánto tarda en saltar</text>
+<line x1="120" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="100" x2="120" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="260" x2="900" y2="260" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="120" y1="100" x2="900" y2="100" stroke="#cbd5e1" stroke-width="1"/>
+<text x="110" y="426" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="266" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="110" y="106" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<text x="40" y="270" font-size="14" fill="#0f172a" transform="rotate(-90 40 270)" text-anchor="middle">probabilidad de alarma por ventana</text>
+<rect x="170" y="418.4" width="60" height="1.6" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="200" y="404" font-size="16" text-anchor="middle" fill="#0f172a">0,001</text>
+<text x="200" y="446" font-size="16" text-anchor="middle" fill="#0f172a">P(uno)=0,50</text>
+<text x="200" y="468" font-size="14" text-anchor="middle" fill="#475569">sana</text>
+<rect x="340" y="384" width="50" height="36" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="394" y="382.8" width="50" height="37.2" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="365" y="374" font-size="16" text-anchor="middle" fill="#0f172a">0,110</text>
+<text x="419" y="364" font-size="16" text-anchor="middle" fill="#0f172a">0,116</text>
+<text x="392" y="446" font-size="16" text-anchor="middle" fill="#0f172a">P(uno)=0,55</text>
+<text x="392" y="468" font-size="14" text-anchor="middle" fill="#475569">retraso: varias ventanas</text>
+<rect x="540" y="242" width="50" height="178" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="594" y="237" width="50" height="183" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="565" y="232" font-size="16" text-anchor="middle" fill="#0f172a">0,556</text>
+<text x="619" y="222" font-size="16" text-anchor="middle" fill="#0f172a">0,572</text>
+<text x="592" y="446" font-size="16" text-anchor="middle" fill="#0f172a">P(uno)=0,60</text>
+<text x="592" y="468" font-size="14" text-anchor="middle" fill="#475569">retraso medio 983</text>
+<rect x="740" y="196" width="50" height="224" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="794" y="198" width="50" height="222" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="765" y="186" font-size="16" text-anchor="middle" fill="#0f172a">0,700</text>
+<text x="819" y="176" font-size="16" text-anchor="middle" fill="#0f172a">0,694</text>
+<text x="792" y="446" font-size="16" text-anchor="middle" fill="#0f172a">P(uno)=0,70</text>
+<text x="792" y="468" font-size="14" text-anchor="middle" fill="#475569">retraso medio 739</text>
+<rect x="640" y="62" width="16" height="16" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="662" y="76" font-size="16" fill="#0f172a">teoría exacta</text>
+<rect x="780" y="62" width="16" height="16" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="802" y="76" font-size="16" fill="#0f172a">simulada</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Con deriva fuerte la alarma no es segura en cada ventana: depende del valor de referencia de la ventana.</text>
+</svg>

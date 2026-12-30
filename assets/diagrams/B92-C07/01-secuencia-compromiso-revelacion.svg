@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Secuencia de un compromiso con revelación</title>
+<desc>Cuatro pasos en orden. Primero el compromiso se publica: huella del valor y de un nonce aleatorio. Después ocurre el evento que no debe poder influirse. Luego se revelan valor y nonce. Por último cualquiera recalcula la huella y compara.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Fijar primero, mostrar después, comprobar al final</text>
+<rect x="30" y="100" width="215" height="250" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="137" y="135" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Compromiso</text>
+<text x="137" y="172" font-size="16" text-anchor="middle" fill="#0f172a">se elige un valor v</text>
+<text x="137" y="198" font-size="16" text-anchor="middle" fill="#0f172a">y un nonce n</text>
+<text x="137" y="224" font-size="16" text-anchor="middle" fill="#0f172a">aleatorio largo</text>
+<text x="137" y="262" font-size="16" text-anchor="middle" fill="#0f172a">se publica solo</text>
+<text x="137" y="288" font-size="16" text-anchor="middle" fill="#92400e" font-weight="bold">c = H(v, n)</text>
+<polygon points="256,225 244,215 244,235" fill="#334155"/>
+<rect x="265" y="100" width="215" height="250" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="372" y="135" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Evento</text>
+<text x="372" y="172" font-size="16" text-anchor="middle" fill="#0f172a">los demás aportan</text>
+<text x="372" y="198" font-size="16" text-anchor="middle" fill="#0f172a">sus datos o eligen,</text>
+<text x="372" y="224" font-size="16" text-anchor="middle" fill="#0f172a">viendo solo c</text>
+<text x="372" y="270" font-size="16" text-anchor="middle" fill="#b91c1c">c no revela v</text>
+<polygon points="491,225 479,215 479,235" fill="#334155"/>
+<rect x="500" y="100" width="215" height="250" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="607" y="135" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Revelación</text>
+<text x="607" y="172" font-size="16" text-anchor="middle" fill="#0f172a">se publican v y n</text>
+<text x="607" y="210" font-size="16" text-anchor="middle" fill="#0f172a">el compromiso c</text>
+<text x="607" y="236" font-size="16" text-anchor="middle" fill="#0f172a">ya estaba fijado</text>
+<text x="607" y="276" font-size="16" text-anchor="middle" fill="#b91c1c">no revelar = fallo</text>
+<polygon points="726,225 714,215 714,235" fill="#334155"/>
+<rect x="735" y="100" width="235" height="250" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="852" y="135" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Verificación</text>
+<text x="852" y="172" font-size="16" text-anchor="middle" fill="#0f172a">cualquiera calcula</text>
+<text x="852" y="198" font-size="16" text-anchor="middle" fill="#0f172a">H(v, n) y compara</text>
+<text x="852" y="224" font-size="16" text-anchor="middle" fill="#0f172a">con c publicado</text>
+<text x="852" y="270" font-size="16" text-anchor="middle" fill="#166534">coincide: válido</text>
+<rect x="30" y="390" width="940" height="120" rx="10" fill="#fef9c3" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="428" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos propiedades que se piden</text>
+<text x="500" y="462" font-size="18" text-anchor="middle" fill="#0f172a">Ocultamiento: c no dice nada de v.   Unión: no se puede abrir c con otro v.</text>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#475569">Ninguna de las dos obliga a revelar: eso lo resuelve el protocolo, no el hash.</text>
+</svg>

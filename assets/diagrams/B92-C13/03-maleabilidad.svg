@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cifrar sin autenticar frente a cifrar con etiqueta</title>
+<desc>Dos carriles. Sin etiqueta, un cambio en el texto cifrado produce un cambio predecible en el claro y se acepta. Con etiqueta, el mismo cambio hace fallar la verificación y se rechaza.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un cambio en tránsito: ¿se nota?</text>
+<text x="250" y="100" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin etiqueta</text>
+<text x="750" y="100" font-size="21" text-anchor="middle" fill="#0f172a" font-weight="bold">Con etiqueta (AEAD)</text>
+<rect x="40" y="120" width="420" height="70" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="250" y="162" font-size="18" text-anchor="middle" fill="#0f172a">cifrado: 'pagar 10 …'</text>
+<line x1="250" y1="190" x2="250" y2="230" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="40" y="230" width="420" height="70" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="250" y="272" font-size="17" text-anchor="middle" fill="#0f172a">adversario cambia bits del cifrado</text>
+<line x1="250" y1="300" x2="250" y2="340" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="40" y="340" width="420" height="100" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="250" y="382" font-size="18" text-anchor="middle" fill="#0f172a">se acepta y descifra a</text>
+<text x="250" y="414" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">'pagar 90 …'</text>
+<rect x="540" y="120" width="420" height="70" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="750" y="162" font-size="18" text-anchor="middle" fill="#0f172a">cifrado: 'pagar 10 …'</text>
+<line x1="750" y1="190" x2="750" y2="230" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="540" y="230" width="420" height="70" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="272" font-size="17" text-anchor="middle" fill="#0f172a">adversario cambia bits del cifrado</text>
+<line x1="750" y1="300" x2="750" y2="340" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="540" y="340" width="420" height="100" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="750" y="382" font-size="18" text-anchor="middle" fill="#0f172a">la etiqueta no coincide:</text>
+<text x="750" y="414" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">se rechaza, no se descifra</text>
+<text x="500" y="490" font-size="17" text-anchor="middle" fill="#0f172a">El cifrado oculta el contenido, pero no impide que se modifique.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">La etiqueta es lo que convierte la modificación en un fallo detectable.</text>
+</svg>

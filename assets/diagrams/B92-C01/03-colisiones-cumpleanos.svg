@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Colisiones en huellas truncadas: la raíz del espacio, no el espacio</title>
+<desc>Para huellas truncadas a 16, 24 y 32 bits se muestran los mensajes que hicieron falta para la primera colisión en la prueba: 245, 5858 y 17256, junto con la cifra teórica esperada de 321, 5134 y 82137 aproximadamente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mensajes hasta la primera colisión (eje logarítmico)</text>
+<line x1="200" y1="100" x2="200" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="200" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="195" y="446" font-size="16" text-anchor="end" fill="#0f172a">100</text>
+<line x1="200" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="1"/>
+<text x="360" y="465" font-size="16" text-anchor="middle" fill="#0f172a">1.000</text>
+<text x="520" y="465" font-size="16" text-anchor="middle" fill="#0f172a">10.000</text>
+<text x="680" y="465" font-size="16" text-anchor="middle" fill="#0f172a">100.000</text>
+<line x1="360" y1="100" x2="360" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="520" y1="100" x2="520" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="680" y1="100" x2="680" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<text x="190" y="150" font-size="18" text-anchor="end" fill="#0f172a">16 bits</text>
+<rect x="200" y="125" width="62" height="36" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="272" y="150" font-size="16" fill="#0f172a">245 (teoría ~321)</text>
+<text x="190" y="260" font-size="18" text-anchor="end" fill="#0f172a">24 bits</text>
+<rect x="200" y="235" width="283" height="36" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="493" y="260" font-size="16" fill="#0f172a">5858 (teoría ~5134)</text>
+<text x="190" y="370" font-size="18" text-anchor="end" fill="#0f172a">32 bits</text>
+<rect x="200" y="345" width="358" height="36" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="568" y="370" font-size="16" fill="#0f172a">17256 (teoría ~82137)</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Cada 8 bits más multiplican por 16 los mensajes necesarios, no por 256.</text>
+</svg>

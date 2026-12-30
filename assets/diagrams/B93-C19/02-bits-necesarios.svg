@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Bits necesarios para detectar un sesgo con potencia 0,80</title>
+<desc>Barras horizontales en escala logarítmica con el tamaño de muestra necesario para detectar con potencia 0,80, al nivel 0,05, un sesgo delta en la frecuencia de unos. Delta 0,02 exige 4.906 bits. Delta 0,01 exige 19.623, y con diez pruebas corregidas por Bonferroni exige 33.282. Delta 0,005 exige 78.489. Delta 0,001 exige 1.962.220.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuántos bits hacen falta (potencia 0,80, nivel 0,05)</text>
+<text x="590" y="62" font-size="16" text-anchor="middle" fill="#475569">escala logarítmica: cada marca multiplica por diez</text>
+<line x1="250" y1="90" x2="250" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="420" y1="90" x2="420" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="590" y1="90" x2="590" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="760" y1="90" x2="760" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="930" y1="90" x2="930" y2="470" stroke="#cbd5e1" stroke-width="1"/>
+<text x="240" y="150" font-size="16" text-anchor="end" fill="#0f172a">sesgo 0,02</text>
+<rect x="250" y="120" width="117" height="50" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="377" y="150" font-size="16" fill="#0f172a">4.906</text>
+<text x="240" y="230" font-size="16" text-anchor="end" fill="#0f172a">sesgo 0,01</text>
+<rect x="250" y="200" width="220" height="50" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="480" y="230" font-size="16" fill="#0f172a">19.623</text>
+<text x="240" y="310" font-size="16" text-anchor="end" fill="#0f172a">sesgo 0,01, diez pruebas</text>
+<rect x="250" y="280" width="259" height="50" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="519" y="310" font-size="16" fill="#0f172a">33.282</text>
+<text x="240" y="390" font-size="16" text-anchor="end" fill="#0f172a">sesgo 0,005</text>
+<rect x="250" y="360" width="322" height="50" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="582" y="390" font-size="16" fill="#0f172a">78.489</text>
+<text x="240" y="460" font-size="16" text-anchor="end" fill="#0f172a">sesgo 0,001</text>
+<rect x="250" y="420" width="560" height="50" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="820" y="450" font-size="16" fill="#0f172a">1.962.220</text>
+<text x="250" y="496" font-size="14" text-anchor="middle" fill="#0f172a">1.000</text>
+<text x="420" y="496" font-size="14" text-anchor="middle" fill="#0f172a">10.000</text>
+<text x="590" y="496" font-size="14" text-anchor="middle" fill="#0f172a">100.000</text>
+<text x="760" y="496" font-size="14" text-anchor="middle" fill="#0f172a">1.000.000</text>
+<text x="930" y="496" font-size="14" text-anchor="middle" fill="#0f172a">10.000.000</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Reducir el sesgo a la mitad cuadruplica los bits. Corregir por diez pruebas añade un 70 % (barra naranja).</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Retención escalonada y verificación de copias</title>
+<desc>Tres bandas muestran la retención: siete copias diarias, cuatro semanales y doce mensuales, para un total de 23 puntos de recuperación. Debajo, una cadena de tres pasos: huella, copia, restauración de prueba.</desc>
+<defs><marker id="f" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto se guarda y cómo se sabe que sirve</text>
+<rect x="60" y="80" width="880" height="60" rx="8" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="118" font-size="18" text-anchor="middle" fill="#0f172a">7 diarias: recuperar un error de ayer</text>
+<rect x="60" y="155" width="880" height="60" rx="8" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="500" y="193" font-size="18" text-anchor="middle" fill="#0f172a">4 semanales: recuperar lo de hace un mes</text>
+<rect x="60" y="230" width="880" height="60" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="268" font-size="18" text-anchor="middle" fill="#0f172a">12 mensuales: recuperar un error descubierto tarde</text>
+<text x="500" y="320" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Total: 23 puntos de recuperación</text>
+<rect x="60" y="360" width="240" height="90" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="180" y="396" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Huella</text>
+<text x="180" y="422" font-size="16" text-anchor="middle" fill="#0f172a">SHA-256 al copiar</text>
+<rect x="380" y="360" width="240" height="90" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="396" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Comprobar</text>
+<text x="500" y="422" font-size="16" text-anchor="middle" fill="#0f172a">recalcular y comparar</text>
+<rect x="700" y="360" width="240" height="90" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="820" y="396" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Restaurar</text>
+<text x="820" y="422" font-size="16" text-anchor="middle" fill="#0f172a">ensayo en un entorno aparte</text>
+<line x1="300" y1="405" x2="376" y2="405" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="620" y1="405" x2="696" y2="405" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Una copia que nunca se restauró es una suposición, no una garantía.</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Par de claves: qué se hace con cada una</title>
+<desc>Dos carriles. Para cifrar se usa la clave pública del destinatario y se descifra con su clave privada. Para firmar se usa la clave privada del firmante y se verifica con su clave pública.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="23" text-anchor="middle" fill="#0f172a" font-weight="bold">Una clave se reparte, la otra no sale del titular</text>
+<text x="250" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Confidencialidad: cifrar</text>
+<text x="750" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Autenticidad: firmar</text>
+<rect x="40" y="120" width="420" height="80" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="152" font-size="17" text-anchor="middle" fill="#0f172a">Quien envía cifra con la</text>
+<text x="250" y="178" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">clave pública del destinatario</text>
+<line x1="250" y1="200" x2="250" y2="240" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="40" y="240" width="420" height="80" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="250" y="272" font-size="17" text-anchor="middle" fill="#0f172a">Solo el destinatario descifra con</text>
+<text x="250" y="298" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">su clave privada</text>
+<rect x="540" y="120" width="420" height="80" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="750" y="152" font-size="17" text-anchor="middle" fill="#0f172a">El titular firma con su</text>
+<text x="750" y="178" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">clave privada</text>
+<line x1="750" y1="200" x2="750" y2="240" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="540" y="240" width="420" height="80" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="750" y="272" font-size="17" text-anchor="middle" fill="#0f172a">Cualquiera verifica con la</text>
+<text x="750" y="298" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">clave pública del titular</text>
+<rect x="40" y="370" width="920" height="120" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="410" font-size="18" text-anchor="middle" fill="#0f172a">La clave pública puede circular; la privada no sale del titular.</text>
+<text x="500" y="442" font-size="17" text-anchor="middle" fill="#0f172a">Pregunta pendiente: ¿cómo sabemos que la clave pública es de quien dice? (certificados y PKI)</text>
+<text x="500" y="470" font-size="17" text-anchor="middle" fill="#0f172a">Los números de la clase son de juguete: las claves reales son mucho más grandes.</text>
+</svg>

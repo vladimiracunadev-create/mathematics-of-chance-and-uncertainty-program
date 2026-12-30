@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de hashes y detección de una modificación</title>
+<desc>Cinco entradas enlazadas: cada una guarda el hash de la anterior. La entrada tres se modifica y la verificación falla justo en ella, porque su hash ya no coincide con el guardado. Las entradas siguientes quedan señaladas como no confiables.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada entrada sostiene a la siguiente</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">hash(n) = SHA-256 de hash(n-1) más el contenido de n</text>
+<rect x="30" y="130" width="160" height="150" rx="8" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+<rect x="215" y="130" width="160" height="150" rx="8" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+<rect x="400" y="130" width="160" height="150" rx="8" fill="#fee2e2" stroke="#7f1d1d" stroke-width="3"/>
+<rect x="585" y="130" width="160" height="150" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<rect x="770" y="130" width="160" height="150" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="110" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 1</text>
+<text x="295" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 2</text>
+<text x="480" y="165" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Entrada 3</text>
+<text x="665" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 4</text>
+<text x="850" y="165" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 5</text>
+<text x="110" y="200" font-size="16" text-anchor="middle" fill="#0f172a">contenido</text>
+<text x="295" y="200" font-size="16" text-anchor="middle" fill="#0f172a">contenido</text>
+<text x="480" y="200" font-size="16" text-anchor="middle" fill="#0f172a">contenido editado</text>
+<text x="665" y="200" font-size="16" text-anchor="middle" fill="#0f172a">contenido</text>
+<text x="850" y="200" font-size="16" text-anchor="middle" fill="#0f172a">contenido</text>
+<text x="110" y="240" font-size="16" text-anchor="middle" fill="#334155">hash h1</text>
+<text x="295" y="240" font-size="16" text-anchor="middle" fill="#334155">hash h2</text>
+<text x="480" y="240" font-size="16" text-anchor="middle" fill="#334155">h3 ya no cuadra</text>
+<text x="665" y="240" font-size="16" text-anchor="middle" fill="#334155">hash h4</text>
+<text x="850" y="240" font-size="16" text-anchor="middle" fill="#334155">hash h5</text>
+<path d="M190 205 L215 205 M375 205 L400 205 M560 205 L585 205 M745 205 L770 205" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="30" y="320" width="345" height="70" rx="8" fill="#dcfce7" stroke="#14532d" stroke-width="1.5"/>
+<text x="202" y="350" font-size="16" text-anchor="middle" fill="#0f172a">Entradas 1 y 2: verifican</text>
+<text x="202" y="374" font-size="16" text-anchor="middle" fill="#0f172a">el hash recalculado coincide</text>
+<rect x="400" y="320" width="160" height="70" rx="8" fill="#fee2e2" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="480" y="350" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Primera rota</text>
+<text x="480" y="374" font-size="16" text-anchor="middle" fill="#0f172a">la verificación para</text>
+<rect x="585" y="320" width="345" height="70" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="1.5"/>
+<text x="757" y="350" font-size="16" text-anchor="middle" fill="#0f172a">Entradas 4 y 5: ya no son confiables</text>
+<text x="757" y="374" font-size="16" text-anchor="middle" fill="#0f172a">dependen de una entrada alterada</text>
+<text x="500" y="445" font-size="16" text-anchor="middle" fill="#0f172a">En el laboratorio: se cambió el usuario de la entrada 120 y la primera rota fue la 120.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Quien controla todo el almacén puede recalcular la cadena entera: hay que fijar el último hash fuera.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">La cadena detecta cambios; no impide borrar el final ni sustituye a un almacén separado.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo nace un código de un solo uso basado en el tiempo</title>
+<desc>Dos columnas, la aplicación del usuario y el servidor, parten de la misma clave compartida y del mismo reloj. Cada una divide el tiempo entre 30 para obtener un contador, calcula un HMAC con SHA-1, extrae cuatro bytes y reduce a seis dígitos. Los dos códigos coinciden sin viajar por la red.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos lados calculan lo mismo sin intercambiar el código</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Se comparte una vez la clave; después solo el usuario escribe el resultado</text>
+<rect x="40" y="90" width="390" height="50" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="235" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Aplicación del usuario</text>
+<rect x="570" y="90" width="390" height="50" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="765" y="122" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Servidor</text>
+<g fill="#fef3c7" stroke="#334155" stroke-width="1.5">
+<rect x="40" y="165" width="390" height="55" rx="6"/><rect x="40" y="235" width="390" height="55" rx="6"/><rect x="40" y="305" width="390" height="55" rx="6"/><rect x="40" y="375" width="390" height="55" rx="6"/>
+<rect x="570" y="165" width="390" height="55" rx="6"/><rect x="570" y="235" width="390" height="55" rx="6"/><rect x="570" y="305" width="390" height="55" rx="6"/><rect x="570" y="375" width="390" height="55" rx="6"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="235" y="198">1 Clave compartida y reloj</text>
+<text x="235" y="268">2 Contador = tiempo entre 30 s</text>
+<text x="235" y="338">3 HMAC con SHA-1 sobre el contador</text>
+<text x="235" y="408">4 Extraer 4 bytes, residuo de 10^6</text>
+<text x="765" y="198">1 Clave compartida y reloj</text>
+<text x="765" y="268">2 Contador = tiempo entre 30 s</text>
+<text x="765" y="338">3 HMAC con SHA-1 sobre el contador</text>
+<text x="765" y="408">4 Extraer 4 bytes, residuo de 10^6</text>
+</g>
+<path d="M430 450 L570 450" stroke="#14532d" stroke-width="4" fill="none"/>
+<rect x="40" y="440" width="390" height="50" rx="8" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+<rect x="570" y="440" width="390" height="50" rx="8" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+<text x="235" y="472" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Código de 6 dígitos</text>
+<text x="765" y="472" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Código esperado</text>
+<text x="500" y="445" font-size="16" text-anchor="middle" fill="#14532d">se comparan</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Verificado en el laboratorio con los seis vectores de prueba del RFC 6238, a 8 dígitos.</text>
+</svg>

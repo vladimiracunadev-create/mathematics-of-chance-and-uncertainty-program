@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de procedencia y sus tres comprobaciones</title>
+<desc>Cuatro etapas encadenadas: código fuente identificado por su commit, construcción en un constructor permitido, artefacto con su huella y atestación firmada. Al desplegar se hacen tres comprobaciones: la firma es válida, el artefacto coincide con la huella atestiguada y el constructor está en la lista permitida.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Procedencia: de qué código y en qué máquina salió el artefacto</text>
+<rect x="30" y="80" width="200" height="110" rx="10" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="130" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuente</text>
+<text x="130" y="148" font-size="16" text-anchor="middle" fill="#0f172a">commit 9f3c1d2</text>
+<text x="130" y="170" font-size="16" text-anchor="middle" fill="#0f172a">revisado</text>
+<rect x="270" y="80" width="200" height="110" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="370" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Construcción</text>
+<text x="370" y="148" font-size="16" text-anchor="middle" fill="#0f172a">constructor_ci</text>
+<text x="370" y="170" font-size="16" text-anchor="middle" fill="#0f172a">entorno controlado</text>
+<rect x="510" y="80" width="200" height="110" rx="10" fill="#fef08a" stroke="#334155" stroke-width="2"/>
+<text x="610" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Artefacto</text>
+<text x="610" y="148" font-size="16" text-anchor="middle" fill="#0f172a">paquete listo</text>
+<text x="610" y="170" font-size="16" text-anchor="middle" fill="#0f172a">con su huella SHA-256</text>
+<rect x="750" y="80" width="220" height="110" rx="10" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="860" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Atestación</text>
+<text x="860" y="148" font-size="16" text-anchor="middle" fill="#0f172a">commit + constructor</text>
+<text x="860" y="170" font-size="16" text-anchor="middle" fill="#0f172a">+ huella, firmados</text>
+<line x1="230" y1="135" x2="268" y2="135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="470" y1="135" x2="508" y2="135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="710" y1="135" x2="748" y2="135" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="860" y1="190" x2="860" y2="250" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="30" y="250" width="940" height="60" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="288" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Al desplegar se verifica antes de aceptar</text>
+<rect x="30" y="350" width="290" height="110" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="3"/>
+<text x="175" y="386" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Firma válida</text>
+<text x="175" y="414" font-size="16" text-anchor="middle" fill="#0f172a">si se edita el commit,</text>
+<text x="175" y="436" font-size="16" text-anchor="middle" fill="#0f172a">la firma deja de valer</text>
+<rect x="355" y="350" width="290" height="110" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="3"/>
+<text x="500" y="386" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Huella coincide</text>
+<text x="500" y="414" font-size="16" text-anchor="middle" fill="#0f172a">el artefacto recibido es</text>
+<text x="500" y="436" font-size="16" text-anchor="middle" fill="#0f172a">el que se atestiguó</text>
+<rect x="680" y="350" width="290" height="110" rx="10" fill="#ffffff" stroke="#15803d" stroke-width="3"/>
+<text x="825" y="386" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Constructor permitido</text>
+<text x="825" y="414" font-size="16" text-anchor="middle" fill="#0f172a">solo se acepta lo salido</text>
+<text x="825" y="436" font-size="16" text-anchor="middle" fill="#0f172a">de constructores de la lista</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Pasar las tres no prueba que el código sea bueno: prueba de dónde viene.</text>
+</svg>

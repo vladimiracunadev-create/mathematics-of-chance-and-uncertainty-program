@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fracción de instalaciones sin corregir con el paso de los días</title>
+<desc>Tres curvas decrecientes muestran la fracción de instalaciones sin corregir tras publicar una corrección, si cada instalación se actualiza cada día con probabilidad 0,01, 0,03 o 0,10. La mediana es de 69, 23 y 7 días, y el 90 por ciento corregido llega a los 230, 76 y 22 días.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La corrección publicada no llega a todos a la vez</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Fracción sin corregir durante 120 días, según la probabilidad diaria de actualizar</text>
+<line x1="120" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="110" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="275" x2="920" y2="275" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="110" y="116" font-size="16" text-anchor="end" fill="#0f172a">100 %</text>
+<text x="110" y="280" font-size="16" text-anchor="end" fill="#0f172a">50 %</text>
+<text x="110" y="445" font-size="16" text-anchor="end" fill="#0f172a">0 %</text>
+<text x="120" y="465" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="510" y="465" font-size="16" text-anchor="middle" fill="#0f172a">60 días</text>
+<text x="900" y="465" font-size="16" text-anchor="middle" fill="#0f172a">120</text>
+<polyline points="120,110 185,141 250,170 315,195 380,219 445,240 510,259 575,276 640,292 705,306 770,319 835,330 900,341" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polyline points="120,110 185,196 250,260 315,307 380,342 445,368 510,386 575,400 640,411 705,418 770,424 835,428 900,431" fill="none" stroke="#d97706" stroke-width="4"/>
+<polyline points="120,110 185,324 250,399 315,426 380,435 445,438 510,439 575,439 640,439 705,439 770,439 835,439 900,439" fill="none" stroke="#16a34a" stroke-width="4"/>
+<rect x="560" y="120" width="350" height="110" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<line x1="580" y1="148" x2="620" y2="148" stroke="#dc2626" stroke-width="4"/>
+<text x="632" y="154" font-size="16" fill="#0f172a">p = 0,01: mediana 69 días</text>
+<line x1="580" y1="178" x2="620" y2="178" stroke="#d97706" stroke-width="4"/>
+<text x="632" y="184" font-size="16" fill="#0f172a">p = 0,03: mediana 23 días</text>
+<line x1="580" y1="208" x2="620" y2="208" stroke="#16a34a" stroke-width="4"/>
+<text x="632" y="214" font-size="16" fill="#0f172a">p = 0,10: mediana 7 días</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">Con p = 0,03 queda un 40 % sin corregir a los 30 días; con p = 0,01, casi tres cuartos.</text>
+</svg>

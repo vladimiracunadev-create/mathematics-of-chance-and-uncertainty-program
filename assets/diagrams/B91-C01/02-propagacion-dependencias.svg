@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La exigencia de disponibilidad se propaga por las dependencias</title>
+<desc>Grafo de dependencias. El sitio web, con disponibilidad 5, depende del servidor de aplicación y de la base de pedidos. El servidor depende de la base de clientes, de la base de pedidos y de la clave de firma. Cada activo muestra su nota propia de disponibilidad y la exigida tras propagar, todas 5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Si el sitio debe estar siempre, lo que usa también</text>
+<rect x="360" y="70" width="280" height="80" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">sitio_web</text>
+<text x="500" y="133" font-size="16" text-anchor="middle" fill="#0f172a">A propia 5 · exigida 5</text>
+<rect x="360" y="230" width="280" height="80" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="500" y="265" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">servidor_app</text>
+<text x="500" y="293" font-size="16" text-anchor="middle" fill="#0f172a">A propia 4 · exigida 5</text>
+<rect x="40" y="410" width="260" height="80" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="170" y="445" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">bd_clientes</text>
+<text x="170" y="473" font-size="16" text-anchor="middle" fill="#0f172a">A propia 3 · exigida 5</text>
+<rect x="370" y="410" width="260" height="80" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="500" y="445" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">bd_pedidos</text>
+<text x="500" y="473" font-size="16" text-anchor="middle" fill="#0f172a">A propia 4 · exigida 5</text>
+<rect x="700" y="410" width="260" height="80" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="830" y="445" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">clave_firma</text>
+<text x="830" y="473" font-size="16" text-anchor="middle" fill="#0f172a">A propia 2 · exigida 5</text>
+<line x1="500" y1="150" x2="500" y2="228" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M640,115 C830,115 830,300 600,400" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="420" y1="310" x2="220" y2="408" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="500" y1="310" x2="500" y2="408" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="580" y1="310" x2="780" y2="408" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Las flechas van de quien necesita a quien es necesitado. En naranja, activos cuya exigencia sube.</text>
+</svg>

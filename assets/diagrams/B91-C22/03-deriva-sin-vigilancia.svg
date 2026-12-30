@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Semanas hasta la primera deriva sin vigilancia</title>
+<desc>Gráfico de barras con la mediana simulada de semanas hasta el primer desvío: 65 semanas si cada ajuste cambia con probabilidad 0,001 por semana, 14 si es 0,005 y 4 si es 0,02.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto tarda en aparecer el primer desvío</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Diez ajustes, simulación de 500 repeticiones por caso, semilla fija</text>
+<line x1="140" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="140" y1="110" x2="140" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="200" y="140" width="140" height="300" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="450" y="380" width="140" height="60" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="700" y="418" width="140" height="22" fill="#60a5fa" stroke="#1e3a8a" stroke-width="2"/>
+<text x="270" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">65 semanas</text>
+<text x="520" y="370" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">14 semanas</text>
+<text x="770" y="408" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">4 semanas</text>
+<text x="270" y="468" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,001 por ajuste</text>
+<text x="520" y="468" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,005 por ajuste</text>
+<text x="770" y="468" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,02 por ajuste</text>
+<text x="270" y="492" font-size="16" text-anchor="middle" fill="#475569">1,00 % cada semana</text>
+<text x="520" y="492" font-size="16" text-anchor="middle" fill="#475569">4,89 % cada semana</text>
+<text x="770" y="492" font-size="16" text-anchor="middle" fill="#475569">18,29 % cada semana</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#0f172a">Con el 1 % semanal, la mediana teórica sería 69 semanas; la simulación dio 65.</text>
+</svg>

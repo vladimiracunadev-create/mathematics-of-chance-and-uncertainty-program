@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Regla de copias 3-2-1 con una copia inmutable</title>
+<desc>Un original conectado a tres copias: una local en otro soporte, otra en un segundo soporte distinto y una tercera fuera del lugar, de solo anexar. Se indica qué causas alcanzan cada copia.</desc>
+<defs><marker id="f" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres copias, dos soportes, una fuera del lugar</text>
+<rect x="40" y="200" width="200" height="120" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="140" y="250" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Original</text>
+<text x="140" y="280" font-size="16" text-anchor="middle" fill="#0f172a">datos en uso</text>
+<rect x="400" y="90" width="260" height="110" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="530" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Copia 1: mismo lugar</text>
+<text x="530" y="152" font-size="16" text-anchor="middle" fill="#0f172a">soporte distinto del original</text>
+<text x="530" y="176" font-size="16" text-anchor="middle" fill="#0f172a">cubre fallo de disco</text>
+<rect x="400" y="225" width="260" height="110" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="530" y="260" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Copia 2: otro tipo de soporte</text>
+<text x="530" y="287" font-size="16" text-anchor="middle" fill="#0f172a">falla por causas distintas</text>
+<text x="530" y="311" font-size="16" text-anchor="middle" fill="#0f172a">cubre error de un tipo</text>
+<rect x="400" y="360" width="260" height="110" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="530" y="395" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Copia 3: fuera del lugar</text>
+<text x="530" y="422" font-size="16" text-anchor="middle" fill="#0f172a">solo anexar, no se borra</text>
+<text x="530" y="446" font-size="16" text-anchor="middle" fill="#0f172a">cubre desastre y borrado</text>
+<line x1="240" y1="240" x2="396" y2="150" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="240" y1="260" x2="396" y2="280" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="240" y1="290" x2="396" y2="410" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="710" y="90" width="250" height="380" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="835" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué la alcanza</text>
+<text x="835" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Fallo de un soporte:</text>
+<text x="835" y="194" font-size="16" text-anchor="middle" fill="#0f172a">cada copia por separado</text>
+<text x="835" y="244" font-size="16" text-anchor="middle" fill="#0f172a">Desastre del lugar:</text>
+<text x="835" y="268" font-size="16" text-anchor="middle" fill="#0f172a">copias 1 y 2</text>
+<text x="835" y="318" font-size="16" text-anchor="middle" fill="#0f172a">Borrado con permisos:</text>
+<text x="835" y="342" font-size="16" text-anchor="middle" fill="#0f172a">copias 1 y 2</text>
+<text x="835" y="392" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">La copia 3 queda fuera</text>
+<text x="835" y="416" font-size="16" text-anchor="middle" fill="#14532d" font-weight="bold">de las dos últimas causas</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Una copia que se borra junto con el original no es una copia de seguridad.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos dependencias que el retardo uno no ve</title>
+<desc>Izquierda: pares de una serie en la que cada valor impar es el cuadrado del anterior menos un tercio; los puntos forman una parábola y su correlación lineal es casi cero, menos 0,004. Derecha: autocorrelación de la secuencia periódica 0011 con retardos de 1 a 8, que vale casi cero en los impares y casi menos uno y más uno en los pares.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dependencia total y autocorrelación casi nula</text>
+<rect x="30" y="65" width="470" height="430" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="265" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Dependencia no lineal</text>
+<text x="265" y="118" font-size="16" text-anchor="middle" fill="#475569">pares (x, y) con y = x² − 1/3</text>
+<line x1="150" y1="400" x2="550" y2="400" stroke="#334155" stroke-width="2"/>
+<text x="150" y="425" font-size="16" text-anchor="middle" fill="#0f172a">−1</text>
+<text x="350" y="425" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="550" y="425" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<path d="M150,80 L170,137 L190,188 L210,233 L230,272 L250,305 L270,332 L290,353 L310,368 L330,377 L350,380 L370,377 L390,368 L410,353 L430,332 L450,305 L470,272 L490,233 L510,188 L530,137 L550,80" fill="none" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="170" cy="137" r="6" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+<circle cx="230" cy="272" r="6" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+<circle cx="290" cy="353" r="6" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+<circle cx="370" cy="377" r="6" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+<circle cx="430" cy="332" r="6" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+<circle cx="490" cy="233" r="6" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+<circle cx="540" cy="109" r="6" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+<rect x="55" y="440" width="420" height="44" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="265" y="460" font-size="16" text-anchor="middle" fill="#78350f">correlación(x, y) = −0,004</text>
+<text x="265" y="478" font-size="16" text-anchor="middle" fill="#78350f">correlación(x², y) = 1,000</text>
+<rect x="520" y="65" width="450" height="430" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="745" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Patrón periódico 0011</text>
+<text x="745" y="118" font-size="16" text-anchor="middle" fill="#475569">autocorrelación con retardos 1 a 8</text>
+<line x1="575" y1="300" x2="965" y2="300" stroke="#334155" stroke-width="2"/>
+<text x="570" y="190" font-size="16" text-anchor="end" fill="#0f172a">+1</text>
+<text x="570" y="305" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="570" y="398" font-size="16" text-anchor="end" fill="#0f172a">−1</text>
+<rect x="590" y="300" width="34" height="2" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="607" y="438" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="637" y="300" width="34" height="110" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="654" y="438" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="684" y="300" width="34" height="2" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="701" y="438" font-size="16" text-anchor="middle" fill="#0f172a">3</text>
+<rect x="731" y="190" width="34" height="110" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="748" y="438" font-size="16" text-anchor="middle" fill="#0f172a">4</text>
+<rect x="778" y="300" width="34" height="2" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="795" y="438" font-size="16" text-anchor="middle" fill="#0f172a">5</text>
+<rect x="825" y="300" width="34" height="109" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="842" y="438" font-size="16" text-anchor="middle" fill="#0f172a">6</text>
+<rect x="872" y="300" width="34" height="2" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="889" y="438" font-size="16" text-anchor="middle" fill="#0f172a">7</text>
+<rect x="919" y="191" width="34" height="109" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="936" y="438" font-size="16" text-anchor="middle" fill="#0f172a">8</text>
+<rect x="545" y="448" width="400" height="38" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="745" y="473" font-size="16" text-anchor="middle" fill="#78350f">retardo 1: 0,001; retardo 2: −0,998</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#0f172a">Mirar un solo retardo, o solo relaciones lineales, deja pasar estos dos defectos.</text>
+</svg>

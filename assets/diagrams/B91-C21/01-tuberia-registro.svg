@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tubería de un evento hasta el almacén de registros</title>
+<desc>Un evento con ocho campos pasa por cuatro pasos antes de guardarse: filtro de campos permitidos, que deja cinco; redacción de patrones sensibles; neutralización de saltos de línea; y almacenamiento con retención limitada y acceso restringido.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Antes de guardar, el evento pasa por cuatro filtros</text>
+<rect x="20" y="110" width="150" height="150" rx="10" fill="#fef08a" stroke="#334155" stroke-width="2"/>
+<text x="95" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Evento</text>
+<text x="95" y="180" font-size="16" text-anchor="middle" fill="#0f172a">8 campos,</text>
+<text x="95" y="204" font-size="16" text-anchor="middle" fill="#0f172a">con correo,</text>
+<text x="95" y="228" font-size="16" text-anchor="middle" fill="#0f172a">token y cuerpo</text>
+<rect x="210" y="110" width="170" height="150" rx="10" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="295" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Campos</text>
+<text x="295" y="176" font-size="16" text-anchor="middle" fill="#0f172a">solo los de la</text>
+<text x="295" y="200" font-size="16" text-anchor="middle" fill="#0f172a">lista permitida:</text>
+<text x="295" y="224" font-size="16" text-anchor="middle" fill="#0f172a">quedan 5 de 8</text>
+<rect x="420" y="110" width="170" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="505" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Redactar</text>
+<text x="505" y="176" font-size="16" text-anchor="middle" fill="#0f172a">sustituir formatos</text>
+<text x="505" y="200" font-size="16" text-anchor="middle" fill="#0f172a">conocidos por</text>
+<text x="505" y="224" font-size="16" text-anchor="middle" fill="#0f172a">marcas fijas</text>
+<rect x="630" y="110" width="170" height="150" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="715" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Neutralizar</text>
+<text x="715" y="176" font-size="16" text-anchor="middle" fill="#0f172a">escapar saltos de</text>
+<text x="715" y="200" font-size="16" text-anchor="middle" fill="#0f172a">línea para que no</text>
+<text x="715" y="224" font-size="16" text-anchor="middle" fill="#0f172a">forjen entradas</text>
+<rect x="840" y="110" width="150" height="150" rx="10" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="915" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Guardar</text>
+<text x="915" y="176" font-size="16" text-anchor="middle" fill="#0f172a">acceso mínimo</text>
+<text x="915" y="200" font-size="16" text-anchor="middle" fill="#0f172a">y retención</text>
+<text x="915" y="224" font-size="16" text-anchor="middle" fill="#0f172a">limitada</text>
+<line x1="170" y1="185" x2="208" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="380" y1="185" x2="418" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="590" y1="185" x2="628" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="800" y1="185" x2="838" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="210" y="320" width="590" height="120" rx="10" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="505" y="356" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que se guarda de la consulta de una entrega</text>
+<text x="505" y="388" font-size="16" text-anchor="middle" fill="#0f172a">hora, operación, resultado, tiempo en milisegundos</text>
+<text x="505" y="414" font-size="16" text-anchor="middle" fill="#0f172a">y un seudónimo estable del usuario, no su nombre ni su correo</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Lo que no se guarda no puede filtrarse: el mejor filtro es la ausencia.</text>
+</svg>

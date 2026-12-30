@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Controles presentes y ausentes en cada cruce de frontera</title>
+<desc>Tabla de ocho cruces del laboratorio frente a cuatro controles: cifrado, registro, validación y autenticación. Las celdas verdes indican control presente, las rojas control exigido pero ausente y las grises control no exigido. Hay ocho controles ausentes en total.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ocho cruces, ocho controles que faltan</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Resultado del laboratorio sobre un sistema ficticio</text>
+<rect x="30" y="80" width="300" height="42" fill="#e2e8f0" stroke="#334155"/>
+<rect x="330" y="80" width="160" height="42" fill="#e2e8f0" stroke="#334155"/>
+<rect x="490" y="80" width="160" height="42" fill="#e2e8f0" stroke="#334155"/>
+<rect x="650" y="80" width="160" height="42" fill="#e2e8f0" stroke="#334155"/>
+<rect x="810" y="80" width="160" height="42" fill="#e2e8f0" stroke="#334155"/>
+<g font-size="18" fill="#0f172a" font-weight="bold" text-anchor="middle">
+<text x="180" y="108">Cruce</text><text x="410" y="108">Cifrado</text><text x="570" y="108">Registro</text><text x="730" y="108">Validación</text><text x="890" y="108">Autenticación</text>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="42" y="152">cliente a cdn</text>
+<text x="42" y="194">web a api</text>
+<text x="42" y="236">api a bd</text>
+<text x="42" y="278">worker a bd</text>
+<text x="42" y="320">worker a proveedor</text>
+<text x="42" y="362">proveedor a api</text>
+<text x="42" y="404">consola a api</text>
+<text x="42" y="446">web a bd</text>
+</g>
+<g stroke="#334155" stroke-width="1">
+<rect x="330" y="122" width="160" height="42" fill="#bbf7d0"/><rect x="490" y="122" width="160" height="42" fill="#bbf7d0"/><rect x="650" y="122" width="160" height="42" fill="#bbf7d0"/><rect x="810" y="122" width="160" height="42" fill="#e2e8f0"/>
+<rect x="330" y="164" width="160" height="42" fill="#bbf7d0"/><rect x="490" y="164" width="160" height="42" fill="#bbf7d0"/><rect x="650" y="164" width="160" height="42" fill="#bbf7d0"/><rect x="810" y="164" width="160" height="42" fill="#bbf7d0"/>
+<rect x="330" y="206" width="160" height="42" fill="#bbf7d0"/><rect x="490" y="206" width="160" height="42" fill="#bbf7d0"/><rect x="650" y="206" width="160" height="42" fill="#fecaca"/><rect x="810" y="206" width="160" height="42" fill="#bbf7d0"/>
+<rect x="330" y="248" width="160" height="42" fill="#bbf7d0"/><rect x="490" y="248" width="160" height="42" fill="#fecaca"/><rect x="650" y="248" width="160" height="42" fill="#fecaca"/><rect x="810" y="248" width="160" height="42" fill="#bbf7d0"/>
+<rect x="330" y="290" width="160" height="42" fill="#bbf7d0"/><rect x="490" y="290" width="160" height="42" fill="#bbf7d0"/><rect x="650" y="290" width="160" height="42" fill="#e2e8f0"/><rect x="810" y="290" width="160" height="42" fill="#e2e8f0"/>
+<rect x="330" y="332" width="160" height="42" fill="#bbf7d0"/><rect x="490" y="332" width="160" height="42" fill="#bbf7d0"/><rect x="650" y="332" width="160" height="42" fill="#fecaca"/><rect x="810" y="332" width="160" height="42" fill="#fecaca"/>
+<rect x="330" y="374" width="160" height="42" fill="#bbf7d0"/><rect x="490" y="374" width="160" height="42" fill="#bbf7d0"/><rect x="650" y="374" width="160" height="42" fill="#e2e8f0"/><rect x="810" y="374" width="160" height="42" fill="#e2e8f0"/>
+<rect x="330" y="416" width="160" height="42" fill="#bbf7d0"/><rect x="490" y="416" width="160" height="42" fill="#fecaca"/><rect x="650" y="416" width="160" height="42" fill="#fecaca"/><rect x="810" y="416" width="160" height="42" fill="#fecaca"/>
+<rect x="30" y="122" width="300" height="336" fill="none"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="410" y="149">sí</text><text x="570" y="149">sí</text><text x="730" y="149">sí</text><text x="890" y="149">no exigido</text>
+<text x="410" y="191">sí</text><text x="570" y="191">sí</text><text x="730" y="191">sí</text><text x="890" y="191">sí</text>
+<text x="410" y="233">sí</text><text x="570" y="233">sí</text><text x="730" y="233">FALTA</text><text x="890" y="233">sí</text>
+<text x="410" y="275">sí</text><text x="570" y="275">FALTA</text><text x="730" y="275">FALTA</text><text x="890" y="275">sí</text>
+<text x="410" y="317">sí</text><text x="570" y="317">sí</text><text x="730" y="317">no exigido</text><text x="890" y="317">no exigido</text>
+<text x="410" y="359">sí</text><text x="570" y="359">sí</text><text x="730" y="359">FALTA</text><text x="890" y="359">FALTA</text>
+<text x="410" y="401">sí</text><text x="570" y="401">sí</text><text x="730" y="401">no exigido</text><text x="890" y="401">no exigido</text>
+<text x="410" y="443">sí</text><text x="570" y="443">FALTA</text><text x="730" y="443">FALTA</text><text x="890" y="443">FALTA</text>
+</g>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">El cruce web a bd, con tres huecos, es un atajo que salta la aplicación.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Verde: presente. Rojo: exigido y ausente. Gris: no exigido en ese cruce.</text>
+</svg>

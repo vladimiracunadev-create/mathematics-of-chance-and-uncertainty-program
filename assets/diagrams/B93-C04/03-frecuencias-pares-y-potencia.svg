@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Chi cuadrado de frecuencias frente a chi cuadrado de pares, y potencia ante un sesgo</title>
+<desc>Izquierda: dos series de 10.000 dígitos, una sana y otra que repite el dígito anterior con probabilidad 0,15. La tabla de frecuencias da chi cuadrado 2,7 y 9,5 con valor crítico 16,92 y no distingue ninguna. La tabla de pares consecutivos da 90,8 y 2.187,3 con valor crítico 103,01 y sí distingue la segunda. Derecha: un sesgo del dígito 7 con probabilidad 0,12 se detecta en el 12,3, 48,0 y 100 por ciento de las simulaciones con 500, 2.000 y 10.000 dígitos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma serie vista de dos maneras, y cuántos datos hacen falta</text>
+<rect x="30" y="65" width="570" height="440" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="315" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">10.000 dígitos: frecuencias o pares</text>
+<rect x="50" y="115" width="530" height="40" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/>
+<text x="62" y="141" font-size="16" fill="#0f172a" font-weight="bold">Serie</text>
+<text x="230" y="141" font-size="16" fill="#0f172a" font-weight="bold">Frecuencias</text>
+<text x="330" y="141" font-size="16" fill="#0f172a" font-weight="bold">crít. 16,92</text>
+<text x="440" y="141" font-size="16" fill="#0f172a" font-weight="bold">Pares</text>
+<text x="500" y="141" font-size="16" fill="#0f172a" font-weight="bold">crít. 103</text>
+<rect x="50" y="155" width="530" height="80" fill="#f0fdf4" stroke="#94a3b8" stroke-width="1"/>
+<text x="62" y="200" font-size="16" fill="#0f172a">Sana</text>
+<text x="250" y="200" font-size="16" fill="#0f172a">2,7</text>
+<text x="360" y="200" font-size="16" fill="#166534">pasa</text>
+<text x="450" y="200" font-size="16" fill="#0f172a">90,8</text>
+<text x="520" y="200" font-size="16" fill="#166534">pasa</text>
+<rect x="50" y="235" width="530" height="110" fill="#fff7ed" stroke="#94a3b8" stroke-width="1"/>
+<text x="62" y="272" font-size="16" fill="#0f172a">Repite</text>
+<text x="62" y="294" font-size="16" fill="#0f172a">con 0,15</text>
+<text x="250" y="283" font-size="16" fill="#0f172a">9,5</text>
+<text x="360" y="283" font-size="16" fill="#166534">pasa</text>
+<text x="440" y="283" font-size="16" fill="#0f172a">2.187,3</text>
+<text x="520" y="283" font-size="16" fill="#991b1b" font-weight="bold">alarma</text>
+<rect x="50" y="365" width="530" height="120" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="315" y="395" font-size="16" text-anchor="middle" fill="#78350f">Los conteos de cada dígito son normales en las dos series;</text>
+<text x="315" y="420" font-size="16" text-anchor="middle" fill="#78350f">la dependencia solo aparece al contar los pares consecutivos.</text>
+<text x="315" y="452" font-size="16" text-anchor="middle" fill="#78350f">Pares: tabla de 10 × 10 y (10 − 1)(10 − 1) = 81 grados de libertad.</text>
+<rect x="620" y="65" width="350" height="440" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="795" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Potencia ante un sesgo</text>
+<text x="795" y="113" font-size="16" text-anchor="middle" fill="#475569">el 7 sale con prob. 0,12 (no 0,10)</text>
+<line x1="680" y1="140" x2="680" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="680" y1="420" x2="950" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="670" y="425" font-size="16" text-anchor="end" fill="#0f172a">0 %</text>
+<text x="670" y="145" font-size="16" text-anchor="end" fill="#0f172a">100 %</text>
+<rect x="695" y="386" width="58" height="34" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="724" y="376" font-size="16" text-anchor="middle" fill="#0f172a">12,3</text>
+<text x="724" y="446" font-size="16" text-anchor="middle" fill="#0f172a">500</text>
+<rect x="770" y="286" width="58" height="134" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="799" y="276" font-size="16" text-anchor="middle" fill="#0f172a">48,0</text>
+<text x="799" y="446" font-size="16" text-anchor="middle" fill="#0f172a">2.000</text>
+<rect x="845" y="140" width="58" height="280" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="874" y="132" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="874" y="446" font-size="16" text-anchor="middle" fill="#0f172a">10.000</text>
+<text x="795" y="478" font-size="16" text-anchor="middle" fill="#334155">dígitos por serie</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Elegir bien la tabla importa tanto como elegir bien el umbral.</text>
+</svg>

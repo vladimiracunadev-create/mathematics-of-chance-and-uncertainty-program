@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Potencia de tres agrupaciones frente a un sesgo par e impar</title>
+<desc>Barras agrupadas con 200 réplicas por caso y un sesgo de intensidad 0,10 que favorece los valores pares de un byte. Con 1.280 datos, la prueba de 256 categorías detecta el defecto en 0,120 de las réplicas, la de 16 grupos en 0,035 y la de paridad en 0,935. Con 2.560 datos, 0,260, 0,010 y 1,000. Con 10.000 datos, 0,975, 0,050 y 1,000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Detección de un sesgo par e impar según cómo se agrupa</text>
+<rect x="150" y="56" width="18" height="18" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="176" y="71" font-size="16" fill="#0f172a">256 categorías</text>
+<rect x="340" y="56" width="18" height="18" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="366" y="71" font-size="16" fill="#0f172a">16 grupos (nibble alto)</text>
+<rect x="610" y="56" width="18" height="18" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="636" y="71" font-size="16" fill="#0f172a">2 grupos (paridad)</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="446" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="280" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="116" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="100" y1="275" x2="940" y2="275" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="110" x2="940" y2="110" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="135" y="400" width="70" height="40" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="215" y="428" width="70" height="12" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="295" y="131" width="70" height="309" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="170" y="392" font-size="14" text-anchor="middle" fill="#0f172a">0,120</text>
+<text x="250" y="420" font-size="14" text-anchor="middle" fill="#0f172a">0,035</text>
+<text x="330" y="123" font-size="14" text-anchor="middle" fill="#0f172a">0,935</text>
+<text x="250" y="468" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1.280 datos</text>
+<rect x="405" y="354" width="70" height="86" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="485" y="437" width="70" height="3" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="565" y="110" width="70" height="330" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="440" y="346" font-size="14" text-anchor="middle" fill="#0f172a">0,260</text>
+<text x="520" y="429" font-size="14" text-anchor="middle" fill="#0f172a">0,010</text>
+<text x="600" y="102" font-size="14" text-anchor="middle" fill="#0f172a">1,000</text>
+<text x="520" y="468" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">2.560 datos</text>
+<rect x="675" y="118" width="70" height="322" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="755" y="424" width="70" height="16" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="835" y="110" width="70" height="330" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="710" y="110" font-size="14" text-anchor="middle" fill="#0f172a">0,975</text>
+<text x="790" y="416" font-size="14" text-anchor="middle" fill="#0f172a">0,050</text>
+<text x="870" y="102" font-size="14" text-anchor="middle" fill="#0f172a">1,000</text>
+<text x="790" y="468" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">10.000 datos</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">El mismo defecto, la misma cantidad de datos: lo que cambia es la pregunta que hace cada prueba.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Elegir la agrupación después de ver los datos invalida el valor p.</text>
+</svg>

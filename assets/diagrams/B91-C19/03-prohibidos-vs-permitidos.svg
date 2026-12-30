@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Lista de prohibidos frente a lista de permitidos</title>
+<desc>Tabla de cinco entradas inventadas evaluadas por dos criterios. La lista de prohibidos bloquea la etiqueta exacta y deja pasar la variante en mayúsculas y la que usa otro atributo. La lista de permitidos rechaza las cuatro entradas con símbolos y acepta solo el texto simple.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Listar lo malo siempre se queda corto</text>
+<text x="330" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada</text>
+<text x="640" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Prohibidos</text>
+<text x="850" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Permitidos</text>
+<g font-size="18" fill="#0f172a">
+<rect x="40" y="120" width="580" height="56" fill="#ffffff" stroke="#334155"/><text x="55" y="155">etiqueta exacta con símbolos</text>
+<rect x="620" y="120" width="170" height="56" fill="#bbf7d0" stroke="#334155"/><text x="640" y="155">bloquea</text>
+<rect x="790" y="120" width="170" height="56" fill="#bbf7d0" stroke="#334155"/><text x="810" y="155">rechaza</text>
+<rect x="40" y="184" width="580" height="56" fill="#ffffff" stroke="#334155"/><text x="55" y="219">la misma etiqueta en mayúsculas</text>
+<rect x="620" y="184" width="170" height="56" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/><text x="640" y="219">deja pasar</text>
+<rect x="790" y="184" width="170" height="56" fill="#bbf7d0" stroke="#334155"/><text x="810" y="219">rechaza</text>
+<rect x="40" y="248" width="580" height="56" fill="#ffffff" stroke="#334155"/><text x="55" y="283">etiqueta partida con otra dentro</text>
+<rect x="620" y="248" width="170" height="56" fill="#bbf7d0" stroke="#334155"/><text x="640" y="283">bloquea</text>
+<rect x="790" y="248" width="170" height="56" fill="#bbf7d0" stroke="#334155"/><text x="810" y="283">rechaza</text>
+<rect x="40" y="312" width="580" height="56" fill="#ffffff" stroke="#334155"/><text x="55" y="347">otra etiqueta con atributo de evento</text>
+<rect x="620" y="312" width="170" height="56" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/><text x="640" y="347">deja pasar</text>
+<rect x="790" y="312" width="170" height="56" fill="#bbf7d0" stroke="#334155"/><text x="810" y="347">rechaza</text>
+<rect x="40" y="376" width="580" height="56" fill="#ffffff" stroke="#334155"/><text x="55" y="411">texto simple «hola»</text>
+<rect x="620" y="376" width="170" height="56" fill="#bbf7d0" stroke="#334155"/><text x="640" y="411">deja pasar</text>
+<rect x="790" y="376" width="170" height="56" fill="#bbf7d0" stroke="#334155"/><text x="810" y="411">acepta</text>
+</g>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Prohibidos: 2 fallos en 4 entradas con símbolos. Permitidos: 0.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Verde: decisión correcta. Rojo: una entrada con símbolos que no se detuvo.</text>
+</svg>

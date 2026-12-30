@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Anatomía de una lista de componentes de software</title>
+<desc>Un documento con dos datos propios, autor y marca de tiempo, que contiene una lista de componentes. Cada componente lleva proveedor, nombre, versión, identificador único y relaciones de dependencia, más hash y licencia como campos adicionales. El ejemplo es el componente tls-lib versión 2.0.0 del laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una SBOM: un documento y una lista de componentes</text>
+<rect x="40" y="70" width="920" height="440" rx="12" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="65" y="105" font-size="20" fill="#0f172a" font-weight="bold">Documento</text>
+<rect x="65" y="120" width="400" height="60" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="85" y="157" font-size="18" fill="#0f172a">autor: quién generó la lista</text>
+<rect x="535" y="120" width="400" height="60" rx="8" fill="#ffffff" stroke="#334155"/>
+<text x="555" y="157" font-size="18" fill="#0f172a">marca de tiempo: cuándo</text>
+<text x="65" y="225" font-size="20" fill="#0f172a" font-weight="bold">Componente (ejemplo: tls-lib 2.0.0)</text>
+<rect x="65" y="240" width="870" height="245" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<g font-size="18" fill="#0f172a">
+<rect x="85" y="260" width="400" height="44" rx="6" fill="#ffffff" stroke="#334155"/><text x="100" y="289">proveedor: Taller G</text>
+<rect x="515" y="260" width="400" height="44" rx="6" fill="#ffffff" stroke="#334155"/><text x="530" y="289">nombre: tls-lib</text>
+<rect x="85" y="316" width="400" height="44" rx="6" fill="#ffffff" stroke="#334155"/><text x="100" y="345">versión: 2.0.0</text>
+<rect x="515" y="316" width="400" height="44" rx="6" fill="#ffffff" stroke="#334155"/><text x="530" y="345">id: pkg:sintetico/tls-lib@2.0.0</text>
+<rect x="85" y="372" width="830" height="44" rx="6" fill="#ffffff" stroke="#334155"/><text x="100" y="401">relaciones: depende de bignum-mini</text>
+<rect x="85" y="428" width="400" height="44" rx="6" fill="#f1f5f9" stroke="#334155" stroke-dasharray="5 3"/><text x="100" y="457">hash (adicional)</text>
+<rect x="515" y="428" width="400" height="44" rx="6" fill="#f1f5f9" stroke="#334155" stroke-dasharray="5 3"/><text x="530" y="457">licencia (adicional)</text>
+</g>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Formato simplificado de enseñanza: no es SPDX ni CycloneDX. Cinco campos mínimos; el trazo discontinuo marca los adicionales.</text>
+</svg>

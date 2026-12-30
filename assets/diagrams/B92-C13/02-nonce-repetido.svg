@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reutilizar el nonce revela la relación entre los textos claros</title>
+<desc>Dos textos claros cifrados con el mismo flujo de claves: al combinar los dos textos cifrados el flujo se cancela y queda la combinación de los textos claros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo nonce, mismo flujo: el secreto se cancela</text>
+<rect x="40" y="100" width="260" height="70" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="170" y="142" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Texto claro 1 (p1)</text>
+<rect x="40" y="230" width="260" height="70" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="170" y="272" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Texto claro 2 (p2)</text>
+<rect x="380" y="165" width="240" height="70" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="207" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">mismo flujo F</text>
+<line x1="300" y1="135" x2="380" y2="185" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<line x1="300" y1="265" x2="380" y2="215" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="700" y="100" width="260" height="70" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="830" y="142" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">c1 = p1 ⊕ F</text>
+<rect x="700" y="230" width="260" height="70" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="830" y="272" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">c2 = p2 ⊕ F</text>
+<line x1="620" y1="185" x2="700" y2="135" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<line x1="620" y1="215" x2="700" y2="265" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="250" y="370" width="500" height="80" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="405" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">c1 ⊕ c2 = p1 ⊕ p2</text>
+<text x="500" y="435" font-size="15" text-anchor="middle" fill="#0f172a">F desaparece: se ve cómo se relacionan los claros</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">Con un nonce distinto por mensaje el flujo F cambia y la relación desaparece.</text>
+</svg>

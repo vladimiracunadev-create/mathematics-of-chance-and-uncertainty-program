@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La semilla determina toda la secuencia</title>
+<desc>Tres semillas entran al generador de Python. La semilla 2024 produce siempre 3, 5, 2, 6, 3, 5, 2, 2 cuando el dado se construye con random, y 4, 2, 6, 5, 3, 2, 6, 4 con randint. La semilla 2025 produce 4, 4, 3, 2, 1, 6, 4, 1. Repetir la semilla repite la secuencia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Misma semilla, misma secuencia; otro método, otra secuencia</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Ocho tiradas de dado con el generador estándar de Python</text>
+<rect x="40" y="110" width="170" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="125" y="152" font-size="20" text-anchor="middle" fill="#0c4a6e" font-weight="bold">semilla 2024</text>
+<rect x="40" y="250" width="170" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="125" y="292" font-size="20" text-anchor="middle" fill="#0c4a6e" font-weight="bold">semilla 2024</text>
+<rect x="40" y="390" width="170" height="70" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="125" y="432" font-size="20" text-anchor="middle" fill="#0c4a6e" font-weight="bold">semilla 2025</text>
+<line x1="210" y1="145" x2="300" y2="145" stroke="#334155" stroke-width="3"/>
+<line x1="210" y1="285" x2="300" y2="285" stroke="#334155" stroke-width="3"/>
+<line x1="210" y1="425" x2="300" y2="425" stroke="#334155" stroke-width="3"/>
+<rect x="300" y="110" width="200" height="70" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="400" y="140" font-size="16" text-anchor="middle" fill="#78350f">generador</text>
+<text x="400" y="162" font-size="16" text-anchor="middle" fill="#78350f">dado con random()</text>
+<rect x="300" y="250" width="200" height="70" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="400" y="280" font-size="16" text-anchor="middle" fill="#78350f">generador</text>
+<text x="400" y="302" font-size="16" text-anchor="middle" fill="#78350f">dado con randint(1, 6)</text>
+<rect x="300" y="390" width="200" height="70" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="400" y="420" font-size="16" text-anchor="middle" fill="#78350f">generador</text>
+<text x="400" y="442" font-size="16" text-anchor="middle" fill="#78350f">dado con random()</text>
+<line x1="500" y1="145" x2="570" y2="145" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="285" x2="570" y2="285" stroke="#334155" stroke-width="3"/>
+<line x1="500" y1="425" x2="570" y2="425" stroke="#334155" stroke-width="3"/>
+<rect x="570" y="110" width="390" height="70" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="765" y="153" font-size="24" text-anchor="middle" fill="#14532d" font-weight="bold">3 5 2 6 3 5 2 2</text>
+<rect x="570" y="250" width="390" height="70" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="765" y="293" font-size="24" text-anchor="middle" fill="#14532d" font-weight="bold">4 2 6 5 3 2 6 4</text>
+<rect x="570" y="390" width="390" height="70" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="765" y="433" font-size="24" text-anchor="middle" fill="#14532d" font-weight="bold">4 4 3 2 1 6 4 1</text>
+<rect x="60" y="490" width="880" height="56" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="500" y="514" font-size="16" text-anchor="middle" fill="#78350f">Cada ejecución repite exactamente su fila. Para repetir un experimento hay que anotar la semilla</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#78350f">y también el método con que se transformaron los números.</text>
+</svg>

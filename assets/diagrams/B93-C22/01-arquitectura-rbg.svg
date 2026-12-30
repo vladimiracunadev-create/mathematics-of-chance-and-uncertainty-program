@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Arquitectura general de un generador de bits aleatorios con fuente de entropía y generador determinista</title>
+<desc>Diagrama de flujo: una fuente de entropía con pruebas de salud alimenta un acondicionamiento, que siembra un generador determinista que produce la salida; una flecha de resiembra vuelve desde la fuente al generador.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Tres piezas, tres preguntas distintas</text>
+<text x="500" y="68" font-size="15" text-anchor="middle" fill="#555">Cada publicación de la serie se ocupa de una pieza y de lo que debe cumplir</text>
+<rect x="40" y="130" width="250" height="150" rx="10" fill="#e8f1f8" stroke="#1d5a82" stroke-width="2"/>
+<text x="165" y="165" font-size="18" text-anchor="middle" fill="#1d3a50" font-weight="bold">Fuente de entropía</text>
+<text x="165" y="195" font-size="15" text-anchor="middle" fill="#222">Ruido físico o de</text>
+<text x="165" y="217" font-size="15" text-anchor="middle" fill="#222">programa que aporta</text>
+<text x="165" y="239" font-size="15" text-anchor="middle" fill="#222">incertidumbre real</text>
+<text x="165" y="266" font-size="14" text-anchor="middle" fill="#1d5a82">Serie 800-90B</text>
+<rect x="375" y="130" width="250" height="150" rx="10" fill="#f3ecd9" stroke="#8a6d1d" stroke-width="2"/>
+<text x="500" y="165" font-size="18" text-anchor="middle" fill="#4a3a0c" font-weight="bold">Acondicionamiento</text>
+<text x="500" y="195" font-size="15" text-anchor="middle" fill="#222">Concentra la entropía</text>
+<text x="500" y="217" font-size="15" text-anchor="middle" fill="#222">de muchas muestras en</text>
+<text x="500" y="239" font-size="15" text-anchor="middle" fill="#222">una semilla compacta</text>
+<text x="500" y="266" font-size="14" text-anchor="middle" fill="#8a6d1d">Parte del diseño</text>
+<rect x="710" y="130" width="250" height="150" rx="10" fill="#e6f2e6" stroke="#2f6b2f" stroke-width="2"/>
+<text x="835" y="165" font-size="18" text-anchor="middle" fill="#1f4a1f" font-weight="bold">Generador determinista</text>
+<text x="835" y="195" font-size="15" text-anchor="middle" fill="#222">Estira la semilla en</text>
+<text x="835" y="217" font-size="15" text-anchor="middle" fill="#222">muchos bits mediante</text>
+<text x="835" y="239" font-size="15" text-anchor="middle" fill="#222">un algoritmo fijo</text>
+<text x="835" y="266" font-size="14" text-anchor="middle" fill="#2f6b2f">Serie 800-90A</text>
+<line x1="290" y1="205" x2="372" y2="205" stroke="#444" stroke-width="3"/>
+<polygon points="375,205 363,198 363,212" fill="#444"/>
+<line x1="625" y1="205" x2="707" y2="205" stroke="#444" stroke-width="3"/>
+<polygon points="710,205 698,198 698,212" fill="#444"/>
+<rect x="40" y="330" width="250" height="90" rx="10" fill="#fdf0ee" stroke="#a33a2c" stroke-width="2"/>
+<text x="165" y="362" font-size="16" text-anchor="middle" fill="#6b1f15" font-weight="bold">Pruebas de salud</text>
+<text x="165" y="388" font-size="15" text-anchor="middle" fill="#222">Vigilan la fuente</text>
+<text x="165" y="408" font-size="15" text-anchor="middle" fill="#222">mientras funciona</text>
+<line x1="165" y1="330" x2="165" y2="283" stroke="#a33a2c" stroke-width="3"/>
+<polygon points="165,280 158,292 172,292" fill="#a33a2c"/>
+<rect x="710" y="330" width="250" height="90" rx="10" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<text x="835" y="362" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Bits de salida</text>
+<text x="835" y="388" font-size="15" text-anchor="middle" fill="#222">Lo que usa la</text>
+<text x="835" y="408" font-size="15" text-anchor="middle" fill="#222">aplicación</text>
+<line x1="835" y1="283" x2="835" y2="327" stroke="#444" stroke-width="3"/>
+<polygon points="835,330 828,318 842,318" fill="#444"/>
+<rect x="375" y="330" width="250" height="90" rx="10" fill="#efe9f6" stroke="#5a3d8a" stroke-width="2"/>
+<text x="500" y="362" font-size="16" text-anchor="middle" fill="#3a2460" font-weight="bold">Construcción</text>
+<text x="500" y="388" font-size="15" text-anchor="middle" fill="#222">Cómo se combinan las</text>
+<text x="500" y="408" font-size="15" text-anchor="middle" fill="#222">piezas: serie 800-90C</text>
+<rect x="40" y="470" width="920" height="70" rx="10" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#222">La resiembra periódica devuelve entropía fresca al generador determinista.</text>
+<text x="500" y="525" font-size="15" text-anchor="middle" fill="#555">Nada de esto es una prueba estadística: son requisitos de diseño y de evaluación.</text>
+</svg>

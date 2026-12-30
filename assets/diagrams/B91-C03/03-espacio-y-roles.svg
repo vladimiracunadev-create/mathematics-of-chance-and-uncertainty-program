@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Espacio de decisiones del laboratorio y explosión de roles</title>
+<desc>Panel izquierdo: de 60 combinaciones usuario por recurso por acción, 19 se permiten y 41 se deniegan. Panel derecho: con k atributos binarios como roles harían falta 2 elevado a k roles: 2, 8, 32 y 1024 para k igual a 1, 3, 5 y 10. El ancho de la barra es proporcional a k.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo permitido es la minoría; los roles se multiplican</text>
+<text x="40" y="95" font-size="20" fill="#0f172a" font-weight="bold">60 combinaciones posibles</text>
+<rect x="40" y="115" width="152" height="60" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="192" y="115" width="328" height="60" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="116" y="152" font-size="20" text-anchor="middle" fill="#14532d" font-weight="bold">19</text>
+<text x="356" y="152" font-size="20" text-anchor="middle" fill="#7f1d1d" font-weight="bold">41</text>
+<text x="116" y="205" font-size="16" text-anchor="middle" fill="#14532d">permitidas</text>
+<text x="356" y="205" font-size="16" text-anchor="middle" fill="#7f1d1d">denegadas</text>
+<text x="40" y="270" font-size="16" fill="#0f172a">4 usuarios × 5 recursos × 3 acciones.</text>
+<text x="40" y="298" font-size="16" fill="#0f172a">El 32 por ciento se permite;</text>
+<text x="40" y="326" font-size="16" fill="#0f172a">todo lo demás queda cerrado.</text>
+<text x="40" y="380" font-size="16" fill="#475569">Una política sana se parece a esto:</text>
+<text x="40" y="406" font-size="16" fill="#475569">pocas aperturas, cada una justificada.</text>
+<text x="570" y="95" font-size="20" fill="#0f172a" font-weight="bold">Un rol por cada combinación</text>
+<text x="570" y="165" font-size="18" fill="#0f172a">k = 1</text>
+<rect x="650" y="145" width="35" height="30" fill="#93c5fd" stroke="#334155"/>
+<text x="700" y="167" font-size="18" fill="#0f172a">2 roles</text>
+<text x="570" y="225" font-size="18" fill="#0f172a">k = 3</text>
+<rect x="650" y="205" width="105" height="30" fill="#93c5fd" stroke="#334155"/>
+<text x="770" y="227" font-size="18" fill="#0f172a">8 roles</text>
+<text x="570" y="285" font-size="18" fill="#0f172a">k = 5</text>
+<rect x="650" y="265" width="175" height="30" fill="#93c5fd" stroke="#334155"/>
+<text x="840" y="287" font-size="18" fill="#0f172a">32 roles</text>
+<text x="570" y="345" font-size="18" fill="#0f172a">k = 10</text>
+<rect x="650" y="325" width="300" height="30" fill="#fca5a5" stroke="#334155"/>
+<text x="800" y="347" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">1024 roles</text>
+<text x="570" y="400" font-size="16" fill="#475569">Ancho proporcional a k, no al número de roles:</text>
+<text x="570" y="426" font-size="16" fill="#475569">cada atributo añadido duplica los roles.</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Por eso los atributos se evalúan con reglas y no se convierten en roles.</text>
+</svg>

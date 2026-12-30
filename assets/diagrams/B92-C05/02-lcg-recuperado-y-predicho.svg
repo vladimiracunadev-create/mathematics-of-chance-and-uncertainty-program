@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un generador congruencial lineal se predice a partir de tres salidas</title>
+<desc>Se observan tres salidas consecutivas de un generador de juguete. Con ellas se resuelve un sistema lineal módulo un primo, se recuperan los parámetros A y C y se predicen las tres salidas siguientes, que coinciden con las reales.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres salidas bastan para predecir todas las demás</text>
+<text x="170" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Observadas</text>
+<rect x="30" y="115" width="280" height="50" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="170" y="147" font-size="18" text-anchor="middle" fill="#0f172a">x1 = 1250496048</text>
+<rect x="30" y="175" width="280" height="50" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="170" y="207" font-size="18" text-anchor="middle" fill="#0f172a">x2 = 1310387594</text>
+<rect x="30" y="235" width="280" height="50" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="170" y="267" font-size="18" text-anchor="middle" fill="#0f172a">x3 = 1622543901</text>
+<line x1="310" y1="200" x2="380" y2="200" stroke="#334155" stroke-width="3"/>
+<polygon points="380,200 364,191 364,209" fill="#334155"/>
+<rect x="380" y="115" width="260" height="170" rx="10" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="510" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resolver</text>
+<text x="510" y="180" font-size="16" text-anchor="middle" fill="#0f172a">A = (x3 − x2) / (x2 − x1)</text>
+<text x="510" y="210" font-size="16" text-anchor="middle" fill="#0f172a">C = x2 − A · x1</text>
+<text x="510" y="240" font-size="16" text-anchor="middle" fill="#0f172a">todo módulo 2^31 − 1</text>
+<text x="510" y="268" font-size="16" text-anchor="middle" fill="#166534">A y C recuperados: sí</text>
+<line x1="640" y1="200" x2="710" y2="200" stroke="#334155" stroke-width="3"/>
+<polygon points="710,200 694,191 694,209" fill="#334155"/>
+<text x="840" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Predichas = reales</text>
+<rect x="710" y="115" width="260" height="50" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="840" y="147" font-size="18" text-anchor="middle" fill="#0f172a">519131292</text>
+<rect x="710" y="175" width="260" height="50" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="840" y="207" font-size="18" text-anchor="middle" fill="#0f172a">937264594</text>
+<rect x="710" y="235" width="260" height="50" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="840" y="267" font-size="18" text-anchor="middle" fill="#0f172a">926495101</text>
+<rect x="30" y="340" width="940" height="170" rx="10" fill="#fef9c3" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="378" font-size="18" text-anchor="middle" fill="#0f172a">El generador pasa pruebas de frecuencia y aun así es predecible.</text>
+<text x="500" y="412" font-size="18" text-anchor="middle" fill="#0f172a">«Parece aleatorio» no es «es impredecible».</text>
+<text x="500" y="446" font-size="18" text-anchor="middle" fill="#0f172a">Útil para simulaciones; prohibido para claves, nonces y fichas de sesión.</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#475569">Ejercicio de laboratorio con un generador propio: no se ataca ningún sistema ajeno.</text>
+</svg>

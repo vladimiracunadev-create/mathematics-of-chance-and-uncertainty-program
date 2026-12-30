@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De la fuente de entropía a la salida de un generador seguro</title>
+<desc>Fuentes imprevisibles alimentan un acumulador; el acumulador entrega una semilla al generador determinista, que mantiene un estado interno y produce bytes. Una flecha de resiembra devuelve entropía fresca al generador.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La entropía entra poca y sale mucha salida utilizable</text>
+<rect x="30" y="90" width="210" height="150" rx="10" fill="#fef9c3" stroke="#92400e" stroke-width="2"/>
+<text x="135" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuentes</text>
+<text x="135" y="158" font-size="16" text-anchor="middle" fill="#0f172a">sucesos físicos</text>
+<text x="135" y="184" font-size="16" text-anchor="middle" fill="#0f172a">imprevisibles del</text>
+<text x="135" y="210" font-size="16" text-anchor="middle" fill="#0f172a">sistema y del equipo</text>
+<rect x="290" y="90" width="210" height="150" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="395" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Acumulador</text>
+<text x="395" y="158" font-size="16" text-anchor="middle" fill="#0f172a">mezcla con un hash</text>
+<text x="395" y="184" font-size="16" text-anchor="middle" fill="#0f172a">y cuenta la entropía</text>
+<text x="395" y="210" font-size="16" text-anchor="middle" fill="#0f172a">realmente reunida</text>
+<rect x="550" y="90" width="210" height="150" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="655" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Generador</text>
+<text x="655" y="158" font-size="16" text-anchor="middle" fill="#0f172a">estado interno K, V</text>
+<text x="655" y="184" font-size="16" text-anchor="middle" fill="#0f172a">determinista a partir</text>
+<text x="655" y="210" font-size="16" text-anchor="middle" fill="#0f172a">de la semilla</text>
+<rect x="810" y="90" width="160" height="150" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="890" y="125" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Salida</text>
+<text x="890" y="165" font-size="16" text-anchor="middle" fill="#0f172a">bytes que parecen</text>
+<text x="890" y="191" font-size="16" text-anchor="middle" fill="#0f172a">uniformes e</text>
+<text x="890" y="217" font-size="16" text-anchor="middle" fill="#0f172a">impredecibles</text>
+<line x1="240" y1="165" x2="290" y2="165" stroke="#334155" stroke-width="3"/>
+<polygon points="290,165 275,157 275,173" fill="#334155"/>
+<line x1="500" y1="165" x2="550" y2="165" stroke="#334155" stroke-width="3"/>
+<polygon points="550,165 535,157 535,173" fill="#334155"/>
+<line x1="760" y1="165" x2="810" y2="165" stroke="#334155" stroke-width="3"/>
+<polygon points="810,165 795,157 795,173" fill="#334155"/>
+<text x="525" y="150" font-size="16" text-anchor="middle" fill="#0f172a">semilla</text>
+<path d="M 395 240 L 395 290 L 655 290 L 655 240" fill="none" stroke="#7f1d1d" stroke-width="3"/>
+<polygon points="655,240 647,255 663,255" fill="#7f1d1d"/>
+<text x="525" y="316" font-size="16" text-anchor="middle" fill="#7f1d1d">resiembra periódica con entropía fresca</text>
+<rect x="30" y="350" width="940" height="180" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="384" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué debe cumplirse en cada etapa</text>
+<text x="500" y="418" font-size="18" text-anchor="middle" fill="#0f172a">Fuente: que de verdad sea imprevisible para quien ataca.</text>
+<text x="500" y="448" font-size="18" text-anchor="middle" fill="#0f172a">Acumulador: no sobrestimar la entropía y mezclar bien lo sesgado.</text>
+<text x="500" y="478" font-size="18" text-anchor="middle" fill="#0f172a">Generador: que su estado no se filtre y que se resiembre.</text>
+<text x="500" y="508" font-size="18" text-anchor="middle" fill="#0f172a">Uso: pedir bytes a la fuente del sistema, no inventar el propio.</text>
+</svg>

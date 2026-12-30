@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de al menos un componente vulnerable y verificación por hash</title>
+<desc>Panel izquierdo: con probabilidad 0,02 por componente y año, la probabilidad de al menos uno vulnerable es 0,0588 con 3 componentes, 0,2153 con 12, 0,6358 con 50 y 0,9824 con 200. Panel derecho: un archivo se acepta solo si el hash SHA-256 calculado coincide con el fijado; si cambia un carácter, el hash cambia y se rechaza.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más componentes, más probabilidad; y fijar con hash</text>
+<text x="40" y="85" font-size="18" fill="#0f172a" font-weight="bold">P(al menos uno vulnerable), p = 0,02</text>
+<g font-size="18" fill="#0f172a" text-anchor="end"><text x="130" y="140">n = 3</text><text x="130" y="200">n = 12</text><text x="130" y="260">n = 50</text><text x="130" y="320">n = 200</text></g>
+<g stroke="#334155" stroke-width="1">
+<rect x="145" y="115" width="26" height="36" fill="#86efac"/>
+<rect x="145" y="175" width="96" height="36" fill="#fef08a"/>
+<rect x="145" y="235" width="283" height="36" fill="#fed7aa"/>
+<rect x="145" y="295" width="437" height="36" fill="#fca5a5"/>
+</g>
+<g font-size="18" fill="#0f172a"><text x="183" y="140">0,0588</text><text x="253" y="200">0,2153</text><text x="440" y="260">0,6358</text><text x="585" y="320">0,9824</text></g>
+<text x="40" y="375" font-size="16" fill="#475569">Escala: 445 píxeles por unidad de probabilidad.</text>
+<text x="40" y="400" font-size="16" fill="#475569">Supone independencia entre componentes.</text>
+<rect x="640" y="75" width="330" height="400" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="805" y="110" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Fijar con hash</text>
+<text x="805" y="150" font-size="16" text-anchor="middle" fill="#0f172a">archivo recibido</text>
+<text x="805" y="176" font-size="16" text-anchor="middle" fill="#0f172a">calcular SHA-256</text>
+<text x="805" y="202" font-size="16" text-anchor="middle" fill="#0f172a">comparar con el fijado</text>
+<rect x="670" y="225" width="130" height="90" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="735" y="262" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">coincide</text>
+<text x="735" y="288" font-size="16" text-anchor="middle" fill="#14532d">se acepta</text>
+<rect x="815" y="225" width="140" height="90" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="885" y="262" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">no coincide</text>
+<text x="885" y="288" font-size="16" text-anchor="middle" fill="#7f1d1d">se rechaza</text>
+<text x="805" y="360" font-size="16" text-anchor="middle" fill="#0f172a">Cambiar un carácter del</text>
+<text x="805" y="386" font-size="16" text-anchor="middle" fill="#0f172a">contenido cambia el hash</text>
+<text x="805" y="412" font-size="16" text-anchor="middle" fill="#0f172a">por completo.</text>
+<text x="805" y="450" font-size="16" text-anchor="middle" fill="#475569">Prueba integridad, no ausencia de fallos.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos del laboratorio.</text>
+</svg>

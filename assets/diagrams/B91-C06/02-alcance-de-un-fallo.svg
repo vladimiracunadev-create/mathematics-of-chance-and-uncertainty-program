@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Paquetes afectados si un componente resulta vulnerable</title>
+<desc>Barras con el número de paquetes afectados: bignum-mini 5, tls-lib 4, date-utils 2, escape-util 2, log-basic 2, url-parse 2, db-driver 1, http-core 1, template-x 1, y 0 para csv-tools, orm-mini y web-lite. Los componentes más profundos tienen mayor alcance.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El alcance crece hacia el fondo del árbol</text>
+<g font-size="18" fill="#0f172a" text-anchor="end">
+<text x="230" y="95">bignum-mini</text><text x="230" y="135">tls-lib</text><text x="230" y="175">date-utils</text><text x="230" y="215">escape-util</text><text x="230" y="255">log-basic</text><text x="230" y="295">url-parse</text><text x="230" y="335">db-driver</text><text x="230" y="375">http-core</text><text x="230" y="415">template-x</text><text x="230" y="455">los 3 directos</text>
+</g>
+<g stroke="#334155" stroke-width="1">
+<rect x="250" y="72" width="500" height="30" fill="#fca5a5"/>
+<rect x="250" y="112" width="400" height="30" fill="#fca5a5"/>
+<rect x="250" y="152" width="200" height="30" fill="#fed7aa"/>
+<rect x="250" y="192" width="200" height="30" fill="#fed7aa"/>
+<rect x="250" y="232" width="200" height="30" fill="#fed7aa"/>
+<rect x="250" y="272" width="200" height="30" fill="#fed7aa"/>
+<rect x="250" y="312" width="100" height="30" fill="#bbf7d0"/>
+<rect x="250" y="352" width="100" height="30" fill="#bbf7d0"/>
+<rect x="250" y="392" width="100" height="30" fill="#bbf7d0"/>
+<rect x="250" y="432" width="2" height="30" fill="#bbf7d0"/>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="765" y="95">5</text><text x="665" y="135">4</text><text x="465" y="175">2</text><text x="465" y="215">2</text><text x="465" y="255">2</text><text x="465" y="295">2</text><text x="365" y="335">1</text><text x="365" y="375">1</text><text x="365" y="415">1</text><text x="268" y="455">0</text>
+</g>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Afectados = paquetes que dependen, directa o indirectamente, del vulnerable.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Escala: 100 píxeles por paquete. Los tres paquetes de la punta no son usados por nadie más.</text>
+</svg>

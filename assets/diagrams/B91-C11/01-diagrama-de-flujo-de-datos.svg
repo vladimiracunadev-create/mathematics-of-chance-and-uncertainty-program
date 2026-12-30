@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diagrama de flujo de datos de la tienda ficticia</title>
+<desc>Diagrama con dos entidades externas, cliente y administrador, tres procesos, web, API y pagos simulados, y dos almacenes, base de pedidos y registro. Seis flujos unen los elementos. Los rectángulos son entidades, los óvalos procesos y las barras paralelas almacenes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Primero, dibujar qué se mueve y por dónde</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Trece elementos: 2 entidades, 3 procesos, 2 almacenes y 6 flujos</text>
+<rect x="30" y="130" width="150" height="70" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="105" y="172" font-size="18" text-anchor="middle" fill="#0f172a">Cliente</text>
+<rect x="30" y="400" width="150" height="70" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="105" y="442" font-size="18" text-anchor="middle" fill="#0f172a">Administrador</text>
+<ellipse cx="350" cy="165" rx="95" ry="48" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="350" y="172" font-size="18" text-anchor="middle" fill="#0f172a">Web</text>
+<ellipse cx="560" cy="300" rx="95" ry="48" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="560" y="307" font-size="18" text-anchor="middle" fill="#0f172a">API</text>
+<ellipse cx="560" cy="115" rx="105" ry="40" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="560" y="121" font-size="16" text-anchor="middle" fill="#0f172a">Pagos simulados</text>
+<line x1="780" y1="170" x2="960" y2="170" stroke="#334155" stroke-width="2"/>
+<line x1="780" y1="230" x2="960" y2="230" stroke="#334155" stroke-width="2"/>
+<text x="870" y="207" font-size="18" text-anchor="middle" fill="#0f172a">BD pedidos</text>
+<line x1="780" y1="400" x2="960" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="780" y1="460" x2="960" y2="460" stroke="#334155" stroke-width="2"/>
+<text x="870" y="437" font-size="18" text-anchor="middle" fill="#0f172a">Registro</text>
+<path d="M180 165 L255 165" stroke="#0f172a" stroke-width="2.5" fill="none"/>
+<path d="M395 207 L520 260" stroke="#0f172a" stroke-width="2.5" fill="none"/>
+<path d="M560 252 L560 155" stroke="#0f172a" stroke-width="2.5" fill="none"/>
+<path d="M650 285 L780 215" stroke="#0f172a" stroke-width="2.5" fill="none"/>
+<path d="M180 435 L470 320" stroke="#0f172a" stroke-width="2.5" fill="none"/>
+<path d="M620 340 L780 420" stroke="#0f172a" stroke-width="2.5" fill="none"/>
+<text x="218" y="150" font-size="16" text-anchor="middle" fill="#1e3a8a">f1</text>
+<text x="440" y="222" font-size="16" text-anchor="middle" fill="#1e3a8a">f2</text>
+<text x="585" y="210" font-size="16" fill="#1e3a8a">f3</text>
+<text x="740" y="240" font-size="16" text-anchor="middle" fill="#1e3a8a">f4</text>
+<text x="310" y="395" font-size="16" text-anchor="middle" fill="#1e3a8a">f5</text>
+<text x="715" y="395" font-size="16" text-anchor="middle" fill="#1e3a8a">f6</text>
+<rect x="30" y="500" width="940" height="45" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#0f172a">f1 cliente-web, f2 web-API, f3 API-pagos, f4 API-BD, f5 administrador-API, f6 API-registro</text>
+</svg>

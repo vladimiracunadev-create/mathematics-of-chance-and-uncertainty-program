@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diez valores p ordenados frente a los umbrales de Bonferroni, Holm y Benjamini-Hochberg</title>
+<desc>Gráfico con los diez valores p ordenados de una auditoría ficticia: 0,001, 0,008, 0,012, 0,018, 0,041, 0,09 y cuatro valores mayores que 0,10. Una línea horizontal marca el umbral de Bonferroni, 0,005. Una escalera suave marca el umbral de Holm, de 0,005 a 0,05. Una escalera recta marca el umbral de Benjamini y Hochberg, de 0,005 a 0,05, que sube cinco milésimas por rango. Los cuatro primeros valores quedan bajo la recta de Benjamini y Hochberg; solo el primero queda bajo Bonferroni y Holm.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Diez valores p ordenados y tres umbrales (nivel 0,05)</text>
+<line x1="110" y1="440" x2="930" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="110" x2="110" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="100" y="446" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="278" font-size="14" text-anchor="end" fill="#0f172a">0,05</text>
+<text x="100" y="116" font-size="14" text-anchor="end" fill="#0f172a">0,10</text>
+<line x1="110" y1="275" x2="930" y2="275" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="110" x2="930" y2="110" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="423.5" x2="930" y2="423.5" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 5"/>
+<polyline points="150,423.5 228,421.7 306,419.4 384,416.4 462,412.5 540,407 618,398.8 696,385 774,357.5 852,275" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<polyline points="150,423.5 228,407 306,390.5 384,374 462,357.5 540,341 618,324.5 696,308 774,291.5 852,275" fill="none" stroke="#15803d" stroke-width="3"/>
+<circle cx="150" cy="436.7" r="9" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<circle cx="228" cy="413.6" r="9" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<circle cx="306" cy="400.4" r="9" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<circle cx="384" cy="380.6" r="9" fill="#38bdf8" stroke="#0f172a" stroke-width="2"/>
+<circle cx="462" cy="304.7" r="9" fill="#fb923c" stroke="#0f172a" stroke-width="2"/>
+<circle cx="540" cy="143" r="9" fill="#fb923c" stroke="#0f172a" stroke-width="2"/>
+<polygon points="618,118 608,138 628,138" fill="#fb923c" stroke="#0f172a" stroke-width="2"/>
+<polygon points="696,118 686,138 706,138" fill="#fb923c" stroke="#0f172a" stroke-width="2"/>
+<polygon points="774,118 764,138 784,138" fill="#fb923c" stroke="#0f172a" stroke-width="2"/>
+<polygon points="852,118 842,138 862,138" fill="#fb923c" stroke="#0f172a" stroke-width="2"/>
+<text x="150" y="468" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<text x="228" y="468" font-size="14" text-anchor="middle" fill="#0f172a">2</text>
+<text x="306" y="468" font-size="14" text-anchor="middle" fill="#0f172a">3</text>
+<text x="384" y="468" font-size="14" text-anchor="middle" fill="#0f172a">4</text>
+<text x="462" y="468" font-size="14" text-anchor="middle" fill="#0f172a">5</text>
+<text x="540" y="468" font-size="14" text-anchor="middle" fill="#0f172a">6</text>
+<text x="618" y="468" font-size="14" text-anchor="middle" fill="#0f172a">7</text>
+<text x="696" y="468" font-size="14" text-anchor="middle" fill="#0f172a">8</text>
+<text x="774" y="468" font-size="14" text-anchor="middle" fill="#0f172a">9</text>
+<text x="852" y="468" font-size="14" text-anchor="middle" fill="#0f172a">10</text>
+<text x="520" y="490" font-size="16" text-anchor="middle" fill="#0f172a">rango del valor p (de menor a mayor)</text>
+<text x="618" y="104" font-size="14" text-anchor="middle" fill="#0f172a">0,21</text>
+<text x="696" y="104" font-size="14" text-anchor="middle" fill="#0f172a">0,38</text>
+<text x="774" y="104" font-size="14" text-anchor="middle" fill="#0f172a">0,62</text>
+<text x="852" y="104" font-size="14" text-anchor="middle" fill="#0f172a">0,87</text>
+<rect x="125" y="150" width="14" height="14" fill="#38bdf8" stroke="#0f172a" stroke-width="1"/>
+<text x="147" y="162" font-size="14" fill="#0f172a">declarado por Benjamini-Hochberg</text>
+<rect x="125" y="174" width="14" height="14" fill="#fb923c" stroke="#0f172a" stroke-width="1"/>
+<text x="147" y="186" font-size="14" fill="#0f172a">no declarado</text>
+<line x1="125" y1="205" x2="139" y2="205" stroke="#b91c1c" stroke-width="3"/>
+<text x="147" y="210" font-size="14" fill="#0f172a">Bonferroni (0,005)</text>
+<line x1="125" y1="229" x2="139" y2="229" stroke="#7c3aed" stroke-width="3"/>
+<text x="147" y="234" font-size="14" fill="#0f172a">Holm</text>
+<line x1="125" y1="253" x2="139" y2="253" stroke="#15803d" stroke-width="3"/>
+<text x="147" y="258" font-size="14" fill="#0f172a">Benjamini-Hochberg (0,005 por rango)</text>
+<text x="520" y="530" font-size="16" text-anchor="middle" fill="#475569">Un punto se declara si queda por debajo de la línea de su método. Los triángulos están fuera de escala.</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ambigüedad de la concatenación</title>
+<desc>Dos listas de campos distintas, transferir 10 5 y transferir 1 05, producen la misma cadena de bytes si se concatenan sin delimitar, pero cadenas distintas con la codificación con longitudes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismos bytes, significados distintos</text>
+<text x="250" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Mensaje 1: 10 a la cuenta 5</text>
+<text x="750" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Mensaje 2: 1 a la cuenta 05</text>
+<rect x="60" y="120" width="380" height="60" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="250" y="158" font-size="19" text-anchor="middle" fill="#0f172a">transferir | 10 | 5</text>
+<rect x="560" y="120" width="380" height="60" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="750" y="158" font-size="19" text-anchor="middle" fill="#0f172a">transferir | 1 | 05</text>
+<text x="500" y="225" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Concatenación sin delimitar</text>
+<rect x="60" y="245" width="880" height="60" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="283" font-size="18" text-anchor="middle" fill="#0f172a">transferir105  (los dos mensajes dan los mismos bytes: la misma etiqueta)</text>
+<text x="500" y="350" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Codificación con longitudes</text>
+<rect x="60" y="370" width="430" height="90" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="275" y="408" font-size="15" text-anchor="middle" fill="#0f172a">3 · 10 transferir · 2 10 · 1 5</text>
+<text x="275" y="438" font-size="16" text-anchor="middle" fill="#0f172a">bytes distintos entre sí</text>
+<rect x="510" y="370" width="430" height="90" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="725" y="408" font-size="15" text-anchor="middle" fill="#0f172a">3 · 10 transferir · 1 1 · 2 05</text>
+<text x="725" y="438" font-size="16" text-anchor="middle" fill="#0f172a">etiquetas distintas</text>
+<text x="500" y="510" font-size="17" text-anchor="middle" fill="#0f172a">Regla: autenticar una representación única, no una concatenación ambigua.</text>
+</svg>

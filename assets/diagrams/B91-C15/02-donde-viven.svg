@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dónde viven los secretos y qué tan expuestos quedan</title>
+<desc>Cinco lugares para un secreto ordenados de más a menos expuesto: el código fuente, un archivo de entorno guardado en el repositorio, una variable de entorno de un proceso, un archivo montado con permisos mínimos y un almacén de secretos con auditoría. La barra de cada lugar indica su nivel de protección en una escala inventada de 1 a 5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto más lejos del código, más difícil es que se escape</text>
+<text x="40" y="100" font-size="18" fill="#0f172a" font-weight="bold">Lugar</text>
+<text x="400" y="100" font-size="18" fill="#0f172a" font-weight="bold">Protección (escala inventada 1 a 5)</text>
+<rect x="40" y="120" width="920" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="55" y="162" font-size="18" fill="#0f172a">Dentro del código fuente</text>
+<rect x="400" y="138" width="80" height="32" fill="#ef4444"/>
+<text x="500" y="162" font-size="16" fill="#0f172a">1: queda en el historial para siempre</text>
+<rect x="40" y="200" width="920" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="55" y="242" font-size="18" fill="#0f172a">Archivo de entorno en el repositorio</text>
+<rect x="400" y="218" width="160" height="32" fill="#f97316"/>
+<text x="580" y="242" font-size="16" fill="#0f172a">2: lo ve quien clone el repo</text>
+<rect x="40" y="280" width="920" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="55" y="322" font-size="18" fill="#0f172a">Variable de entorno del proceso</text>
+<rect x="400" y="298" width="240" height="32" fill="#eab308"/>
+<text x="660" y="322" font-size="16" fill="#0f172a">3: puede salir en volcados</text>
+<rect x="40" y="360" width="920" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="55" y="402" font-size="18" fill="#0f172a">Archivo montado con permisos mínimos</text>
+<rect x="400" y="378" width="320" height="32" fill="#84cc16"/>
+<text x="740" y="402" font-size="16" fill="#0f172a">4: solo lo lee su proceso</text>
+<rect x="40" y="440" width="920" height="68" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+<text x="55" y="482" font-size="18" fill="#0f172a">Almacén de secretos con auditoría</text>
+<rect x="400" y="458" width="400" height="32" fill="#22c55e"/>
+<text x="500" y="482" font-size="16" fill="#0f172a" font-weight="bold">5: acceso con registro y rotación</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Las notas son una guía didáctica, no una medición.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Firma de Lamport: se revela un secreto de cada par según los bits del hash</title>
+<desc>Cada posición de la huella del mensaje tiene dos secretos con sus hashes públicos. Si el bit es 0 se revela el primer secreto, si es 1 el segundo. Las firmas de dos mensajes distintos revelan ambos secretos en 130 de 256 posiciones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Firma de Lamport con SHA-256: una vez y no más</text>
+<text x="120" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">posición</text>
+<text x="330" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">pareja de secretos</text>
+<text x="620" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">hashes públicos</text>
+<text x="880" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">bit del mensaje</text>
+<text x="120" y="160" font-size="18" text-anchor="middle" fill="#0f172a">1</text>
+<rect x="240" y="130" width="90" height="44" fill="#bae6fd" stroke="#334155" stroke-width="1.5"/>
+<text x="285" y="159" font-size="16" text-anchor="middle" fill="#0f172a">a1</text>
+<rect x="340" y="130" width="90" height="44" fill="#fde68a" stroke="#92400e" stroke-width="3"/>
+<text x="385" y="159" font-size="16" text-anchor="middle" fill="#0f172a">b1</text>
+<rect x="540" y="130" width="90" height="44" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="585" y="159" font-size="16" text-anchor="middle" fill="#0f172a">H(a1)</text>
+<rect x="640" y="130" width="90" height="44" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="685" y="159" font-size="16" text-anchor="middle" fill="#0f172a">H(b1)</text>
+<text x="880" y="159" font-size="18" text-anchor="middle" fill="#0f172a">1: se revela b1</text>
+<text x="120" y="240" font-size="18" text-anchor="middle" fill="#0f172a">2</text>
+<rect x="240" y="210" width="90" height="44" fill="#fde68a" stroke="#92400e" stroke-width="3"/>
+<text x="285" y="239" font-size="16" text-anchor="middle" fill="#0f172a">a2</text>
+<rect x="340" y="210" width="90" height="44" fill="#bae6fd" stroke="#334155" stroke-width="1.5"/>
+<text x="385" y="239" font-size="16" text-anchor="middle" fill="#0f172a">b2</text>
+<rect x="540" y="210" width="90" height="44" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="585" y="239" font-size="16" text-anchor="middle" fill="#0f172a">H(a2)</text>
+<rect x="640" y="210" width="90" height="44" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="685" y="239" font-size="16" text-anchor="middle" fill="#0f172a">H(b2)</text>
+<text x="880" y="239" font-size="18" text-anchor="middle" fill="#0f172a">0: se revela a2</text>
+<text x="500" y="305" font-size="24" text-anchor="middle" fill="#475569">⋮  (256 posiciones en total)</text>
+<rect x="40" y="340" width="920" height="170" rx="10" fill="#fef9c3" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="378" font-size="18" text-anchor="middle" fill="#0f172a">Firma = 256 secretos revelados (8192 bytes). Clave pública = 512 hashes (16384 bytes).</text>
+<text x="500" y="412" font-size="18" text-anchor="middle" fill="#0f172a">Verificar: el hash de cada secreto revelado debe coincidir con el público de su bit.</text>
+<text x="500" y="446" font-size="18" text-anchor="middle" fill="#0f172a">Un segundo mensaje distinto revela ambos secretos en 130 de las 256 posiciones.</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#b91c1c">Reusar la clave regala material para falsificar.</text>
+</svg>

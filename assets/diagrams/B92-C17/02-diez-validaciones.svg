@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diez validaciones de cadena y su motivo de rechazo</title>
+<desc>Tabla con los diez casos del laboratorio. Dos cadenas se aceptan, la correcta y otra rama válida; ocho se rechazan por vigencia, nombre, sujeto manipulado, revocación, raíz desconocida, emisor con otra clave, hoja que emite y ruta demasiado larga.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cadena solo vale si pasa todas las comprobaciones</text>
+<rect x="30" y="56" width="940" height="38" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="46" y="82" font-size="18" fill="#0f172a" font-weight="bold">Caso</text>
+<text x="400" y="82" font-size="18" fill="#0f172a" font-weight="bold">Resultado del validador</text>
+<rect x="30" y="94" width="940" height="42" fill="#dcfce7" stroke="#334155"/>
+<text x="46" y="122" font-size="17" fill="#0f172a">1 cadena correcta</text>
+<text x="400" y="122" font-size="17" fill="#0f172a">ok</text>
+<rect x="30" y="136" width="940" height="42" fill="#fff" stroke="#334155"/>
+<text x="46" y="164" font-size="17" fill="#0f172a">2 fuera de vigencia (día 400)</text>
+<text x="400" y="164" font-size="17" fill="#0f172a">fuera de vigencia: sitio-a</text>
+<rect x="30" y="178" width="940" height="42" fill="#fff" stroke="#334155"/>
+<text x="46" y="206" font-size="17" fill="#0f172a">3 se pide otro nombre</text>
+<text x="400" y="206" font-size="17" fill="#0f172a">el nombre no coincide</text>
+<rect x="30" y="220" width="940" height="42" fill="#fff" stroke="#334155"/>
+<text x="46" y="248" font-size="17" fill="#0f172a">4 sujeto manipulado</text>
+<text x="400" y="248" font-size="17" fill="#0f172a">firma inválida en sitio-b</text>
+<rect x="30" y="262" width="940" height="42" fill="#fff" stroke="#334155"/>
+<text x="46" y="290" font-size="17" fill="#0f172a">5 intermedia revocada</text>
+<text x="400" y="290" font-size="17" fill="#0f172a">revocado: Intermedia</text>
+<rect x="30" y="304" width="940" height="42" fill="#fff" stroke="#334155"/>
+<text x="46" y="332" font-size="17" fill="#0f172a">6 raíz desconocida</text>
+<text x="400" y="332" font-size="17" fill="#0f172a">raíz no confiable</text>
+<rect x="30" y="346" width="940" height="42" fill="#fff" stroke="#334155"/>
+<text x="46" y="374" font-size="17" fill="#0f172a">7 emisor con otra clave</text>
+<text x="400" y="374" font-size="17" fill="#0f172a">firma inválida en Intermedia</text>
+<rect x="30" y="388" width="940" height="42" fill="#fff" stroke="#334155"/>
+<text x="46" y="416" font-size="17" fill="#0f172a">8 una hoja intenta emitir</text>
+<text x="400" y="416" font-size="17" fill="#0f172a">el certificado no puede emitir: sitio-a</text>
+<rect x="30" y="430" width="940" height="42" fill="#fff" stroke="#334155"/>
+<text x="46" y="458" font-size="17" fill="#0f172a">9 ruta más larga de lo permitido</text>
+<text x="400" y="458" font-size="17" fill="#0f172a">ruta demasiado larga bajo Intermedia</text>
+<rect x="30" y="472" width="940" height="42" fill="#dcfce7" stroke="#334155"/>
+<text x="46" y="500" font-size="17" fill="#0f172a">10 otra rama válida</text>
+<text x="400" y="500" font-size="17" fill="#0f172a">ok</text>
+<text x="500" y="542" font-size="16" text-anchor="middle" fill="#0f172a">Las filas verdes se aceptan; las blancas se rechazan con un motivo distinto cada una.</text>
+</svg>

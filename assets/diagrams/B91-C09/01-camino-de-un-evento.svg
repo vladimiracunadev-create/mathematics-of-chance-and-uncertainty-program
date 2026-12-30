@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Camino de un evento hasta el registro</title>
+<desc>Un evento del sistema pasa por cuatro etapas antes de quedar guardado: se sanea para que no forje líneas, se redactan los campos secretos, se encadena con un hash y se envía a un almacén separado con retención definida.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">De un evento a una entrada fiable</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Cada etapa evita un problema distinto</text>
+<rect x="30" y="140" width="170" height="110" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="115" y="180" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Evento</text>
+<text x="115" y="206" font-size="16" text-anchor="middle" fill="#0f172a">algo ocurrió</text>
+<text x="115" y="228" font-size="16" text-anchor="middle" fill="#0f172a">en el sistema</text>
+<rect x="240" y="140" width="170" height="110" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="325" y="180" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1 Sanear</text>
+<text x="325" y="206" font-size="16" text-anchor="middle" fill="#0f172a">saltos de línea</text>
+<text x="325" y="228" font-size="16" text-anchor="middle" fill="#0f172a">pasan a guion bajo</text>
+<rect x="450" y="140" width="170" height="110" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="535" y="180" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2 Redactar</text>
+<text x="535" y="206" font-size="16" text-anchor="middle" fill="#0f172a">claves y tokens</text>
+<text x="535" y="228" font-size="16" text-anchor="middle" fill="#0f172a">se ocultan</text>
+<rect x="660" y="140" width="150" height="110" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="735" y="180" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3 Encadenar</text>
+<text x="735" y="206" font-size="16" text-anchor="middle" fill="#0f172a">hash con la</text>
+<text x="735" y="228" font-size="16" text-anchor="middle" fill="#0f172a">entrada previa</text>
+<rect x="840" y="140" width="130" height="110" rx="8" fill="#dcfce7" stroke="#14532d" stroke-width="2"/>
+<text x="905" y="180" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">4 Almacén</text>
+<text x="905" y="206" font-size="16" text-anchor="middle" fill="#0f172a">aparte, con</text>
+<text x="905" y="228" font-size="16" text-anchor="middle" fill="#0f172a">retención</text>
+<path d="M200 195 L240 195 M410 195 L450 195 M620 195 L660 195 M810 195 L840 195" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="240" y="320" width="170" height="80" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="450" y="320" width="170" height="80" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="660" y="320" width="150" height="80" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<rect x="840" y="320" width="130" height="80" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="325" y="352" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Evita</text>
+<text x="325" y="376" font-size="16" text-anchor="middle" fill="#0f172a">entradas forjadas</text>
+<text x="535" y="352" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Evita</text>
+<text x="535" y="376" font-size="16" text-anchor="middle" fill="#0f172a">fuga de secretos</text>
+<text x="735" y="352" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Evita</text>
+<text x="735" y="376" font-size="16" text-anchor="middle" fill="#0f172a">cambios mudos</text>
+<text x="905" y="352" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Evita</text>
+<text x="905" y="376" font-size="16" text-anchor="middle" fill="#0f172a">borrado local</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">El orden importa: se sanea y se redacta antes de calcular el hash, porque el hash cubre lo que se guarda.</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Un registro útil responde quién, qué, cuándo y desde dónde, sin guardar lo que no debe.</text>
+</svg>

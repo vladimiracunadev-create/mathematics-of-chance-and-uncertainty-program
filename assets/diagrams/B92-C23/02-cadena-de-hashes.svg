@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de hashes y efecto de editar una entrada intermedia</title>
+<desc>Cinco entradas encadenadas. Cada cabeza depende de la anterior. Editar la entrada 1 cambia las cabezas de la 1 a la 4. Truncar la cola deja una cadena coherente pero con otra cabeza.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cadena de hashes: cada cabeza incluye a la anterior</text>
+<text x="500" y="75" font-size="17" text-anchor="middle" fill="#0f172a">cabeza(i) = H( cabeza(i-1) , entrada i )</text>
+<rect x="30" y="100" width="170" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="115" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 0</text>
+<text x="115" y="165" font-size="16" text-anchor="middle" fill="#0f172a">cabeza 0</text>
+<rect x="225" y="100" width="170" height="90" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="310" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 1</text>
+<text x="310" y="165" font-size="16" text-anchor="middle" fill="#0f172a">cabeza 1</text>
+<rect x="420" y="100" width="170" height="90" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="505" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 2</text>
+<text x="505" y="165" font-size="16" text-anchor="middle" fill="#0f172a">cabeza 2</text>
+<rect x="615" y="100" width="170" height="90" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="700" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 3</text>
+<text x="700" y="165" font-size="16" text-anchor="middle" fill="#0f172a">cabeza 3</text>
+<rect x="810" y="100" width="160" height="90" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="890" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 4</text>
+<text x="890" y="165" font-size="16" text-anchor="middle" fill="#0f172a">cabeza 4</text>
+<line x1="200" y1="145" x2="223" y2="145" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="395" y1="145" x2="418" y2="145" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="590" y1="145" x2="613" y2="145" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="785" y1="145" x2="808" y2="145" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="235" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se edita la entrada 1: cambian las cabezas 1, 2, 3 y 4 (rojo)</text>
+<rect x="30" y="270" width="450" height="230" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="255" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que la cadena sí detecta</text>
+<text x="255" y="340" font-size="16" text-anchor="middle" fill="#0f172a">Editar o borrar una entrada intermedia.</text>
+<text x="255" y="368" font-size="16" text-anchor="middle" fill="#0f172a">Reordenar entradas.</text>
+<text x="255" y="396" font-size="16" text-anchor="middle" fill="#0f172a">Insertar una entrada en medio.</text>
+<text x="255" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Condición: se conoce la cabeza correcta</text>
+<text x="255" y="466" font-size="16" text-anchor="middle" fill="#0f172a">por un canal que el atacante no controla.</text>
+<rect x="520" y="270" width="450" height="230" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="745" y="305" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que la cadena no detecta sola</text>
+<text x="745" y="340" font-size="16" text-anchor="middle" fill="#0f172a">Truncar la cola: las entradas 0 a 2</text>
+<text x="745" y="368" font-size="16" text-anchor="middle" fill="#0f172a">forman una cadena coherente.</text>
+<text x="745" y="396" font-size="16" text-anchor="middle" fill="#0f172a">Rehacer la cadena entera desde cero.</text>
+<text x="745" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Defensa: anclar la cabeza fuera del</text>
+<text x="745" y="466" font-size="16" text-anchor="middle" fill="#0f172a">control del que escribe el registro.</text>
+</svg>

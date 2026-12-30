@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Firma digital: la clave privada firma y la clave pública verifica</title>
+<desc>El titular firma el mensaje con su clave privada, que no sale de su poder. Cualquier verificador usa la clave pública para comprobar la pareja mensaje y firma, y responde válida o inválida.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una clave para firmar, otra distinta para verificar</text>
+<rect x="40" y="100" width="300" height="190" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="190" y="135" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Titular</text>
+<rect x="70" y="155" width="240" height="44" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="190" y="184" font-size="18" text-anchor="middle" fill="#0f172a">clave privada (secreta)</text>
+<text x="190" y="235" font-size="18" text-anchor="middle" fill="#0f172a">firma = Firmar(privada, m)</text>
+<text x="190" y="265" font-size="16" text-anchor="middle" fill="#0f172a">la privada nunca viaja</text>
+<line x1="340" y1="195" x2="480" y2="195" stroke="#334155" stroke-width="3"/>
+<polygon points="480,195 460,185 460,205" fill="#334155"/>
+<text x="410" y="180" font-size="16" text-anchor="middle" fill="#0f172a">m y firma</text>
+<rect x="480" y="100" width="480" height="190" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="720" y="135" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cualquier verificador</text>
+<rect x="520" y="155" width="400" height="44" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="720" y="184" font-size="18" text-anchor="middle" fill="#0f172a">clave pública (conocida por todos)</text>
+<text x="720" y="235" font-size="18" text-anchor="middle" fill="#0f172a">Verificar(pública, m, firma) = sí o no</text>
+<text x="720" y="265" font-size="16" text-anchor="middle" fill="#0f172a">no puede fabricar firmas nuevas</text>
+<rect x="40" y="340" width="920" height="170" rx="10" fill="#fef9c3" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="378" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué queda por resolver aparte</text>
+<text x="500" y="415" font-size="18" text-anchor="middle" fill="#0f172a">¿De quién es de verdad esa clave pública? Hace falta un vínculo confiable.</text>
+<text x="500" y="448" font-size="18" text-anchor="middle" fill="#0f172a">¿Se firmó una sola vez este mensaje, o se está repitiendo? Hace falta contexto.</text>
+<text x="500" y="481" font-size="18" text-anchor="middle" fill="#0f172a">¿Sigue guardada en secreto la clave privada? Hace falta custodia.</text>
+</svg>

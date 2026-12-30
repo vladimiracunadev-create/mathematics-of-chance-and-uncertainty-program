@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Ciclo del taller de defectos sintéticos: fabricar, probar, medir y ajustar</title>
+<desc>Diagrama de cuatro pasos en cadena: elegir un defecto conocido, fabricar la muestra con semilla fija, aplicar las pruebas, medir la tasa de detección; una flecha de retorno indica que se repite el ciclo con otros tamaños, y una nota recuerda que se debe incluir una muestra ideal de control.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="40" font-size="22" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Probar las pruebas: el ciclo del taller</text>
+<text x="500" y="68" font-size="15" text-anchor="middle" fill="#555">Un defecto conocido permite saber qué ve cada prueba y qué se le escapa</text>
+<rect x="30" y="120" width="210" height="170" rx="10" fill="#e8f1f8" stroke="#1d5a82" stroke-width="2"/>
+<text x="135" y="152" font-size="17" text-anchor="middle" fill="#1d3a50" font-weight="bold">1. Elegir defecto</text>
+<text x="135" y="184" font-size="15" text-anchor="middle" fill="#222">Un dígito pesado,</text>
+<text x="135" y="206" font-size="15" text-anchor="middle" fill="#222">repeticiones, copia</text>
+<text x="135" y="228" font-size="15" text-anchor="middle" fill="#222">a cierta distancia</text>
+<text x="135" y="254" font-size="14" text-anchor="middle" fill="#1d5a82">Magnitud anotada</text>
+<rect x="270" y="120" width="210" height="170" rx="10" fill="#f3ecd9" stroke="#8a6d1d" stroke-width="2"/>
+<text x="375" y="152" font-size="17" text-anchor="middle" fill="#4a3a0c" font-weight="bold">2. Fabricar</text>
+<text x="375" y="184" font-size="15" text-anchor="middle" fill="#222">Generar la muestra</text>
+<text x="375" y="206" font-size="15" text-anchor="middle" fill="#222">sintética con una</text>
+<text x="375" y="228" font-size="15" text-anchor="middle" fill="#222">semilla fija y</text>
+<text x="375" y="250" font-size="15" text-anchor="middle" fill="#222">registrada</text>
+<rect x="510" y="120" width="210" height="170" rx="10" fill="#e6f2e6" stroke="#2f6b2f" stroke-width="2"/>
+<text x="615" y="152" font-size="17" text-anchor="middle" fill="#1f4a1f" font-weight="bold">3. Probar</text>
+<text x="615" y="184" font-size="15" text-anchor="middle" fill="#222">Aplicar las pruebas</text>
+<text x="615" y="206" font-size="15" text-anchor="middle" fill="#222">elegidas de antemano</text>
+<text x="615" y="228" font-size="15" text-anchor="middle" fill="#222">con su nivel y su</text>
+<text x="615" y="250" font-size="15" text-anchor="middle" fill="#222">corrección</text>
+<rect x="750" y="120" width="220" height="170" rx="10" fill="#efe9f6" stroke="#5a3d8a" stroke-width="2"/>
+<text x="860" y="152" font-size="17" text-anchor="middle" fill="#3a2460" font-weight="bold">4. Medir</text>
+<text x="860" y="184" font-size="15" text-anchor="middle" fill="#222">Repetir muchas veces</text>
+<text x="860" y="206" font-size="15" text-anchor="middle" fill="#222">y contar la fracción</text>
+<text x="860" y="228" font-size="15" text-anchor="middle" fill="#222">de detecciones: la</text>
+<text x="860" y="250" font-size="15" text-anchor="middle" fill="#222">tasa de detección</text>
+<line x1="240" y1="205" x2="267" y2="205" stroke="#444" stroke-width="3"/>
+<polygon points="270,205 259,198 259,212" fill="#444"/>
+<line x1="480" y1="205" x2="507" y2="205" stroke="#444" stroke-width="3"/>
+<polygon points="510,205 499,198 499,212" fill="#444"/>
+<line x1="720" y1="205" x2="747" y2="205" stroke="#444" stroke-width="3"/>
+<polygon points="750,205 739,198 739,212" fill="#444"/>
+<path d="M860 290 L860 340 L135 340 L135 293" fill="none" stroke="#a33a2c" stroke-width="3"/>
+<polygon points="135,290 128,302 142,302" fill="#a33a2c"/>
+<text x="500" y="332" font-size="15" text-anchor="middle" fill="#6b1f15">Se repite con otro tamaño de muestra y con otra magnitud de defecto</text>
+<rect x="60" y="390" width="880" height="120" rx="10" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+<text x="500" y="425" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Control imprescindible: una muestra ideal en cada ronda</text>
+<text x="500" y="455" font-size="15" text-anchor="middle" fill="#222">Si la prueba rechaza con frecuencia datos sin defecto, la herramienta está mal calibrada.</text>
+<text x="500" y="480" font-size="15" text-anchor="middle" fill="#222">Los defectos son didácticos: el mundo real no avisa de cuál tiene.</text>
+</svg>

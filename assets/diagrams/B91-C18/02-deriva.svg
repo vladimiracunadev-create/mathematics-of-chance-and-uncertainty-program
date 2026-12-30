@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Deriva entre la lista declarada y lo instalado</title>
+<desc>Dos columnas comparan la lista de componentes declarada con lo realmente instalado. Seis componentes coinciden. Plantillas figura en la versión 1.4.0 pero está instalada la 1.4.1, y depurador está instalado sin figurar en la lista.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La lista envejece: hay que compararla con lo real</text>
+<text x="270" y="90" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Lista declarada</text>
+<text x="730" y="90" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Instalado</text>
+<g font-size="18" fill="#0f172a">
+<rect x="100" y="110" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="115" y="137">web_mini 2.3.1</text>
+<rect x="560" y="110" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="575" y="137">web_mini 2.3.1</text>
+<rect x="100" y="156" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="115" y="183">fechas_x 0.9.4</text>
+<rect x="560" y="156" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="575" y="183">fechas_x 0.9.4</text>
+<rect x="100" y="202" width="340" height="40" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/><text x="115" y="229">plantillas 1.4.0</text>
+<rect x="560" y="202" width="340" height="40" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/><text x="575" y="229">plantillas 1.4.1</text>
+<rect x="100" y="248" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="115" y="275">http_base 3.0.2</text>
+<rect x="560" y="248" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="575" y="275">http_base 3.0.2</text>
+<rect x="100" y="294" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="115" y="321">analiza_json 1.2.0</text>
+<rect x="560" y="294" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="575" y="321">analiza_json 1.2.0</text>
+<rect x="100" y="340" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="115" y="367">texto_util 0.5.7</text>
+<rect x="560" y="340" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="575" y="367">texto_util 0.5.7</text>
+<rect x="100" y="386" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="115" y="413">modulo_interno 0.3.0</text>
+<rect x="560" y="386" width="340" height="40" fill="#bbf7d0" stroke="#334155"/><text x="575" y="413">modulo_interno 0.3.0</text>
+<rect x="100" y="432" width="340" height="40" fill="#f8fafc" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 6"/><text x="115" y="459" fill="#b91c1c">(no figura)</text>
+<rect x="560" y="432" width="340" height="40" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/><text x="575" y="459">depurador 0.1.0</text>
+</g>
+<line x1="440" y1="222" x2="558" y2="222" stroke="#b91c1c" stroke-width="2"/>
+<line x1="440" y1="452" x2="558" y2="452" stroke="#b91c1c" stroke-width="2"/>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Verde: coincide. Rojo: la lista y la realidad difieren y la lista miente.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaño de la ficha frente a entropía real de la semilla</title>
+<desc>Una ficha de 64 bits generada desde una semilla de solo 16 bits tiene 16 bits de entropía. La búsqueda de las 65536 semillas posibles encontró una sola compatible. Una semilla de 128 bits aleatorios tendría 128 bits de entropía.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que ocupa la ficha no es lo que protege la ficha</text>
+<text x="230" y="130" font-size="18" text-anchor="end" fill="#0f172a">Ficha de laboratorio</text>
+<rect x="250" y="100" width="640" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="570" y="132" font-size="18" text-anchor="middle" fill="#0f172a">64 bits de tamaño</text>
+<text x="230" y="215" font-size="18" text-anchor="end" fill="#0f172a">Entropía real</text>
+<rect x="250" y="185" width="160" height="50" fill="#f87171" stroke="#334155" stroke-width="1.5"/>
+<text x="420" y="217" font-size="18" fill="#0f172a">16 bits (semilla de 0 a 65535)</text>
+<text x="230" y="300" font-size="18" text-anchor="end" fill="#0f172a">Si la semilla fuera</text>
+<text x="230" y="322" font-size="18" text-anchor="end" fill="#0f172a">de 128 bits</text>
+<rect x="250" y="270" width="640" height="50" fill="#86efac" stroke="#334155" stroke-width="1.5"/>
+<text x="570" y="302" font-size="18" text-anchor="middle" fill="#0f172a">limitado por la ficha: 64 bits de salida</text>
+<rect x="30" y="370" width="940" height="140" rx="10" fill="#fef9c3" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="408" font-size="18" text-anchor="middle" fill="#0f172a">Se probaron las 65.536 semillas posibles: una sola reproduce la ficha.</text>
+<text x="500" y="442" font-size="18" text-anchor="middle" fill="#0f172a">El generador produjo 64 bits, pero la semilla solo tenía 16 bits de incertidumbre.</text>
+<text x="500" y="476" font-size="16" text-anchor="middle" fill="#475569">Experimento sobre un servidor de laboratorio propio.</text>
+</svg>

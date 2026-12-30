@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Patrones de tres bits según la alineación del bloque</title>
+<desc>Dos histogramas de los ocho patrones de tres bits, de 000 a 111, en una serie de 10.000 bits donde cada tercer bit es el XOR de los dos anteriores. A la izquierda, bloques alineados con la regla: solo aparecen los patrones 000, 011, 101 y 110, con 866, 827, 837 y 803 casos, y los otros cuatro tienen cero. A la derecha, bloques desplazados una posición: los ocho patrones aparecen entre 388 y 435 veces, como en una fuente ideal.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma serie, dos alineaciones de bloques</text>
+<text x="265" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloques alineados con la regla</text>
+<text x="735" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloques desplazados una posición</text>
+<line x1="60" y1="450" x2="470" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="530" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="60" y1="308" x2="470" y2="308" stroke="#15803d" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="530" y1="308" x2="940" y2="308" stroke="#15803d" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="165" y="298" font-size="14" text-anchor="middle" fill="#15803d">esperado 416,6</text>
+<text x="940" y="298" font-size="14" text-anchor="end" fill="#15803d">esperado 416,6</text>
+<rect x="70" y="156" width="40" height="294" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="120" y="449" width="40" height="1" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="170" y="449" width="40" height="1" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="220" y="169" width="40" height="281" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="270" y="449" width="40" height="1" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="320" y="165" width="40" height="285" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="370" y="177" width="40" height="273" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="420" y="449" width="40" height="1" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="90" y="148" font-size="14" text-anchor="middle" fill="#0f172a">866</text>
+<text x="140" y="440" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="190" y="440" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="240" y="161" font-size="14" text-anchor="middle" fill="#0f172a">827</text>
+<text x="290" y="440" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="340" y="157" font-size="14" text-anchor="middle" fill="#0f172a">837</text>
+<text x="390" y="169" font-size="14" text-anchor="middle" fill="#0f172a">803</text>
+<text x="440" y="440" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="540" y="302" width="40" height="148" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="590" y="303" width="40" height="147" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="640" y="308" width="40" height="142" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="690" y="308" width="40" height="142" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="740" y="309" width="40" height="141" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="790" y="318" width="40" height="132" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="840" y="306" width="40" height="144" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="890" y="313" width="40" height="137" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="560" y="342" font-size="14" text-anchor="middle" fill="#0f172a">435</text>
+<text x="610" y="343" font-size="14" text-anchor="middle" fill="#0f172a">431</text>
+<text x="660" y="348" font-size="14" text-anchor="middle" fill="#0f172a">419</text>
+<text x="710" y="348" font-size="14" text-anchor="middle" fill="#0f172a">418</text>
+<text x="760" y="349" font-size="14" text-anchor="middle" fill="#0f172a">415</text>
+<text x="810" y="358" font-size="14" text-anchor="middle" fill="#0f172a">388</text>
+<text x="860" y="346" font-size="14" text-anchor="middle" fill="#0f172a">423</text>
+<text x="910" y="353" font-size="14" text-anchor="middle" fill="#0f172a">404</text>
+<text x="90" y="474" font-size="14" text-anchor="middle" fill="#0f172a">000</text>
+<text x="140" y="474" font-size="14" text-anchor="middle" fill="#0f172a">001</text>
+<text x="190" y="474" font-size="14" text-anchor="middle" fill="#0f172a">010</text>
+<text x="240" y="474" font-size="14" text-anchor="middle" fill="#0f172a">011</text>
+<text x="290" y="474" font-size="14" text-anchor="middle" fill="#0f172a">100</text>
+<text x="340" y="474" font-size="14" text-anchor="middle" fill="#0f172a">101</text>
+<text x="390" y="474" font-size="14" text-anchor="middle" fill="#0f172a">110</text>
+<text x="440" y="474" font-size="14" text-anchor="middle" fill="#0f172a">111</text>
+<text x="560" y="474" font-size="14" text-anchor="middle" fill="#0f172a">000</text>
+<text x="610" y="474" font-size="14" text-anchor="middle" fill="#0f172a">001</text>
+<text x="660" y="474" font-size="14" text-anchor="middle" fill="#0f172a">010</text>
+<text x="710" y="474" font-size="14" text-anchor="middle" fill="#0f172a">011</text>
+<text x="760" y="474" font-size="14" text-anchor="middle" fill="#0f172a">100</text>
+<text x="810" y="474" font-size="14" text-anchor="middle" fill="#0f172a">101</text>
+<text x="860" y="474" font-size="14" text-anchor="middle" fill="#0f172a">110</text>
+<text x="910" y="474" font-size="14" text-anchor="middle" fill="#0f172a">111</text>
+<text x="265" y="510" font-size="16" text-anchor="middle" fill="#0f172a">chi cuadrado 3.337,90; p menor que 0,0001</text>
+<text x="735" y="510" font-size="16" text-anchor="middle" fill="#0f172a">chi cuadrado 3,78; p = 0,8050</text>
+<text x="500" y="542" font-size="16" text-anchor="middle" fill="#475569">Los bloques que no coinciden con la estructura del defecto no lo ven: hay que probar las alineaciones.</text>
+</svg>

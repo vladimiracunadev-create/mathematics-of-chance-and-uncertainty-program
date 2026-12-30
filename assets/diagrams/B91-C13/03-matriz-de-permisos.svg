@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de permisos por usuario y comprobación sobre el objeto</title>
+<desc>Tabla con cuatro usuarios y cuatro permisos del laboratorio: 11 decisiones permitidas y 5 denegadas. A la derecha, comprobaciones sobre pedidos concretos: ana ve su pedido P1 pero no P2, beto ve P2 pero no P1, carla y dani ven los de otros por su rol.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Permiso por rol y propiedad por objeto</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Resultado del laboratorio con usuarios ficticios</text>
+<g fill="#e2e8f0" stroke="#334155">
+<rect x="30" y="85" width="110" height="46"/><rect x="140" y="85" width="85" height="46"/><rect x="225" y="85" width="85" height="46"/><rect x="310" y="85" width="85" height="46"/><rect x="395" y="85" width="95" height="46"/>
+</g>
+<g font-size="14" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="85" y="113">Usuario</text><text x="182" y="105">ver</text><text x="182" y="123">curso</text><text x="267" y="105">editar</text><text x="267" y="123">curso</text><text x="352" y="105">ver</text><text x="352" y="123">pedido</text><text x="442" y="105">borrar</text><text x="442" y="123">pedido</text>
+</g>
+<g font-size="18" fill="#0f172a">
+<text x="42" y="172">ana</text><text x="42" y="232">beto</text><text x="42" y="292">carla</text><text x="42" y="352">dani</text>
+</g>
+<g stroke="#334155" stroke-width="1">
+<rect x="30" y="131" width="110" height="60" fill="#ffffff"/><rect x="30" y="191" width="110" height="60" fill="#ffffff"/><rect x="30" y="251" width="110" height="60" fill="#ffffff"/><rect x="30" y="311" width="110" height="60" fill="#ffffff"/>
+<rect x="140" y="131" width="85" height="60" fill="#bbf7d0"/><rect x="225" y="131" width="85" height="60" fill="#fecaca"/><rect x="310" y="131" width="85" height="60" fill="#bbf7d0"/><rect x="395" y="131" width="95" height="60" fill="#fecaca"/>
+<rect x="140" y="191" width="85" height="60" fill="#bbf7d0"/><rect x="225" y="191" width="85" height="60" fill="#bbf7d0"/><rect x="310" y="191" width="85" height="60" fill="#bbf7d0"/><rect x="395" y="191" width="95" height="60" fill="#fecaca"/>
+<rect x="140" y="251" width="85" height="60" fill="#bbf7d0"/><rect x="225" y="251" width="85" height="60" fill="#fecaca"/><rect x="310" y="251" width="85" height="60" fill="#bbf7d0"/><rect x="395" y="251" width="95" height="60" fill="#fecaca"/>
+<rect x="140" y="311" width="85" height="60" fill="#bbf7d0"/><rect x="225" y="311" width="85" height="60" fill="#bbf7d0"/><rect x="310" y="311" width="85" height="60" fill="#bbf7d0"/><rect x="395" y="311" width="95" height="60" fill="#bbf7d0"/>
+</g>
+<g font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="182" y="168">S</text><text x="267" y="168">-</text><text x="352" y="168">S</text><text x="442" y="168">-</text>
+<text x="182" y="228">S</text><text x="267" y="228">S</text><text x="352" y="228">S</text><text x="442" y="228">-</text>
+<text x="182" y="288">S</text><text x="267" y="288">-</text><text x="352" y="288">S</text><text x="442" y="288">-</text>
+<text x="182" y="348">S</text><text x="267" y="348">S</text><text x="352" y="348">S</text><text x="442" y="348">S</text>
+</g>
+<text x="260" y="400" font-size="16" text-anchor="middle" fill="#0f172a">11 permitidas y 5 denegadas de 16</text>
+<rect x="540" y="85" width="430" height="286" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="755" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ver pedido, objeto por objeto</text>
+<g font-size="16" fill="#0f172a">
+<text x="565" y="155">ana sobre P1 (suyo): permite</text>
+<text x="565" y="190">ana sobre P2 (de beto): deniega</text>
+<text x="565" y="225">beto sobre P2 (suyo): permite</text>
+<text x="565" y="260">beto sobre P1 (de ana): deniega</text>
+<text x="565" y="295">carla sobre P1: permite por rol soporte</text>
+<text x="565" y="330">dani sobre P2: permite por rol admin</text>
+</g>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#0f172a">El permiso del rol dice qué clase de acción cabe; la propiedad dice sobre qué objeto.</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Olvidar la segunda comprobación deja a cualquier usuario ver cualquier pedido.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">S: permitido. Guion: denegado.</text>
+</svg>

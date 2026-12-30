@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Grafo de dependencias de la aplicación sintética</title>
+<desc>Cinco niveles. La aplicación depende de web-lite, orm-mini y csv-tools. Estos dependen de template-x, http-core, log-basic, db-driver y date-utils. Luego aparecen escape-util, url-parse y tls-lib, y al fondo bignum-mini. Hay 3 dependencias directas y 9 indirectas, con profundidad 4. Resaltados en rojo, log-basic, date-utils, tls-lib y bignum-mini se alcanzan por dos caminos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="32" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que escribes es la punta: 3 directas, 9 indirectas</text>
+<text x="12" y="88" font-size="14" fill="#475569">nivel 0</text>
+<text x="12" y="176" font-size="14" fill="#475569">nivel 1</text>
+<text x="12" y="276" font-size="14" fill="#475569">nivel 2</text>
+<text x="12" y="376" font-size="14" fill="#475569">nivel 3</text>
+<text x="12" y="476" font-size="14" fill="#475569">nivel 4</text>
+<g stroke="#334155" stroke-width="2" fill="none">
+<line x1="470" y1="102" x2="210" y2="146" marker-end="url(#f)"/>
+<line x1="500" y1="102" x2="560" y2="146" marker-end="url(#f)"/>
+<line x1="550" y1="102" x2="830" y2="146" marker-end="url(#f)"/>
+<line x1="190" y1="190" x2="155" y2="246" marker-end="url(#f)"/>
+<line x1="215" y1="190" x2="300" y2="246" marker-end="url(#f)"/>
+<line x1="240" y1="190" x2="460" y2="246" marker-end="url(#f)"/>
+<line x1="540" y1="190" x2="480" y2="246" marker-end="url(#f)"/>
+<line x1="565" y1="190" x2="625" y2="246" marker-end="url(#f)"/>
+<line x1="590" y1="190" x2="790" y2="246" marker-end="url(#f)"/>
+<line x1="840" y1="190" x2="810" y2="246" marker-end="url(#f)"/>
+<line x1="150" y1="290" x2="150" y2="346" marker-end="url(#f)"/>
+<line x1="300" y1="290" x2="285" y2="346" marker-end="url(#f)"/>
+<line x1="330" y1="290" x2="455" y2="346" marker-end="url(#f)"/>
+<line x1="610" y1="290" x2="485" y2="346" marker-end="url(#f)"/>
+<line x1="470" y1="390" x2="470" y2="446" marker-end="url(#f)"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<rect x="430" y="60" width="140" height="42" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/><text x="500" y="87">app</text>
+<rect x="130" y="148" width="140" height="42" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/><text x="200" y="175">web-lite</text>
+<rect x="490" y="148" width="140" height="42" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/><text x="560" y="175">orm-mini</text>
+<rect x="770" y="148" width="140" height="42" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/><text x="840" y="175">csv-tools</text>
+<rect x="80" y="248" width="140" height="42" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/><text x="150" y="275">template-x</text>
+<rect x="240" y="248" width="140" height="42" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/><text x="310" y="275">http-core</text>
+<rect x="400" y="248" width="140" height="42" rx="8" fill="#fca5a5" stroke="#b91c1c" stroke-width="3"/><text x="470" y="275">log-basic</text>
+<rect x="560" y="248" width="140" height="42" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/><text x="630" y="275">db-driver</text>
+<rect x="730" y="248" width="140" height="42" rx="8" fill="#fca5a5" stroke="#b91c1c" stroke-width="3"/><text x="800" y="275">date-utils</text>
+<rect x="90" y="348" width="120" height="42" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/><text x="150" y="375">escape-util</text>
+<rect x="220" y="348" width="120" height="42" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/><text x="280" y="375">url-parse</text>
+<rect x="410" y="348" width="120" height="42" rx="8" fill="#fca5a5" stroke="#b91c1c" stroke-width="3"/><text x="470" y="375">tls-lib</text>
+<rect x="400" y="448" width="140" height="42" rx="8" fill="#fca5a5" stroke="#b91c1c" stroke-width="3"/><text x="470" y="475">bignum-mini</text>
+</g>
+<text x="700" y="400" font-size="16" fill="#475569">Rojo: se alcanzan por dos caminos.</text>
+<text x="700" y="424" font-size="16" fill="#475569">Un fallo ahí llega por ambos.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Las flechas van de quien usa a lo usado. Dependencias de un paquete sintético inventado.</text>
+</svg>

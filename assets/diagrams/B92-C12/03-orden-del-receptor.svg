@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Orden de comprobaciones del receptor</title>
+<desc>Cuatro pasos en secuencia: verificar la etiqueta con comparación de tiempo constante, comprobar el destino, comprobar que el contador es mayor que el último aceptado y aceptar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Receptor: verifica primero, actúa después</text>
+<rect x="20" y="110" width="220" height="110" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="130" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Etiqueta</text>
+<text x="130" y="182" font-size="15" text-anchor="middle" fill="#0f172a">comparación en</text>
+<text x="130" y="204" font-size="15" text-anchor="middle" fill="#0f172a">tiempo constante</text>
+<line x1="240" y1="165" x2="265" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<line x1="130" y1="220" x2="130" y2="290" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="30" y="290" width="200" height="70" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="130" y="320" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">rechazar:</text>
+<text x="130" y="344" font-size="15" text-anchor="middle" fill="#0f172a">etiqueta inválida</text>
+<rect x="265" y="110" width="220" height="110" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="375" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Destino</text>
+<text x="375" y="190" font-size="15" text-anchor="middle" fill="#0f172a">¿es para mí?</text>
+<line x1="485" y1="165" x2="510" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<line x1="375" y1="220" x2="375" y2="290" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="275" y="290" width="200" height="70" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="375" y="320" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">rechazar:</text>
+<text x="375" y="344" font-size="15" text-anchor="middle" fill="#0f172a">otro destino</text>
+<rect x="510" y="110" width="220" height="110" rx="6" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="620" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Contador</text>
+<text x="620" y="190" font-size="15" text-anchor="middle" fill="#0f172a">¿mayor que el último?</text>
+<line x1="730" y1="165" x2="755" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<line x1="620" y1="220" x2="620" y2="290" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="520" y="290" width="200" height="70" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="620" y="320" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">rechazar:</text>
+<text x="620" y="344" font-size="15" text-anchor="middle" fill="#0f172a">repetición</text>
+<rect x="755" y="110" width="220" height="110" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="865" y="150" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Aceptar</text>
+<text x="865" y="182" font-size="15" text-anchor="middle" fill="#0f172a">actualizar el</text>
+<text x="865" y="204" font-size="15" text-anchor="middle" fill="#0f172a">último contador</text>
+<text x="500" y="430" font-size="17" text-anchor="middle" fill="#0f172a">Cada rechazo es una decisión de diseño: sin el paso 3, un reenvío legítimo se acepta dos veces.</text>
+<text x="500" y="462" font-size="17" text-anchor="middle" fill="#0f172a">Sin el paso 2, una etiqueta válida para otro servicio se acepta en este.</text>
+<text x="500" y="494" font-size="17" text-anchor="middle" fill="#0f172a">Sin el paso 1 en tiempo constante, la demora filtra cuántos bytes coinciden.</text>
+</svg>

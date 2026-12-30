@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que alguna ancla de confianza esté comprometida</title>
+<desc>Barras para 1, 10, 50 y 150 anclas de confianza con una probabilidad anual de 0,001 por ancla: 0,0010, 0,0100, 0,0488 y 0,1394. Más anclas creídas, más probabilidad de que al menos una falle.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuantas más anclas se creen, más fácil es que una falle</text>
+<line x1="150" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="90" x2="150" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="140" y="445" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="270" font-size="16" text-anchor="end" fill="#0f172a">0,07</text>
+<text x="140" y="100" font-size="16" text-anchor="end" fill="#0f172a">0,14</text>
+<line x1="150" y1="265" x2="900" y2="265" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="150" y1="95" x2="900" y2="95" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="210" y="437" width="100" height="3" fill="#2563eb"/>
+<text x="260" y="425" font-size="18" text-anchor="middle" fill="#0f172a">0,0010</text>
+<text x="260" y="470" font-size="18" text-anchor="middle" fill="#0f172a">1 ancla</text>
+<rect x="400" y="415" width="100" height="25" fill="#2563eb"/>
+<text x="450" y="405" font-size="18" text-anchor="middle" fill="#0f172a">0,0100</text>
+<text x="450" y="470" font-size="18" text-anchor="middle" fill="#0f172a">10 anclas</text>
+<rect x="590" y="319" width="100" height="121" fill="#2563eb"/>
+<text x="640" y="309" font-size="18" text-anchor="middle" fill="#0f172a">0,0488</text>
+<text x="640" y="470" font-size="18" text-anchor="middle" fill="#0f172a">50 anclas</text>
+<rect x="780" y="95" width="100" height="345" fill="#dc2626"/>
+<text x="830" y="85" font-size="18" text-anchor="middle" fill="#0f172a">0,1394</text>
+<text x="830" y="470" font-size="18" text-anchor="middle" fill="#0f172a">150 anclas</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Modelo: cada ancla falla con probabilidad 0,001 al año, de forma independiente.</text>
+<text x="500" y="546" font-size="16" text-anchor="middle" fill="#0f172a">Probabilidad de al menos un fallo = 1 - (1 - 0,001) elevado al número de anclas.</text>
+</svg>

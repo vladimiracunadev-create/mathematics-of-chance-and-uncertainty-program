@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro métodos con cien pruebas y diez defectos reales</title>
+<desc>Simulación con 1.000 réplicas de cien pruebas, diez con defecto real. Sin corregir: probabilidad de alguna falsa alarma 0,989, proporción de falsos descubrimientos 0,312, potencia 0,911. Bonferroni: 0,036, 0,008 y 0,383. Holm: 0,039, 0,009 y 0,386. Benjamini y Hochberg: 0,265, 0,041 y 0,609.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cien pruebas, diez con defecto real, nivel 0,05</text>
+<rect x="150" y="52" width="16" height="16" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="172" y="66" font-size="16" fill="#0f172a">alguna falsa alarma</text>
+<rect x="390" y="52" width="16" height="16" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="412" y="66" font-size="16" fill="#0f172a">proporción de falsos entre los declarados</text>
+<rect x="750" y="52" width="16" height="16" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="772" y="66" font-size="16" fill="#0f172a">potencia</text>
+<line x1="100" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="110" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="446" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="280" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="90" y="116" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="100" y1="275" x2="940" y2="275" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="100" y1="110" x2="940" y2="110" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="113" y="114" width="52" height="326" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="171" y="337" width="52" height="103" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="229" y="139" width="52" height="301" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="139" y="106" font-size="14" text-anchor="middle" fill="#0f172a">0,989</text>
+<text x="197" y="329" font-size="14" text-anchor="middle" fill="#0f172a">0,312</text>
+<text x="255" y="131" font-size="14" text-anchor="middle" fill="#0f172a">0,911</text>
+<text x="197" y="468" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">sin corregir</text>
+<rect x="323" y="428" width="52" height="12" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="381" y="437" width="52" height="3" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="439" y="314" width="52" height="126" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="349" y="420" font-size="14" text-anchor="middle" fill="#0f172a">0,036</text>
+<text x="407" y="429" font-size="14" text-anchor="middle" fill="#0f172a">0,008</text>
+<text x="465" y="306" font-size="14" text-anchor="middle" fill="#0f172a">0,383</text>
+<text x="407" y="468" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bonferroni</text>
+<rect x="533" y="427" width="52" height="13" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="591" y="437" width="52" height="3" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="649" y="313" width="52" height="127" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="559" y="419" font-size="14" text-anchor="middle" fill="#0f172a">0,039</text>
+<text x="617" y="429" font-size="14" text-anchor="middle" fill="#0f172a">0,009</text>
+<text x="675" y="305" font-size="14" text-anchor="middle" fill="#0f172a">0,386</text>
+<text x="617" y="468" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Holm</text>
+<rect x="743" y="353" width="52" height="87" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<rect x="801" y="426" width="52" height="14" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<rect x="859" y="239" width="52" height="201" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="769" y="345" font-size="14" text-anchor="middle" fill="#0f172a">0,265</text>
+<text x="827" y="418" font-size="14" text-anchor="middle" fill="#0f172a">0,041</text>
+<text x="885" y="231" font-size="14" text-anchor="middle" fill="#0f172a">0,609</text>
+<text x="827" y="468" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Benjamini-Hochberg</text>
+<text x="520" y="510" font-size="16" text-anchor="middle" fill="#475569">Benjamini-Hochberg acepta más falsas alarmas ocasionales a cambio de encontrar más defectos reales.</text>
+<text x="520" y="535" font-size="16" text-anchor="middle" fill="#475569">Cada método responde a una pregunta distinta; se elige antes de mirar.</text>
+</svg>

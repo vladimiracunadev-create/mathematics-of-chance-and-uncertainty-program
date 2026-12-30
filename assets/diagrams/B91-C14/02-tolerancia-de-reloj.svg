@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tolerancia de reloj con una ventana de un paso</title>
+<desc>Línea de tiempo dividida en pasos de 30 segundos. El código se genera en el paso central. El servidor acepta los pasos vecinos, de menos 30 a más 59 segundos de desfase según la posición dentro del paso. En el laboratorio, 0, 20 y 45 segundos de adelanto se aceptan; 70 y 100 se rechazan.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tolerar relojes distintos sin abrir demasiado</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Cada paso dura 30 segundos; la ventana acepta un paso a cada lado</text>
+<rect x="60" y="130" width="260" height="90" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<rect x="320" y="130" width="260" height="90" fill="#bbf7d0" stroke="#14532d" stroke-width="3"/>
+<rect x="580" y="130" width="260" height="90" fill="#e5e7eb" stroke="#334155" stroke-width="2"/>
+<text x="190" y="170" font-size="18" text-anchor="middle" fill="#0f172a">Paso anterior</text>
+<text x="450" y="170" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">Paso del código</text>
+<text x="710" y="170" font-size="18" text-anchor="middle" fill="#0f172a">Paso siguiente</text>
+<text x="190" y="198" font-size="16" text-anchor="middle" fill="#334155">se acepta</text>
+<text x="450" y="198" font-size="16" text-anchor="middle" fill="#334155">se acepta</text>
+<text x="710" y="198" font-size="16" text-anchor="middle" fill="#334155">se acepta</text>
+<rect x="840" y="130" width="120" height="90" fill="#fecaca" stroke="#7f1d1d" stroke-width="2"/>
+<text x="900" y="170" font-size="16" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Más allá</text>
+<text x="900" y="198" font-size="16" text-anchor="middle" fill="#0f172a">se rechaza</text>
+<g stroke="#334155" stroke-width="2">
+<line x1="320" y1="225" x2="320" y2="245"/><line x1="580" y1="225" x2="580" y2="245"/><line x1="840" y1="225" x2="840" y2="245"/>
+</g>
+<g font-size="16" text-anchor="middle" fill="#0f172a">
+<text x="320" y="265">inicio del paso</text><text x="580" y="265">+30 s</text><text x="840" y="265">+60 s</text>
+</g>
+<rect x="60" y="305" width="880" height="140" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<g font-size="16" fill="#0f172a">
+<text x="85" y="338">Código generado en un instante cercano al inicio de su paso.</text>
+<text x="85" y="366">Verificador adelantado 0, 20 o 45 s: acepta (cae en el paso vecino a lo sumo).</text>
+<text x="85" y="394">Verificador adelantado 70 o 100 s: rechaza (ya está a dos pasos o más).</text>
+<text x="85" y="422">Sin tolerancia, el desfase de 45 s también se rechaza.</text>
+</g>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#0f172a">Con tres códigos válidos a la vez, adivinar uno al azar sube de 1 a 3 entre un millón.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">La tolerancia compra comodidad y cuesta un poco de seguridad: se elige poca.</text>
+</svg>

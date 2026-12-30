@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Firma de tipo Schnorr: de cuatro pasos de firma a una igualdad de verificación</title>
+<desc>Para firmar se elige un nonce k, se calcula R igual a G elevado a k, el desafío e igual al hash de R, contexto y mensaje, y la respuesta s igual a k más e por x. Para verificar se comprueba que G elevado a s coincide con R por Y elevado a e.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Firmar: cuatro pasos. Verificar: una igualdad.</text>
+<rect x="30" y="70" width="940" height="250" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien firma (conoce la clave privada x)</text>
+<rect x="55" y="125" width="200" height="90" rx="8" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="155" y="158" font-size="18" text-anchor="middle" fill="#0f172a">1. nonce k</text>
+<text x="155" y="188" font-size="16" text-anchor="middle" fill="#0f172a">secreto, distinto</text>
+<text x="155" y="208" font-size="16" text-anchor="middle" fill="#0f172a">en cada firma</text>
+<rect x="285" y="125" width="200" height="90" rx="8" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="385" y="158" font-size="18" text-anchor="middle" fill="#0f172a">2. R = G^k</text>
+<text x="385" y="188" font-size="16" text-anchor="middle" fill="#0f172a">compromiso</text>
+<text x="385" y="208" font-size="16" text-anchor="middle" fill="#0f172a">público</text>
+<rect x="515" y="125" width="200" height="90" rx="8" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="615" y="158" font-size="18" text-anchor="middle" fill="#0f172a">3. e = H(R, m)</text>
+<text x="615" y="188" font-size="16" text-anchor="middle" fill="#0f172a">desafío ligado</text>
+<text x="615" y="208" font-size="16" text-anchor="middle" fill="#0f172a">al mensaje</text>
+<rect x="745" y="125" width="200" height="90" rx="8" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="845" y="158" font-size="18" text-anchor="middle" fill="#0f172a">4. s = k + e·x</text>
+<text x="845" y="188" font-size="16" text-anchor="middle" fill="#0f172a">módulo Q</text>
+<text x="845" y="208" font-size="16" text-anchor="middle" fill="#0f172a">respuesta</text>
+<polygon points="285,170 270,162 270,178" fill="#334155"/>
+<polygon points="515,170 500,162 500,178" fill="#334155"/>
+<polygon points="745,170 730,162 730,178" fill="#334155"/>
+<text x="500" y="265" font-size="18" text-anchor="middle" fill="#0f172a">La firma es el par (R, s). La clave privada x no viaja y k se descarta.</text>
+<text x="500" y="295" font-size="16" text-anchor="middle" fill="#0f172a">Y = G^x es la clave pública, conocida por todos.</text>
+<rect x="30" y="350" width="940" height="190" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="382" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien verifica (conoce Y, m y la firma)</text>
+<text x="500" y="420" font-size="18" text-anchor="middle" fill="#0f172a">Recalcula e = H(R, m) y comprueba G^s = R · Y^e (módulo P)</text>
+<text x="500" y="455" font-size="18" text-anchor="middle" fill="#0f172a">Porque G^s = G^(k + e·x) = G^k · (G^x)^e = R · Y^e</text>
+<text x="500" y="495" font-size="16" text-anchor="middle" fill="#0f172a">Antes de la igualdad se comprueba que s está reducida y que R está en el subgrupo.</text>
+<text x="500" y="522" font-size="16" text-anchor="middle" fill="#0f172a">Verificar no exige conocer x, y por eso no permite fabricar firmas.</text>
+</svg>

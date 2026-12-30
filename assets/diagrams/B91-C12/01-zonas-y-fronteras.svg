@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Zonas de confianza y fronteras de la tienda ficticia</title>
+<desc>Cuatro franjas horizontales ordenadas de menor a mayor confianza: internet, zona perimetral, aplicación y datos con gestión. Líneas discontinuas marcan las fronteras entre ellas. Cada franja contiene los componentes del laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La confianza crece hacia el interior</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Cada línea discontinua es una frontera: donde se cruza, se comprueba</text>
+<rect x="30" y="80" width="940" height="95" fill="#fee2e2" stroke="#7f1d1d" stroke-width="1.5"/>
+<rect x="30" y="185" width="940" height="95" fill="#fef3c7" stroke="#92400e" stroke-width="1.5"/>
+<rect x="30" y="290" width="940" height="95" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<rect x="30" y="395" width="940" height="95" fill="#dcfce7" stroke="#14532d" stroke-width="1.5"/>
+<text x="45" y="105" font-size="16" fill="#7f1d1d" font-weight="bold">Internet (confianza 0)</text>
+<text x="45" y="210" font-size="16" fill="#92400e" font-weight="bold">Zona perimetral (1)</text>
+<text x="45" y="315" font-size="16" fill="#0369a1" font-weight="bold">Aplicación (2)</text>
+<text x="45" y="420" font-size="16" fill="#14532d" font-weight="bold">Datos y gestión (3)</text>
+<g fill="#ffffff" stroke="#334155" stroke-width="1.5">
+<rect x="300" y="110" width="130" height="50" rx="6"/><rect x="520" y="110" width="150" height="50" rx="6"/>
+<rect x="300" y="215" width="130" height="50" rx="6"/><rect x="520" y="215" width="130" height="50" rx="6"/>
+<rect x="300" y="320" width="130" height="50" rx="6"/><rect x="520" y="320" width="130" height="50" rx="6"/>
+<rect x="260" y="425" width="130" height="50" rx="6"/><rect x="420" y="425" width="130" height="50" rx="6"/><rect x="580" y="425" width="130" height="50" rx="6"/>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="365" y="142">cliente</text><text x="595" y="142">proveedor</text>
+<text x="365" y="247">cdn</text><text x="585" y="247">web</text>
+<text x="365" y="352">api</text><text x="585" y="352">worker</text>
+<text x="325" y="457">bd</text><text x="485" y="457">copias</text><text x="645" y="457">consola</text>
+</g>
+<path d="M30 180 L970 180 M30 285 L970 285 M30 390 L970 390" stroke="#0f172a" stroke-width="3" stroke-dasharray="14 8" fill="none"/>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Los cruces hacia más confianza exigen validar y, desde la aplicación en adelante, autenticar.</text>
+<text x="500" y="546" font-size="16" text-anchor="middle" fill="#475569">Todo cruce exige cifrar y registrar; el interior no se da por bueno solo por estar dentro.</text>
+</svg>

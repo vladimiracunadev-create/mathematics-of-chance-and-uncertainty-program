@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cifrar y luego autenticar: verificar la etiqueta antes de descifrar</title>
+<desc>Diagrama de flujo: el emisor cifra el texto, calcula una etiqueta sobre nonce y texto cifrado y envía ambos. El receptor recalcula la etiqueta, la compara en tiempo constante y solo si coincide descifra; si no, rechaza sin descifrar.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Autenticar antes de descifrar</text>
+<text x="40" y="85" font-size="18" fill="#0f172a" font-weight="bold">Emisor</text>
+<rect x="40" y="100" width="250" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="165" y="135" font-size="17" text-anchor="middle" fill="#0f172a">1. Cifrar con la</text>
+<text x="165" y="162" font-size="17" text-anchor="middle" fill="#0f172a">clave de cifrado</text>
+<rect x="375" y="100" width="250" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="135" font-size="17" text-anchor="middle" fill="#0f172a">2. Etiqueta HMAC de</text>
+<text x="500" y="162" font-size="17" text-anchor="middle" fill="#0f172a">nonce + texto cifrado</text>
+<rect x="710" y="100" width="250" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="835" y="135" font-size="17" text-anchor="middle" fill="#0f172a">3. Enviar nonce,</text>
+<text x="835" y="162" font-size="17" text-anchor="middle" fill="#0f172a">texto cifrado, etiqueta</text>
+<line x1="290" y1="145" x2="373" y2="145" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="625" y1="145" x2="708" y2="145" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="40" y="255" font-size="18" fill="#0f172a" font-weight="bold">Receptor</text>
+<rect x="40" y="270" width="250" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="165" y="305" font-size="17" text-anchor="middle" fill="#0f172a">4. Recalcular la</text>
+<text x="165" y="332" font-size="17" text-anchor="middle" fill="#0f172a">etiqueta con la clave</text>
+<rect x="375" y="270" width="250" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="305" font-size="17" text-anchor="middle" fill="#0f172a">5. Comparar en</text>
+<text x="500" y="332" font-size="17" text-anchor="middle" fill="#0f172a">tiempo constante</text>
+<rect x="710" y="270" width="250" height="90" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="835" y="305" font-size="17" text-anchor="middle" fill="#0f172a">6. Si coincide,</text>
+<text x="835" y="332" font-size="17" text-anchor="middle" fill="#0f172a">descifrar</text>
+<line x1="290" y1="315" x2="373" y2="315" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="625" y1="315" x2="708" y2="315" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="835" y1="190" x2="835" y2="225" stroke="#334155" stroke-width="2"/>
+<line x1="165" y1="225" x2="835" y2="225" stroke="#334155" stroke-width="2"/>
+<line x1="165" y1="225" x2="165" y2="268" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="375" y="410" width="250" height="90" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="500" y="445" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Si no coincide:</text>
+<text x="500" y="472" font-size="17" text-anchor="middle" fill="#0f172a">rechazar sin descifrar</text>
+<line x1="500" y1="360" x2="500" y2="408" stroke="#991b1b" stroke-width="3" marker-end="url(#f)"/>
+<text x="40" y="440" font-size="16" fill="#0f172a">Laboratorio: el mensaje auténtico</text>
+<text x="40" y="465" font-size="16" fill="#0f172a">se abre; con un bit cambiado</text>
+<text x="40" y="490" font-size="16" fill="#0f172a">el resultado es None.</text>
+<text x="680" y="440" font-size="16" fill="#0f172a">Las claves de cifrado y de</text>
+<text x="680" y="465" font-size="16" fill="#0f172a">autenticación son distintas.</text>
+</svg>

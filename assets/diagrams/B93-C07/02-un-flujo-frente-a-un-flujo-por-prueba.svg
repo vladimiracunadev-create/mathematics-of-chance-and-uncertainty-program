@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un solo flujo de números frente a un flujo por prueba</title>
+<desc>Izquierda: con un solo generador compartido, añadir una prueba que consume siete números cambia la suma de la prueba de frecuencia de menos 40 a menos 42. Derecha: con un flujo derivado de la semilla y del nombre de cada prueba, la prueba de frecuencia da menos 8 con o sin la otra prueba, y la de rachas da menos 2.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El orden en que se gastan los números altera los resultados</text>
+<rect x="30" y="65" width="470" height="430" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="265" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Un solo generador compartido</text>
+<text x="60" y="140" font-size="16" fill="#334155">Auditoría 1: solo la prueba de frecuencia</text>
+<rect x="60" y="155" width="400" height="44" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="260" y="183" font-size="16" text-anchor="middle" fill="#0f172a">frecuencia usa los números 1 a 1.000</text>
+<text x="60" y="235" font-size="16" fill="#334155">suma = −40, p = 0,2059</text>
+<text x="60" y="290" font-size="16" fill="#334155">Auditoría 2: otra prueba va antes y gasta 7</text>
+<rect x="60" y="305" width="80" height="44" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="100" y="333" font-size="16" text-anchor="middle" fill="#0f172a">otra: 7</text>
+<rect x="140" y="305" width="320" height="44" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="300" y="333" font-size="16" text-anchor="middle" fill="#0f172a">frecuencia usa los números 8 a 1.007</text>
+<text x="60" y="385" font-size="16" fill="#334155">suma = −42, p = 0,1841</text>
+<rect x="60" y="415" width="400" height="60" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="260" y="440" font-size="16" text-anchor="middle" fill="#78350f">La misma prueba, con la misma semilla,</text>
+<text x="260" y="462" font-size="16" text-anchor="middle" fill="#78350f">da otro resultado al cambiar lo que la precede.</text>
+<rect x="520" y="65" width="450" height="430" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="745" y="95" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Un flujo por prueba</text>
+<text x="545" y="140" font-size="16" fill="#334155">semilla base 2024 + nombre de la prueba</text>
+<rect x="545" y="155" width="400" height="44" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="745" y="183" font-size="16" text-anchor="middle" fill="#0f172a">flujo «frecuencia»: suma = −8</text>
+<rect x="545" y="215" width="400" height="44" fill="#bae6fd" stroke="#334155" stroke-width="1"/>
+<text x="745" y="243" font-size="16" text-anchor="middle" fill="#0f172a">flujo «rachas»: suma = −2</text>
+<text x="545" y="300" font-size="16" fill="#334155">Si se añade o se quita una prueba,</text>
+<text x="545" y="322" font-size="16" fill="#334155">el flujo «frecuencia» sigue dando −8.</text>
+<rect x="545" y="350" width="400" height="115" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="745" y="378" font-size="16" text-anchor="middle" fill="#14532d">Se deriva la semilla de cada prueba</text>
+<text x="745" y="400" font-size="16" text-anchor="middle" fill="#14532d">con una función de resumen (SHA-256)</text>
+<text x="745" y="422" font-size="16" text-anchor="middle" fill="#14532d">aplicada a «semilla:nombre». Así cada</text>
+<text x="745" y="444" font-size="16" text-anchor="middle" fill="#14532d">prueba es independiente del orden.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">Anotar la semilla no basta: hay que anotar también cómo se reparten los números entre pruebas.</text>
+</svg>

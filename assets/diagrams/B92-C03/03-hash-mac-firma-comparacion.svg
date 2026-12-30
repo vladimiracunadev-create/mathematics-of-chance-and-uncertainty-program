@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Comparación entre hash, MAC y firma digital</title>
+<desc>Tabla de tres filas y cuatro columnas: detecta cambios, prueba origen, quién verifica y quién puede fabricar. El hash detecta cambios pero no prueba origen. El MAC prueba origen ante quien comparte clave. La firma prueba origen ante cualquiera.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres herramientas, tres garantías distintas</text>
+<rect x="30" y="80" width="940" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+<text x="110" y="117" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Herramienta</text>
+<text x="330" y="117" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Detecta cambios</text>
+<text x="580" y="117" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Quién verifica</text>
+<text x="840" y="117" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Quién fabrica</text>
+<rect x="30" y="140" width="940" height="110" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="110" y="205" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Hash</text>
+<text x="330" y="205" font-size="18" text-anchor="middle" fill="#0f172a">sí</text>
+<text x="580" y="205" font-size="18" text-anchor="middle" fill="#0f172a">cualquiera</text>
+<text x="840" y="205" font-size="18" text-anchor="middle" fill="#b91c1c">cualquiera</text>
+<rect x="30" y="250" width="940" height="110" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="110" y="315" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">MAC</text>
+<text x="330" y="315" font-size="18" text-anchor="middle" fill="#0f172a">sí</text>
+<text x="580" y="315" font-size="18" text-anchor="middle" fill="#0f172a">quien tiene la clave</text>
+<text x="840" y="315" font-size="18" text-anchor="middle" fill="#92400e">quien tiene la clave</text>
+<rect x="30" y="360" width="940" height="110" fill="#fff" stroke="#334155" stroke-width="1.5"/>
+<text x="110" y="425" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Firma</text>
+<text x="330" y="425" font-size="18" text-anchor="middle" fill="#0f172a">sí</text>
+<text x="580" y="425" font-size="18" text-anchor="middle" fill="#0f172a">cualquiera</text>
+<text x="840" y="425" font-size="18" text-anchor="middle" fill="#166534">solo el titular</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">Verificación pública con fabricación restringida es lo que aporta la firma.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Grafo de dependencias de una aplicación ficticia</title>
+<desc>La aplicación app_aula depende de web_mini, fechas_x y plantillas. web_mini depende de http_base y analiza_json. plantillas depende de analiza_json y texto_util. http_base depende de texto_util. Los paquetes analiza_json y texto_util, en rojo, tienen aviso de fallo y la aplicación no los eligió directamente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Eliges tres paquetes y heredas seis</text>
+<rect x="390" y="60" width="220" height="70" rx="10" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">app_aula</text>
+<rect x="90" y="200" width="220" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="200" y="242" font-size="20" text-anchor="middle" fill="#0f172a">web_mini 2.3.1</text>
+<rect x="390" y="200" width="220" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="242" font-size="20" text-anchor="middle" fill="#0f172a">fechas_x 0.9.4</text>
+<rect x="690" y="200" width="220" height="70" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="800" y="242" font-size="20" text-anchor="middle" fill="#0f172a">plantillas 1.4.0</text>
+<rect x="90" y="360" width="220" height="70" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="200" y="402" font-size="20" text-anchor="middle" fill="#0f172a">http_base 3.0.2</text>
+<rect x="390" y="360" width="220" height="70" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<text x="500" y="402" font-size="20" text-anchor="middle" fill="#0f172a">analiza_json 1.2.0</text>
+<rect x="690" y="360" width="220" height="70" rx="10" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<text x="800" y="402" font-size="20" text-anchor="middle" fill="#0f172a">texto_util 0.5.7</text>
+<line x1="450" y1="130" x2="250" y2="198" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="500" y1="130" x2="500" y2="198" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="550" y1="130" x2="750" y2="198" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="200" y1="270" x2="200" y2="358" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="270" y1="270" x2="450" y2="358" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="730" y1="270" x2="550" y2="358" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="800" y1="270" x2="800" y2="358" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<path d="M250,430 C300,500 750,500 800,432" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Rojo: paquetes con aviso inventado. Las flechas van de quien usa a quien es usado.</text>
+</svg>

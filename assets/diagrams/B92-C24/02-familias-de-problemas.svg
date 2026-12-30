@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Familias de problemas difíciles detrás de la criptografía poscuántica</title>
+<desc>Tres columnas: retículos, funciones hash y códigos correctores. Cada una indica el problema difícil, qué esquemas usan esa base y una ventaja y un coste típicos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres bases matemáticas para resistir a un computador cuántico</text>
+<rect x="30" y="70" width="300" height="440" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="180" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Retículos</text>
+<text x="180" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Problema: LWE y afines,</text>
+<text x="180" y="170" font-size="16" text-anchor="middle" fill="#0f172a">resolver ecuaciones</text>
+<text x="180" y="195" font-size="16" text-anchor="middle" fill="#0f172a">lineales con ruido.</text>
+<text x="180" y="245" font-size="16" text-anchor="middle" fill="#0f172a">Esquemas: ML-KEM</text>
+<text x="180" y="270" font-size="16" text-anchor="middle" fill="#0f172a">(FIPS 203) y ML-DSA</text>
+<text x="180" y="295" font-size="16" text-anchor="middle" fill="#0f172a">(FIPS 204).</text>
+<text x="180" y="345" font-size="16" text-anchor="middle" fill="#0f172a">Ventaja: rápidos y de</text>
+<text x="180" y="370" font-size="16" text-anchor="middle" fill="#0f172a">tamaño moderado.</text>
+<text x="180" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Coste: claves y firmas</text>
+<text x="180" y="445" font-size="16" text-anchor="middle" fill="#0f172a">de miles de bytes.</text>
+<rect x="350" y="70" width="300" height="440" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Funciones hash</text>
+<text x="500" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Problema: resistencia</text>
+<text x="500" y="170" font-size="16" text-anchor="middle" fill="#0f172a">de la función hash.</text>
+<text x="500" y="245" font-size="16" text-anchor="middle" fill="#0f172a">Esquemas: SLH-DSA</text>
+<text x="500" y="270" font-size="16" text-anchor="middle" fill="#0f172a">(FIPS 205) y, como idea</text>
+<text x="500" y="295" font-size="16" text-anchor="middle" fill="#0f172a">básica, la firma de Lamport.</text>
+<text x="500" y="345" font-size="16" text-anchor="middle" fill="#0f172a">Ventaja: supuestos muy</text>
+<text x="500" y="370" font-size="16" text-anchor="middle" fill="#0f172a">conservadores.</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Coste: firmas grandes</text>
+<text x="500" y="445" font-size="16" text-anchor="middle" fill="#0f172a">y, a veces, estado.</text>
+<rect x="670" y="70" width="300" height="440" fill="#ede9fe" stroke="#334155" stroke-width="2"/>
+<text x="820" y="105" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Códigos correctores</text>
+<text x="820" y="145" font-size="16" text-anchor="middle" fill="#0f172a">Problema: decodificar un</text>
+<text x="820" y="170" font-size="16" text-anchor="middle" fill="#0f172a">código sin estructura.</text>
+<text x="820" y="245" font-size="16" text-anchor="middle" fill="#0f172a">Esquemas: HQC, elegido</text>
+<text x="820" y="270" font-size="16" text-anchor="middle" fill="#0f172a">como KEM de respaldo,</text>
+<text x="820" y="295" font-size="16" text-anchor="middle" fill="#0f172a">y otros candidatos.</text>
+<text x="820" y="345" font-size="16" text-anchor="middle" fill="#0f172a">Ventaja: otra base distinta</text>
+<text x="820" y="370" font-size="16" text-anchor="middle" fill="#0f172a">de los retículos.</text>
+<text x="820" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Coste: claves o textos</text>
+<text x="820" y="445" font-size="16" text-anchor="middle" fill="#0f172a">cifrados más grandes.</text>
+</svg>

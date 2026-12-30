@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Uniformidad e independencia como dos propiedades separadas</title>
+<desc>Cuadrícula de dos por dos: la columna indica si las frecuencias son uniformes y la fila si los símbolos son independientes. Los cuatro casos son: ambas, solo uniformidad, solo independencia y ninguna.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Dos propiedades que se cumplen o fallan por separado</text>
+<text x="400" y="84" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Frecuencias no uniformes</text>
+<text x="750" y="84" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Frecuencias uniformes</text>
+<text x="170" y="190" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Símbolos</text>
+<text x="170" y="212" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">independientes</text>
+<text x="170" y="410" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Símbolos</text>
+<text x="170" y="432" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">dependientes</text>
+<rect x="230" y="100" width="340" height="190" rx="8" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="400" y="132" font-size="17" font-weight="bold" text-anchor="middle" fill="#b45f06">Caso C: dado cargado</text>
+<text x="400" y="165" font-size="15" text-anchor="middle" fill="#222">Cada tirada es independiente</text>
+<text x="400" y="190" font-size="15" text-anchor="middle" fill="#222">pero el 0 sale el 40 % de las veces.</text>
+<text x="400" y="225" font-size="15" text-anchor="middle" fill="#222">Falla la prueba de frecuencias:</text>
+<text x="400" y="250" font-size="15" text-anchor="middle" fill="#222">chi² = 2312, p ≈ 0</text>
+<rect x="590" y="100" width="340" height="190" rx="8" fill="#e8f3ee" stroke="#2e7d5b" stroke-width="2"/>
+<text x="760" y="132" font-size="17" font-weight="bold" text-anchor="middle" fill="#2e7d5b">Caso A: fuente ideal</text>
+<text x="760" y="165" font-size="15" text-anchor="middle" fill="#222">Cuatro símbolos, cada uno con</text>
+<text x="760" y="190" font-size="15" text-anchor="middle" fill="#222">probabilidad 1/4 e independientes.</text>
+<text x="760" y="225" font-size="15" text-anchor="middle" fill="#222">Aprueba ambas pruebas:</text>
+<text x="760" y="250" font-size="15" text-anchor="middle" fill="#222">p = 0,566 y p = 0,133</text>
+<rect x="230" y="310" width="340" height="190" rx="8" fill="#ffe3d6" stroke="#b4442b" stroke-width="2"/>
+<text x="400" y="342" font-size="17" font-weight="bold" text-anchor="middle" fill="#b4442b">Ninguna de las dos</text>
+<text x="400" y="375" font-size="15" text-anchor="middle" fill="#222">Un generador roto en ambos</text>
+<text x="400" y="400" font-size="15" text-anchor="middle" fill="#222">sentidos: lo delata cualquiera</text>
+<text x="400" y="425" font-size="15" text-anchor="middle" fill="#222">de las dos pruebas, y por eso</text>
+<text x="400" y="450" font-size="15" text-anchor="middle" fill="#222">es el caso menos instructivo</text>
+<rect x="590" y="310" width="340" height="190" rx="8" fill="#e8e4f5" stroke="#6b4fb3" stroke-width="2"/>
+<text x="760" y="342" font-size="17" font-weight="bold" text-anchor="middle" fill="#6b4fb3">Casos B y D: el engaño</text>
+<text x="760" y="375" font-size="15" text-anchor="middle" fill="#222">Frecuencias perfectas, pero cada</text>
+<text x="760" y="400" font-size="15" text-anchor="middle" fill="#222">símbolo arrastra al siguiente.</text>
+<text x="760" y="425" font-size="15" text-anchor="middle" fill="#222">Aprueban frecuencias y fallan</text>
+<text x="760" y="450" font-size="15" text-anchor="middle" fill="#222">la independencia: chi² = 30000 y 1177</text>
+<text x="500" y="535" font-size="14" text-anchor="middle" fill="#444">Resultados del laboratorio con 20.000 símbolos sintéticos.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Procedimiento de recuperación con comprobaciones en cada paso</title>
+<desc>Cinco pasos: reunir el quórum de partes, comprobar el sello de cada parte, interpolar para recuperar el secreto, comprobar el valor de control del secreto y volver a repartir y guardar. Una parte dañada se detecta en el segundo paso y una recuperación errónea se detecta en el cuarto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Recuperar con comprobaciones, y ensayarlo antes de necesitarlo</text>
+<rect x="30" y="80" width="170" height="130" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="115" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Quórum</text>
+<text x="115" y="145" font-size="16" text-anchor="middle" fill="#0f172a">reunir k partes</text>
+<text x="115" y="170" font-size="16" text-anchor="middle" fill="#0f172a">de custodios</text>
+<text x="115" y="195" font-size="16" text-anchor="middle" fill="#0f172a">distintos</text>
+<rect x="225" y="80" width="170" height="130" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="310" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Sellos</text>
+<text x="310" y="145" font-size="16" text-anchor="middle" fill="#0f172a">comprobar la</text>
+<text x="310" y="170" font-size="16" text-anchor="middle" fill="#0f172a">etiqueta de cada</text>
+<text x="310" y="195" font-size="16" text-anchor="middle" fill="#0f172a">parte</text>
+<rect x="420" y="80" width="170" height="130" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="505" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Interpolar</text>
+<text x="505" y="145" font-size="16" text-anchor="middle" fill="#0f172a">calcular el valor</text>
+<text x="505" y="170" font-size="16" text-anchor="middle" fill="#0f172a">en x = 0 con</text>
+<text x="505" y="195" font-size="16" text-anchor="middle" fill="#0f172a">Lagrange</text>
+<rect x="615" y="80" width="170" height="130" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="700" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Control</text>
+<text x="700" y="145" font-size="16" text-anchor="middle" fill="#0f172a">comparar el valor</text>
+<text x="700" y="170" font-size="16" text-anchor="middle" fill="#0f172a">de control con el</text>
+<text x="700" y="195" font-size="16" text-anchor="middle" fill="#0f172a">guardado aparte</text>
+<rect x="810" y="80" width="160" height="130" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="890" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">5. Volver a</text>
+<text x="890" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">repartir</text>
+<text x="890" y="170" font-size="16" text-anchor="middle" fill="#0f172a">nuevo reparto y</text>
+<text x="890" y="195" font-size="16" text-anchor="middle" fill="#0f172a">registro del acto</text>
+<polygon points="225,145 211,137 211,153" fill="#334155"/>
+<polygon points="420,145 406,137 406,153" fill="#334155"/>
+<polygon points="615,145 601,137 601,153" fill="#334155"/>
+<polygon points="810,145 796,137 796,153" fill="#334155"/>
+<rect x="30" y="250" width="940" height="270" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="285" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que detecta cada comprobación en el laboratorio</text>
+<text x="500" y="325" font-size="18" text-anchor="middle" fill="#0f172a">Una parte con un valor cambiado: el sello falla y se detecta antes de interpolar.</text>
+<text x="500" y="360" font-size="18" text-anchor="middle" fill="#0f172a">Interpolar con esa parte da un valor distinto del secreto y no avisa por sí solo.</text>
+<text x="500" y="395" font-size="18" text-anchor="middle" fill="#0f172a">El valor de control del secreto sí lo detecta: no coincide con el guardado.</text>
+<text x="500" y="440" font-size="18" text-anchor="middle" fill="#0f172a">De 10 grupos de 3 partes sobre 5, los 10 recuperan; de 10 grupos de 2, ninguno.</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Un procedimiento que nunca se ensayó no es una garantía de recuperación.</text>
+</svg>

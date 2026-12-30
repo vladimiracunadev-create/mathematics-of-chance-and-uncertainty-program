@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Firma de Lamport de un solo uso</title>
+<desc>Para cada uno de los 256 bits del resumen del mensaje hay un par de secretos. La firma revela, por cada bit, el secreto del valor 0 o el del valor 1. La clave pública contiene los hashes de los 512 secretos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Firma de Lamport: un secreto revelado por cada bit</text>
+<rect x="40" y="80" width="920" height="60" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Mensaje → SHA-256 → 256 bits: 1 0 1 1 0 …</text>
+<line x1="500" y1="140" x2="500" y2="180" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="120" y="180" width="230" height="50" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="235" y="212" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">bit 1 = 0</text>
+<text x="235" y="255" font-size="16" text-anchor="middle" fill="#0f172a">revela s0, oculta el otro</text>
+<rect x="390" y="180" width="230" height="50" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="505" y="212" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">bit 2 = 1</text>
+<text x="505" y="255" font-size="16" text-anchor="middle" fill="#0f172a">revela s1, oculta el otro</text>
+<rect x="660" y="180" width="230" height="50" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="775" y="212" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">bit 3 = 1</text>
+<text x="775" y="255" font-size="16" text-anchor="middle" fill="#0f172a">revela s1, oculta el otro</text>
+<text x="500" y="300" font-size="17" text-anchor="middle" fill="#0f172a">…  (256 pares de secretos de 32 bytes cada uno)</text>
+<rect x="40" y="330" width="440" height="110" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="260" y="365" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Clave secreta</text>
+<text x="260" y="395" font-size="17" text-anchor="middle" fill="#0f172a">512 valores de 32 bytes</text>
+<text x="260" y="420" font-size="17" text-anchor="middle" fill="#0f172a">se usa una sola vez</text>
+<rect x="520" y="330" width="440" height="110" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="740" y="365" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Clave pública: 16.384 bytes</text>
+<text x="740" y="395" font-size="17" text-anchor="middle" fill="#0f172a">hash de cada secreto (512)</text>
+<text x="740" y="420" font-size="17" text-anchor="middle" fill="#0f172a">Firma: 8.192 bytes</text>
+<text x="500" y="490" font-size="17" text-anchor="middle" fill="#0f172a">Verificar: aplicar SHA-256 a cada secreto revelado y comparar con la clave pública.</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Segunda firma con la misma clave: revela más secretos y debilita el esquema.</text>
+</svg>

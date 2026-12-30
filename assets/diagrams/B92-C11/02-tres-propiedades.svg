@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres propiedades de una función hash y su costo</title>
+<desc>Tres cajas: resistencia a la preimagen, a la segunda preimagen y a las colisiones, con costo 2 a la n, 2 a la n y 2 a la n medios para un hash de n bits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres cosas distintas que se piden a un hash de n bits</text>
+<rect x="40" y="100" width="290" height="260" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="185" y="150" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Preimagen</text>
+<text x="185" y="200" font-size="17" text-anchor="middle" fill="#0f172a">Dado h, hallar m</text>
+<text x="185" y="226" font-size="17" text-anchor="middle" fill="#0f172a">con H(m) = h</text>
+<text x="185" y="290" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">costo esperado: 2^n</text>
+<rect x="355" y="100" width="290" height="260" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="150" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Segunda preimagen</text>
+<text x="500" y="200" font-size="17" text-anchor="middle" fill="#0f172a">Dado m, hallar otro m'</text>
+<text x="500" y="226" font-size="17" text-anchor="middle" fill="#0f172a">con el mismo hash</text>
+<text x="500" y="290" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">costo esperado: 2^n</text>
+<rect x="670" y="100" width="290" height="260" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="815" y="150" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Colisión</text>
+<text x="815" y="200" font-size="17" text-anchor="middle" fill="#0f172a">Hallar un par m, m'</text>
+<text x="815" y="226" font-size="17" text-anchor="middle" fill="#0f172a">con el mismo hash</text>
+<text x="815" y="290" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">costo esperado: 2^(n/2)</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Elegir el objetivo cambia la dificultad: la colisión es mucho más fácil porque no fija ninguno de los dos extremos.</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" fill="#0f172a">Por eso un hash de 256 bits da unos 128 bits de resistencia a colisiones y unos 256 a preimagen.</text>
+</svg>

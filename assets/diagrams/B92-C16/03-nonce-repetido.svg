@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un nonce repetido delata la clave privada de prueba</title>
+<desc>Dos firmas con el mismo nonce k comparten R. Restar sus respuestas elimina k y deja la diferencia de desafíos multiplicada por x, de donde se despeja la clave privada. Con un nonce propio de cada mensaje, el mismo cálculo da un valor sin relación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Por qué el nonce no se repite nunca</text>
+<rect x="30" y="70" width="440" height="150" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="250" y="104" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Firma del mensaje A</text>
+<text x="250" y="142" font-size="18" text-anchor="middle" fill="#0f172a">R = G^k</text>
+<text x="250" y="174" font-size="18" text-anchor="middle" fill="#0f172a">s1 = k + e1·x</text>
+<text x="250" y="204" font-size="16" text-anchor="middle" fill="#0f172a">e1 = H(R, A)</text>
+<rect x="530" y="70" width="440" height="150" rx="10" fill="#fee2e2" stroke="#7f1d1d" stroke-width="2"/>
+<text x="750" y="104" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Firma del mensaje B (mismo k)</text>
+<text x="750" y="142" font-size="18" text-anchor="middle" fill="#0f172a">R = G^k, igual que arriba</text>
+<text x="750" y="174" font-size="18" text-anchor="middle" fill="#0f172a">s2 = k + e2·x</text>
+<text x="750" y="204" font-size="16" text-anchor="middle" fill="#0f172a">e2 = H(R, B)</text>
+<rect x="30" y="260" width="940" height="150" rx="10" fill="#fef9c3" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="295" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Se resta y desaparece k</text>
+<text x="500" y="332" font-size="18" text-anchor="middle" fill="#0f172a">s1 - s2 = (e1 - e2)·x   módulo Q</text>
+<text x="500" y="368" font-size="18" text-anchor="middle" fill="#0f172a">x = (s1 - s2) · (e1 - e2)^(-1)   módulo Q</text>
+<text x="500" y="398" font-size="16" text-anchor="middle" fill="#0f172a">Solo hace falta ver las dos firmas públicas y los dos mensajes.</text>
+<rect x="30" y="440" width="940" height="100" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Defensa: nonce derivado de la clave y del mensaje, o de un generador seguro.</text>
+<text x="500" y="508" font-size="18" text-anchor="middle" fill="#0f172a">Con nonces distintos, R cambia y la resta no elimina nada: el cálculo da otro número.</text>
+</svg>

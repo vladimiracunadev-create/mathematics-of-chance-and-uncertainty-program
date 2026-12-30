@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de recuperar y de comprometer un secreto según el esquema de umbral</title>
+<desc>Tabla de seis esquemas con una pérdida de 0,05 y un compromiso de 0,01 por custodio. Un solo custodio: recupera 0,950000, compromete 1,0e-2. Tres copias: 0,999875 y 2,97e-2. Dos de dos: 0,902500 y 1,0e-4. Dos de tres: 0,992750 y 2,98e-4. Tres de cinco: 0,998842 y 9,85e-6. Cinco de nueve: 0,999967 y 1,22e-8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Tener la clave a mano y tenerla a salvo tiran en sentidos opuestos</text>
+<rect x="30" y="60" width="940" height="44" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="50" y="89" font-size="18" fill="#0f172a" font-weight="bold">Esquema</text>
+<text x="330" y="89" font-size="18" fill="#0f172a" font-weight="bold">Se recupera</text>
+<text x="640" y="89" font-size="18" fill="#0f172a" font-weight="bold">Se compromete</text>
+<rect x="30" y="104" width="940" height="56" fill="#fff" stroke="#334155"/>
+<text x="50" y="138" font-size="18" fill="#0f172a">1 de 1: un solo custodio</text>
+<text x="330" y="138" font-size="18" fill="#0f172a">0,950000</text>
+<text x="640" y="138" font-size="18" fill="#0f172a">1,0 por cada 100</text>
+<rect x="30" y="160" width="940" height="56" fill="#fff" stroke="#334155"/>
+<text x="50" y="194" font-size="18" fill="#0f172a">1 de 3: tres copias completas</text>
+<text x="330" y="194" font-size="18" fill="#0f172a">0,999875</text>
+<text x="640" y="194" font-size="18" fill="#0f172a">2,97 por cada 100</text>
+<rect x="30" y="216" width="940" height="56" fill="#fff" stroke="#334155"/>
+<text x="50" y="250" font-size="18" fill="#0f172a">2 de 2: se necesitan ambos</text>
+<text x="330" y="250" font-size="18" fill="#0f172a">0,902500</text>
+<text x="640" y="250" font-size="18" fill="#0f172a">1,0 por cada 10 000</text>
+<rect x="30" y="272" width="940" height="56" fill="#fff" stroke="#334155"/>
+<text x="50" y="306" font-size="18" fill="#0f172a">2 de 3</text>
+<text x="330" y="306" font-size="18" fill="#0f172a">0,992750</text>
+<text x="640" y="306" font-size="18" fill="#0f172a">2,98 por cada 10 000</text>
+<rect x="30" y="328" width="940" height="56" fill="#dcfce7" stroke="#334155"/>
+<text x="50" y="362" font-size="18" fill="#0f172a">3 de 5</text>
+<text x="330" y="362" font-size="18" fill="#0f172a">0,998842</text>
+<text x="640" y="362" font-size="18" fill="#0f172a">9,85 por cada millón</text>
+<rect x="30" y="384" width="940" height="56" fill="#dcfce7" stroke="#334155"/>
+<text x="50" y="418" font-size="18" fill="#0f172a">5 de 9</text>
+<text x="330" y="418" font-size="18" fill="#0f172a">0,999967</text>
+<text x="640" y="418" font-size="18" fill="#0f172a">1,2 por cada cien millones</text>
+<text x="500" y="478" font-size="18" text-anchor="middle" fill="#0f172a">Supuestos: cada custodio pierde su parte con probabilidad 0,05</text>
+<text x="500" y="506" font-size="18" text-anchor="middle" fill="#0f172a">y la ve comprometida con probabilidad 0,01, de forma independiente.</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#0f172a">Las filas verdes mejoran a la vez las dos columnas respecto de un solo custodio.</text>
+</svg>

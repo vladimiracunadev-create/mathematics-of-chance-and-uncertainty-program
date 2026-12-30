@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de vida de una clave</title>
+<desc>Seis etapas en fila: generar, almacenar, usar, rotar, retirar y destruir, cada una con una nota breve debajo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Ciclo de vida de una clave</text>
+<rect x="15" y="150" width="150" height="80" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="90" y="200" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Generar</text>
+<text x="90" y="270" font-size="15" text-anchor="middle" fill="#0f172a">con un CSPRNG</text>
+<text x="90" y="295" font-size="15" text-anchor="middle" fill="#0f172a">longitud suficiente</text>
+<line x1="165" y1="190" x2="179" y2="190" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="179" y="150" width="150" height="80" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="254" y="200" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Almacenar</text>
+<text x="254" y="270" font-size="15" text-anchor="middle" fill="#0f172a">cifrada o en HSM</text>
+<text x="254" y="295" font-size="15" text-anchor="middle" fill="#0f172a">acceso mínimo</text>
+<line x1="329" y1="190" x2="343" y2="190" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="343" y="150" width="150" height="80" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="418" y="200" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Usar</text>
+<text x="418" y="270" font-size="15" text-anchor="middle" fill="#0f172a">un solo propósito</text>
+<text x="418" y="295" font-size="15" text-anchor="middle" fill="#0f172a">uso registrado</text>
+<line x1="493" y1="190" x2="507" y2="190" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="507" y="150" width="150" height="80" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="582" y="200" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Rotar</text>
+<text x="582" y="270" font-size="15" text-anchor="middle" fill="#0f172a">por calendario</text>
+<text x="582" y="295" font-size="15" text-anchor="middle" fill="#0f172a">o por sospecha</text>
+<line x1="657" y1="190" x2="671" y2="190" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="671" y="150" width="150" height="80" rx="6" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="746" y="200" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Retirar</text>
+<text x="746" y="270" font-size="15" text-anchor="middle" fill="#0f172a">solo descifra</text>
+<text x="746" y="295" font-size="15" text-anchor="middle" fill="#0f172a">no firma ni cifra</text>
+<line x1="821" y1="190" x2="835" y2="190" stroke="#334155" stroke-width="3" marker-end="url(#a)"/>
+<rect x="835" y="150" width="150" height="80" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="910" y="200" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Destruir</text>
+<text x="910" y="270" font-size="15" text-anchor="middle" fill="#0f172a">borrado seguro</text>
+<text x="910" y="295" font-size="15" text-anchor="middle" fill="#0f172a">sin copias ocultas</text>
+<rect x="60" y="370" width="880" height="120" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="410" font-size="18" text-anchor="middle" fill="#0f172a">Cada etapa tiene un responsable, un registro y una condición de paso.</text>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">Una clave que no se puede retirar ni destruir con orden es una clave que vive para siempre.</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">La fecha de destrucción se decide cuando se genera, no cuando se filtra.</text>
+</svg>

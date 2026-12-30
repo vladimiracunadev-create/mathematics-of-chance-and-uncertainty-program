@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Adivinar una etiqueta truncada: aciertos observados frente a la teoría</title>
+<desc>En 200000 intentos al azar contra una etiqueta de 8 bits hubo 822 aciertos frente a 781,2 esperados. Con 12 bits hubo 51 frente a 48,8 y con 16 bits hubo 1 frente a 3,1. Cada bit añadido reduce a la mitad el acierto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Aciertos en 200.000 intentos a ciegas</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">barra azul: observado · marca roja: teoría 200000 / 2^bits</text>
+<line x1="220" y1="110" x2="220" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="205" y="180" font-size="18" text-anchor="end" fill="#0f172a">8 bits</text>
+<rect x="220" y="150" width="657" height="50" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<line x1="625" y1="140" x2="625" y2="210" stroke="#b91c1c" stroke-width="4"/>
+<text x="887" y="182" font-size="18" fill="#0f172a">822</text>
+<text x="625" y="130" font-size="16" text-anchor="middle" fill="#b91c1c">781,2</text>
+<text x="205" y="290" font-size="18" text-anchor="end" fill="#0f172a">12 bits</text>
+<rect x="220" y="260" width="41" height="50" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<line x1="259" y1="250" x2="259" y2="320" stroke="#b91c1c" stroke-width="4"/>
+<text x="285" y="292" font-size="18" fill="#0f172a">51 (teoría 48,8)</text>
+<text x="205" y="400" font-size="18" text-anchor="end" fill="#0f172a">16 bits</text>
+<rect x="220" y="370" width="1" height="50" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<line x1="223" y1="360" x2="223" y2="430" stroke="#b91c1c" stroke-width="4"/>
+<text x="265" y="402" font-size="18" fill="#0f172a">1 (teoría 3,1)</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Cada bit de etiqueta divide a la mitad la probabilidad de acertar sin la clave.</text>
+</svg>

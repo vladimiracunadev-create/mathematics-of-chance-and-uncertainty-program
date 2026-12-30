@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Prueba de frecuencia de bits: la campana de z y sus colas</title>
+<desc>Curva normal estándar con las dos colas sombreadas más allá de 1,96 desviaciones. Marca dos resultados de la clase: z igual a 0,92 para el generador sano y z igual a 2,68 para el generador con sesgo 0,51.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto se aleja el conteo de lo esperado</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">z = |unos − ceros| / √n; con la hipótesis nula, z sigue casi una campana normal</text>
+<path d="M300,399 L304,396 L304,440 L100,440 Z" fill="#fca5a5" stroke="none"/>
+<path d="M100,440 L110,440 L120,440 L130,440 L140,440 L150,439 L160,439 L170,439 L180,438 L190,438 L200,437 L210,436 L220,434 L230,432 L240,430 L250,427 L260,423 L270,419 L280,413 L290,407 L300,399 L304,396 L304,440 Z" fill="#fca5a5" stroke="none"/>
+<path d="M696,440 L696,396 L706,404 L716,411 L726,417 L736,421 L746,425 L756,429 L766,431 L776,433 L786,435 L796,436 L806,437 L816,438 L826,439 L836,439 L846,439 L856,439 L866,440 L876,440 L886,440 L896,440 L900,440 Z" fill="#fca5a5" stroke="none"/>
+<path d="M100,440 L110,440 L120,440 L130,440 L140,440 L150,439 L160,439 L170,439 L180,438 L190,438 L200,437 L210,436 L220,434 L230,432 L240,430 L250,427 L260,423 L270,419 L280,413 L290,407 L300,399 L310,391 L320,381 L330,369 L340,357 L350,343 L360,327 L370,311 L380,294 L390,276 L400,258 L410,240 L420,222 L430,205 L440,189 L450,175 L460,163 L470,153 L480,146 L490,141 L500,140 L510,141 L520,146 L530,153 L540,163 L550,175 L560,189 L570,205 L580,222 L590,240 L600,258 L610,276 L620,294 L630,311 L640,327 L650,343 L660,357 L670,369 L680,381 L690,391 L700,399 L710,407 L720,413 L730,419 L740,423 L750,427 L760,430 L770,432 L780,434 L790,436 L800,437 L810,438 L820,438 L830,439 L840,439 L850,439 L860,440 L870,440 L880,440 L890,440 L900,440" fill="none" stroke="#1e3a8a" stroke-width="3"/>
+<line x1="80" y1="440" x2="920" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="440" x2="500" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="304" y1="440" x2="304" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="696" y1="440" x2="696" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="304" y="470" font-size="16" text-anchor="middle" fill="#0f172a">−1,96</text>
+<text x="696" y="470" font-size="16" text-anchor="middle" fill="#0f172a">+1,96</text>
+<rect x="150" y="190" width="200" height="58" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="250" y="214" font-size="16" text-anchor="middle" fill="#7f1d1d">Cola izquierda: 2,5 %</text>
+<text x="250" y="236" font-size="16" text-anchor="middle" fill="#7f1d1d">más ceros de lo normal</text>
+<rect x="650" y="190" width="200" height="58" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text x="750" y="214" font-size="16" text-anchor="middle" fill="#7f1d1d">Cola derecha: 2,5 %</text>
+<text x="750" y="236" font-size="16" text-anchor="middle" fill="#7f1d1d">más unos de lo normal</text>
+<line x1="592" y1="440" x2="592" y2="250" stroke="#047857" stroke-width="3"/>
+<circle cx="592" cy="250" r="6" fill="#047857"/>
+<text x="600" y="275" font-size="16" fill="#065f46">z = 0,92 (p = 0,358)</text>
+<text x="600" y="296" font-size="16" fill="#065f46">generador sano</text>
+<line x1="768" y1="440" x2="768" y2="340" stroke="#b45309" stroke-width="3"/>
+<circle cx="768" cy="340" r="6" fill="#b45309"/>
+<text x="778" y="334" font-size="16" fill="#92400e">z = 2,68</text>
+<text x="778" y="354" font-size="16" fill="#92400e">(p = 0,0074)</text>
+<text x="778" y="374" font-size="16" fill="#92400e">sesgo 0,51</text>
+<rect x="120" y="495" width="760" height="40" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="500" y="521" font-size="16" text-anchor="middle" fill="#0c4a6e">Con nivel 0,05, una secuencia sana cae en la zona roja una de cada veinte veces.</text>
+</svg>

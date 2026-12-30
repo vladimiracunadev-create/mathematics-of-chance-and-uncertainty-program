@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de certificados desde el ancla de confianza hasta la hoja</title>
+<desc>Tres certificados encadenados. La raíz está en el almacén de confianza y se firma a sí misma, la intermedia la firma la raíz, y el certificado hoja del sitio-a lo firma la intermedia. Cada uno liga un nombre con una clave pública y declara si puede emitir.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada certificado liga un nombre con una clave y lo firma otro</text>
+<rect x="30" y="80" width="280" height="260" rx="10" fill="#fef9c3" stroke="#92400e" stroke-width="2"/>
+<text x="170" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Raíz (ancla)</text>
+<text x="170" y="150" font-size="16" text-anchor="middle" fill="#0f172a">sujeto: Raiz</text>
+<text x="170" y="178" font-size="16" text-anchor="middle" fill="#0f172a">emisor: Raiz</text>
+<text x="170" y="206" font-size="16" text-anchor="middle" fill="#0f172a">puede emitir: sí</text>
+<text x="170" y="234" font-size="16" text-anchor="middle" fill="#0f172a">cadenas bajo ella: 1</text>
+<text x="170" y="262" font-size="16" text-anchor="middle" fill="#0f172a">vigencia: días 0 a 3650</text>
+<text x="170" y="310" font-size="16" text-anchor="middle" fill="#7f1d1d">creída por decisión</text>
+<rect x="360" y="80" width="280" height="260" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Intermedia</text>
+<text x="500" y="150" font-size="16" text-anchor="middle" fill="#0f172a">sujeto: Intermedia</text>
+<text x="500" y="178" font-size="16" text-anchor="middle" fill="#0f172a">emisor: Raiz</text>
+<text x="500" y="206" font-size="16" text-anchor="middle" fill="#0f172a">puede emitir: sí</text>
+<text x="500" y="234" font-size="16" text-anchor="middle" fill="#0f172a">cadenas bajo ella: 0</text>
+<text x="500" y="262" font-size="16" text-anchor="middle" fill="#0f172a">vigencia: días 0 a 1800</text>
+<text x="500" y="310" font-size="16" text-anchor="middle" fill="#0f172a">firmada por la raíz</text>
+<rect x="690" y="80" width="280" height="260" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="830" y="112" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Hoja</text>
+<text x="830" y="150" font-size="16" text-anchor="middle" fill="#0f172a">sujeto: sitio-a</text>
+<text x="830" y="178" font-size="16" text-anchor="middle" fill="#0f172a">emisor: Intermedia</text>
+<text x="830" y="206" font-size="16" text-anchor="middle" fill="#0f172a">puede emitir: no</text>
+<text x="830" y="234" font-size="16" text-anchor="middle" fill="#0f172a">cadenas bajo ella: 0</text>
+<text x="830" y="262" font-size="16" text-anchor="middle" fill="#0f172a">vigencia: días 0 a 365</text>
+<text x="830" y="310" font-size="16" text-anchor="middle" fill="#0f172a">firmada por la intermedia</text>
+<line x1="310" y1="200" x2="360" y2="200" stroke="#334155" stroke-width="3"/>
+<polygon points="360,200 345,192 345,208" fill="#334155"/>
+<line x1="640" y1="200" x2="690" y2="200" stroke="#334155" stroke-width="3"/>
+<polygon points="690,200 675,192 675,208" fill="#334155"/>
+<rect x="30" y="380" width="940" height="150" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="414" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">El verificador recorre la cadena de la hoja hacia la raíz</text>
+<text x="500" y="448" font-size="18" text-anchor="middle" fill="#0f172a">Comprueba firma, vigencia, revocación y permiso de emitir en cada eslabón.</text>
+<text x="500" y="478" font-size="18" text-anchor="middle" fill="#0f172a">Al final, la raíz debe estar en su almacén de confianza con esa misma clave.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#0f172a">Si el nombre pedido no coincide con el de la hoja, la cadena no sirve para ese nombre.</text>
+</svg>

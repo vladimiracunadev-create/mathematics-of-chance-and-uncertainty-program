@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Una huella distinta para cada versión del código</title>
+<desc>Dos fragmentos de código que difieren en un solo carácter producen huellas SHA-256 completamente distintas; solo la primera versión tiene un certificado asociado.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Un carácter cambia la huella entera</text>
+<rect x="40" y="80" width="420" height="190" rx="8" fill="#e8f3ee" stroke="#2e7d5b" stroke-width="2"/>
+<text x="250" y="110" font-size="17" font-weight="bold" text-anchor="middle" fill="#2e7d5b">Versión A (ensayada)</text>
+<text x="250" y="145" font-size="14" text-anchor="middle" fill="#222">constante c = 12345</text>
+<text x="250" y="185" font-size="14" text-anchor="middle" fill="#222">Huella (16 primeros dígitos):</text>
+<text x="250" y="215" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">acfe671a60018f83</text>
+<text x="250" y="250" font-size="14" text-anchor="middle" fill="#222">Certificado asociado: sí</text>
+<rect x="540" y="80" width="420" height="190" rx="8" fill="#ffe3d6" stroke="#b4442b" stroke-width="2"/>
+<text x="750" y="110" font-size="17" font-weight="bold" text-anchor="middle" fill="#b4442b">Versión B (modificada)</text>
+<text x="750" y="145" font-size="14" text-anchor="middle" fill="#222">constante c = 12346</text>
+<text x="750" y="185" font-size="14" text-anchor="middle" fill="#222">Huella (16 primeros dígitos):</text>
+<text x="750" y="215" font-size="18" font-weight="bold" text-anchor="middle" fill="#222">f0737f2a6b6f06d7</text>
+<text x="750" y="250" font-size="14" text-anchor="middle" fill="#222">Certificado asociado: no</text>
+<line x1="460" y1="175" x2="538" y2="175" stroke="#555" stroke-width="3"/>
+<polygon points="538,175 528,169 528,181" fill="#555"/>
+<text x="499" y="160" font-size="14" text-anchor="middle" fill="#222">un cambio</text>
+<rect x="40" y="310" width="920" height="170" rx="8" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="500" y="342" font-size="17" font-weight="bold" text-anchor="middle" fill="#b45f06">Qué se registra para que el certificado sea comprobable</text>
+<text x="70" y="378" font-size="15" fill="#222">1. La huella del código o del módulo exacto que se ensayó.</text>
+<text x="70" y="408" font-size="15" fill="#222">2. La versión del estándar y de las pruebas usadas, con su fecha.</text>
+<text x="70" y="438" font-size="15" fill="#222">3. La configuración: parámetros, tamaño de muestra y criterio de aceptación.</text>
+<text x="70" y="468" font-size="15" fill="#222">4. Quién revisó, cuándo y bajo qué alcance.</text>
+<text x="500" y="526" font-size="14" text-anchor="middle" fill="#444">Datos sintéticos del laboratorio; la huella es un resumen, no una firma de autoridad.</text>
+</svg>

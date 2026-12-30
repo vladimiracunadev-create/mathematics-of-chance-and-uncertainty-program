@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pasos para factorizar frente al tamaño del módulo</title>
+<desc>Barras en escala logarítmica: factorizar módulos de 21, 29, 37 y 45 bits por división por tentativas requiere 515, 8205, 131073 y 2097159 pasos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Multiplicar es instantáneo; factorizar crece sin pausa</text>
+<text x="190" y="144" font-size="18" text-anchor="end" fill="#0f172a">módulo de 21 bits</text>
+<rect x="210" y="110" width="232" height="50" rx="6" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="454" y="143" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">515 pasos</text>
+<text x="190" y="239" font-size="18" text-anchor="end" fill="#0f172a">módulo de 29 bits</text>
+<rect x="210" y="205" width="335" height="50" rx="6" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="557" y="238" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">8.205 pasos</text>
+<text x="190" y="334" font-size="18" text-anchor="end" fill="#0f172a">módulo de 37 bits</text>
+<rect x="210" y="300" width="439" height="50" rx="6" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="661" y="333" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">131.073 pasos</text>
+<text x="190" y="429" font-size="18" text-anchor="end" fill="#0f172a">módulo de 45 bits</text>
+<rect x="210" y="395" width="542" height="50" rx="6" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="764" y="428" font-size="18" text-anchor="start" fill="#0f172a" font-weight="bold">2.097.159 pasos</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Escala logarítmica: cada barra más larga es mucho más trabajo. Cada 8 bits más multiplican los pasos por 16.</text>
+<text x="500" y="528" font-size="16" text-anchor="middle" fill="#0f172a">Los algoritmos reales son mucho mejores que dividir, y aun así crecen más rápido que cualquier polinomio.</text>
+</svg>

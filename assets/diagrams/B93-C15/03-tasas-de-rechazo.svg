@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tasa de rechazo de la autocorrelación y del espectro</title>
+<desc>Barras agrupadas con cien réplicas de 1.024 bits por caso. Generador ideal: autocorrelación 0,04 y espectro 0,06. Ritmo de periodo 16 con fuerza 0,30: 0,66 y 0,99. Ritmo con fuerza 0,10: 0,03 y 0,08. Una línea de puntos marca el nivel 0,05.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Con qué frecuencia cada prueba declara un defecto</text>
+<line x1="120" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="90" x2="120" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="108" y="446" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="108" y="266" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="108" y="96" font-size="16" text-anchor="end" fill="#0f172a">1</text>
+<line x1="120" y1="270" x2="940" y2="270" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="120" y1="92" x2="940" y2="92" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="120" y1="422" x2="940" y2="422" stroke="#475569" stroke-width="2" stroke-dasharray="3 5"/>
+<text x="936" y="414" font-size="16" text-anchor="end" fill="#475569">nivel 0,05</text>
+<rect x="170" y="426" width="70" height="14" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="250" y="419" width="70" height="21" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="205" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,04</text>
+<text x="285" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,06</text>
+<text x="245" y="500" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">generador ideal</text>
+<rect x="430" y="210" width="70" height="230" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="510" y="92" width="70" height="348" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="465" y="198" font-size="16" text-anchor="middle" fill="#0f172a">0,66</text>
+<text x="545" y="84" font-size="16" text-anchor="middle" fill="#0f172a">0,99</text>
+<text x="505" y="500" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ritmo 16, fuerza 0,30</text>
+<rect x="690" y="430" width="70" height="10" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<rect x="770" y="412" width="70" height="28" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="725" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,03</text>
+<text x="805" y="468" font-size="16" text-anchor="middle" fill="#0f172a">0,08</text>
+<text x="765" y="500" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">ritmo 16, fuerza 0,10</text>
+<rect x="160" y="110" width="18" height="18" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="186" y="125" font-size="16" fill="#0f172a">autocorrelación (32 retardos)</text>
+<rect x="160" y="140" width="18" height="18" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="186" y="155" font-size="16" fill="#0f172a">espectro (pico máximo)</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Cien series por caso; la precisión de cada tasa es de unos tres a cinco puntos porcentuales.</text>
+</svg>

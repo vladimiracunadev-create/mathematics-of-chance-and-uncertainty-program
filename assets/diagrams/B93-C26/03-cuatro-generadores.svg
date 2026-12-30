@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Cuatro generadores: resultado en las pruebas y esfuerzo para predecirlos</title>
+<desc>Tabla visual de cuatro generadores sintéticos. El de módulo 64 tiene chi cuadrado perfecto y se predice con una fórmula; el congruencial truncado pasa las pruebas y se predice con cuatro salidas; el generador con SHA-256 y clave de 16 bits pasa las pruebas y cae al probar 65.536 claves; el de clave de 128 bits pasa las pruebas y exige un espacio de búsqueda de 2 elevado a 128.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Todos pasan las pruebas; no todos resisten</text>
+<text x="30" y="92" font-size="16" fill="#222" font-weight="bold">Generador</text>
+<text x="400" y="92" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Pruebas estadísticas</text>
+<text x="745" y="92" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">Esfuerzo para predecir</text>
+<rect x="30" y="108" width="940" height="88" rx="8" fill="#ffffff" stroke="#888" stroke-width="1.5"/>
+<text x="45" y="145" font-size="16" fill="#222" font-weight="bold">Módulo 64</text>
+<text x="45" y="170" font-size="14" fill="#555">x → 5x + 3</text>
+<rect x="260" y="122" width="280" height="60" rx="6" fill="#e6f2e6" stroke="#2f6b2f" stroke-width="2"/>
+<text x="400" y="158" font-size="16" text-anchor="middle" fill="#1f4a1f">Chi cuadrado 0, p = 1</text>
+<rect x="580" y="122" width="375" height="60" rx="6" fill="#f6d5d0" stroke="#a33a2c" stroke-width="2"/>
+<text x="767" y="158" font-size="16" text-anchor="middle" fill="#6b1f15">Una fórmula de una línea</text>
+<rect x="30" y="206" width="940" height="88" rx="8" fill="#ffffff" stroke="#888" stroke-width="1.5"/>
+<text x="45" y="243" font-size="16" fill="#222" font-weight="bold">Congruencial</text>
+<text x="45" y="268" font-size="14" fill="#555">24 bits, salen 8</text>
+<rect x="260" y="220" width="280" height="60" rx="6" fill="#e6f2e6" stroke="#2f6b2f" stroke-width="2"/>
+<text x="400" y="256" font-size="16" text-anchor="middle" fill="#1f4a1f">p entre 0,08 y 0,36</text>
+<rect x="580" y="220" width="375" height="60" rx="6" fill="#f6d5d0" stroke="#a33a2c" stroke-width="2"/>
+<text x="767" y="256" font-size="16" text-anchor="middle" fill="#6b1f15">Cuatro bytes observados</text>
+<rect x="30" y="304" width="940" height="88" rx="8" fill="#ffffff" stroke="#888" stroke-width="1.5"/>
+<text x="45" y="341" font-size="16" fill="#222" font-weight="bold">SHA-256, clave 16 bits</text>
+<text x="45" y="366" font-size="14" fill="#555">byte = hash(clave, i)</text>
+<rect x="260" y="318" width="280" height="60" rx="6" fill="#e6f2e6" stroke="#2f6b2f" stroke-width="2"/>
+<text x="400" y="354" font-size="16" text-anchor="middle" fill="#1f4a1f">p entre 0,17 y 0,62</text>
+<rect x="580" y="318" width="375" height="60" rx="6" fill="#f6d5d0" stroke="#a33a2c" stroke-width="2"/>
+<text x="767" y="354" font-size="16" text-anchor="middle" fill="#6b1f15">Probar 65.536 claves</text>
+<rect x="30" y="402" width="940" height="88" rx="8" fill="#ffffff" stroke="#888" stroke-width="1.5"/>
+<text x="45" y="439" font-size="16" fill="#222" font-weight="bold">SHA-256, clave 128 bits</text>
+<text x="45" y="464" font-size="14" fill="#555">mismo diseño, otra clave</text>
+<rect x="260" y="416" width="280" height="60" rx="6" fill="#f3d9a4" stroke="#8a6d1d" stroke-width="2"/>
+<text x="400" y="452" font-size="16" text-anchor="middle" fill="#4a3a0c">Frecuencia p = 0,0027 (azar)</text>
+<rect x="580" y="416" width="375" height="60" rx="6" fill="#e8f1f8" stroke="#1d5a82" stroke-width="2"/>
+<text x="767" y="452" font-size="16" text-anchor="middle" fill="#1d3a50">Espacio de búsqueda 2^128</text>
+<text x="500" y="522" font-size="15" text-anchor="middle" fill="#555">Las pruebas no distinguen la tercera fila de la cuarta; la clave sí. Ámbar: rechazo por azar.</text>
+</svg>

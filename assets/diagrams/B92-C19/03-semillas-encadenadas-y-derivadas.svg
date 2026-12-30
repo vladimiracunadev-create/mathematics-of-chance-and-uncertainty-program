@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Semillas encadenadas solapan; semillas derivadas con etiqueta no</title>
+<desc>Izquierda: con un generador congruencial, la réplica B sembrada con el siguiente valor de A repite los valores de A desplazados una posición, con un solapamiento de 1999 de 2000. Derecha: semillas derivadas con una función hash y una etiqueta distinta por réplica no solapan, 0 de 2000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se reparten las semillas entre réplicas</text>
+<rect x="30" y="70" width="450" height="320" rx="10" fill="#fee2e2" stroke="#7f1d1d" stroke-width="2"/>
+<text x="255" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Semillas encadenadas</text>
+<text x="60" y="150" font-size="18" fill="#0f172a">Réplica A:</text>
+<rect x="170" y="125" width="60" height="36" fill="#bfdbfe" stroke="#334155"/>
+<rect x="230" y="125" width="60" height="36" fill="#bfdbfe" stroke="#334155"/>
+<rect x="290" y="125" width="60" height="36" fill="#bfdbfe" stroke="#334155"/>
+<rect x="350" y="125" width="60" height="36" fill="#bfdbfe" stroke="#334155"/>
+<text x="200" y="150" font-size="16" text-anchor="middle" fill="#0f172a">x1</text>
+<text x="260" y="150" font-size="16" text-anchor="middle" fill="#0f172a">x2</text>
+<text x="320" y="150" font-size="16" text-anchor="middle" fill="#0f172a">x3</text>
+<text x="380" y="150" font-size="16" text-anchor="middle" fill="#0f172a">x4</text>
+<text x="40" y="210" font-size="18" fill="#0f172a">Réplica B:</text>
+<rect x="110" y="185" width="60" height="36" fill="#fde68a" stroke="#334155"/>
+<rect x="170" y="185" width="60" height="36" fill="#bfdbfe" stroke="#334155"/>
+<rect x="230" y="185" width="60" height="36" fill="#bfdbfe" stroke="#334155"/>
+<rect x="290" y="185" width="60" height="36" fill="#bfdbfe" stroke="#334155"/>
+<text x="140" y="210" font-size="16" text-anchor="middle" fill="#0f172a">x0</text>
+<text x="200" y="210" font-size="16" text-anchor="middle" fill="#0f172a">x1</text>
+<text x="260" y="210" font-size="16" text-anchor="middle" fill="#0f172a">x2</text>
+<text x="320" y="210" font-size="16" text-anchor="middle" fill="#0f172a">x3</text>
+<text x="255" y="270" font-size="18" text-anchor="middle" fill="#0f172a">B es A desplazada una posición.</text>
+<text x="255" y="305" font-size="18" text-anchor="middle" fill="#0f172a">Valores comunes: 1999 de 2000.</text>
+<text x="255" y="350" font-size="16" text-anchor="middle" fill="#0f172a">Las dos réplicas no son independientes.</text>
+<rect x="520" y="70" width="450" height="320" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="745" y="102" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Semillas derivadas con etiqueta</text>
+<text x="550" y="150" font-size="18" fill="#0f172a">semilla = HMAC(maestra, etiqueta)</text>
+<text x="550" y="195" font-size="18" fill="#0f172a">etiqueta «replica-1»  →  semilla s1</text>
+<text x="550" y="230" font-size="18" fill="#0f172a">etiqueta «replica-2»  →  semilla s2</text>
+<text x="745" y="285" font-size="18" text-anchor="middle" fill="#0f172a">Valores comunes: 0 de 2000.</text>
+<text x="745" y="320" font-size="18" text-anchor="middle" fill="#0f172a">Las semillas se reconstruyen</text>
+<text x="745" y="345" font-size="18" text-anchor="middle" fill="#0f172a">desde la maestra y la etiqueta.</text>
+<rect x="30" y="420" width="940" height="110" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="455" font-size="18" text-anchor="middle" fill="#0f172a">Para simulaciones, la reproducibilidad es una virtud; el solapamiento es un error.</text>
+<text x="500" y="487" font-size="18" text-anchor="middle" fill="#0f172a">Se registra la semilla maestra y se deriva una por réplica, no se suma uno.</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">Esto es para estudio y simulación; los secretos usan un generador seguro.</text>
+</svg>

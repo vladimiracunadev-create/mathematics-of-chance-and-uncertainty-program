@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Combinación de dos secretos en un intercambio híbrido</title>
+<desc>Dos secretos compartidos, uno clásico y uno poscuántico, se concatenan y pasan por una función de derivación junto con la transcripción del protocolo para producir una clave de sesión. Si uno solo se rompe, la clave sigue protegida por el otro.</desc>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Intercambio híbrido: dos secretos, una clave</text>
+<rect x="40" y="90" width="260" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Secreto clásico</text>
+<text x="170" y="155" font-size="16" text-anchor="middle" fill="#0f172a">de curva elíptica</text>
+<rect x="40" y="230" width="260" height="90" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="170" y="265" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Secreto poscuántico</text>
+<text x="170" y="295" font-size="16" text-anchor="middle" fill="#0f172a">de un KEM de retículos</text>
+<rect x="380" y="140" width="200" height="130" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="480" y="180" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Concatenar</text>
+<text x="480" y="210" font-size="16" text-anchor="middle" fill="#0f172a">secreto clásico</text>
+<text x="480" y="235" font-size="16" text-anchor="middle" fill="#0f172a">más secreto pq</text>
+<rect x="650" y="140" width="150" height="130" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="725" y="190" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">HKDF</text>
+<text x="725" y="220" font-size="16" text-anchor="middle" fill="#0f172a">con la</text>
+<text x="725" y="245" font-size="16" text-anchor="middle" fill="#0f172a">transcripción</text>
+<rect x="850" y="165" width="120" height="80" fill="#c4b5fd" stroke="#334155" stroke-width="2"/>
+<text x="910" y="200" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Clave de</text>
+<text x="910" y="225" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">sesión</text>
+<line x1="300" y1="135" x2="378" y2="180" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="300" y1="275" x2="378" y2="230" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="580" y1="205" x2="648" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="800" y1="205" x2="848" y2="205" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="40" y="370" width="290" height="150" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="185" y="402" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Si se rompe el clásico</text>
+<text x="185" y="432" font-size="16" text-anchor="middle" fill="#0f172a">El atacante conoce uno de</text>
+<text x="185" y="457" font-size="16" text-anchor="middle" fill="#0f172a">los dos secretos y le falta</text>
+<text x="185" y="482" font-size="16" text-anchor="middle" fill="#0f172a">el otro: 2^256 valores.</text>
+<rect x="355" y="370" width="290" height="150" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="402" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Si se rompe el poscuántico</text>
+<text x="500" y="432" font-size="16" text-anchor="middle" fill="#0f172a">Queda la protección del</text>
+<text x="500" y="457" font-size="16" text-anchor="middle" fill="#0f172a">secreto clásico, igual que</text>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#0f172a">antes de la migración.</text>
+<rect x="670" y="370" width="290" height="150" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="815" y="402" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Si se rompen los dos</text>
+<text x="815" y="432" font-size="16" text-anchor="middle" fill="#0f172a">No hay protección. El</text>
+<text x="815" y="457" font-size="16" text-anchor="middle" fill="#0f172a">híbrido apuesta a que no</text>
+<text x="815" y="482" font-size="16" text-anchor="middle" fill="#0f172a">falle todo a la vez.</text>
+</svg>

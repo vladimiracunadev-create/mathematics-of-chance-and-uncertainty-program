@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Pasar pruebas estadísticas frente a resistir a un adversario</title>
+<desc>Cuadrícula de dos por dos. Un eje indica si el generador pasa pruebas estadísticas, el otro si resiste a un adversario que conoce el algoritmo. Los cuadrantes recogen ejemplos y utilidad.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="38" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Dos propiedades distintas</text>
+<text x="90" y="300" font-size="16" font-weight="bold" text-anchor="middle" fill="#222" transform="rotate(-90 90 300)">Resiste a un adversario que ve salidas</text>
+<text x="195" y="196" font-size="15" text-anchor="middle" fill="#222">Sí</text>
+<text x="195" y="410" font-size="15" text-anchor="middle" fill="#222">No</text>
+<text x="400" y="86" font-size="15" text-anchor="middle" fill="#222">No pasa las pruebas</text>
+<text x="745" y="86" font-size="15" text-anchor="middle" fill="#222">Pasa las pruebas</text>
+<rect x="230" y="100" width="340" height="190" rx="8" fill="#eeeeee" stroke="#777" stroke-width="2"/>
+<text x="400" y="150" font-size="16" font-weight="bold" text-anchor="middle" fill="#444">Casi imposible</text>
+<text x="400" y="180" font-size="15" text-anchor="middle" fill="#222">Un diseño con defectos</text>
+<text x="400" y="204" font-size="15" text-anchor="middle" fill="#222">estadísticos visibles se</text>
+<text x="400" y="228" font-size="15" text-anchor="middle" fill="#222">predice con ese defecto</text>
+<rect x="590" y="100" width="340" height="190" rx="8" fill="#d6ece1" stroke="#2e7d5b" stroke-width="2"/>
+<text x="760" y="150" font-size="16" font-weight="bold" text-anchor="middle" fill="#2e7d5b">Lo que se busca en seguridad</text>
+<text x="760" y="180" font-size="15" text-anchor="middle" fill="#222">Generador con clave y</text>
+<text x="760" y="204" font-size="15" text-anchor="middle" fill="#222">diseño sometido a revisión;</text>
+<text x="760" y="228" font-size="15" text-anchor="middle" fill="#222">el ejemplo del hash</text>
+<rect x="230" y="310" width="340" height="190" rx="8" fill="#ffe3d6" stroke="#b4442b" stroke-width="2"/>
+<text x="400" y="360" font-size="16" font-weight="bold" text-anchor="middle" fill="#b4442b">Defectuoso</text>
+<text x="400" y="390" font-size="15" text-anchor="middle" fill="#222">Una moneda sesgada o una</text>
+<text x="400" y="414" font-size="15" text-anchor="middle" fill="#222">secuencia con rachas largas;</text>
+<text x="400" y="438" font-size="15" text-anchor="middle" fill="#222">las pruebas lo delatan</text>
+<rect x="590" y="310" width="340" height="190" rx="8" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="760" y="360" font-size="16" font-weight="bold" text-anchor="middle" fill="#b45f06">Útil para simular, no para claves</text>
+<text x="760" y="390" font-size="15" text-anchor="middle" fill="#222">LCG de juguete, generadores</text>
+<text x="760" y="414" font-size="15" text-anchor="middle" fill="#222">de simulación: buenos</text>
+<text x="760" y="438" font-size="15" text-anchor="middle" fill="#222">estadísticamente y predecibles</text>
+<text x="500" y="536" font-size="15" text-anchor="middle" fill="#444">Pasar pruebas es condición necesaria, nunca suficiente, para uso en seguridad.</text>
+</svg>

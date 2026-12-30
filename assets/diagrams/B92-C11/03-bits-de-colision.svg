@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Bits de resistencia a colisiones según la longitud del hash</title>
+<desc>Barras: hashes de 128, 256, 384 y 512 bits ofrecen 64, 128, 192 y 256 bits de resistencia a colisiones por la paradoja del cumpleaños.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La mitad de la longitud: resistencia a colisiones</text>
+<text x="200" y="146" font-size="18" text-anchor="end" fill="#0f172a">Hash de 128 bits</text>
+<rect x="220" y="110" width="150" height="34" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="150" width="75" height="34" rx="6" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="380" y="134" font-size="16" text-anchor="start" fill="#0f172a">longitud 128</text>
+<text x="305" y="174" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">colisión ~64 bits</text>
+<text x="200" y="246" font-size="18" text-anchor="end" fill="#0f172a">Hash de 256 bits</text>
+<rect x="220" y="210" width="300" height="34" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="250" width="150" height="34" rx="6" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="530" y="234" font-size="16" text-anchor="start" fill="#0f172a">longitud 256</text>
+<text x="380" y="274" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">colisión ~128 bits</text>
+<text x="200" y="346" font-size="18" text-anchor="end" fill="#0f172a">Hash de 384 bits</text>
+<rect x="220" y="310" width="450" height="34" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="350" width="225" height="34" rx="6" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="680" y="334" font-size="16" text-anchor="start" fill="#0f172a">longitud 384</text>
+<text x="455" y="374" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">colisión ~192 bits</text>
+<text x="200" y="446" font-size="18" text-anchor="end" fill="#0f172a">Hash de 512 bits</text>
+<rect x="220" y="410" width="600" height="34" rx="6" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="220" y="450" width="300" height="34" rx="6" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="830" y="434" font-size="16" text-anchor="start" fill="#0f172a">longitud 512</text>
+<text x="530" y="474" font-size="16" text-anchor="start" fill="#0f172a" font-weight="bold">colisión ~256 bits</text>
+<text x="500" y="520" font-size="17" text-anchor="middle" fill="#0f172a">Gris: bits de salida. Verde: trabajo de colisión en bits (la mitad).</text>
+</svg>

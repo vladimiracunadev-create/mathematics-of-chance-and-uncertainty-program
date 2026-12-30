@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tamaño de la prueba de inclusión frente al número de registros</title>
+<desc>Barras horizontales: con 8 registros la prueba tiene 3 hashes, con 1.000 tiene 10 y con 1.000.000 tiene 20. Se contrasta con tener que entregar todos los registros.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La prueba crece como el logaritmo, no como n</text>
+<text x="500" y="80" font-size="17" text-anchor="middle" fill="#0f172a">Hashes de 32 bytes que hay que entregar para probar un registro</text>
+<text x="40" y="160" font-size="18" fill="#0f172a" font-weight="bold">8 registros</text>
+<rect x="260" y="130" width="90" height="45" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="365" y="160" font-size="18" fill="#0f172a">3 hashes (96 bytes)</text>
+<text x="40" y="260" font-size="18" fill="#0f172a" font-weight="bold">1.000 registros</text>
+<rect x="260" y="230" width="300" height="45" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="575" y="260" font-size="18" fill="#0f172a">10 hashes (320 bytes)</text>
+<text x="40" y="360" font-size="18" fill="#0f172a" font-weight="bold">1.000.000 registros</text>
+<rect x="260" y="330" width="600" height="45" fill="#16a34a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="360" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">20 hashes (640 bytes)</text>
+<rect x="40" y="420" width="920" height="110" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="500" y="455" font-size="17" text-anchor="middle" fill="#0f172a">Sin árbol, probar un registro exigiría entregar los 1.000.000 de registros.</text>
+<text x="500" y="485" font-size="17" text-anchor="middle" fill="#0f172a">Con árbol bastan 20 hashes y la raíz publicada, que fija todo el conjunto.</text>
+<text x="500" y="513" font-size="16" text-anchor="middle" fill="#475569">Número de hashes = techo de log2(n). Las barras guardan la proporción 3 : 10 : 20.</text>
+</svg>

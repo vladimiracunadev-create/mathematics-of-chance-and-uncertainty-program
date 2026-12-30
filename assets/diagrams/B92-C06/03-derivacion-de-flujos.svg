@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una semilla maestra y etiquetas derivan flujos independientes y reproducibles</title>
+<desc>Una semilla maestra secreta se combina con tres etiquetas mediante HMAC. Cada etiqueta produce una semilla derivada distinta y un flujo de números propio. Repetir la derivación con la misma etiqueta devuelve lo mismo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una semilla maestra, un flujo por propósito</text>
+<rect x="380" y="80" width="240" height="70" rx="10" fill="#fde68a" stroke="#92400e" stroke-width="2.5"/>
+<text x="500" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Semilla maestra</text>
+<text x="500" y="135" font-size="16" text-anchor="middle" fill="#0f172a">secreta, con entropía</text>
+<line x1="450" y1="150" x2="170" y2="215" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="150" x2="500" y2="215" stroke="#334155" stroke-width="2"/>
+<line x1="550" y1="150" x2="830" y2="215" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="215" width="260" height="60" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="170" y="252" font-size="16" text-anchor="middle" fill="#0f172a">HMAC con «simulacion/ronda-1»</text>
+<rect x="370" y="215" width="260" height="60" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="252" font-size="16" text-anchor="middle" fill="#0f172a">HMAC con «simulacion/ronda-2»</text>
+<rect x="700" y="215" width="260" height="60" fill="#e0f2fe" stroke="#334155" stroke-width="1.5"/>
+<text x="830" y="252" font-size="16" text-anchor="middle" fill="#0f172a">HMAC con «auditoria»</text>
+<line x1="170" y1="275" x2="170" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="275" x2="500" y2="330" stroke="#334155" stroke-width="2"/>
+<line x1="830" y1="275" x2="830" y2="330" stroke="#334155" stroke-width="2"/>
+<rect x="40" y="330" width="260" height="70" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="170" y="360" font-size="16" text-anchor="middle" fill="#0f172a">7, 51, 34, 52, 67</text>
+<text x="170" y="384" font-size="16" text-anchor="middle" fill="#475569">semilla bce131e67546…</text>
+<rect x="370" y="330" width="260" height="70" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="500" y="360" font-size="16" text-anchor="middle" fill="#0f172a">3, 73, 56, 61, 63</text>
+<text x="500" y="384" font-size="16" text-anchor="middle" fill="#475569">semilla 11a8ac0b4b34…</text>
+<rect x="700" y="330" width="260" height="70" fill="#dcfce7" stroke="#334155" stroke-width="1.5"/>
+<text x="830" y="360" font-size="16" text-anchor="middle" fill="#0f172a">23, 15, 89, 71, 59</text>
+<text x="830" y="384" font-size="16" text-anchor="middle" fill="#475569">semilla 4c86f84b4f57…</text>
+<text x="500" y="460" font-size="18" text-anchor="middle" fill="#0f172a">Misma etiqueta, misma semilla derivada: el experimento se puede repetir.</text>
+<text x="500" y="492" font-size="18" text-anchor="middle" fill="#0f172a">Etiquetas distintas, flujos sin relación visible: un uso no contamina a otro.</text>
+</svg>

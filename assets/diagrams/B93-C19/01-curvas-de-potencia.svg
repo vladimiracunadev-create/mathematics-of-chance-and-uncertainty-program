@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curvas de potencia de la prueba de frecuencia según el sesgo y el tamaño</title>
+<desc>Tres curvas de potencia de la prueba de frecuencia al nivel 0,05, en función del sesgo delta entre 0 y 0,05, para 1.000, 10.000 y 100.000 bits. Con delta 0,01 las potencias son 0,097, 0,516 y 1,000. La curva de 100.000 bits llega a 0,80 antes de delta 0,005. Una línea marca la potencia 0,80 y otra el nivel 0,05, que es la potencia cuando no hay sesgo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="34" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Potencia de la prueba de frecuencia frente a un sesgo delta</text>
+<line x1="110" y1="440" x2="930" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="110" x2="110" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="100" y="446" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="100" y="276" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="100" y="116" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="110" y1="275" x2="930" y2="275" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="110" x2="930" y2="110" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="176" x2="930" y2="176" stroke="#b91c1c" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="925" y="168" font-size="14" text-anchor="end" fill="#b91c1c">potencia 0,80</text>
+<text x="925" y="414" font-size="14" text-anchor="end" fill="#475569">nivel 0,05 (sin sesgo)</text>
+<line x1="274" y1="440" x2="274" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="438" y1="440" x2="438" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="602" y1="440" x2="602" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="766" y1="440" x2="766" y2="446" stroke="#334155" stroke-width="2"/>
+<line x1="930" y1="440" x2="930" y2="446" stroke="#334155" stroke-width="2"/>
+<text x="110" y="466" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="274" y="466" font-size="14" text-anchor="middle" fill="#0f172a">0,01</text>
+<text x="438" y="466" font-size="14" text-anchor="middle" fill="#0f172a">0,02</text>
+<text x="602" y="466" font-size="14" text-anchor="middle" fill="#0f172a">0,03</text>
+<text x="766" y="466" font-size="14" text-anchor="middle" fill="#0f172a">0,04</text>
+<text x="930" y="466" font-size="14" text-anchor="middle" fill="#0f172a">0,05</text>
+<text x="520" y="492" font-size="16" text-anchor="middle" fill="#0f172a">sesgo delta: la probabilidad de uno es 0,5 más delta</text>
+<polyline points="110,423.5 151,422.6 192,419.7 233,414.9 274,408 315,399 356,387.9 397,374.7 438,359.4 479,342.3 520,323.6 561,303.8 602,283.2 684,242 766,203.8 848,172 930,147.8" fill="none" stroke="#0369a1" stroke-width="3"/>
+<polyline points="110,423.5 151,413.9 192,383.9 233,333.4 274,269.7 315,207.2 356,159.2 397,130.4 438,116.8 479,111.8 520,110.4 561,110.1 602,110" fill="none" stroke="#c2410c" stroke-width="3"/>
+<polyline points="110,423.5 151,323.6 192,147.8 233,110.9 274,110" fill="none" stroke="#15803d" stroke-width="3"/>
+<circle cx="274" cy="408" r="6" fill="#0369a1"/>
+<circle cx="274" cy="269.7" r="6" fill="#c2410c"/>
+<text x="290" y="404" font-size="14" fill="#0f172a">0,097</text>
+<text x="290" y="262" font-size="14" fill="#0f172a">0,516</text>
+<line x1="660" y1="310" x2="690" y2="310" stroke="#0369a1" stroke-width="3"/>
+<text x="697" y="315" font-size="16" fill="#0f172a">1.000 bits</text>
+<line x1="660" y1="334" x2="690" y2="334" stroke="#c2410c" stroke-width="3"/>
+<text x="697" y="339" font-size="16" fill="#0f172a">10.000 bits</text>
+<line x1="660" y1="358" x2="690" y2="358" stroke="#15803d" stroke-width="3"/>
+<text x="697" y="363" font-size="16" fill="#0f172a">100.000 bits</text>
+<text x="520" y="530" font-size="16" text-anchor="middle" fill="#475569">Con delta 0,01 (51 % de unos) la prueba ve el sesgo una de cada diez veces con mil bits y una de cada dos con diez mil.</text>
+</svg>

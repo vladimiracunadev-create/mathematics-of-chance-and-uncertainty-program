@@ -3,9 +3,9 @@
 
 # 📘 Bloque 106 — Seguridad personal, estafas, familia y continuidad patrimonial
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2224 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2305 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2224-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2305-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -136,14 +136,14 @@ Lo valioso del protocolo es que no depende de reconocer la estafa. Funciona aunq
 | [B106-C25 — Fraude por correo, mensajería y llamadas](B106-C25.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C26 — Verificación independiente de solicitudes de transferencia](B106-C26.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C27 — Deepfakes de voz y video: protocolo de confirmación](B106-C27.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
-| [B106-C28 — Falsas plataformas e inversiones fraudulentas](B106-C28.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
+| [B106-C28 — Falsas plataformas e inversiones fraudulentas](B106-C28.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C29 — Estafas de recuperación de fondos](B106-C29.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C30 — Presión familiar y límites de comunicación](B106-C30.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C31 — Planificación de ayuda a familiares sin dependencia](B106-C31.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C32 — Abuso económico y coerción](B106-C32.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C33 — Privacidad de menores y dependientes](B106-C33.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
-| [B106-C34 — Seguros y exclusiones de cobertura](B106-C34.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
-| [B106-C35 — Amenazas y conservación lícita de evidencia](B106-C35.md) | 📝 ficha (por desarrollar) | B66, B70, B91, B94, B101 |
+| [B106-C34 — Seguros y exclusiones de cobertura](B106-C34.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
+| [B106-C35 — Amenazas y conservación lícita de evidencia](B106-C35.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C36 — Respuesta coordinada con bancos y autoridades](B106-C36.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C37 — Salud mental y cambio de identidad social](B106-C37.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |
 | [B106-C38 — Filantropía con debida diligencia](B106-C38.md) | ✅ desarrollada | B66, B70, B91, B94, B101 |

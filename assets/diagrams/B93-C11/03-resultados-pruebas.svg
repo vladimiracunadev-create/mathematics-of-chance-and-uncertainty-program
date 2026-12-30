@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Resultados de las dos pruebas para cinco secuencias sintéticas</title>
+<desc>Tabla visual con cinco secuencias y dos pruebas. Uniformidad: A p 0,566; B p 1,000; C p 0; D p 0,272; B mezclada p 1,000. Independencia: A p 0,133; B p 0; C p 0,607; D p 0; B mezclada p 0,698.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Qué detecta cada prueba (nivel 0,01)</text>
+<text x="260" y="100" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Secuencia</text>
+<text x="590" y="100" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Prueba de uniformidad</text>
+<text x="840" y="100" font-size="16" font-weight="bold" text-anchor="middle" fill="#222">Prueba de independencia</text>
+<line x1="40" y1="116" x2="960" y2="116" stroke="#555" stroke-width="2"/>
+<text x="60" y="172" font-size="16" fill="#222">A · fuente ideal</text>
+<rect x="500" y="136" width="180" height="56" rx="6" fill="#d6ece1" stroke="#2e7d5b" stroke-width="2"/>
+<text x="590" y="170" font-size="16" text-anchor="middle" fill="#222">aprueba (p = 0,566)</text>
+<rect x="740" y="136" width="200" height="56" rx="6" fill="#d6ece1" stroke="#2e7d5b" stroke-width="2"/>
+<text x="840" y="170" font-size="16" text-anchor="middle" fill="#222">aprueba (p = 0,133)</text>
+<text x="60" y="252" font-size="16" fill="#222">B · 00112233…</text>
+<rect x="500" y="216" width="180" height="56" rx="6" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="590" y="250" font-size="16" text-anchor="middle" fill="#222">perfecta (p = 1,000)</text>
+<rect x="740" y="216" width="200" height="56" rx="6" fill="#ffe3d6" stroke="#b4442b" stroke-width="2"/>
+<text x="840" y="250" font-size="16" text-anchor="middle" fill="#222">rechaza (p ≈ 0)</text>
+<text x="60" y="332" font-size="16" fill="#222">C · dado cargado</text>
+<rect x="500" y="296" width="180" height="56" rx="6" fill="#ffe3d6" stroke="#b4442b" stroke-width="2"/>
+<text x="590" y="330" font-size="16" text-anchor="middle" fill="#222">rechaza (p ≈ 0)</text>
+<rect x="740" y="296" width="200" height="56" rx="6" fill="#d6ece1" stroke="#2e7d5b" stroke-width="2"/>
+<text x="840" y="330" font-size="16" text-anchor="middle" fill="#222">aprueba (p = 0,607)</text>
+<text x="60" y="412" font-size="16" fill="#222">D · Markov uniforme</text>
+<rect x="500" y="376" width="180" height="56" rx="6" fill="#d6ece1" stroke="#2e7d5b" stroke-width="2"/>
+<text x="590" y="410" font-size="16" text-anchor="middle" fill="#222">aprueba (p = 0,272)</text>
+<rect x="740" y="376" width="200" height="56" rx="6" fill="#ffe3d6" stroke="#b4442b" stroke-width="2"/>
+<text x="840" y="410" font-size="16" text-anchor="middle" fill="#222">rechaza (p ≈ 0)</text>
+<text x="60" y="492" font-size="16" fill="#222">B mezclada (misma B)</text>
+<rect x="500" y="456" width="180" height="56" rx="6" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="590" y="490" font-size="16" text-anchor="middle" fill="#222">perfecta (p = 1,000)</text>
+<rect x="740" y="456" width="200" height="56" rx="6" fill="#d6ece1" stroke="#2e7d5b" stroke-width="2"/>
+<text x="840" y="490" font-size="16" text-anchor="middle" fill="#222">aprueba (p = 0,698)</text>
+<text x="500" y="545" font-size="14" text-anchor="middle" fill="#444">Mezclar B conserva sus conteos y destruye su orden.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ráfaga de 40 unos: la prueba de frecuencia calla y la de repetición alarma</title>
+<desc>Una serie sintética de 100.000 bits sanos tiene una ráfaga de 40 unos seguidos que empieza en la posición 50.000. La prueba de frecuencia sobre toda la serie da z igual a menos 0,373, dentro de la banda de menos 1,96 a 1,96, y no alarma. La prueba de repetición con corte 21 alarma en la posición 50.018, dentro de la ráfaga.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Evaluar la serie entera no es vigilar la fuente</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">100.000 bits sintéticos sanos con una ráfaga de 40 unos desde la posición 50.000</text>
+<line x1="80" y1="140" x2="920" y2="140" stroke="#334155" stroke-width="3"/>
+<rect x="498" y="120" width="8" height="40" fill="#dc2626"/>
+<text x="80" y="176" font-size="14" fill="#0f172a">0</text>
+<text x="920" y="176" font-size="14" text-anchor="end" fill="#0f172a">100.000</text>
+<text x="502" y="108" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">ráfaga: 40 unos</text>
+<text x="520" y="176" font-size="14" fill="#0f172a">posición 50.000</text>
+<text x="250" y="238" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba de frecuencia (serie entera)</text>
+<line x1="90" y1="350" x2="410" y2="350" stroke="#334155" stroke-width="2"/>
+<rect x="156" y="300" width="188" height="100" fill="#bbf7d0" stroke="#15803d" stroke-width="1"/>
+<text x="250" y="290" font-size="14" text-anchor="middle" fill="#15803d">banda de no rechazo: de -1,96 a 1,96</text>
+<line x1="231" y1="330" x2="231" y2="370" stroke="#0f172a" stroke-width="4"/>
+<text x="231" y="420" font-size="16" text-anchor="middle" fill="#0f172a">z = -0,373</text>
+<text x="250" y="446" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">no alarma</text>
+<text x="750" y="238" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba de repetición (corte 21)</text>
+<rect x="590" y="300" width="320" height="30" fill="#e2e8f0" stroke="#334155" stroke-width="1"/>
+<rect x="760" y="300" width="60" height="30" fill="#fecaca" stroke="#dc2626" stroke-width="1"/>
+<line x1="790" y1="280" x2="790" y2="300" stroke="#dc2626" stroke-width="3"/>
+<text x="790" y="272" font-size="14" text-anchor="middle" fill="#dc2626">alarma en 50.018</text>
+<text x="750" y="420" font-size="16" text-anchor="middle" fill="#0f172a">21 unos seguidos: la racha llega al corte</text>
+<text x="750" y="446" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">alarma dentro de la ráfaga</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">Cuarenta unos entre cien mil bits apenas mueven la frecuencia global, pero son un fallo local.</text>
+</svg>

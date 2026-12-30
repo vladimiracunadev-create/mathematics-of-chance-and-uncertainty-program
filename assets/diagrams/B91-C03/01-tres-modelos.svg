@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres modelos de autorización: lista de acceso, roles y atributos</title>
+<desc>Tres columnas. La lista de control de acceso asocia cada recurso con quién puede hacer qué. El control por roles asocia personas con roles y roles con permisos. El control por atributos decide con reglas sobre atributos de la persona, del recurso y del contexto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Dónde vive la decisión de «quién puede qué»?</text>
+<rect x="40" y="75" width="290" height="395" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<rect x="355" y="75" width="290" height="395" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<rect x="670" y="75" width="290" height="395" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="185" y="115" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Lista de acceso</text>
+<text x="500" y="115" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Roles</text>
+<text x="815" y="115" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Atributos</text>
+<text x="185" y="145" font-size="16" text-anchor="middle" fill="#334155">ACL, por recurso</text>
+<text x="500" y="145" font-size="16" text-anchor="middle" fill="#334155">RBAC, por función</text>
+<text x="815" y="145" font-size="16" text-anchor="middle" fill="#334155">ABAC, por reglas</text>
+<text x="185" y="200" font-size="16" text-anchor="middle" fill="#0f172a">nota:ana</text>
+<text x="185" y="228" font-size="16" text-anchor="middle" fill="#0f172a">ana: leer</text>
+<text x="185" y="256" font-size="16" text-anchor="middle" fill="#0f172a">beto: leer</text>
+<text x="185" y="284" font-size="16" text-anchor="middle" fill="#0f172a">carla: leer, borrar</text>
+<text x="500" y="200" font-size="16" text-anchor="middle" fill="#0f172a">beto → instructor</text>
+<text x="500" y="228" font-size="16" text-anchor="middle" fill="#0f172a">instructor →</text>
+<text x="500" y="256" font-size="16" text-anchor="middle" fill="#0f172a">leer curso, escribir curso</text>
+<text x="500" y="284" font-size="16" text-anchor="middle" fill="#0f172a">otro rol, otros permisos</text>
+<text x="815" y="200" font-size="16" text-anchor="middle" fill="#0f172a">permitir si el usuario</text>
+<text x="815" y="228" font-size="16" text-anchor="middle" fill="#0f172a">es dueño del recurso</text>
+<text x="815" y="256" font-size="16" text-anchor="middle" fill="#0f172a">y es horario laboral</text>
+<text x="815" y="284" font-size="16" text-anchor="middle" fill="#0f172a">y la acción es leer</text>
+<text x="185" y="345" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">Ventaja: precisa y fácil de leer</text>
+<text x="500" y="345" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">Ventaja: escala con las personas</text>
+<text x="815" y="345" font-size="16" text-anchor="middle" fill="#15803d" font-weight="bold">Ventaja: muy expresivo</text>
+<text x="185" y="395" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">Costo: crece sin orden</text>
+<text x="500" y="395" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">Costo: explosión de roles</text>
+<text x="815" y="395" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">Costo: auditoría difícil</text>
+<text x="185" y="440" font-size="16" text-anchor="middle" fill="#334155">millones de filas</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#334155">roles casi iguales</text>
+<text x="815" y="440" font-size="16" text-anchor="middle" fill="#334155">interacciones imprevistas</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">En la práctica se combinan: roles para lo general, atributos para lo fino.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reutilizar el nonce en un cifrador de flujo expone el XOR de los textos</title>
+<desc>Dos textos se cifran con el mismo flujo de claves K. Al hacer XOR de los dos textos cifrados el flujo se cancela y queda el XOR de los textos claros; conociendo uno se obtiene el otro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo nonce, mismo flujo: el secreto se cancela</text>
+<rect x="40" y="80" width="270" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="175" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Texto 1 cifrado</text>
+<text x="175" y="148" font-size="17" text-anchor="middle" fill="#0f172a">c1 = p1 XOR K</text>
+<text x="175" y="175" font-size="16" text-anchor="middle" fill="#0f172a">(p1 se supone conocido)</text>
+<rect x="365" y="80" width="270" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Texto 2 cifrado</text>
+<text x="500" y="148" font-size="17" text-anchor="middle" fill="#0f172a">c2 = p2 XOR K</text>
+<text x="500" y="175" font-size="16" text-anchor="middle" fill="#0f172a">(p2 es el secreto)</text>
+<rect x="690" y="80" width="270" height="110" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="825" y="115" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que ve el atacante</text>
+<text x="825" y="148" font-size="17" text-anchor="middle" fill="#0f172a">c1 y c2 en la red</text>
+<text x="825" y="175" font-size="16" text-anchor="middle" fill="#0f172a">sin conocer K</text>
+<rect x="40" y="240" width="920" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="278" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">c1 XOR c2 = (p1 XOR K) XOR (p2 XOR K) = p1 XOR p2</text>
+<text x="500" y="312" font-size="16" text-anchor="middle" fill="#0f172a">K aparece dos veces y desaparece: no hace falta conocerlo.</text>
+<rect x="40" y="370" width="440" height="150" fill="#fecaca" stroke="#991b1b" stroke-width="2"/>
+<text x="260" y="405" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Con p1 conocido</text>
+<text x="260" y="440" font-size="16" text-anchor="middle" fill="#0f172a">p2 = (c1 XOR c2) XOR p1</text>
+<text x="260" y="470" font-size="16" text-anchor="middle" fill="#0f172a">El laboratorio recupera el texto 2</text>
+<text x="260" y="495" font-size="16" text-anchor="middle" fill="#0f172a">completo sin conocer la clave.</text>
+<rect x="520" y="370" width="440" height="150" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="740" y="405" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Defensa</text>
+<text x="740" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Un nonce distinto en cada mensaje,</text>
+<text x="740" y="470" font-size="16" text-anchor="middle" fill="#0f172a">con una biblioteca que lo gestione</text>
+<text x="740" y="495" font-size="16" text-anchor="middle" fill="#0f172a">y no deje que el programador lo repita.</text>
+</svg>

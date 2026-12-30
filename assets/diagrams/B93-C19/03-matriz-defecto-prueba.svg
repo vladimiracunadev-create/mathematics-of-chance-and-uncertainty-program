@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Matriz de tasas de rechazo: tres fuentes por tres pruebas</title>
+<desc>Tabla de tasas de rechazo al nivel 0,05 con 10.000 bits y 200 réplicas. Fuente ideal: frecuencia 0,030, autocorrelación de retardo uno 0,075 y rachas 0,075. Fuente con sesgo 0,015: 0,880, 0,050 y 0,050. Fuente con persistencia 0,03: 0,040, 0,885 y 0,885. Cada defecto lo detecta una pareja distinta de pruebas y es invisible para las demás.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada defecto necesita la prueba adecuada (10.000 bits)</text>
+<text x="400" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">frecuencia</text>
+<text x="620" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">autocorrelación 1</text>
+<text x="840" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">rachas</text>
+<text x="280" y="212" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">fuente ideal</text>
+<text x="280" y="322" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">sesgo 0,015</text>
+<text x="280" y="432" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">persistencia 0,03</text>
+<rect x="300" y="150" width="200" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="150" width="200" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="740" y="150" width="200" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="300" y="260" width="200" height="100" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="260" width="200" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="740" y="260" width="200" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="300" y="370" width="200" height="100" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="520" y="370" width="200" height="100" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<rect x="740" y="370" width="200" height="100" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="400" y="212" font-size="28" text-anchor="middle" fill="#0f172a">0,030</text>
+<text x="620" y="212" font-size="28" text-anchor="middle" fill="#0f172a">0,075</text>
+<text x="840" y="212" font-size="28" text-anchor="middle" fill="#0f172a">0,075</text>
+<text x="400" y="322" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">0,880</text>
+<text x="620" y="322" font-size="28" text-anchor="middle" fill="#0f172a">0,050</text>
+<text x="840" y="322" font-size="28" text-anchor="middle" fill="#0f172a">0,050</text>
+<text x="400" y="432" font-size="28" text-anchor="middle" fill="#0f172a">0,040</text>
+<text x="620" y="432" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">0,885</text>
+<text x="840" y="432" font-size="28" text-anchor="middle" fill="#0f172a" font-weight="bold">0,885</text>
+<text x="500" y="506" font-size="16" text-anchor="middle" fill="#475569">Verde: el defecto se detecta. Gris: la prueba no ve nada; la tasa es la de falsas alarmas.</text>
+<text x="500" y="532" font-size="16" text-anchor="middle" fill="#475569">Rachas y autocorrelación 1 miden casi lo mismo: no son dos pruebas independientes.</text>
+</svg>

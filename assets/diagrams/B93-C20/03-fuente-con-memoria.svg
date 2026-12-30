@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fuente con memoria: qué estimador acierta la entropía mínima por bit</title>
+<desc>Barras horizontales en bits por bit. Fuente con persistencia 0,3, 100.000 bits. Entropía mínima verdadera 0,6215. Shannon por bit 0,9341. Estimador del valor más común, que ignora el orden, 0,9835. Estimador de Markov, que mira los pares de bits vecinos, 0,6090. Ignorar la memoria sobreestima la entropía; el estimador de Markov queda ligeramente por debajo de la verdad, como corresponde a una cota prudente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Persistencia 0,3, 100.000 bits: ignorar el orden sobreestima</text>
+<line x1="300" y1="80" x2="300" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="900" y1="80" x2="900" y2="440" stroke="#cbd5e1" stroke-width="1"/>
+<text x="300" y="462" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="900" y="462" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<text x="600" y="490" font-size="16" text-anchor="middle" fill="#0f172a">bits de entropía por bit emitido</text>
+<text x="290" y="124" font-size="16" text-anchor="end" fill="#0f172a">verdadera (mínima)</text>
+<rect x="300" y="100" width="373" height="44" fill="#15803d" stroke="#334155" stroke-width="1"/>
+<text x="685" y="129" font-size="18" fill="#0f172a">0,6215</text>
+<text x="290" y="214" font-size="16" text-anchor="end" fill="#0f172a">Shannon</text>
+<rect x="300" y="190" width="560" height="44" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="780" y="219" font-size="18" fill="#0f172a">0,9341</text>
+<text x="290" y="298" font-size="16" text-anchor="end" fill="#0f172a">valor más común</text>
+<text x="290" y="318" font-size="16" text-anchor="end" fill="#0f172a">(ignora el orden)</text>
+<rect x="300" y="280" width="590" height="44" fill="#dc2626" stroke="#334155" stroke-width="1"/>
+<text x="780" y="309" font-size="18" fill="#ffffff">0,9835</text>
+<text x="290" y="388" font-size="16" text-anchor="end" fill="#0f172a">Markov (mira pares)</text>
+<rect x="300" y="370" width="365" height="44" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="677" y="399" font-size="18" fill="#0f172a">0,6090</text>
+<text x="600" y="526" font-size="16" text-anchor="middle" fill="#475569">Para reunir 128 bits de entropía, 0,98 o 0,62 por bit dan cifras muy distintas.</text>
+</svg>

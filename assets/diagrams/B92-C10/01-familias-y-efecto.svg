@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Efecto de los algoritmos cuánticos conocidos por familia</title>
+<desc>Tabla de tres filas: clave pública basada en factorización o logaritmo discreto, cifrado simétrico y funciones hash, con el algoritmo cuántico relevante y la respuesta recomendada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué familias afecta cada algoritmo cuántico conocido</text>
+<rect x="40" y="80" width="300" height="50" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="190" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Familia</text>
+<rect x="340" y="80" width="300" height="50" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="490" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Algoritmo cuántico</text>
+<rect x="640" y="80" width="320" height="50" rx="6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="800" y="112" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Respuesta</text>
+<rect x="40" y="140" width="300" height="100" rx="6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="190" y="182" font-size="16" text-anchor="middle" fill="#0f172a">Clave pública (factorización,</text>
+<text x="190" y="208" font-size="16" text-anchor="middle" fill="#0f172a">logaritmo discreto)</text>
+<rect x="340" y="140" width="300" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="490" y="196" font-size="16" text-anchor="middle" fill="#0f172a">Shor: tiempo polinómico</text>
+<rect x="640" y="140" width="320" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="800" y="196" font-size="16" text-anchor="middle" fill="#0f172a">Sustituir por esquemas poscuánticos</text>
+<rect x="40" y="260" width="300" height="100" rx="6" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="190" y="302" font-size="16" text-anchor="middle" fill="#0f172a">Cifrado simétrico</text>
+<text x="190" y="328" font-size="16" text-anchor="middle" fill="#0f172a">(AES, por ejemplo)</text>
+<rect x="340" y="260" width="300" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="490" y="316" font-size="16" text-anchor="middle" fill="#0f172a">Grover: raíz cuadrada del trabajo</text>
+<rect x="640" y="260" width="320" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="800" y="316" font-size="16" text-anchor="middle" fill="#0f172a">Usar claves de 256 bits</text>
+<rect x="40" y="380" width="300" height="100" rx="6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="190" y="422" font-size="16" text-anchor="middle" fill="#0f172a">Funciones hash</text>
+<text x="190" y="448" font-size="16" text-anchor="middle" fill="#0f172a">(SHA-2, SHA-3)</text>
+<rect x="340" y="380" width="300" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="490" y="436" font-size="16" text-anchor="middle" fill="#0f172a">Grover: acelera la inversión</text>
+<rect x="640" y="380" width="320" height="100" rx="6" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="800" y="436" font-size="16" text-anchor="middle" fill="#0f172a">Salidas largas; sin cambio de familia</text>
+<text x="500" y="525" font-size="17" text-anchor="middle" fill="#0f172a">El riesgo mayor está en la clave pública, no en la simétrica ni en el hash.</text>
+</svg>

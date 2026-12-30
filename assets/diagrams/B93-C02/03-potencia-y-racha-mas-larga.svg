@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Potencia de la prueba de rachas y longitud de la racha más larga</title>
+<desc>Panel izquierdo: frente a una fuente que repite el bit anterior con probabilidad 0,55, la prueba de rachas detecta el defecto en el 28,0 por ciento de las secuencias de 200 bits, el 84,3 por ciento de las de 1.000 y el 100 por ciento de las de 5.000. Panel derecho: la racha más larga media es 6,92 con 100 bits, 10,67 con 1.000 y 13,87 con 10.000, siempre algo por encima de log2 de n.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Detectar memoria y vigilar la racha más larga</text>
+<rect x="30" y="80" width="450" height="430" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="255" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Potencia frente a memoria suave</text>
+<text x="255" y="134" font-size="16" text-anchor="middle" fill="#475569">repite el bit anterior con prob. 0,55</text>
+<line x1="150" y1="160" x2="150" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="420" x2="450" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="140" y="425" font-size="16" text-anchor="end" fill="#0f172a">0 %</text>
+<text x="140" y="165" font-size="16" text-anchor="end" fill="#0f172a">100 %</text>
+<rect x="175" y="347" width="70" height="73" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="210" y="338" font-size="16" text-anchor="middle" fill="#0f172a">28,0 %</text>
+<text x="210" y="445" font-size="16" text-anchor="middle" fill="#0f172a">n = 200</text>
+<rect x="265" y="201" width="70" height="219" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="300" y="192" font-size="16" text-anchor="middle" fill="#0f172a">84,3 %</text>
+<text x="300" y="445" font-size="16" text-anchor="middle" fill="#0f172a">n = 1.000</text>
+<rect x="355" y="160" width="70" height="260" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="390" y="151" font-size="16" text-anchor="middle" fill="#0f172a">100 %</text>
+<text x="390" y="445" font-size="16" text-anchor="middle" fill="#0f172a">n = 5.000</text>
+<text x="255" y="480" font-size="16" text-anchor="middle" fill="#334155">300 secuencias por barra</text>
+<rect x="520" y="80" width="450" height="430" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="745" y="110" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Racha más larga en bits sanos</text>
+<text x="745" y="134" font-size="16" text-anchor="middle" fill="#475569">media de 200 secuencias frente a log2 n</text>
+<text x="560" y="180" font-size="16" fill="#0f172a">n</text>
+<text x="660" y="180" font-size="16" fill="#0f172a">media</text>
+<text x="780" y="180" font-size="16" fill="#0f172a">log2 n</text>
+<text x="880" y="180" font-size="16" fill="#0f172a">P(≥ k)</text>
+<line x1="545" y1="192" x2="945" y2="192" stroke="#94a3b8" stroke-width="1"/>
+<text x="560" y="225" font-size="16" fill="#0f172a">100</text>
+<text x="660" y="225" font-size="16" fill="#0f172a">6,92</text>
+<text x="780" y="225" font-size="16" fill="#0f172a">6,64</text>
+<text x="880" y="225" font-size="16" fill="#0f172a">0,087</text>
+<text x="560" y="270" font-size="16" fill="#0f172a">1.000</text>
+<text x="660" y="270" font-size="16" fill="#0f172a">10,67</text>
+<text x="780" y="270" font-size="16" fill="#0f172a">9,97</text>
+<text x="880" y="270" font-size="16" fill="#0f172a">0,030</text>
+<text x="560" y="315" font-size="16" fill="#0f172a">10.000</text>
+<text x="660" y="315" font-size="16" fill="#0f172a">13,87</text>
+<text x="780" y="315" font-size="16" fill="#0f172a">13,29</text>
+<text x="880" y="315" font-size="16" fill="#0f172a">0,0095</text>
+<text x="545" y="360" font-size="16" fill="#334155">Última columna: probabilidad exacta de</text>
+<text x="545" y="382" font-size="16" fill="#334155">una racha de al menos k bits, con k = 10</text>
+<text x="545" y="404" font-size="16" fill="#334155">(n = 100), k = 15 (n = 1.000) y k = 20</text>
+<text x="545" y="426" font-size="16" fill="#334155">(n = 10.000).</text>
+<rect x="545" y="445" width="400" height="48" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text x="745" y="466" font-size="16" text-anchor="middle" fill="#78350f">La racha más larga crece como log2 n:</text>
+<text x="745" y="486" font-size="16" text-anchor="middle" fill="#78350f">cada 10 veces más datos, unos 3,3 bits más.</text>
+</svg>

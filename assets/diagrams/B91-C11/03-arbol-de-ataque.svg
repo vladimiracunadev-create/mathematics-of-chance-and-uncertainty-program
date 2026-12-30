@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de ataque para razonar sobre un acceso indebido</title>
+<desc>Árbol con la meta acceso indebido a la lista de clientes, que se logra con cualquiera de tres ramas. Una rama exige a la vez robar una credencial y que no haya segundo factor. Las otras dos son una API sin autorización y una copia expuesta. Las probabilidades de las hojas son inventadas y la probabilidad total es 0,1064.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un árbol de ataque, leído desde el lado defensor</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Probabilidades anuales inventadas; supone hojas independientes</text>
+<rect x="300" y="85" width="400" height="75" rx="8" fill="#fee2e2" stroke="#7f1d1d" stroke-width="2"/>
+<text x="500" y="118" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Meta: acceso indebido a clientes</text>
+<text x="500" y="144" font-size="16" text-anchor="middle" fill="#0f172a">O: basta una rama, P total 0,1064</text>
+<path d="M400 160 L200 230 M500 160 L500 230 M600 160 L820 230" stroke="#334155" stroke-width="2.5" fill="none"/>
+<rect x="60" y="230" width="280" height="80" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="200" y="262" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Y: ambas condiciones</text>
+<text x="200" y="288" font-size="16" text-anchor="middle" fill="#0f172a">P = 0,10 x 0,60 = 0,06</text>
+<rect x="370" y="230" width="260" height="80" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="500" y="262" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">API sin autorización</text>
+<text x="500" y="288" font-size="16" text-anchor="middle" fill="#0f172a">P = 0,03, costo 120</text>
+<rect x="690" y="230" width="260" height="80" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="820" y="262" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Copia expuesta</text>
+<text x="820" y="288" font-size="16" text-anchor="middle" fill="#0f172a">P = 0,02, costo 30</text>
+<path d="M130 310 L130 380 M270 310 L270 380" stroke="#334155" stroke-width="2.5" fill="none"/>
+<rect x="30" y="380" width="200" height="85" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="130" y="412" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Robar credencial</text>
+<text x="130" y="438" font-size="16" text-anchor="middle" fill="#0f172a">P = 0,10, costo 40</text>
+<rect x="250" y="380" width="200" height="85" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="350" y="412" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin 2.º factor</text>
+<text x="350" y="438" font-size="16" text-anchor="middle" fill="#0f172a">P = 0,60, costo 0</text>
+<rect x="500" y="380" width="460" height="130" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="730" y="412" font-size="16" text-anchor="middle" fill="#0f172a">Con segundo factor obligatorio: P baja a 0,0542.</text>
+<text x="730" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Además protegiendo la copia: P baja a 0,0368.</text>
+<text x="730" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Camino más barato: la copia expuesta, 30 unidades.</text>
+<text x="730" y="496" font-size="16" text-anchor="middle" fill="#475569">Reducir probabilidad no es lo mismo que subir el costo.</text>
+</svg>

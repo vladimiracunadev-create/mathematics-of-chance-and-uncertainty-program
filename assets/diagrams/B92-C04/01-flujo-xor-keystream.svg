@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cifrado de flujo: el texto claro se combina con una secuencia de claves mediante XOR</title>
+<desc>La clave y un nonce alimentan un generador que produce una secuencia de bytes. El texto claro se combina con esa secuencia por o exclusivo y da el cifrado. Aplicar de nuevo la misma secuencia recupera el texto claro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cifrar y descifrar son la misma operación con la misma secuencia</text>
+<rect x="40" y="90" width="200" height="60" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<text x="140" y="127" font-size="18" text-anchor="middle" fill="#0f172a">clave secreta</text>
+<rect x="40" y="180" width="200" height="60" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="140" y="217" font-size="18" text-anchor="middle" fill="#0f172a">nonce (no secreto)</text>
+<line x1="240" y1="120" x2="330" y2="160" stroke="#334155" stroke-width="2"/>
+<line x1="240" y1="210" x2="330" y2="170" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="120" width="220" height="90" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="440" y="157" font-size="18" text-anchor="middle" fill="#0f172a">generador de</text>
+<text x="440" y="185" font-size="18" text-anchor="middle" fill="#0f172a">secuencia (SHA-256)</text>
+<line x1="550" y1="165" x2="640" y2="165" stroke="#334155" stroke-width="2"/>
+<rect x="640" y="120" width="320" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="800" y="150" font-size="18" text-anchor="middle" fill="#0f172a">secuencia pseudoaleatoria</text>
+<text x="800" y="182" font-size="16" text-anchor="middle" fill="#475569">un byte por cada byte del mensaje</text>
+<line x1="800" y1="210" x2="800" y2="290" stroke="#334155" stroke-width="2"/>
+<circle cx="800" cy="320" r="30" fill="#fde68a" stroke="#92400e" stroke-width="2.5"/>
+<text x="800" y="328" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">XOR</text>
+<rect x="400" y="290" width="240" height="60" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="520" y="327" font-size="18" text-anchor="middle" fill="#0f172a">texto claro</text>
+<line x1="640" y1="320" x2="770" y2="320" stroke="#334155" stroke-width="2"/>
+<line x1="800" y1="350" x2="800" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="680" y="420" width="240" height="60" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="800" y="457" font-size="18" text-anchor="middle" fill="#0f172a">cifrado</text>
+<text x="300" y="400" font-size="18" text-anchor="middle" fill="#0f172a">Mismo nonce con la misma clave</text>
+<text x="300" y="428" font-size="18" text-anchor="middle" fill="#b91c1c">= misma secuencia = desastre</text>
+<text x="300" y="456" font-size="16" text-anchor="middle" fill="#475569">c1 xor c2 = p1 xor p2</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Semilla maestra con semillas derivadas por etiqueta frente al error de reutilizar la misma semilla</title>
+<desc>A la izquierda, una semilla maestra y una etiqueta por experimento producen, mediante una función resumen, semillas derivadas distintas para frecuencia, rachas y bytes. A la derecha, el error: dos flujos con la misma semilla producen números idénticos y un estimador de pi da 2,84 en lugar de 3,14.</desc>
+<rect width="1000" height="560" fill="#fbf8f1"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#2b2b2b" font-weight="bold">Una semilla por experimento, no una semilla para todo</text>
+<rect x="30" y="80" width="470" height="440" rx="10" fill="#e6f2e6" stroke="#2f6b2f" stroke-width="2"/>
+<text x="265" y="112" font-size="18" text-anchor="middle" fill="#1f4a1f" font-weight="bold">Práctica recomendada</text>
+<rect x="150" y="135" width="230" height="56" rx="8" fill="#ffffff" stroke="#2f6b2f" stroke-width="2"/>
+<text x="265" y="170" font-size="16" text-anchor="middle" fill="#222">Semilla maestra 2503</text>
+<line x1="265" y1="191" x2="265" y2="225" stroke="#444" stroke-width="3"/>
+<polygon points="265,230 258,218 272,218" fill="#444"/>
+<rect x="110" y="232" width="310" height="56" rx="8" fill="#f3ecd9" stroke="#8a6d1d" stroke-width="2"/>
+<text x="265" y="266" font-size="16" text-anchor="middle" fill="#222">Resumen(maestra + etiqueta)</text>
+<line x1="170" y1="288" x2="110" y2="338" stroke="#444" stroke-width="3"/>
+<line x1="265" y1="288" x2="265" y2="338" stroke="#444" stroke-width="3"/>
+<line x1="360" y1="288" x2="420" y2="338" stroke="#444" stroke-width="3"/>
+<rect x="45" y="342" width="130" height="64" rx="8" fill="#ffffff" stroke="#2f6b2f" stroke-width="2"/>
+<text x="110" y="370" font-size="15" text-anchor="middle" fill="#222">frecuencia</text>
+<text x="110" y="392" font-size="14" text-anchor="middle" fill="#555">flujo A</text>
+<rect x="200" y="342" width="130" height="64" rx="8" fill="#ffffff" stroke="#2f6b2f" stroke-width="2"/>
+<text x="265" y="370" font-size="15" text-anchor="middle" fill="#222">rachas</text>
+<text x="265" y="392" font-size="14" text-anchor="middle" fill="#555">flujo B</text>
+<rect x="355" y="342" width="130" height="64" rx="8" fill="#ffffff" stroke="#2f6b2f" stroke-width="2"/>
+<text x="420" y="370" font-size="15" text-anchor="middle" fill="#222">bytes</text>
+<text x="420" y="392" font-size="14" text-anchor="middle" fill="#555">flujo C</text>
+<text x="265" y="445" font-size="15" text-anchor="middle" fill="#222">Flujos distintos, todos reproducibles</text>
+<text x="265" y="470" font-size="15" text-anchor="middle" fill="#222">desde un solo número anotado.</text>
+<text x="265" y="497" font-size="14" text-anchor="middle" fill="#555">Añadir una prueba no mueve las demás.</text>
+<rect x="520" y="80" width="450" height="440" rx="10" fill="#fdf0ee" stroke="#a33a2c" stroke-width="2"/>
+<text x="745" y="112" font-size="18" text-anchor="middle" fill="#6b1f15" font-weight="bold">Error clásico</text>
+<rect x="590" y="135" width="310" height="56" rx="8" fill="#ffffff" stroke="#a33a2c" stroke-width="2"/>
+<text x="745" y="170" font-size="16" text-anchor="middle" fill="#222">Semilla 7 para x y para y</text>
+<line x1="680" y1="191" x2="640" y2="248" stroke="#444" stroke-width="3"/>
+<line x1="810" y1="191" x2="850" y2="248" stroke="#444" stroke-width="3"/>
+<rect x="560" y="252" width="160" height="56" rx="8" fill="#ffffff" stroke="#a33a2c" stroke-width="2"/>
+<text x="640" y="286" font-size="16" text-anchor="middle" fill="#222">flujo x</text>
+<rect x="770" y="252" width="160" height="56" rx="8" fill="#ffffff" stroke="#a33a2c" stroke-width="2"/>
+<text x="850" y="286" font-size="16" text-anchor="middle" fill="#222">flujo y</text>
+<text x="745" y="340" font-size="16" text-anchor="middle" fill="#6b1f15" font-weight="bold">x = y en cada punto</text>
+<text x="745" y="372" font-size="15" text-anchor="middle" fill="#222">Los puntos caen sobre la diagonal</text>
+<text x="745" y="397" font-size="15" text-anchor="middle" fill="#222">y el estimador de pi sale 2,84</text>
+<text x="745" y="422" font-size="15" text-anchor="middle" fill="#222">en lugar de 3,14.</text>
+<text x="745" y="462" font-size="15" text-anchor="middle" fill="#555">No hay aviso de error:</text>
+<text x="745" y="487" font-size="15" text-anchor="middle" fill="#555">el programa se ejecuta con normalidad.</text>
+</svg>

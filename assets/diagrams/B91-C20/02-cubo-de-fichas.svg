@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Límite de tasa con cubo de fichas</title>
+<desc>Un cubo con capacidad de cinco fichas y recarga de una ficha por segundo. Una ráfaga de diez peticiones en un instante recibe cinco aceptaciones y cinco rechazos. Veinte peticiones espaciadas medio segundo reciben diez aceptaciones y diez rechazos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El cubo permite ráfagas cortas y limita el ritmo sostenido</text>
+<rect x="40" y="100" width="260" height="190" rx="12" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="170" y="140" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Cubo de fichas</text>
+<text x="170" y="176" font-size="18" text-anchor="middle" fill="#0f172a">capacidad: 5 fichas</text>
+<text x="170" y="206" font-size="18" text-anchor="middle" fill="#0f172a">recarga: 1 por segundo</text>
+<text x="170" y="246" font-size="16" text-anchor="middle" fill="#0f172a">cada petición gasta</text>
+<text x="170" y="268" font-size="16" text-anchor="middle" fill="#0f172a">una ficha si hay</text>
+<line x1="300" y1="195" x2="378" y2="195" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="680" y="130" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso A: ráfaga de 10 a la vez</text>
+<rect x="400" y="150" width="280" height="50" fill="#22c55e"/>
+<rect x="680" y="150" width="280" height="50" fill="#ef4444"/>
+<text x="540" y="182" font-size="18" text-anchor="middle" fill="#0f172a">5 aceptadas</text>
+<text x="820" y="182" font-size="18" text-anchor="middle" fill="#0f172a">5 rechazadas</text>
+<text x="680" y="260" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Caso B: 20 peticiones, una cada 0,5 s</text>
+<rect x="400" y="280" width="280" height="50" fill="#22c55e"/>
+<rect x="680" y="280" width="280" height="50" fill="#ef4444"/>
+<text x="540" y="312" font-size="18" text-anchor="middle" fill="#0f172a">10 aceptadas</text>
+<text x="820" y="312" font-size="18" text-anchor="middle" fill="#0f172a">10 rechazadas</text>
+<text x="500" y="400" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ritmo sostenido permitido: 1 petición por segundo, no más</text>
+<text x="500" y="435" font-size="16" text-anchor="middle" fill="#0f172a">En el caso B llegan 2 por segundo y se atiende la mitad.</text>
+<text x="500" y="465" font-size="16" text-anchor="middle" fill="#0f172a">Un cliente legítimo que reintenta con pausas apenas nota el límite.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Las barras de cada caso tienen la misma longitud total para comparar proporciones.</text>
+</svg>

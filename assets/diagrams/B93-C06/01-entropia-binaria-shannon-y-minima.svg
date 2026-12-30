@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Entropía de Shannon y entropía mínima de una moneda con probabilidad p</title>
+<desc>Dos curvas en función de la probabilidad p de uno. La de Shannon es una campana con máximo de 1 bit en p igual a 0,5. La entropía mínima es una tienda de campaña con el mismo máximo y cae más deprisa. Para p igual a 0,9 la de Shannon vale 0,469 bits y la mínima 0,152 bits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánta incertidumbre tiene una moneda</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Bits por lanzamiento, según la probabilidad p de que salga uno</text>
+<line x1="100" y1="100" x2="100" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="90" y="445" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="90" y="125" font-size="16" text-anchor="end" fill="#0f172a">1 bit</text>
+<text x="100" y="466" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="500" y="466" font-size="16" text-anchor="middle" fill="#0f172a">0,5</text>
+<text x="900" y="466" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#334155">probabilidad p de que salga uno</text>
+<path d="M100,440 L120,428 L140,416 L160,404 L180,391 L200,378 L220,365 L240,351 L260,337 L280,322 L300,307 L320,292 L340,275 L360,259 L380,241 L400,223 L420,204 L440,185 L460,164 L480,143 L500,120 L520,143 L540,164 L560,185 L580,204 L600,223 L620,241 L640,259 L660,275 L680,292 L700,307 L720,322 L740,337 L760,351 L780,365 L800,378 L820,391 L840,404 L860,416 L880,428 L900,440" fill="none" stroke="#b45309" stroke-width="3"/>
+<path d="M100,440 L120,386 L140,348 L160,317 L180,290 L200,266 L220,245 L240,226 L260,209 L280,194 L300,180 L320,168 L340,158 L360,149 L380,141 L400,135 L420,129 L440,125 L460,122 L480,121 L500,120 L520,121 L540,122 L560,125 L580,129 L600,135 L620,141 L640,149 L660,158 L680,168 L700,180 L720,194 L740,209 L760,226 L780,245 L800,266 L820,290 L840,317 L860,348 L880,386 L900,440" fill="none" stroke="#1e3a8a" stroke-width="3"/>
+<circle cx="820" cy="290" r="6" fill="#1e3a8a"/>
+<circle cx="820" cy="391" r="6" fill="#b45309"/>
+<line x1="820" y1="290" x2="820" y2="391" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="835" y="272" font-size="16" fill="#1e3a8a">Shannon: 0,469</text>
+<text x="835" y="292" font-size="16" fill="#1e3a8a">(p = 0,9)</text>
+<text x="835" y="352" font-size="16" fill="#92400e">mínima: 0,152</text>
+<text x="835" y="372" font-size="16" fill="#92400e">(p = 0,9)</text>
+<line x1="130" y1="150" x2="170" y2="150" stroke="#1e3a8a" stroke-width="3"/>
+<text x="180" y="156" font-size="16" fill="#0f172a">Shannon (promedio)</text>
+<line x1="130" y1="185" x2="170" y2="185" stroke="#b45309" stroke-width="3"/>
+<text x="180" y="191" font-size="16" fill="#0f172a">mínima (peor caso)</text>
+<rect x="150" y="505" width="700" height="40" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.5"/>
+<text x="500" y="531" font-size="16" text-anchor="middle" fill="#0c4a6e">Una moneda 0,9/0,1 conserva el 47 % de la entropía de Shannon, pero solo el 15 % de la mínima.</text>
+</svg>

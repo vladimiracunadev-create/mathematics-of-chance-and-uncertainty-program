@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Flujo de una decisión de autorización con denegación por defecto</title>
+<desc>Cuatro comprobaciones en cadena: si el usuario y el recurso son conocidos, si algún rol concede la acción, si se cumplen las condiciones de atributos y, si todo pasa, se permite. Cada comprobación que falla lleva a denegar. Todo caso no previsto termina en denegar.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una petición, cuatro puertas, una salida por defecto</text>
+<rect x="30" y="110" width="170" height="90" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="115" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Petición</text>
+<text x="115" y="176" font-size="16" text-anchor="middle" fill="#0f172a">quién, qué, sobre qué</text>
+<rect x="250" y="110" width="170" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="335" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Conocidos</text>
+<text x="335" y="174" font-size="16" text-anchor="middle" fill="#0f172a">usuario y recurso</text>
+<rect x="470" y="110" width="170" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="555" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Un rol</text>
+<text x="555" y="174" font-size="16" text-anchor="middle" fill="#0f172a">concede la acción</text>
+<rect x="690" y="110" width="170" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="775" y="148" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Atributos</text>
+<text x="775" y="174" font-size="16" text-anchor="middle" fill="#0f172a">dueño, horario</text>
+<rect x="800" y="270" width="170" height="90" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="885" y="320" font-size="22" text-anchor="middle" fill="#14532d" font-weight="bold">PERMITE</text>
+<line x1="200" y1="155" x2="248" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="420" y1="155" x2="468" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="640" y1="155" x2="688" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="830" y1="200" x2="870" y2="268" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<text x="880" y="238" font-size="16" fill="#15803d">sí</text>
+<rect x="150" y="420" width="700" height="80" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="458" font-size="22" text-anchor="middle" fill="#7f1d1d" font-weight="bold">DENIEGA</text>
+<text x="500" y="486" font-size="16" text-anchor="middle" fill="#0f172a">por defecto, y con un motivo registrado en cada puerta</text>
+<line x1="335" y1="200" x2="335" y2="418" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#f)"/>
+<line x1="555" y1="200" x2="555" y2="418" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#f)"/>
+<line x1="775" y1="200" x2="700" y2="418" stroke="#334155" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#f)"/>
+<text x="345" y="300" font-size="16" fill="#b91c1c">no</text>
+<text x="565" y="300" font-size="16" fill="#b91c1c">no</text>
+<text x="755" y="300" font-size="16" fill="#b91c1c">no</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Una acción mal escrita, un usuario desconocido o un caso imprevisto terminan en la salida roja.</text>
+</svg>

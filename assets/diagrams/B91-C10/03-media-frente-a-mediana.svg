@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Media frente a mediana de los retrasos</title>
+<desc>Barras agrupadas con la media y la mediana en horas de tres retrasos de ocho incidentes sintéticos. Detección: media 10,02 y mediana 3,5. Contención: media 2,91 y mediana 3,0. Recuperación: media 15,31 y mediana 10,5. Un incidente extremo arrastra las medias de detección y recuperación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La media se deja arrastrar por un caso extremo</text>
+<text x="500" y="75" font-size="16" text-anchor="middle" fill="#475569">Ocho incidentes sintéticos, horas</text>
+<line x1="110" y1="110" x2="110" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="420" x2="940" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="100" y="425" font-size="16" text-anchor="end" fill="#334155">0</text>
+<text x="100" y="275" font-size="16" text-anchor="end" fill="#334155">10</text>
+<text x="100" y="125" font-size="16" text-anchor="end" fill="#334155">20</text>
+<line x1="110" y1="270" x2="940" y2="270" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="110" y1="120" x2="940" y2="120" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="170" y="270" width="80" height="150" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+<rect x="260" y="368" width="80" height="52" fill="#a78bfa" stroke="#5b21b6" stroke-width="1.5"/>
+<rect x="400" y="376" width="80" height="44" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+<rect x="490" y="375" width="80" height="45" fill="#a78bfa" stroke="#5b21b6" stroke-width="1.5"/>
+<rect x="630" y="190" width="80" height="230" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+<rect x="720" y="263" width="80" height="157" fill="#a78bfa" stroke="#5b21b6" stroke-width="1.5"/>
+<text x="210" y="262" font-size="16" text-anchor="middle" fill="#0f172a">10,0</text>
+<text x="300" y="360" font-size="16" text-anchor="middle" fill="#0f172a">3,5</text>
+<text x="440" y="368" font-size="16" text-anchor="middle" fill="#0f172a">2,9</text>
+<text x="530" y="367" font-size="16" text-anchor="middle" fill="#0f172a">3,0</text>
+<text x="670" y="182" font-size="16" text-anchor="middle" fill="#0f172a">15,3</text>
+<text x="760" y="255" font-size="16" text-anchor="middle" fill="#0f172a">10,5</text>
+<text x="255" y="452" font-size="18" text-anchor="middle" fill="#0f172a">Detección</text>
+<text x="485" y="452" font-size="18" text-anchor="middle" fill="#0f172a">Contención</text>
+<text x="715" y="452" font-size="18" text-anchor="middle" fill="#0f172a">Recuperación</text>
+<rect x="780" y="95" width="20" height="20" fill="#38bdf8" stroke="#0369a1"/>
+<text x="808" y="112" font-size="16" fill="#0f172a">media</text>
+<rect x="860" y="95" width="20" height="20" fill="#a78bfa" stroke="#5b21b6"/>
+<text x="888" y="112" font-size="16" fill="#0f172a">mediana</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">I4 tardó 48 h en detectarse: eleva la media de detección a 10 h frente a una mediana de 3,5 h.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Conviene informar ambas y el máximo, no solo el promedio.</text>
+</svg>

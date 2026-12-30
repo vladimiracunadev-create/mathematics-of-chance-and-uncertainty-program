@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Siete pruebas de verificación y su resultado en el laboratorio</title>
+<desc>Tabla con siete casos probados contra el verificador. La firma auténtica y su repetición determinista se aceptan; cinco variantes (mensaje alterado, contexto distinto, otra clave pública, s sin reducir y R fuera del subgrupo) se rechazan.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué debe aceptar y qué debe rechazar un verificador</text>
+<rect x="40" y="70" width="920" height="44" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+<text x="60" y="99" font-size="18" fill="#0f172a" font-weight="bold">Caso</text>
+<text x="560" y="99" font-size="18" fill="#0f172a" font-weight="bold">Qué se cambia</text>
+<text x="855" y="99" font-size="18" fill="#0f172a" font-weight="bold">Resultado</text>
+<rect x="40" y="114" width="920" height="52" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="60" y="146" font-size="18" fill="#0f172a">Firma auténtica</text>
+<text x="560" y="146" font-size="18" fill="#0f172a">nada</text>
+<text x="880" y="146" font-size="18" fill="#0f172a" font-weight="bold">acepta</text>
+<rect x="40" y="166" width="920" height="52" fill="#fff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="198" font-size="18" fill="#0f172a">Mensaje alterado</text>
+<text x="560" y="198" font-size="18" fill="#0f172a">un signo de más</text>
+<text x="880" y="198" font-size="18" fill="#0f172a" font-weight="bold">rechaza</text>
+<rect x="40" y="218" width="920" height="52" fill="#fff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="250" font-size="18" fill="#0f172a">Otro contexto</text>
+<text x="560" y="250" font-size="18" fill="#0f172a">etiqueta «recibo»</text>
+<text x="880" y="250" font-size="18" fill="#0f172a" font-weight="bold">rechaza</text>
+<rect x="40" y="270" width="920" height="52" fill="#fff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="302" font-size="18" fill="#0f172a">Otra clave pública</text>
+<text x="560" y="302" font-size="18" fill="#0f172a">Y de otro titular</text>
+<text x="880" y="302" font-size="18" fill="#0f172a" font-weight="bold">rechaza</text>
+<rect x="40" y="322" width="920" height="52" fill="#fff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="354" font-size="18" fill="#0f172a">s sin reducir</text>
+<text x="560" y="354" font-size="18" fill="#0f172a">s más Q (misma igualdad)</text>
+<text x="880" y="354" font-size="18" fill="#0f172a" font-weight="bold">rechaza</text>
+<rect x="40" y="374" width="920" height="52" fill="#fff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="406" font-size="18" fill="#0f172a">R fuera del subgrupo</text>
+<text x="560" y="406" font-size="18" fill="#0f172a">P menos R</text>
+<text x="880" y="406" font-size="18" fill="#0f172a" font-weight="bold">rechaza</text>
+<rect x="40" y="426" width="920" height="52" fill="#fff" stroke="#334155" stroke-width="1"/>
+<text x="60" y="458" font-size="18" fill="#0f172a">Firma determinista repetida</text>
+<text x="560" y="458" font-size="18" fill="#0f172a">mismos datos, misma firma</text>
+<text x="880" y="458" font-size="18" fill="#0f172a" font-weight="bold">acepta</text>
+<text x="500" y="515" font-size="18" text-anchor="middle" fill="#0f172a">Un verificador correcto rechaza todo lo que no sea exactamente lo que se firmó.</text>
+</svg>

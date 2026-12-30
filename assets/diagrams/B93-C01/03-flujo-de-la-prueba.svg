@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pasos de la prueba de frecuencia con el ejemplo de 10.000 bits</title>
+<desc>Cinco cajas encadenadas: escribir la hipótesis nula, contar los unos, calcular z, calcular el valor p y decidir. El ejemplo usa 4.954 unos en 10.000 bits, que dan z igual a 0,92 y p igual a 0,358. Debajo, una advertencia: la alternancia 0101 tiene z igual a 0 y aun así no es aleatoria.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La prueba de frecuencia en cinco pasos</text>
+<rect x="30" y="100" width="170" height="190" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="115" y="130" font-size="18" text-anchor="middle" fill="#0c4a6e" font-weight="bold">1. Hipótesis</text>
+<text x="115" y="158" font-size="16" text-anchor="middle" fill="#0f172a">Bits</text>
+<text x="115" y="180" font-size="16" text-anchor="middle" fill="#0f172a">independientes,</text>
+<text x="115" y="202" font-size="16" text-anchor="middle" fill="#0f172a">uno con</text>
+<text x="115" y="224" font-size="16" text-anchor="middle" fill="#0f172a">probabilidad</text>
+<text x="115" y="246" font-size="16" text-anchor="middle" fill="#0f172a">un medio</text>
+<rect x="222" y="100" width="170" height="190" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="307" y="130" font-size="18" text-anchor="middle" fill="#0c4a6e" font-weight="bold">2. Contar</text>
+<text x="307" y="165" font-size="16" text-anchor="middle" fill="#0f172a">n = 10.000</text>
+<text x="307" y="190" font-size="16" text-anchor="middle" fill="#0f172a">unos = 4.954</text>
+<text x="307" y="215" font-size="16" text-anchor="middle" fill="#0f172a">ceros = 5.046</text>
+<text x="307" y="248" font-size="16" text-anchor="middle" fill="#0f172a">S = −92</text>
+<rect x="414" y="100" width="170" height="190" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="499" y="130" font-size="18" text-anchor="middle" fill="#0c4a6e" font-weight="bold">3. Calcular z</text>
+<text x="499" y="165" font-size="16" text-anchor="middle" fill="#0f172a">z = |S| / √n</text>
+<text x="499" y="190" font-size="16" text-anchor="middle" fill="#0f172a">z = 92 / 100</text>
+<text x="499" y="225" font-size="16" text-anchor="middle" fill="#0f172a">z = 0,92</text>
+<rect x="606" y="100" width="170" height="190" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="691" y="130" font-size="18" text-anchor="middle" fill="#0c4a6e" font-weight="bold">4. Valor p</text>
+<text x="691" y="165" font-size="16" text-anchor="middle" fill="#0f172a">p = erfc(z/√2)</text>
+<text x="691" y="200" font-size="16" text-anchor="middle" fill="#0f172a">p = 0,358</text>
+<text x="691" y="235" font-size="16" text-anchor="middle" fill="#0f172a">sorpresa baja</text>
+<rect x="798" y="100" width="170" height="190" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="883" y="130" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">5. Decidir</text>
+<text x="883" y="165" font-size="16" text-anchor="middle" fill="#0f172a">p &gt; 0,05:</text>
+<text x="883" y="190" font-size="16" text-anchor="middle" fill="#0f172a">no hay alarma</text>
+<text x="883" y="225" font-size="16" text-anchor="middle" fill="#0f172a">no es una</text>
+<text x="883" y="247" font-size="16" text-anchor="middle" fill="#0f172a">garantía</text>
+<line x1="200" y1="195" x2="222" y2="195" stroke="#334155" stroke-width="3"/>
+<line x1="392" y1="195" x2="414" y2="195" stroke="#334155" stroke-width="3"/>
+<line x1="584" y1="195" x2="606" y2="195" stroke="#334155" stroke-width="3"/>
+<line x1="776" y1="195" x2="798" y2="195" stroke="#334155" stroke-width="3"/>
+<rect x="30" y="340" width="938" height="170" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="499" y="375" font-size="20" text-anchor="middle" fill="#78350f" font-weight="bold">Advertencia: frecuencia perfecta no es azar</text>
+<text x="499" y="410" font-size="16" text-anchor="middle" fill="#0f172a">La secuencia 0101… de 10.000 bits tiene 5.000 unos y z = 0: pasa la prueba con nota máxima.</text>
+<text x="499" y="438" font-size="16" text-anchor="middle" fill="#0f172a">La prueba de frecuencia solo mira cuántos hay de cada símbolo, nunca su orden.</text>
+<text x="499" y="476" font-size="16" text-anchor="middle" fill="#0f172a">Por eso la auditoría continúa con rachas y autocorrelación (clases siguientes).</text>
+</svg>

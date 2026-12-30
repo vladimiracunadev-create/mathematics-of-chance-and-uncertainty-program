@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La entropía estimada con pocas muestras queda por debajo de la real</title>
+<desc>Barras para 16, 64, 1024 y 65536 muestras de una fuente uniforme de 16 símbolos, cuya entropía real es 4 bits. Las estimaciones medias son 3,243, 3,823, 3,990 y 4,000 bits.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Pocas muestras subestiman la entropía de una fuente uniforme</text>
+<line x1="150" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="90" x2="150" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="110" x2="900" y2="110" stroke="#16a34a" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="890" y="100" font-size="16" text-anchor="end" fill="#0f172a">entropía real: 4 bits</text>
+<text x="140" y="445" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="115" font-size="16" text-anchor="end" fill="#0f172a">4</text>
+<rect x="200" y="172" width="110" height="268" fill="#dc2626"/>
+<text x="255" y="162" font-size="18" text-anchor="middle" fill="#0f172a">3,243</text>
+<text x="255" y="470" font-size="18" text-anchor="middle" fill="#0f172a">16 muestras</text>
+<rect x="400" y="125" width="110" height="315" fill="#f59e0b"/>
+<text x="455" y="115" font-size="18" text-anchor="middle" fill="#0f172a">3,823</text>
+<text x="455" y="470" font-size="18" text-anchor="middle" fill="#0f172a">64 muestras</text>
+<rect x="600" y="111" width="110" height="329" fill="#2563eb"/>
+<text x="655" y="104" font-size="18" text-anchor="middle" fill="#0f172a">3,990</text>
+<text x="655" y="470" font-size="18" text-anchor="middle" fill="#0f172a">1024 muestras</text>
+<rect x="790" y="110" width="110" height="330" fill="#16a34a"/>
+<text x="845" y="136" font-size="18" text-anchor="middle" fill="#ffffff" font-weight="bold">4,000</text>
+<text x="845" y="470" font-size="18" text-anchor="middle" fill="#0f172a">65536 muestras</text>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#0f172a">Media de 50 repeticiones por tamaño. Con pocas muestras, el estimador ve de menos.</text>
+</svg>
