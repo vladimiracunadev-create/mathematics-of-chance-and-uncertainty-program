@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo los puntos lejanos arrastran el centroide de la clase 1</title>
+<desc>Recta numérica con la coordenada del centroide de la clase 1. Limpio vale 0,8; con 20 puntos inyectados en menos 20 vale 0,39; con 100 puntos vale menos 1,09, por debajo del centroide de la clase 0 en menos 0,8, de modo que la dirección de la regla se invierte.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">La media se deja arrastrar hasta cruzar a la otra clase</text>
+<line x1="100" y1="300" x2="900" y2="300" stroke="#334155" stroke-width="3"/>
+<line x1="221" y1="270" x2="221" y2="330" stroke="#dc2626" stroke-width="5"/>
+<line x1="307" y1="250" x2="307" y2="350" stroke="#0f172a" stroke-width="5"/>
+<line x1="660" y1="270" x2="660" y2="330" stroke="#f59e0b" stroke-width="5"/>
+<line x1="781" y1="270" x2="781" y2="330" stroke="#0ea5e9" stroke-width="5"/>
+<text x="221" y="245" font-size="18" text-anchor="middle" fill="#dc2626" font-weight="bold">−1,09</text>
+<text x="221" y="372" font-size="16" text-anchor="middle" fill="#0f172a">100 inyectados</text>
+<text x="221" y="394" font-size="16" text-anchor="middle" fill="#0f172a">(5 %)</text>
+<text x="307" y="215" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">−0,80</text>
+<text x="307" y="190" font-size="16" text-anchor="middle" fill="#0f172a">centroide de la clase 0</text>
+<text x="660" y="245" font-size="18" text-anchor="middle" fill="#b45309" font-weight="bold">0,39</text>
+<text x="660" y="372" font-size="16" text-anchor="middle" fill="#0f172a">20 inyectados</text>
+<text x="660" y="394" font-size="16" text-anchor="middle" fill="#0f172a">(1 %)</text>
+<text x="781" y="245" font-size="18" text-anchor="middle" fill="#0284c7" font-weight="bold">0,80</text>
+<text x="781" y="372" font-size="16" text-anchor="middle" fill="#0f172a">sin inyección</text>
+<path d="M770,440 L240,440" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#fl)"/>
+<defs><marker id="fl" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="505" y="430" font-size="16" text-anchor="middle" fill="#334155">el centroide de la clase 1 se desplaza hacia la izquierda</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#334155">Primera coordenada, con 1.000 casos de la clase 1 y puntos inyectados en −20. La regla se invierte cerca del 4,2 %.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Ciclo de una prueba de estrés por subgrupos</title>
+<desc>Cinco cajas en fila: definir los grupos antes de medir, perturbar dentro de cada grupo con la misma semilla, medir con intervalo, mirar el peor grupo y decidir frente al umbral acordado. Una flecha punteada vuelve de decidir a definir los grupos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="50" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco pasos, cada grupo con su cifra</text>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="25" y="170" width="170" height="170" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="110" y="208" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">1. Definir</text>
+<text x="110" y="242" font-size="16" text-anchor="middle" fill="#0f172a">los grupos y el</text>
+<text x="110" y="266" font-size="16" text-anchor="middle" fill="#0f172a">umbral antes</text>
+<text x="110" y="290" font-size="16" text-anchor="middle" fill="#0f172a">de medir</text>
+<rect x="220" y="170" width="170" height="170" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="305" y="208" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">2. Perturbar</text>
+<text x="305" y="242" font-size="16" text-anchor="middle" fill="#0f172a">dentro de cada</text>
+<text x="305" y="266" font-size="16" text-anchor="middle" fill="#0f172a">grupo, misma</text>
+<text x="305" y="290" font-size="16" text-anchor="middle" fill="#0f172a">semilla</text>
+<rect x="415" y="170" width="170" height="170" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="208" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">3. Medir</text>
+<text x="500" y="242" font-size="16" text-anchor="middle" fill="#0f172a">exactitud y</text>
+<text x="500" y="266" font-size="16" text-anchor="middle" fill="#0f172a">intervalo por</text>
+<text x="500" y="290" font-size="16" text-anchor="middle" fill="#0f172a">grupo</text>
+<rect x="610" y="170" width="170" height="170" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="695" y="208" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">4. Peor grupo</text>
+<text x="695" y="242" font-size="16" text-anchor="middle" fill="#0f172a">comparar el</text>
+<text x="695" y="266" font-size="16" text-anchor="middle" fill="#0f172a">mínimo, no la</text>
+<text x="695" y="290" font-size="16" text-anchor="middle" fill="#0f172a">media</text>
+<rect x="805" y="170" width="170" height="170" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="890" y="208" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">5. Decidir</text>
+<text x="890" y="242" font-size="16" text-anchor="middle" fill="#0f172a">cumple, no</text>
+<text x="890" y="266" font-size="16" text-anchor="middle" fill="#0f172a">cumple o hace</text>
+<text x="890" y="290" font-size="16" text-anchor="middle" fill="#0f172a">falta evidencia</text>
+<line x1="195" y1="255" x2="217" y2="255" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="390" y1="255" x2="412" y2="255" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="585" y1="255" x2="607" y2="255" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="780" y1="255" x2="802" y2="255" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<path d="M890,345 L890,430 L110,430 L110,345" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#f)"/>
+<text x="500" y="462" font-size="18" text-anchor="middle" fill="#0f172a">si falta evidencia, se recogen más casos del grupo y se repite</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Los grupos y el umbral se fijan en el paso 1, no después de ver los resultados.</text>
+</svg>

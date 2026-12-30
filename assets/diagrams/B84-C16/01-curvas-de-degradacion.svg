@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Exactitud de cuatro modelos bajo cuatro condiciones de ruido</title>
+<desc>Gráfico de líneas con cuatro condiciones (sin ruido, ruido gaussiano 0,5, ruido gaussiano 1,0 y picos en el 10 por ciento de los casos) y cuatro modelos. El de 15 vecinos va de 87,2 a 85,2, 80,7 y 82,3 por ciento. El de 1 vecino va de 84,3 a 83,0, 77,2 y 80,0. Las versiones con datos aumentados quedan casi siempre por debajo de sus originales.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El modelo sencillo de 15 vecinos queda arriba en las cuatro condiciones</text>
+<line x1="120" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="110" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<text x="110" y="475" font-size="14" text-anchor="end" fill="#475569">70 %</text>
+<text x="110" y="305" font-size="14" text-anchor="end" fill="#475569">80 %</text>
+<text x="110" y="135" font-size="14" text-anchor="end" fill="#475569">90 %</text>
+<line x1="120" y1="300" x2="900" y2="300" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="120" y1="130" x2="900" y2="130" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<polyline points="200,177.6 400,211.6 600,288.1 800,260.9" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+<polyline points="200,226.9 400,249 600,347.6 800,300" fill="none" stroke="#b45309" stroke-width="4"/>
+<polyline points="200,192.9 400,215 600,305.1 800,266" fill="none" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="10 6"/>
+<polyline points="200,279.6 400,254.1 600,396.9 800,354.4" fill="none" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+<circle cx="200" cy="177.6" r="6" fill="#1d4ed8"/><circle cx="400" cy="211.6" r="6" fill="#1d4ed8"/><circle cx="600" cy="288.1" r="6" fill="#1d4ed8"/><circle cx="800" cy="260.9" r="6" fill="#1d4ed8"/>
+<circle cx="200" cy="226.9" r="6" fill="#b45309"/><circle cx="400" cy="249" r="6" fill="#b45309"/><circle cx="600" cy="347.6" r="6" fill="#b45309"/><circle cx="800" cy="300" r="6" fill="#b45309"/>
+<text x="200" y="162" font-size="14" text-anchor="middle" fill="#1d4ed8">87,2</text>
+<text x="400" y="196" font-size="14" text-anchor="middle" fill="#1d4ed8">85,2</text>
+<text x="600" y="276" font-size="14" text-anchor="middle" fill="#1d4ed8">80,7</text>
+<text x="800" y="246" font-size="14" text-anchor="middle" fill="#1d4ed8">82,3</text>
+<text x="200" y="250" font-size="14" text-anchor="middle" fill="#b45309">84,3</text>
+<text x="400" y="272" font-size="14" text-anchor="middle" fill="#b45309">83,0</text>
+<text x="600" y="371" font-size="14" text-anchor="middle" fill="#b45309">77,2</text>
+<text x="800" y="323" font-size="14" text-anchor="middle" fill="#b45309">80,0</text>
+<text x="200" y="500" font-size="16" text-anchor="middle" fill="#0f172a">sin ruido</text>
+<text x="400" y="500" font-size="16" text-anchor="middle" fill="#0f172a">gauss 0,5</text>
+<text x="600" y="500" font-size="16" text-anchor="middle" fill="#0f172a">gauss 1,0</text>
+<text x="800" y="500" font-size="16" text-anchor="middle" fill="#0f172a">picos 10 %</text>
+<line x1="160" y1="66" x2="210" y2="66" stroke="#1d4ed8" stroke-width="4"/>
+<text x="220" y="71" font-size="16" fill="#0f172a">15 vecinos</text>
+<line x1="360" y1="66" x2="410" y2="66" stroke="#b45309" stroke-width="4"/>
+<text x="420" y="71" font-size="16" fill="#0f172a">1 vecino</text>
+<line x1="560" y1="66" x2="610" y2="66" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="620" y="71" font-size="16" fill="#0f172a">15 vecinos + aumento</text>
+<line x1="560" y1="90" x2="610" y2="90" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+<text x="620" y="95" font-size="16" fill="#0f172a">1 vecino + aumento</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Datos sintéticos, 600 casos de prueba: diferencias de uno o dos puntos están dentro del azar de muestreo.</text>
+</svg>

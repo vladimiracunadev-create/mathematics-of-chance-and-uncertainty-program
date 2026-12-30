@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Falsas alarmas por año según el umbral, sin deriva real</title>
+<desc>Tres barras horizontales con el número medio de semanas con alarma por año, en 500 años simulados sin deriva real: 2,42 con umbral z igual a 2, 0,16 con umbral 3 y 0,01 con umbral 4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un umbral bajo fabrica alarmas cuando no pasa nada</text>
+<text x="500" y="80" font-size="18" text-anchor="middle" fill="#475569">Semanas con alarma por año de 52, sin deriva real (media de 500 años)</text>
+<line x1="270" y1="110" x2="270" y2="450" stroke="#334155" stroke-width="2"/>
+<text x="255" y="174" font-size="18" text-anchor="end" fill="#0f172a">umbral z = 2,0</text>
+<rect x="270" y="140" width="315" height="50" fill="#f59e0b" stroke="#334155"/>
+<text x="597" y="174" font-size="20" fill="#0f172a" font-weight="bold">2,42</text>
+<text x="255" y="274" font-size="18" text-anchor="end" fill="#0f172a">umbral z = 3,0</text>
+<rect x="270" y="240" width="21" height="50" fill="#f59e0b" stroke="#334155"/>
+<text x="303" y="274" font-size="20" fill="#0f172a" font-weight="bold">0,16</text>
+<text x="255" y="374" font-size="18" text-anchor="end" fill="#0f172a">umbral z = 4,0</text>
+<rect x="270" y="340" width="3" height="50" fill="#f59e0b" stroke="#334155"/>
+<text x="285" y="374" font-size="20" fill="#0f172a" font-weight="bold">0,01</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Teoría: con z = 2, 4,55 % de 52 semanas = 2,4; con z = 3, 0,27 % = 0,14; con z = 4, 0,006 % = 0,003.</text>
+<text x="500" y="527" font-size="16" text-anchor="middle" fill="#475569">Una alarma que casi siempre es falsa acaba por no leerse.</text></svg>

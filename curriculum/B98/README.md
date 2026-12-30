@@ -3,9 +3,9 @@
 
 # 📘 Bloque 98 — Ética y metodología
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2043 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2066 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2043-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2066-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -126,19 +126,19 @@ La segunda figura muestra por qué hacen falta esas puertas. Es una simulación 
 | [B98-C11 — Pregunta investigable](B98-C11.md) | ✅ desarrollada | B05 |
 | [B98-C12 — Hipótesis y falsación](B98-C12.md) | ✅ desarrollada | B05 |
 | [B98-C13 — Diseño experimental y observacional](B98-C13.md) | ✅ desarrollada | B05 |
-| [B98-C14 — Prerregistro](B98-C14.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C14 — Prerregistro](B98-C14.md) | ✅ desarrollada | B05 |
 | [B98-C15 — Consentimiento y protección de datos](B98-C15.md) | ✅ desarrollada | B05 |
 | [B98-C16 — Minimización y anonimización](B98-C16.md) | ✅ desarrollada | B05 |
 | [B98-C17 — Licencias y atribución](B98-C17.md) | ✅ desarrollada | B05 |
 | [B98-C18 — Autoría y uso de IA](B98-C18.md) | ✅ desarrollada | B05 |
 | [B98-C19 — Conflictos de interés](B98-C19.md) | ✅ desarrollada | B05 |
-| [B98-C20 — Sesgo de publicación](B98-C20.md) | 📝 ficha (por desarrollar) | B05 |
-| [B98-C21 — Reproducibilidad y replicabilidad](B98-C21.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C20 — Sesgo de publicación](B98-C20.md) | ✅ desarrollada | B05 |
+| [B98-C21 — Reproducibilidad y replicabilidad](B98-C21.md) | ✅ desarrollada | B05 |
 | [B98-C22 — Resultados nulos](B98-C22.md) | ✅ desarrollada | B05 |
 | [B98-C23 — Comunicación de incertidumbre](B98-C23.md) | ✅ desarrollada | B05 |
 | [B98-C24 — Investigación de poblaciones vulnerables](B98-C24.md) | ✅ desarrollada | B05 |
 | [B98-C25 — Divulgación responsable](B98-C25.md) | ✅ desarrollada | B05 |
-| [B98-C26 — Política de no daño](B98-C26.md) | 📝 ficha (por desarrollar) | B05 |
+| [B98-C26 — Política de no daño](B98-C26.md) | ✅ desarrollada | B05 |
 <!-- clases:fin -->
 
 ## Clase por clase

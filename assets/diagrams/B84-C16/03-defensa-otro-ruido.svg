@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probar la defensa con un ruido distinto del usado para ajustarla</title>
+<desc>Una caja a la izquierda, defensa ajustada con ruido gaussiano, con dos flechas hacia dos cajas: probar con el mismo tipo de ruido, que da una cifra optimista, y probar con otro tipo de ruido, por ejemplo picos aislados, que da una cifra más honesta. Ambas flechas llevan a una caja final que dice reportar las dos cifras.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="50" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Una defensa se prueba con lo que no vio al ajustarse</text>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="30" y="200" width="230" height="170" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="145" y="240" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Defensa ajustada</text>
+<text x="145" y="275" font-size="16" text-anchor="middle" fill="#0f172a">entrenar con copias</text>
+<text x="145" y="299" font-size="16" text-anchor="middle" fill="#0f172a">con ruido gaussiano</text>
+<text x="145" y="323" font-size="16" text-anchor="middle" fill="#0f172a">de desviación 0,8</text>
+<rect x="400" y="110" width="270" height="140" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="535" y="148" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Mismo tipo de ruido</text>
+<text x="535" y="182" font-size="16" text-anchor="middle" fill="#0f172a">gaussiano 1,0 en la prueba</text>
+<text x="535" y="206" font-size="16" text-anchor="middle" fill="#0f172a">cifra posiblemente</text>
+<text x="535" y="230" font-size="16" text-anchor="middle" fill="#0f172a">optimista</text>
+<rect x="400" y="320" width="270" height="140" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="535" y="358" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Otro tipo de ruido</text>
+<text x="535" y="392" font-size="16" text-anchor="middle" fill="#0f172a">picos aislados en el 10 %</text>
+<text x="535" y="416" font-size="16" text-anchor="middle" fill="#0f172a">de los casos: cifra más</text>
+<text x="535" y="440" font-size="16" text-anchor="middle" fill="#0f172a">honesta de la defensa</text>
+<rect x="780" y="200" width="200" height="170" rx="10" fill="#e9d5ff" stroke="#334155" stroke-width="2"/>
+<text x="880" y="240" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Reportar ambas</text>
+<text x="880" y="275" font-size="16" text-anchor="middle" fill="#0f172a">y la exactitud</text>
+<text x="880" y="299" font-size="16" text-anchor="middle" fill="#0f172a">sin ruido, contra</text>
+<text x="880" y="323" font-size="16" text-anchor="middle" fill="#0f172a">la línea base</text>
+<line x1="260" y1="260" x2="397" y2="190" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="260" y1="310" x2="397" y2="380" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="670" y1="190" x2="777" y2="250" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="670" y1="380" x2="777" y2="320" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Si las dos cifras difieren mucho, la defensa está ajustada al ruido concreto, no a la robustez en general.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dónde puede aplicarse una perturbación sintética en una tubería de datos</title>
+<desc>Una tubería de izquierda a derecha: medición, registro y limpieza, modelo y evaluación. Bajo cada etapa, las perturbaciones sintéticas típicas: ruido y corrimiento en la medición, faltantes y atípicos en el registro, ninguna sobre el modelo fijo, y etiquetas mal anotadas en la evaluación.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="46" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Dónde entra la perturbación</text>
+<rect x="30" y="100" width="200" height="110" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="130" y="148" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Medición</text>
+<text x="130" y="180" font-size="18" text-anchor="middle" fill="#0f172a">sensor, formulario</text>
+<rect x="270" y="100" width="200" height="110" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="370" y="148" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Registro</text>
+<text x="370" y="180" font-size="18" text-anchor="middle" fill="#0f172a">y limpieza</text>
+<rect x="510" y="100" width="200" height="110" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="610" y="148" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Modelo</text>
+<text x="610" y="180" font-size="18" text-anchor="middle" fill="#0f172a">parámetros fijos</text>
+<rect x="750" y="100" width="220" height="110" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="860" y="148" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Evaluación</text>
+<text x="860" y="180" font-size="18" text-anchor="middle" fill="#0f172a">métrica y etiquetas</text>
+<line x1="230" y1="155" x2="270" y2="155" stroke="#334155" stroke-width="3"/>
+<polygon points="270,155 256,147 256,163" fill="#334155"/>
+<line x1="470" y1="155" x2="510" y2="155" stroke="#334155" stroke-width="3"/>
+<polygon points="510,155 496,147 496,163" fill="#334155"/>
+<line x1="710" y1="155" x2="750" y2="155" stroke="#334155" stroke-width="3"/>
+<polygon points="750,155 736,147 736,163" fill="#334155"/>
+<rect x="30" y="260" width="200" height="190" rx="8" fill="#eff6ff" stroke="#334155" stroke-width="1"/>
+<text x="130" y="296" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se simula</text>
+<text x="130" y="330" font-size="18" text-anchor="middle" fill="#0f172a">ruido gaussiano</text>
+<text x="130" y="360" font-size="18" text-anchor="middle" fill="#0f172a">corrimiento aditivo</text>
+<text x="130" y="390" font-size="18" text-anchor="middle" fill="#0f172a">cambio de escala</text>
+<rect x="270" y="260" width="200" height="190" rx="8" fill="#fffbeb" stroke="#334155" stroke-width="1"/>
+<text x="370" y="296" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se simula</text>
+<text x="370" y="330" font-size="18" text-anchor="middle" fill="#0f172a">valores faltantes</text>
+<text x="370" y="360" font-size="18" text-anchor="middle" fill="#0f172a">atípicos extremos</text>
+<text x="370" y="390" font-size="18" text-anchor="middle" fill="#0f172a">formatos cambiados</text>
+<rect x="510" y="260" width="200" height="190" rx="8" fill="#fff7ed" stroke="#334155" stroke-width="1"/>
+<text x="610" y="296" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">No se toca</text>
+<text x="610" y="338" font-size="18" text-anchor="middle" fill="#0f172a">El modelo se mantiene</text>
+<text x="610" y="366" font-size="18" text-anchor="middle" fill="#0f172a">congelado para que</text>
+<text x="610" y="394" font-size="18" text-anchor="middle" fill="#0f172a">solo cambie la entrada</text>
+<rect x="750" y="260" width="220" height="190" rx="8" fill="#f0fdf4" stroke="#334155" stroke-width="1"/>
+<text x="860" y="296" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Se simula</text>
+<text x="860" y="330" font-size="18" text-anchor="middle" fill="#0f172a">etiquetas mal</text>
+<text x="860" y="358" font-size="18" text-anchor="middle" fill="#0f172a">anotadas: degradan</text>
+<text x="860" y="386" font-size="18" text-anchor="middle" fill="#0f172a">la medida, no el modelo</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#475569">Cada perturbación se rotula con su lugar de entrada y su severidad antes de medir.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro capas de control y la fracción de casos maliciosos que sigue pasando</title>
+<desc>Un flujo de izquierda a derecha con cuatro capas: filtro de entrada, validación de salida, límite de acciones y revisión humana. Bajo cada capa se indica la fracción que escapa acumulada con capas independientes: 0,300; 0,120; 0,060 y 0,012.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="46" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Defensa en capas: lo que escapa tras cada control</text>
+<rect x="20" y="170" width="120" height="110" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="80" y="218" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Casos</text>
+<text x="80" y="246" font-size="18" text-anchor="middle" fill="#0f172a">maliciosos</text>
+<rect x="190" y="150" width="170" height="150" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="275" y="190" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Filtro de</text>
+<text x="275" y="214" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">entrada</text>
+<text x="275" y="252" font-size="18" text-anchor="middle" fill="#0f172a">detecta 70 %</text>
+<rect x="400" y="150" width="170" height="150" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="485" y="190" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Validación</text>
+<text x="485" y="214" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">de salida</text>
+<text x="485" y="252" font-size="18" text-anchor="middle" fill="#0f172a">detecta 60 %</text>
+<rect x="610" y="150" width="170" height="150" rx="10" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="695" y="190" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Límite de</text>
+<text x="695" y="214" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">acciones</text>
+<text x="695" y="252" font-size="18" text-anchor="middle" fill="#0f172a">detiene 50 %</text>
+<rect x="820" y="150" width="160" height="150" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="900" y="190" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Revisión</text>
+<text x="900" y="214" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">humana</text>
+<text x="900" y="252" font-size="18" text-anchor="middle" fill="#0f172a">detecta 80 %</text>
+<line x1="140" y1="225" x2="190" y2="225" stroke="#334155" stroke-width="3"/>
+<polygon points="190,225 176,217 176,233" fill="#334155"/>
+<line x1="360" y1="225" x2="400" y2="225" stroke="#334155" stroke-width="3"/>
+<polygon points="400,225 386,217 386,233" fill="#334155"/>
+<line x1="570" y1="225" x2="610" y2="225" stroke="#334155" stroke-width="3"/>
+<polygon points="610,225 596,217 596,233" fill="#334155"/>
+<line x1="780" y1="225" x2="820" y2="225" stroke="#334155" stroke-width="3"/>
+<polygon points="820,225 806,217 806,233" fill="#334155"/>
+<text x="275" y="360" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,300</text>
+<text x="485" y="360" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,120</text>
+<text x="695" y="360" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,060</text>
+<text x="900" y="360" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,012</text>
+<text x="90" y="360" font-size="18" text-anchor="middle" fill="#0f172a">escapa:</text>
+<text x="500" y="430" font-size="20" text-anchor="middle" fill="#0f172a">Cada capa multiplica el escape por (1 − tasa de detección).</text>
+<text x="500" y="466" font-size="18" text-anchor="middle" fill="#0f172a">Eso vale solo si las capas fallan por motivos distintos e independientes.</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#475569">Cifras de una simulación sintética; no son tasas de ningún sistema real.</text>
+</svg>

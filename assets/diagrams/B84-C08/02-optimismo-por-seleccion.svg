@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Optimismo por selección: acierto en desarrollo frente a acierto independiente</title>
+<desc>Barras agrupadas para dos escenarios. Con solo ruido, la mejor regla alcanza 0,617 en desarrollo y 0,498 en una muestra independiente. Con señal débil, 0,688 frente a 0,655. La línea de referencia marca 0,5.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="46" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">La mejor de 60 reglas, medida en dos lugares</text>
+<line x1="150" y1="470" x2="900" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="90" x2="150" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="150" y1="270" x2="900" y2="270" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="140" y="276" font-size="18" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="140" y="476" font-size="18" text-anchor="end" fill="#0f172a">0</text>
+<text x="140" y="116" font-size="18" text-anchor="end" fill="#0f172a">0,9</text>
+<rect x="230" y="223" width="130" height="247" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="295" y="212" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,617</text>
+<rect x="380" y="270" width="130" height="200" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="445" y="259" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,498</text>
+<rect x="580" y="200" width="130" height="270" fill="#fb923c" stroke="#334155" stroke-width="1"/>
+<text x="645" y="189" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,688</text>
+<rect x="730" y="203" width="130" height="267" fill="#38bdf8" stroke="#334155" stroke-width="1"/>
+<text x="795" y="192" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,655</text>
+<text x="370" y="505" font-size="20" text-anchor="middle" fill="#0f172a">Solo ruido</text>
+<text x="720" y="505" font-size="20" text-anchor="middle" fill="#0f172a">Señal débil</text>
+<rect x="640" y="80" width="18" height="18" fill="#fb923c" stroke="#334155"/>
+<text x="666" y="95" font-size="18" fill="#0f172a">desarrollo (100 filas)</text>
+<rect x="640" y="108" width="18" height="18" fill="#38bdf8" stroke="#334155"/>
+<text x="666" y="123" font-size="18" fill="#0f172a">independiente (1000 filas)</text>
+<text x="500" y="540" font-size="18" text-anchor="middle" fill="#475569">Promedio de 200 repeticiones simuladas; el optimismo cae de 0,118 a 0,032.</text>
+</svg>

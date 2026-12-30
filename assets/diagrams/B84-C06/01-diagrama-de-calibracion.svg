@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diagrama de calibración del modelo calibrado y del sobreconfiado</title>
+<desc>Gráfico de confianza media contra acierto observado en cinco tramos. La línea diagonal es la calibración perfecta. Los puntos azules del modelo calibrado siguen la diagonal. Los rojos del modelo sobreconfiado quedan muy por debajo, por ejemplo confianza 99,1 % con acierto 86,9 %.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Decir 99 % no es acertar 99 %</text>
+<line x1="120" y1="110" x2="120" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="470" x2="880" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="470" x2="880" y2="110" stroke="#94a3b8" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="120" y="496" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<text x="108" y="475" font-size="16" text-anchor="end" fill="#0f172a">50</text>
+<text x="272" y="496" font-size="16" text-anchor="middle" fill="#0f172a">60</text>
+<text x="108" y="403" font-size="16" text-anchor="end" fill="#0f172a">60</text>
+<text x="424" y="496" font-size="16" text-anchor="middle" fill="#0f172a">70</text>
+<text x="108" y="331" font-size="16" text-anchor="end" fill="#0f172a">70</text>
+<text x="576" y="496" font-size="16" text-anchor="middle" fill="#0f172a">80</text>
+<text x="108" y="259" font-size="16" text-anchor="end" fill="#0f172a">80</text>
+<text x="728" y="496" font-size="16" text-anchor="middle" fill="#0f172a">90</text>
+<text x="108" y="187" font-size="16" text-anchor="end" fill="#0f172a">90</text>
+<text x="880" y="496" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<text x="108" y="115" font-size="16" text-anchor="end" fill="#0f172a">100</text>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#0f172a">confianza declarada (%)</text>
+<text x="35" y="300" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 35 300)">acierto observado (%)</text>
+<polyline points="198,422 350,377 502,292 658,202 816,138" fill="none" stroke="#0ea5e9" stroke-width="4"/>
+<circle cx="198" cy="422" r="8" fill="#0ea5e9" stroke="#0f172a" stroke-width="2"/>
+<circle cx="350" cy="377" r="8" fill="#0ea5e9" stroke="#0f172a" stroke-width="2"/>
+<circle cx="502" cy="292" r="8" fill="#0ea5e9" stroke="#0f172a" stroke-width="2"/>
+<circle cx="658" cy="202" r="8" fill="#0ea5e9" stroke="#0f172a" stroke-width="2"/>
+<circle cx="816" cy="138" r="8" fill="#0ea5e9" stroke="#0f172a" stroke-width="2"/>
+<polyline points="199,460 348,407 506,419 658,394 866,204" fill="none" stroke="#ef4444" stroke-width="4"/>
+<circle cx="199" cy="460" r="8" fill="#ef4444" stroke="#0f172a" stroke-width="2"/>
+<circle cx="348" cy="407" r="8" fill="#ef4444" stroke="#0f172a" stroke-width="2"/>
+<circle cx="506" cy="419" r="8" fill="#ef4444" stroke="#0f172a" stroke-width="2"/>
+<circle cx="658" cy="394" r="8" fill="#ef4444" stroke="#0f172a" stroke-width="2"/>
+<circle cx="866" cy="204" r="8" fill="#ef4444" stroke="#0f172a" stroke-width="2"/>
+<text x="740" y="160" font-size="18" fill="#0284c7" font-weight="bold">calibrado</text>
+<text x="640" y="400" font-size="18" fill="#dc2626" font-weight="bold">sobreconfiado</text>
+<text x="300" y="215" font-size="16" fill="#64748b">diagonal: calibración perfecta</text>
+</svg>

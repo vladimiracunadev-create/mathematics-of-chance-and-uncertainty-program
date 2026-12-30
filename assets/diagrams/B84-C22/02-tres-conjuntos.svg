@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres conjuntos y qué decisiones se toman en cada uno</title>
+<desc>Una caja de datos totales se divide en tres: entrenamiento, validación y prueba final intocable. En entrenamiento se ajusta el modelo y se eligen variables y escalas. En validación se comparan modelos y se eligen los ajustes. La prueba final se usa una sola vez, al terminar, y no se toma ninguna decisión mirándola.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada decisión tiene su conjunto</text>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="330" y="80" width="340" height="70" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="123" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Todos los datos</text>
+<rect x="30" y="230" width="290" height="230" rx="10" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="175" y="268" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Entrenamiento</text>
+<text x="175" y="305" font-size="16" text-anchor="middle" fill="#0f172a">ajustar el modelo</text>
+<text x="175" y="331" font-size="16" text-anchor="middle" fill="#0f172a">elegir variables</text>
+<text x="175" y="357" font-size="16" text-anchor="middle" fill="#0f172a">calcular escalas</text>
+<text x="175" y="383" font-size="16" text-anchor="middle" fill="#0f172a">y estadísticas</text>
+<text x="175" y="430" font-size="16" text-anchor="middle" fill="#0f172a">se ve tantas veces como haga falta</text>
+<rect x="355" y="230" width="290" height="230" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="268" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Validación</text>
+<text x="500" y="305" font-size="16" text-anchor="middle" fill="#0f172a">comparar modelos</text>
+<text x="500" y="331" font-size="16" text-anchor="middle" fill="#0f172a">elegir ajustes y umbrales</text>
+<text x="500" y="357" font-size="16" text-anchor="middle" fill="#0f172a">decidir cuándo parar</text>
+<text x="500" y="430" font-size="16" text-anchor="middle" fill="#0f172a">cada uso la gasta un poco</text>
+<rect x="680" y="230" width="290" height="230" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="825" y="268" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Prueba final</text>
+<text x="825" y="305" font-size="16" text-anchor="middle" fill="#0f172a">una sola medición,</text>
+<text x="825" y="331" font-size="16" text-anchor="middle" fill="#0f172a">al terminar todo</text>
+<text x="825" y="357" font-size="16" text-anchor="middle" fill="#0f172a">ninguna decisión</text>
+<text x="825" y="383" font-size="16" text-anchor="middle" fill="#0f172a">se toma mirándola</text>
+<text x="825" y="430" font-size="16" text-anchor="middle" fill="#0f172a">intocable</text>
+<line x1="430" y1="150" x2="200" y2="227" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="500" y1="150" x2="500" y2="227" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="570" y1="150" x2="800" y2="227" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Los grupos de casi duplicados se reparten enteros: nunca una copia a cada lado del corte.</text>
+</svg>

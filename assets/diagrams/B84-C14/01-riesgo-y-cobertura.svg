@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Curva de riesgo y cobertura de un clasificador con abstención</title>
+<desc>Puntos de cobertura y acierto entre lo aceptado para seis umbrales de confianza: 0,50 con cobertura 1,000 y acierto 0,840; 0,60 con 0,894 y 0,875; 0,70 con 0,775 y 0,911; 0,80 con 0,624 y 0,941; 0,90 con 0,419 y 0,973; 0,95 con 0,264 y 0,986.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Responder menos para equivocarse menos</text>
+<line x1="140" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/><line x1="140" y1="90" x2="140" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="140" y1="393" x2="900" y2="393" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<text x="130" y="399" font-size="18" text-anchor="end" fill="#0f172a">0,85</text>
+<line x1="140" y1="299" x2="900" y2="299" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<text x="130" y="305" font-size="18" text-anchor="end" fill="#0f172a">0,90</text>
+<line x1="140" y1="204" x2="900" y2="204" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<text x="130" y="210" font-size="18" text-anchor="end" fill="#0f172a">0,95</text>
+<line x1="140" y1="110" x2="900" y2="110" stroke="#cbd5e1" stroke-dasharray="6 6"/>
+<text x="130" y="116" font-size="18" text-anchor="end" fill="#0f172a">1,00</text>
+<text x="140" y="480" font-size="18" text-anchor="middle" fill="#0f172a">0,00</text>
+<text x="330" y="480" font-size="18" text-anchor="middle" fill="#0f172a">0,25</text>
+<text x="520" y="480" font-size="18" text-anchor="middle" fill="#0f172a">0,50</text>
+<text x="710" y="480" font-size="18" text-anchor="middle" fill="#0f172a">0,75</text>
+<text x="900" y="480" font-size="18" text-anchor="middle" fill="#0f172a">1,00</text>
+<text x="520" y="512" font-size="20" text-anchor="middle" fill="#0f172a">Cobertura (fracción de casos que se responden)</text>
+<text x="30" y="280" font-size="20" text-anchor="middle" fill="#0f172a" transform="rotate(-90 30 280)">Acierto entre lo aceptado</text>
+<polyline points="900,412 819,346 729,278 614,221 458,161 341,136" fill="none" stroke="#2563eb" stroke-width="4"/>
+<circle cx="900" cy="412" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<text x="890" y="440" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">τ 0,50</text>
+<circle cx="819" cy="346" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<text x="807" y="328" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">τ 0,60</text>
+<circle cx="729" cy="278" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<text x="717" y="260" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">τ 0,70</text>
+<circle cx="614" cy="221" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<text x="602" y="203" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">τ 0,80</text>
+<circle cx="458" cy="161" r="9" fill="#dc2626" stroke="#0f172a" stroke-width="2"/>
+<text x="446" y="143" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">τ 0,90</text>
+<circle cx="341" cy="136" r="9" fill="#2563eb" stroke="#0f172a" stroke-width="2"/>
+<text x="329" y="118" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">τ 0,95</text>
+<text x="500" y="540" font-size="18" text-anchor="middle" fill="#475569">Punto rojo: τ = 0,90, que cubre 0,419 de los casos con acierto 0,973 entre ellos.</text>
+</svg>

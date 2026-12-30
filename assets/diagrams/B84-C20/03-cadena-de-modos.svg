@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de tres modos de servicio con criterios de cambio</title>
+<desc>Tres cajas en fila: modelo completo, con exactitud 90 por ciento y costo 1; regla clásica, con exactitud 75 y costo 0,2; derivación humana, con exactitud 98, costo 8 y capacidad limitada. Dos flechas con los criterios de cambio: si el modelo no está disponible se pasa a la regla, y si la regla duda se deriva a una persona mientras haya capacidad. Una flecha punteada de retorno indica volver al modelo cuando se recupera.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Tres modos, dos criterios, un orden de pérdida acordado</text>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="30" y="150" width="240" height="200" rx="10" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="150" y="190" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">1. Modelo completo</text>
+<text x="150" y="228" font-size="16" text-anchor="middle" fill="#0f172a">exactitud 90 %</text>
+<text x="150" y="254" font-size="16" text-anchor="middle" fill="#0f172a">costo 1 por caso</text>
+<text x="150" y="280" font-size="16" text-anchor="middle" fill="#0f172a">el modo normal</text>
+<rect x="380" y="150" width="240" height="200" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="190" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">2. Regla clásica</text>
+<text x="500" y="228" font-size="16" text-anchor="middle" fill="#0f172a">exactitud 75 %</text>
+<text x="500" y="254" font-size="16" text-anchor="middle" fill="#0f172a">costo 0,2 por caso</text>
+<text x="500" y="280" font-size="16" text-anchor="middle" fill="#0f172a">simple y predecible</text>
+<rect x="730" y="150" width="240" height="200" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="850" y="190" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">3. Derivación humana</text>
+<text x="850" y="228" font-size="16" text-anchor="middle" fill="#0f172a">exactitud 98 %</text>
+<text x="850" y="254" font-size="16" text-anchor="middle" fill="#0f172a">costo 8 por caso</text>
+<text x="850" y="280" font-size="16" text-anchor="middle" fill="#0f172a">capacidad limitada</text>
+<line x1="270" y1="220" x2="377" y2="220" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="620" y1="220" x2="727" y2="220" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="325" y="190" font-size="16" text-anchor="middle" fill="#0f172a">modelo caído</text>
+<text x="675" y="190" font-size="16" text-anchor="middle" fill="#0f172a">la regla duda</text>
+<path d="M500,350 L500,420 L150,420 L150,353" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#f)"/>
+<text x="325" y="450" font-size="16" text-anchor="middle" fill="#0f172a">el modelo se recupera: volver al modo 1</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">En el laboratorio la regla deriva el 20 % de los casos a una persona, hasta 30 casos por ronda.</text>
+</svg>

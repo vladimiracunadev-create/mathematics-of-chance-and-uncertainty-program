@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Partición de datos con un conjunto sellado para la evaluación independiente</title>
+<desc>Tres cajas en fila: entrenamiento, validación y conjunto sellado. Las dos primeras las usa el equipo de desarrollo; el sellado lo guarda una persona evaluadora ajena, que lo abre una sola vez y emite un informe.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="46" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Quién toca cada parte de los datos</text>
+<rect x="40" y="90" width="270" height="170" rx="10" fill="#dbeafe" stroke="#334155" stroke-width="2"/>
+<text x="175" y="135" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrenamiento</text>
+<text x="175" y="170" font-size="18" text-anchor="middle" fill="#0f172a">Ajusta los parámetros</text>
+<text x="175" y="198" font-size="18" text-anchor="middle" fill="#0f172a">Lo ve el equipo</text>
+<text x="175" y="226" font-size="18" text-anchor="middle" fill="#0f172a">todas las veces</text>
+<rect x="365" y="90" width="270" height="170" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="500" y="135" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Validación</text>
+<text x="500" y="170" font-size="18" text-anchor="middle" fill="#0f172a">Elige umbrales y modelo</text>
+<text x="500" y="198" font-size="18" text-anchor="middle" fill="#0f172a">Se gasta con cada</text>
+<text x="500" y="226" font-size="18" text-anchor="middle" fill="#0f172a">decisión tomada</text>
+<rect x="690" y="90" width="270" height="170" rx="10" fill="#fecaca" stroke="#7f1d1d" stroke-width="3"/>
+<text x="825" y="135" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Conjunto sellado</text>
+<text x="825" y="170" font-size="18" text-anchor="middle" fill="#0f172a">Lo custodia otra persona</text>
+<text x="825" y="198" font-size="18" text-anchor="middle" fill="#0f172a">Se abre una sola vez</text>
+<text x="825" y="226" font-size="18" text-anchor="middle" fill="#0f172a">por versión del modelo</text>
+<line x1="175" y1="260" x2="175" y2="320" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="260" x2="500" y2="320" stroke="#334155" stroke-width="2"/>
+<line x1="825" y1="260" x2="825" y2="320" stroke="#7f1d1d" stroke-width="2"/>
+<rect x="40" y="320" width="595" height="90" rx="10" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="337" y="358" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Equipo de desarrollo</text>
+<text x="337" y="390" font-size="18" text-anchor="middle" fill="#0f172a">Congela el modelo y entrega solo el modelo</text>
+<rect x="690" y="320" width="270" height="90" rx="10" fill="#e2e8f0" stroke="#7f1d1d" stroke-width="2"/>
+<text x="825" y="358" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Persona evaluadora</text>
+<text x="825" y="390" font-size="18" text-anchor="middle" fill="#0f172a">Ejecuta y registra</text>
+<line x1="635" y1="365" x2="690" y2="365" stroke="#334155" stroke-width="3"/>
+<polygon points="690,365 676,357 676,373" fill="#334155"/>
+<rect x="690" y="450" width="270" height="70" rx="10" fill="#bbf7d0" stroke="#166534" stroke-width="2"/>
+<text x="825" y="478" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Informe con intervalo</text>
+<text x="825" y="504" font-size="18" text-anchor="middle" fill="#0f172a">y límites declarados</text>
+<line x1="825" y1="410" x2="825" y2="450" stroke="#166534" stroke-width="3"/>
+<polygon points="825,450 817,436 833,436" fill="#166534"/>
+<text x="40" y="490" font-size="18" fill="#0f172a">Si el equipo ve el sellado, deja de ser independiente.</text>
+<text x="40" y="518" font-size="18" fill="#0f172a">Si lo abre muchas veces, se convierte en otra validación.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Capas independientes frente a capas con un punto ciego común</title>
+<desc>Dos columnas de barras horizontales. Con tres capas independientes que dejan pasar el 10 % cada una, lo que atraviesa baja a 10 %, 1 % y 0,09 %. Si el 5 % de los problemas es invisible para todas las capas, lo que atraviesa baja a 14,5 %, 6,0 % y 5,0 % y nunca pasa de ahí.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Las capas multiplican, salvo que compartan un punto ciego</text>
+<text x="265" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Capas independientes</text>
+<text x="735" y="95" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Con un 5 % invisible para todas</text>
+<text x="30" y="156" font-size="16" fill="#0f172a">entrada</text>
+<rect x="150" y="120" width="300.0" height="50" fill="#0ea5e9" stroke="#0f172a" stroke-width="2"/>
+<rect x="620" y="120" width="300.0" height="50" fill="#ef4444" stroke="#0f172a" stroke-width="2"/>
+<text x="462" y="154" font-size="20" fill="#0f172a" font-weight="bold">100 %</text>
+<text x="932" y="154" font-size="20" fill="#0f172a" font-weight="bold">100 %</text>
+<text x="30" y="251" font-size="16" fill="#0f172a">tras capa 1</text>
+<rect x="150" y="215" width="30.2" height="50" fill="#0ea5e9" stroke="#0f172a" stroke-width="2"/>
+<rect x="620" y="215" width="43.5" height="50" fill="#ef4444" stroke="#0f172a" stroke-width="2"/>
+<text x="192" y="249" font-size="20" fill="#0f172a" font-weight="bold">10,07 %</text>
+<text x="676" y="249" font-size="20" fill="#0f172a" font-weight="bold">14,5 %</text>
+<text x="30" y="346" font-size="16" fill="#0f172a">tras capa 2</text>
+<rect x="150" y="310" width="3.0" height="50" fill="#0ea5e9" stroke="#0f172a" stroke-width="2"/>
+<rect x="620" y="310" width="17.9" height="50" fill="#ef4444" stroke="#0f172a" stroke-width="2"/>
+<text x="165" y="344" font-size="20" fill="#0f172a" font-weight="bold">1,01 %</text>
+<text x="650" y="344" font-size="20" fill="#0f172a" font-weight="bold">5,95 %</text>
+<text x="30" y="441" font-size="16" fill="#0f172a">tras capa 3</text>
+<rect x="150" y="405" width="3.0" height="50" fill="#0ea5e9" stroke="#0f172a" stroke-width="2"/>
+<rect x="620" y="405" width="15.1" height="50" fill="#ef4444" stroke="#0f172a" stroke-width="2"/>
+<text x="165" y="439" font-size="20" fill="#0f172a" font-weight="bold">0,094 %</text>
+<text x="647" y="439" font-size="20" fill="#0f172a" font-weight="bold">5,04 %</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#334155">Cada capa deja pasar el 10 % de lo que ve; 200.000 problemas simulados con la semilla 84</text>
+</svg>

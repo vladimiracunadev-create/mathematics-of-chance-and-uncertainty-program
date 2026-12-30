@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo total de una ronda de 200 casos con y sin plan de degradación</title>
+<desc>Cuatro barras en dos grupos. Con el modelo disponible, tanto la estrategia sin plan como la cadena controlada cuestan 540 unidades. Con el modelo caído, la estrategia sin plan cuesta 2400 unidades, porque no responde ningún caso, y la cadena controlada cuesta 1294.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuando el modelo cae, el plan reduce el costo casi a la mitad</text>
+<rect x="320" y="62" width="18" height="18" fill="#ef4444" stroke="#334155"/>
+<text x="346" y="77" font-size="16" fill="#0f172a">sin plan</text>
+<rect x="500" y="62" width="18" height="18" fill="#22c55e" stroke="#334155"/>
+<text x="526" y="77" font-size="16" fill="#0f172a">cadena controlada</text>
+<line x1="80" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<rect x="160" y="394.4" width="110" height="75.6" fill="#ef4444" stroke="#334155"/>
+<text x="215" y="386.4" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">540</text>
+<rect x="290" y="394.4" width="110" height="75.6" fill="#22c55e" stroke="#334155"/>
+<text x="345" y="386.4" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">540</text>
+<rect x="560" y="134.0" width="110" height="336.0" fill="#ef4444" stroke="#334155"/>
+<text x="615" y="126.0" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">2400</text>
+<rect x="690" y="288.8" width="110" height="181.2" fill="#22c55e" stroke="#334155"/>
+<text x="745" y="280.8" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">1294</text>
+<text x="305" y="500" font-size="18" text-anchor="middle" fill="#0f172a">modelo disponible</text>
+<text x="705" y="500" font-size="18" text-anchor="middle" fill="#0f172a">modelo caído</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Unidades de costo sintéticas; 200 casos por ronda, misma semilla en las cuatro barras.</text></svg>

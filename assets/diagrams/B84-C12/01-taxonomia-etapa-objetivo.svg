@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Taxonomía defensiva: etapa del ciclo de vida frente a objetivo de la amenaza</title>
+<desc>Una cuadrícula de dos filas, entrenamiento y despliegue, por tres columnas, integridad, disponibilidad y confidencialidad. En entrenamiento: envenenamiento de etiquetas, saturación con datos basura, fuga de datos de entrenamiento. En despliegue: entradas que evaden, entradas costosas que degradan el servicio, extracción e inferencia.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="26" text-anchor="middle" fill="#0f172a" font-weight="bold">Dónde y qué se amenaza</text>
+<rect x="200" y="80" width="250" height="60" rx="8" fill="#bfdbfe" stroke="#334155" stroke-width="2"/>
+<text x="325" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Integridad</text>
+<rect x="470" y="80" width="250" height="60" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="595" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Disponibilidad</text>
+<rect x="740" y="80" width="230" height="60" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="855" y="118" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Confidencialidad</text>
+<rect x="30" y="160" width="150" height="150" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="105" y="228" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrena-</text>
+<text x="105" y="254" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">miento</text>
+<rect x="30" y="340" width="150" height="150" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="105" y="408" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Despliegue</text>
+<rect x="200" y="160" width="250" height="150" rx="8" fill="#eff6ff" stroke="#334155" stroke-width="1"/>
+<text x="325" y="205" font-size="18" text-anchor="middle" fill="#0f172a">Envenenamiento de</text>
+<text x="325" y="231" font-size="18" text-anchor="middle" fill="#0f172a">etiquetas o datos;</text>
+<text x="325" y="257" font-size="18" text-anchor="middle" fill="#0f172a">puertas traseras con</text>
+<text x="325" y="283" font-size="18" text-anchor="middle" fill="#0f172a">disparador</text>
+<rect x="470" y="160" width="250" height="150" rx="8" fill="#fffbeb" stroke="#334155" stroke-width="1"/>
+<text x="595" y="218" font-size="18" text-anchor="middle" fill="#0f172a">Saturar el conjunto</text>
+<text x="595" y="244" font-size="18" text-anchor="middle" fill="#0f172a">con datos basura</text>
+<text x="595" y="270" font-size="18" text-anchor="middle" fill="#0f172a">que arruinan el ajuste</text>
+<rect x="740" y="160" width="230" height="150" rx="8" fill="#f0fdf4" stroke="#334155" stroke-width="1"/>
+<text x="855" y="218" font-size="18" text-anchor="middle" fill="#0f172a">El modelo memoriza</text>
+<text x="855" y="244" font-size="18" text-anchor="middle" fill="#0f172a">y revela datos de</text>
+<text x="855" y="270" font-size="18" text-anchor="middle" fill="#0f172a">entrenamiento</text>
+<rect x="200" y="340" width="250" height="150" rx="8" fill="#eff6ff" stroke="#334155" stroke-width="1"/>
+<text x="325" y="398" font-size="18" text-anchor="middle" fill="#0f172a">Entradas que evaden</text>
+<text x="325" y="424" font-size="18" text-anchor="middle" fill="#0f172a">la decisión correcta</text>
+<text x="325" y="450" font-size="18" text-anchor="middle" fill="#0f172a">o inyectan órdenes</text>
+<rect x="470" y="340" width="250" height="150" rx="8" fill="#fffbeb" stroke="#334155" stroke-width="1"/>
+<text x="595" y="398" font-size="18" text-anchor="middle" fill="#0f172a">Entradas costosas que</text>
+<text x="595" y="424" font-size="18" text-anchor="middle" fill="#0f172a">degradan o agotan</text>
+<text x="595" y="450" font-size="18" text-anchor="middle" fill="#0f172a">el servicio</text>
+<rect x="740" y="340" width="230" height="150" rx="8" fill="#f0fdf4" stroke="#334155" stroke-width="1"/>
+<text x="855" y="398" font-size="18" text-anchor="middle" fill="#0f172a">Extracción del modelo</text>
+<text x="855" y="424" font-size="18" text-anchor="middle" fill="#0f172a">e inferencia de</text>
+<text x="855" y="450" font-size="18" text-anchor="middle" fill="#0f172a">pertenencia</text>
+<text x="500" y="528" font-size="18" text-anchor="middle" fill="#475569">La taxonomía ordena para defender; no es una guía para atacar sistemas ajenos.</text>
+</svg>

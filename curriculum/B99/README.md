@@ -3,9 +3,9 @@
 
 # 📘 Bloque 99 — Observatorio científico
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2043 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 2066 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2043-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-2066-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -112,28 +112,28 @@ En esa figura, el paso cinco tiene un color distinto a propósito. Es el único 
 |---|---|---|
 | [B99-C01 — Búsqueda bibliográfica](B99-C01.md) | ✅ desarrollada | B72, B98 |
 | [B99-C02 — DOI](B99-C02.md) | ✅ desarrollada | B72, B98 |
-| [B99-C03 — Versiones](B99-C03.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C04 — Catálogo de países](B99-C04.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C05 — Historial normativo](B99-C05.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C06 — Seguimiento tecnológico](B99-C06.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C07 — Matriz de evidencia](B99-C07.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C03 — Versiones](B99-C03.md) | ✅ desarrollada | B72, B98 |
+| [B99-C04 — Catálogo de países](B99-C04.md) | ✅ desarrollada | B72, B98 |
+| [B99-C05 — Historial normativo](B99-C05.md) | ✅ desarrollada | B72, B98 |
+| [B99-C06 — Seguimiento tecnológico](B99-C06.md) | ✅ desarrollada | B72, B98 |
+| [B99-C07 — Matriz de evidencia](B99-C07.md) | ✅ desarrollada | B72, B98 |
 | [B99-C08 — Actualización humana](B99-C08.md) | ✅ desarrollada | B72, B98 |
-| [B99-C09 — Alertas locales](B99-C09.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C10 — Publicación](B99-C10.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C11 — Estrategias de búsqueda bibliográfica](B99-C11.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C12 — Identificadores DOI y versiones](B99-C12.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C13 — Literatura gris y evaluación crítica](B99-C13.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C09 — Alertas locales](B99-C09.md) | ✅ desarrollada | B72, B98 |
+| [B99-C10 — Publicación](B99-C10.md) | ✅ desarrollada | B72, B98 |
+| [B99-C11 — Estrategias de búsqueda bibliográfica](B99-C11.md) | ✅ desarrollada | B72, B98 |
+| [B99-C12 — Identificadores DOI y versiones](B99-C12.md) | ✅ desarrollada | B72, B98 |
+| [B99-C13 — Literatura gris y evaluación crítica](B99-C13.md) | ✅ desarrollada | B72, B98 |
 | [B99-C14 — Matriz de afirmaciones y evidencia](B99-C14.md) | 📝 ficha (por desarrollar) | B72, B98 |
 | [B99-C15 — Catálogos de países y operadores](B99-C15.md) | ✅ desarrollada | B72, B98 |
-| [B99-C16 — Seguimiento de legislación y vigencia](B99-C16.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C17 — Registro de cambios tecnológicos](B99-C17.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C18 — Alertas y deduplicación](B99-C18.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C19 — Clasificación de fuentes primarias](B99-C19.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C20 — Extracción de metadatos](B99-C20.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C16 — Seguimiento de legislación y vigencia](B99-C16.md) | ✅ desarrollada | B72, B98 |
+| [B99-C17 — Registro de cambios tecnológicos](B99-C17.md) | ✅ desarrollada | B72, B98 |
+| [B99-C18 — Alertas y deduplicación](B99-C18.md) | ✅ desarrollada | B72, B98 |
+| [B99-C19 — Clasificación de fuentes primarias](B99-C19.md) | ✅ desarrollada | B72, B98 |
+| [B99-C20 — Extracción de metadatos](B99-C20.md) | ✅ desarrollada | B72, B98 |
 | [B99-C21 — Revisión de enlaces](B99-C21.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C22 — Control de contradicciones](B99-C22.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C23 — Publicación de notas de investigación](B99-C23.md) | 📝 ficha (por desarrollar) | B72, B98 |
-| [B99-C24 — Gobernanza editorial y corrección pública](B99-C24.md) | 📝 ficha (por desarrollar) | B72, B98 |
+| [B99-C22 — Control de contradicciones](B99-C22.md) | ✅ desarrollada | B72, B98 |
+| [B99-C23 — Publicación de notas de investigación](B99-C23.md) | ✅ desarrollada | B72, B98 |
+| [B99-C24 — Gobernanza editorial y corrección pública](B99-C24.md) | ✅ desarrollada | B72, B98 |
 <!-- clases:fin -->
 
 ## Clase por clase
