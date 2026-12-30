@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Diferencia media entre el algoritmo nuevo y el de referencia según cómo se elijan los problemas</title>
+<desc>Barras horizontales a ambos lados del cero. Cada barra es la diferencia media de rendimiento entre el algoritmo A y el algoritmo B para un subconjunto distinto de problemas. Sobre los 400 problemas la diferencia es casi cero; sobre los 20 elegidos por resultado es la mayor, 0,213; sobre las suites de tamaño pequeño es positiva y sobre las de tamaño grande es negativa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El titular depende de qué problemas se eligen</text>
+<line x1="450" y1="70" x2="450" y2="490" stroke="#0f172a" stroke-width="2"/>
+<text x="450" y="512" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<line x1="300" y1="70" x2="300" y2="490" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="600" y1="70" x2="600" y2="490" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="750" y1="70" x2="750" y2="490" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="300" y="512" font-size="16" text-anchor="middle" fill="#475569">-0,10</text>
+<text x="600" y="512" font-size="16" text-anchor="middle" fill="#475569">+0,10</text>
+<text x="750" y="512" font-size="16" text-anchor="middle" fill="#475569">+0,20</text>
+<text x="500" y="542" font-size="16" text-anchor="middle" fill="#334155">Diferencia media A menos B (positivo: A parece mejor)</text>
+<text x="250" y="102" font-size="16" text-anchor="end" fill="#0f172a">Todos (400)</text>
+<rect x="448" y="84" width="4" height="26" fill="#64748b"/>
+<text x="462" y="103" font-size="14" fill="#0f172a">-0,001</text>
+<text x="250" y="148" font-size="16" text-anchor="end" fill="#0f172a">Tamaño 1 a 3</text>
+<rect x="450" y="130" width="148" height="26" fill="#16a34a"/>
+<text x="608" y="149" font-size="14" fill="#0f172a">+0,099</text>
+<text x="250" y="194" font-size="16" text-anchor="end" fill="#0f172a">Tamaño 4 a 7</text>
+<rect x="450" y="176" width="4" height="26" fill="#64748b"/>
+<text x="464" y="195" font-size="14" fill="#0f172a">+0,002</text>
+<text x="250" y="240" font-size="16" text-anchor="end" fill="#0f172a">Tamaño 8 a 10</text>
+<rect x="299" y="222" width="151" height="26" fill="#dc2626"/>
+<text x="289" y="241" font-size="14" text-anchor="end" fill="#0f172a">-0,101</text>
+<text x="250" y="286" font-size="16" text-anchor="end" fill="#0f172a">20 elegidos por A-B</text>
+<rect x="450" y="268" width="320" height="26" fill="#b45309"/>
+<text x="780" y="287" font-size="14" fill="#0f172a">+0,213</text>
+<text x="250" y="332" font-size="16" text-anchor="end" fill="#0f172a">Esos 20, re-medidos</text>
+<rect x="450" y="314" width="169" height="26" fill="#f59e0b"/>
+<text x="629" y="333" font-size="14" fill="#0f172a">+0,112</text>
+<text x="250" y="378" font-size="16" text-anchor="end" fill="#0f172a">Suite tamaño 3 o menos</text>
+<rect x="450" y="360" width="159" height="26" fill="#16a34a"/>
+<text x="619" y="379" font-size="14" fill="#0f172a">+0,106</text>
+<text x="215" y="424" font-size="16" text-anchor="end" fill="#0f172a">Suite 8 o más</text>
+<rect x="274" y="406" width="176" height="26" fill="#dc2626"/>
+<text x="264" y="425" font-size="14" text-anchor="end" fill="#0f172a">-0,117</text>
+<text x="250" y="470" font-size="16" text-anchor="end" fill="#0f172a">Primeros 20 (regla previa)</text>
+<rect x="450" y="452" width="60" height="26" fill="#2563eb"/>
+<text x="520" y="471" font-size="14" fill="#0f172a">+0,040</text>
+</svg>

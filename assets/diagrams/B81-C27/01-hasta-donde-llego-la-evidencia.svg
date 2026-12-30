@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Hasta dónde llegó la evidencia en cinco regularidades antes de fallar</title>
+<desc>Cinco barras horizontales sobre un eje logarítmico. Cada barra verde muestra el rango de casos en que una regularidad empírica se cumplió y una marca roja indica el primer fallo: la sucesión de regiones del círculo falla en 6, el polinomio de Euler en 40, el segundo polinomio en 80, la prueba de Fermat en base 2 en 341 y la búsqueda binaria con enteros de 32 bits en 2 elevado a 30 más 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Todas funcionaron hasta que dejaron de funcionar</text>
+<text x="100" y="112" font-size="16" fill="#0f172a">Regiones del círculo igual a 2^(n-1)</text>
+<rect x="100" y="120" width="62" height="26" fill="#16a34a"/>
+<polygon points="162,116 180,133 162,150 144,133" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="196" y="139" font-size="16" fill="#0f172a">falla en n = 6</text>
+<text x="100" y="192" font-size="16" fill="#0f172a">n^2 + n + 41 siempre primo</text>
+<rect x="100" y="200" width="128" height="26" fill="#16a34a"/>
+<polygon points="228,196 246,213 228,230 210,213" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="262" y="219" font-size="16" fill="#0f172a">falla en n = 40 (1681 = 41 por 41)</text>
+<text x="100" y="272" font-size="16" fill="#0f172a">n^2 - 79n + 1601 siempre primo</text>
+<rect x="100" y="280" width="152" height="26" fill="#16a34a"/>
+<polygon points="252,276 270,293 252,310 234,293" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="286" y="299" font-size="16" fill="#0f172a">falla en n = 80</text>
+<text x="100" y="352" font-size="16" fill="#0f172a">2^(n-1) = 1 mod n detecta primos</text>
+<rect x="100" y="360" width="203" height="26" fill="#16a34a"/>
+<polygon points="303,356 321,373 303,390 285,373" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="337" y="379" font-size="16" fill="#0f172a">falla en n = 341 (11 por 31)</text>
+<text x="100" y="432" font-size="16" fill="#0f172a">Búsqueda binaria con enteros de 32 bits</text>
+<rect x="100" y="440" width="722" height="26" fill="#16a34a"/>
+<polygon points="822,436 840,453 822,470 804,453" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="852" y="459" font-size="16" fill="#0f172a">falla en 2^30+1</text>
+<line x1="100" y1="500" x2="900" y2="500" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="494" x2="100" y2="506" stroke="#334155" stroke-width="2"/>
+<line x1="260" y1="494" x2="260" y2="506" stroke="#334155" stroke-width="2"/>
+<line x1="420" y1="494" x2="420" y2="506" stroke="#334155" stroke-width="2"/>
+<line x1="580" y1="494" x2="580" y2="506" stroke="#334155" stroke-width="2"/>
+<line x1="740" y1="494" x2="740" y2="506" stroke="#334155" stroke-width="2"/>
+<text x="100" y="526" font-size="16" text-anchor="middle" fill="#475569">1</text>
+<text x="260" y="526" font-size="16" text-anchor="middle" fill="#475569">100</text>
+<text x="420" y="526" font-size="16" text-anchor="middle" fill="#475569">10^4</text>
+<text x="580" y="526" font-size="16" text-anchor="middle" fill="#475569">10^6</text>
+<text x="740" y="526" font-size="16" text-anchor="middle" fill="#475569">10^8</text>
+<text x="900" y="526" font-size="16" text-anchor="middle" fill="#475569">10^10</text>
+</svg>

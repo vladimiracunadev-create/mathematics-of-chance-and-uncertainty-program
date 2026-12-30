@@ -3,9 +3,9 @@
 
 # 📘 Bloque 95 — Certificación y estándares
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1963 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1990 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1963-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1990-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -113,21 +113,21 @@ Puedes usar la segunda figura como brújula. Cada vez que estudies una clase, pr
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B95-C01 — UK RTS](B95-C01.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
+| [B95-C01 — UK RTS](B95-C01.md) | ✅ desarrollada | B91, B93, B94 |
 | [B95-C02 — GLI](B95-C02.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C03 — NIST](B95-C03.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C04 — ISO como referencia](B95-C04.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C05 — Auditor independiente](B95-C05.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C06 — Planes de prueba](B95-C06.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C07 — Evidencia](B95-C07.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
-| [B95-C08 — No conformidades](B95-C08.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
+| [B95-C08 — No conformidades](B95-C08.md) | ✅ desarrollada | B91, B93, B94 |
 | [B95-C09 — Remediación](B95-C09.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C10 — Limitaciones de certificación](B95-C10.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C11 — Alcance y versión de estándares](B95-C11.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C12 — UK Gambling Commission RTS](B95-C12.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C13 — GLI y diferencias por producto](B95-C13.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C14 — NIST y generación aleatoria](B95-C14.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
-| [B95-C15 — ISO y sistemas de gestión](B95-C15.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
+| [B95-C15 — ISO y sistemas de gestión](B95-C15.md) | ✅ desarrollada | B91, B93, B94 |
 | [B95-C16 — Laboratorios acreditados](B95-C16.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C17 — Independencia y conflictos de interés](B95-C17.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |
 | [B95-C18 — Diseño de planes de ensayo](B95-C18.md) | 📝 ficha (por desarrollar) | B91, B93, B94 |

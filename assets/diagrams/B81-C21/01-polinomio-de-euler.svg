@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El polinomio n al cuadrado más n más 41 da primos de n igual a 0 a 39 y falla en n igual a 40</title>
+<desc>Una fila de 41 casillas numeradas de 0 a 40. Las casillas de 0 a 39 están en verde porque el valor del polinomio es primo. La casilla 40 está en rojo: el valor es 1681, que es 41 por 41.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Siempre primo? n² + n + 41 para n de 0 a 40</text>
+<g stroke="#334155" stroke-width="1">
+<rect x="40" y="170" width="22" height="70" fill="#86efac"/><rect x="62" y="170" width="22" height="70" fill="#86efac"/><rect x="84" y="170" width="22" height="70" fill="#86efac"/><rect x="106" y="170" width="22" height="70" fill="#86efac"/><rect x="128" y="170" width="22" height="70" fill="#86efac"/><rect x="150" y="170" width="22" height="70" fill="#86efac"/><rect x="172" y="170" width="22" height="70" fill="#86efac"/><rect x="194" y="170" width="22" height="70" fill="#86efac"/><rect x="216" y="170" width="22" height="70" fill="#86efac"/><rect x="238" y="170" width="22" height="70" fill="#86efac"/>
+<rect x="260" y="170" width="22" height="70" fill="#86efac"/><rect x="282" y="170" width="22" height="70" fill="#86efac"/><rect x="304" y="170" width="22" height="70" fill="#86efac"/><rect x="326" y="170" width="22" height="70" fill="#86efac"/><rect x="348" y="170" width="22" height="70" fill="#86efac"/><rect x="370" y="170" width="22" height="70" fill="#86efac"/><rect x="392" y="170" width="22" height="70" fill="#86efac"/><rect x="414" y="170" width="22" height="70" fill="#86efac"/><rect x="436" y="170" width="22" height="70" fill="#86efac"/><rect x="458" y="170" width="22" height="70" fill="#86efac"/>
+<rect x="480" y="170" width="22" height="70" fill="#86efac"/><rect x="502" y="170" width="22" height="70" fill="#86efac"/><rect x="524" y="170" width="22" height="70" fill="#86efac"/><rect x="546" y="170" width="22" height="70" fill="#86efac"/><rect x="568" y="170" width="22" height="70" fill="#86efac"/><rect x="590" y="170" width="22" height="70" fill="#86efac"/><rect x="612" y="170" width="22" height="70" fill="#86efac"/><rect x="634" y="170" width="22" height="70" fill="#86efac"/><rect x="656" y="170" width="22" height="70" fill="#86efac"/><rect x="678" y="170" width="22" height="70" fill="#86efac"/>
+<rect x="700" y="170" width="22" height="70" fill="#86efac"/><rect x="722" y="170" width="22" height="70" fill="#86efac"/><rect x="744" y="170" width="22" height="70" fill="#86efac"/><rect x="766" y="170" width="22" height="70" fill="#86efac"/><rect x="788" y="170" width="22" height="70" fill="#86efac"/><rect x="810" y="170" width="22" height="70" fill="#86efac"/><rect x="832" y="170" width="22" height="70" fill="#86efac"/><rect x="854" y="170" width="22" height="70" fill="#86efac"/><rect x="876" y="170" width="22" height="70" fill="#86efac"/><rect x="898" y="170" width="22" height="70" fill="#86efac"/>
+<rect x="920" y="170" width="40" height="70" fill="#ef4444"/>
+</g>
+<g font-size="14" text-anchor="middle" fill="#0f172a">
+<text x="51" y="260">0</text><text x="249" y="260">9</text><text x="469" y="260">19</text><text x="689" y="260">29</text><text x="909" y="260">39</text><text x="940" y="260" font-weight="bold">40</text>
+</g>
+<text x="480" y="150" font-size="18" text-anchor="middle" fill="#166534">40 valores seguidos (n = 0 a 39): todos primos</text>
+<line x1="940" y1="168" x2="940" y2="120" stroke="#dc2626" stroke-width="2"/>
+<text x="940" y="112" font-size="18" text-anchor="end" fill="#991b1b" font-weight="bold">n = 40</text>
+<rect x="60" y="310" width="880" height="190" rx="8" fill="#e2e8f0" stroke="#94a3b8"/>
+<text x="80" y="348" font-size="20" fill="#0f172a">n = 40: 40² + 40 + 41 = 1681 = 41 × 41, que no es primo.</text>
+<text x="80" y="382" font-size="18" fill="#0f172a">La razón: n² + n + 41 = n(n + 1) + 41, y con n = 40 el factor n + 1 vale 41.</text>
+<text x="80" y="416" font-size="18" fill="#0f172a">Entre n = 0 y n = 99 hay 14 valores compuestos.</text>
+<text x="80" y="450" font-size="18" fill="#0f172a">Cuarenta aciertos seguidos no demuestran nada: un solo fallo refuta la afirmación general.</text>
+<text x="80" y="484" font-size="16" fill="#475569">Un contraejemplo automático solo necesita recorrer n hasta encontrar el primer fallo.</text>
+</svg>

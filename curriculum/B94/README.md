@@ -3,9 +3,9 @@
 
 # 📘 Bloque 94 — Integridad y antifraude
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1963 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1990 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1963-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1990-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -113,33 +113,33 @@ En la figura, la caja de la izquierda representa a las personas inocentes señal
 <!-- clases:inicio -->
 | Clase | Estado | Prerrequisitos |
 |---|---|---|
-| [B94-C01 — Amenazas internas](B94-C01.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C02 — Segregación](B94-C02.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C03 — Trazas](B94-C03.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C04 — Conciliación](B94-C04.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C05 — Anomalías](B94-C05.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C06 — Falsos positivos](B94-C06.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C07 — Privacidad](B94-C07.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C08 — Controles de cambios](B94-C08.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C09 — Investigación autorizada](B94-C09.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C10 — Divulgación](B94-C10.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C11 — Taxonomía de fraude y amenazas internas](B94-C11.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C12 — Segregación de funciones](B94-C12.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C13 — Aprobación dual](B94-C13.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C14 — Trazabilidad de cambios](B94-C14.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C15 — Conciliación de transacciones](B94-C15.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C16 — Detección de anomalías supervisada](B94-C16.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C17 — Anomalías no supervisadas](B94-C17.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C01 — Amenazas internas](B94-C01.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C02 — Segregación](B94-C02.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C03 — Trazas](B94-C03.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C04 — Conciliación](B94-C04.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C05 — Anomalías](B94-C05.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C06 — Falsos positivos](B94-C06.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C07 — Privacidad](B94-C07.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C08 — Controles de cambios](B94-C08.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C09 — Investigación autorizada](B94-C09.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C10 — Divulgación](B94-C10.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C11 — Taxonomía de fraude y amenazas internas](B94-C11.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C12 — Segregación de funciones](B94-C12.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C13 — Aprobación dual](B94-C13.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C14 — Trazabilidad de cambios](B94-C14.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C15 — Conciliación de transacciones](B94-C15.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C16 — Detección de anomalías supervisada](B94-C16.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C17 — Anomalías no supervisadas](B94-C17.md) | ✅ desarrollada | B73, B91, B93 |
 | [B94-C18 — Falsos positivos y tasas base](B94-C18.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
 | [B94-C19 — Calibración de alertas](B94-C19.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
 | [B94-C20 — Revisión humana y debido proceso](B94-C20.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
 | [B94-C21 — Privacidad y minimización](B94-C21.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C22 — Integridad de evidencias](B94-C22.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C23 — Auditoría de proveedores](B94-C23.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C24 — Controles de acceso y privilegios](B94-C24.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C25 — Fraude digital y suplantación](B94-C25.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C26 — Gestión de incidentes](B94-C26.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
-| [B94-C27 — Simulación de incidentes defensivos](B94-C27.md) | 📝 ficha (por desarrollar) | B73, B91, B93 |
+| [B94-C22 — Integridad de evidencias](B94-C22.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C23 — Auditoría de proveedores](B94-C23.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C24 — Controles de acceso y privilegios](B94-C24.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C25 — Fraude digital y suplantación](B94-C25.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C26 — Gestión de incidentes](B94-C26.md) | ✅ desarrollada | B73, B91, B93 |
+| [B94-C27 — Simulación de incidentes defensivos](B94-C27.md) | ✅ desarrollada | B73, B91, B93 |
 <!-- clases:fin -->
 
 ## Clase por clase

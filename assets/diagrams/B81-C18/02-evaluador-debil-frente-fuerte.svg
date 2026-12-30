@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Programas aceptados que eran realmente correctos con un evaluador débil y con uno fuerte</title>
+<desc>Dos barras horizontales sobre 25 búsquedas. Con un evaluador de dos pruebas todas las búsquedas terminan aceptando un programa, pero solo 4 de 25 son correctos fuera de las pruebas. Con un evaluador de 41 pruebas los 25 programas aceptados son correctos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Programas aceptados que realmente son correctos (25 búsquedas)</text>
+<text x="40" y="150" font-size="18" fill="#0f172a" font-weight="bold">Evaluador débil: 2 pruebas (x = 0 y x = 1)</text>
+<rect x="60" y="170" width="800" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<rect x="60" y="170" width="128" height="50" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<text x="880" y="203" font-size="18" fill="#0f172a">4 de 25</text>
+<text x="200" y="250" font-size="16" fill="#0f172a">verde: correcto en 201 entradas de control</text>
+<text x="40" y="340" font-size="18" fill="#0f172a" font-weight="bold">Evaluador fuerte: 41 pruebas (x de −20 a 20)</text>
+<rect x="60" y="360" width="800" height="50" fill="#22c55e" stroke="#334155" stroke-width="2"/>
+<text x="880" y="393" font-size="18" fill="#0f172a">25 de 25</text>
+<text x="60" y="440" font-size="16" fill="#0f172a">todos los aceptados se comprobaron en x de −100 a 100</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">La barra gris es el total de aceptados; en ambos casos fueron 25 de 25.</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Aceptado por el evaluador no significa correcto: depende de cuánto mire el evaluador.</text>
+</svg>

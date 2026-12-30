@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de detectar un error según el número de listas de prueba</title>
+<desc>Cuatro curvas de la probabilidad de detectar un error en al menos una de k listas aleatorias, para k de 0 a 25. El error de eliminar duplicados falla en 20,1 por ciento de las listas y necesita 21 listas para llegar a 99 por ciento. La burbuja con error de índice falla en 58,4 por ciento y necesita 6. El orden por valor absoluto falla en 65,7 y necesita 5. La identidad falla en 69,7 y necesita 4.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Los errores raros exigen más pruebas para dejarse ver</text>
+<line x1="100" y1="450" x2="900" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="84" x2="900" y2="84" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="92" y="89" font-size="15" text-anchor="end" fill="#0f172a">99 %</text>
+<text x="92" y="455" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<text x="92" y="270" font-size="15" text-anchor="end" fill="#0f172a">50 %</text>
+<line x1="95" y1="265" x2="105" y2="265" stroke="#334155" stroke-width="2"/>
+<text x="100" y="478" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="420" y="478" font-size="15" text-anchor="middle" fill="#0f172a">10</text>
+<text x="740" y="478" font-size="15" text-anchor="middle" fill="#0f172a">20</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#0f172a">Número k de listas aleatorias de prueba</text>
+<polyline points="100,450 132,375.6 164,316.2 196,268.7 228,230.8 260,200.5 292,176.3 324,156.9 356,141.5 388,129.1 420,119.2 452,111.3 484,105.0 516,100.0 548,96.0 580,92.8 612,90.2 644,88.2 676,86.5 708,85.2 740,84.2 772,83.3 804,82.7 836,82.1 868,81.7 900,81.4" fill="none" stroke="#dc2626" stroke-width="4"/>
+<polyline points="100,450 132,233.9 164,144.0 196,106.6 228,91.1 260,84.6 292,81.9 324,80.8 356,80.3 388,80.1 420,80.1" fill="none" stroke="#2563eb" stroke-width="4"/>
+<polyline points="100,450 132,206.9 164,123.5 196,94.9 228,85.1 260,81.8 292,80.6 324,80.2" fill="none" stroke="#16a34a" stroke-width="4"/>
+<polyline points="100,450 132,192.1 164,114.0 196,90.3 228,83.1 260,80.9 292,80.3" fill="none" stroke="#7c3aed" stroke-width="4"/>
+<line x1="460" y1="300" x2="500" y2="300" stroke="#dc2626" stroke-width="4"/>
+<text x="510" y="306" font-size="16" fill="#0f172a">sin duplicados: 20,1 % por lista, 21 listas</text>
+<line x1="460" y1="335" x2="500" y2="335" stroke="#2563eb" stroke-width="4"/>
+<text x="510" y="341" font-size="16" fill="#0f172a">burbuja con error: 58,4 %, 6 listas</text>
+<line x1="460" y1="370" x2="500" y2="370" stroke="#16a34a" stroke-width="4"/>
+<text x="510" y="376" font-size="16" fill="#0f172a">valor absoluto: 65,7 %, 5 listas</text>
+<line x1="460" y1="405" x2="500" y2="405" stroke="#7c3aed" stroke-width="4"/>
+<text x="510" y="411" font-size="16" fill="#0f172a">identidad: 69,7 %, 4 listas</text>
+<text x="500" y="540" font-size="16" text-anchor="middle" fill="#475569">Probabilidad de ver el error al menos una vez: uno menos (uno menos p) elevado a k.</text>
+</svg>

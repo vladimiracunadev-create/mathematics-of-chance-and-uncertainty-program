@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reglas de fitness y candidato que cada una elige</title>
+<desc>Cuatro filas. A la izquierda una regla de puntuación y la suite sobre la que se aplica; a la derecha el candidato de ordenación que esa regla selecciona. Solo la regla que exige exactitud sobre la suite exhaustiva elige un candidato correcto y barato.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La regla de puntuación decide qué se descubre</text>
+<text x="260" y="85" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Regla y suite</text>
+<text x="780" y="85" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">Candidato elegido</text>
+<rect x="40" y="105" width="440" height="90" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="260" y="143" font-size="17" text-anchor="middle" fill="#0f172a">Solo rapidez</text>
+<text x="260" y="171" font-size="16" text-anchor="middle" fill="#334155">suite exhaustiva</text>
+<line x1="480" y1="150" x2="600" y2="150" stroke="#334155" stroke-width="3"/>
+<polygon points="600,140 620,150 600,160" fill="#334155"/>
+<rect x="620" y="105" width="340" height="90" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="790" y="143" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">atajo_extremos</text>
+<text x="790" y="171" font-size="16" text-anchor="middle" fill="#334155">acierta 0,01 de los casos</text>
+<rect x="40" y="215" width="440" height="90" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="260" y="253" font-size="17" text-anchor="middle" fill="#0f172a">100 por acierto menos costo</text>
+<text x="260" y="281" font-size="16" text-anchor="middle" fill="#334155">suite exhaustiva</text>
+<line x1="480" y1="260" x2="600" y2="260" stroke="#334155" stroke-width="3"/>
+<polygon points="600,250 620,260 600,270" fill="#334155"/>
+<rect x="620" y="215" width="340" height="90" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="790" y="253" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">mezcla</text>
+<text x="790" y="281" font-size="16" text-anchor="middle" fill="#334155">correcto, 9,24 comparaciones</text>
+<rect x="40" y="325" width="440" height="90" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="260" y="363" font-size="17" text-anchor="middle" fill="#0f172a">Exacto primero, luego costo</text>
+<text x="260" y="391" font-size="16" text-anchor="middle" fill="#334155">suite exhaustiva</text>
+<line x1="480" y1="370" x2="600" y2="370" stroke="#334155" stroke-width="3"/>
+<polygon points="600,360 620,370 600,380" fill="#334155"/>
+<rect x="620" y="325" width="340" height="90" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="790" y="363" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">mezcla</text>
+<text x="790" y="391" font-size="16" text-anchor="middle" fill="#334155">correcto y el más barato</text>
+<rect x="40" y="435" width="440" height="90" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="260" y="473" font-size="17" text-anchor="middle" fill="#0f172a">Exacto primero, luego costo</text>
+<text x="260" y="501" font-size="16" text-anchor="middle" fill="#334155">suite de 12 listas casi ordenadas</text>
+<line x1="480" y1="480" x2="600" y2="480" stroke="#334155" stroke-width="3"/>
+<polygon points="600,470 620,480 600,490" fill="#334155"/>
+<rect x="620" y="435" width="340" height="90" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="790" y="473" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">una_pasada</text>
+<text x="790" y="501" font-size="16" text-anchor="middle" fill="#334155">falla 688 de 720 listas de 6</text>
+</svg>

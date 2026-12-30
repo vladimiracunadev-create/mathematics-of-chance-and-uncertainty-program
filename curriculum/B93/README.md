@@ -3,9 +3,9 @@
 
 # 📘 Bloque 93 — Auditoría de aleatoriedad
 
-**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1963 clases desarrolladas**
+**Mathematics of Chance and Uncertainty Program · 108 bloques · 2.743 clases previstas · 1990 clases desarrolladas**
 
-[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1963-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
+[![versión](https://img.shields.io/badge/versión-0.1.0-e67e22?style=flat-square)](../../CHANGELOG.md) [![bloques](https://img.shields.io/badge/bloques-108-7c5cff?style=flat-square)](../../curriculum/README.md) [![previstas](https://img.shields.io/badge/previstas-2743-1f6feb?style=flat-square)](../../curriculum/README.md) [![desarrolladas](https://img.shields.io/badge/desarrolladas-1990-2e8b57?style=flat-square)](../../docs/status.md) [![idioma](https://img.shields.io/badge/idioma-español-1f6feb?style=flat-square)](../../README.md) [![código](https://img.shields.io/badge/código-MIT-3fb950?style=flat-square)](../../LICENSE) [![contenido](https://img.shields.io/badge/contenido-CC_BY--NC--SA_4.0-7c5cff?style=flat-square)](../../LICENSE-CONTENT.md)
 
 [🏠 Inicio](../../README.md) ·
 [👋 Empieza](../../docs/EMPIEZA-AQUI.md) ·
@@ -126,30 +126,30 @@ La lección del gráfico es que un generador defectuoso puede aprobar si la mues
 | [B93-C01 — Frecuencias](B93-C01.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C02 — Rachas](B93-C02.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C03 — Autocorrelación](B93-C03.md) | ✅ desarrollada | B23, B35, B92 |
-| [B93-C04 — Chi cuadrado](B93-C04.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C05 — Pruebas múltiples](B93-C05.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C06 — Entropía](B93-C06.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C07 — Reproducibilidad](B93-C07.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C04 — Chi cuadrado](B93-C04.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C05 — Pruebas múltiples](B93-C05.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C06 — Entropía](B93-C06.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C07 — Reproducibilidad](B93-C07.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C08 — RNG frente a CSPRNG](B93-C08.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C09 — Certificación](B93-C09.md) | ✅ desarrollada | B23, B35, B92 |
-| [B93-C10 — Límites de inferencia](B93-C10.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C11 — Uniformidad frente a independencia](B93-C11.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C12 — Hipótesis nula de secuencias](B93-C12.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C13 — Pruebas de frecuencia](B93-C13.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C14 — Pruebas de rachas](B93-C14.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C10 — Límites de inferencia](B93-C10.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C11 — Uniformidad frente a independencia](B93-C11.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C12 — Hipótesis nula de secuencias](B93-C12.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C13 — Pruebas de frecuencia](B93-C13.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C14 — Pruebas de rachas](B93-C14.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C15 — Autocorrelación y espectro](B93-C15.md) | ✅ desarrollada | B23, B35, B92 |
-| [B93-C16 — Pruebas de bloques](B93-C16.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C17 — Test chi cuadrado y tamaño esperado](B93-C17.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C18 — Pruebas múltiples y FDR](B93-C18.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C19 — Potencia ante sesgos conocidos](B93-C19.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C20 — Estimación de entropía mínima](B93-C20.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C16 — Pruebas de bloques](B93-C16.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C17 — Test chi cuadrado y tamaño esperado](B93-C17.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C18 — Pruebas múltiples y FDR](B93-C18.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C19 — Potencia ante sesgos conocidos](B93-C19.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C20 — Estimación de entropía mínima](B93-C20.md) | ✅ desarrollada | B23, B35, B92 |
 | [B93-C21 — Fuentes físicas y pruebas de salud](B93-C21.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
 | [B93-C22 — NIST SP 800-90 y alcance](B93-C22.md) | ✅ desarrollada | B23, B35, B92 |
-| [B93-C23 — Suites estadísticas y límites](B93-C23.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C24 — Muestras sintéticas con defectos](B93-C24.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C25 — Reproducibilidad y semillas](B93-C25.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C26 — Diferencia entre aprobar pruebas y ser impredecible](B93-C26.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
-| [B93-C27 — Informe de auditoría con incertidumbre](B93-C27.md) | 📝 ficha (por desarrollar) | B23, B35, B92 |
+| [B93-C23 — Suites estadísticas y límites](B93-C23.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C24 — Muestras sintéticas con defectos](B93-C24.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C25 — Reproducibilidad y semillas](B93-C25.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C26 — Diferencia entre aprobar pruebas y ser impredecible](B93-C26.md) | ✅ desarrollada | B23, B35, B92 |
+| [B93-C27 — Informe de auditoría con incertidumbre](B93-C27.md) | ✅ desarrollada | B23, B35, B92 |
 <!-- clases:fin -->
 
 ## Clase por clase

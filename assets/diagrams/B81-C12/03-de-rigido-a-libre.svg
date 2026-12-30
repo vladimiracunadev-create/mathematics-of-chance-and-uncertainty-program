@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De lo rígido a lo libre: cuatro representaciones de un algoritmo</title>
+<desc>Una flecha horizontal de rígido a libre con cuatro cajas: vector de números, árbol de operaciones, lista de instrucciones y código fuente. Debajo de cada caja, el porcentaje de mutaciones inválidas medido en el laboratorio: 0, 0, 48,8 y 58,8. Debajo, qué puede expresar cada una y cómo se muta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuanto más libre la representación, más basura produce una mutación ciega</text>
+<line x1="60" y1="95" x2="940" y2="95" stroke="#334155" stroke-width="4"/>
+<polygon points="940,85 960,95 940,105" fill="#334155"/>
+<text x="60" y="80" font-size="17" fill="#0f172a">Rígido</text>
+<text x="940" y="80" font-size="17" text-anchor="end" fill="#0f172a">Libre</text>
+<rect x="40" y="130" width="205" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="142" y="168" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Vector</text>
+<text x="142" y="196" font-size="16" text-anchor="middle" fill="#0f172a">de números</text>
+<rect x="275" y="130" width="205" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="377" y="168" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Árbol</text>
+<text x="377" y="196" font-size="16" text-anchor="middle" fill="#0f172a">de operaciones</text>
+<rect x="510" y="130" width="205" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="612" y="168" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lista de</text>
+<text x="612" y="196" font-size="16" text-anchor="middle" fill="#0f172a">instrucciones</text>
+<rect x="745" y="130" width="215" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="852" y="168" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Código</text>
+<text x="852" y="196" font-size="16" text-anchor="middle" fill="#0f172a">fuente</text>
+<rect x="40" y="250" width="205" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="142" y="278" font-size="16" text-anchor="middle" fill="#0f172a">Inválidas</text>
+<text x="142" y="304" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0 %</text>
+<rect x="275" y="250" width="205" height="70" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="377" y="278" font-size="16" text-anchor="middle" fill="#0f172a">Inválidas</text>
+<text x="377" y="304" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">0,0 %</text>
+<rect x="510" y="250" width="205" height="70" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="612" y="278" font-size="16" text-anchor="middle" fill="#0f172a">Inválidas</text>
+<text x="612" y="304" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">48,8 %</text>
+<rect x="745" y="250" width="215" height="70" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="852" y="278" font-size="16" text-anchor="middle" fill="#0f172a">Inválidas</text>
+<text x="852" y="304" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">58,8 %</text>
+<text x="142" y="360" font-size="16" text-anchor="middle" fill="#0f172a">Solo polinomios</text>
+<text x="142" y="384" font-size="16" text-anchor="middle" fill="#0f172a">de grado fijo</text>
+<text x="142" y="420" font-size="16" text-anchor="middle" fill="#475569">Mutar: sumar uno</text>
+<text x="142" y="444" font-size="16" text-anchor="middle" fill="#475569">a un coeficiente</text>
+<text x="377" y="360" font-size="16" text-anchor="middle" fill="#0f172a">Cualquier fórmula</text>
+<text x="377" y="384" font-size="16" text-anchor="middle" fill="#0f172a">de la gramática</text>
+<text x="377" y="420" font-size="16" text-anchor="middle" fill="#475569">Mutar: sustituir</text>
+<text x="377" y="444" font-size="16" text-anchor="middle" fill="#475569">una rama</text>
+<text x="612" y="360" font-size="16" text-anchor="middle" fill="#0f172a">Las mismas fórmulas</text>
+<text x="612" y="384" font-size="16" text-anchor="middle" fill="#0f172a">y pilas mal formadas</text>
+<text x="612" y="420" font-size="16" text-anchor="middle" fill="#475569">Mutar: cambiar</text>
+<text x="612" y="444" font-size="16" text-anchor="middle" fill="#475569">una instrucción</text>
+<text x="852" y="360" font-size="16" text-anchor="middle" fill="#0f172a">Casi cualquier</text>
+<text x="852" y="384" font-size="16" text-anchor="middle" fill="#0f172a">programa, y errores</text>
+<text x="852" y="420" font-size="16" text-anchor="middle" fill="#475569">Mutar: cambiar</text>
+<text x="852" y="444" font-size="16" text-anchor="middle" fill="#475569">un carácter</text>
+<text x="500" y="505" font-size="17" text-anchor="middle" fill="#0f172a">El punto medio es difícil: demasiado rígida impide hallazgos, demasiado libre genera casi todo basura.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Porcentajes medidos sobre diez mil mutaciones de un candidato con error 11.</text>
+</svg>

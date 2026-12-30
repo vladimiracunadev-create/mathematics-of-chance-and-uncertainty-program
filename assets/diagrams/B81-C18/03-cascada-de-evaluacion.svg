@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo de evaluar con y sin cascada de pruebas</title>
+<desc>Dos barras: sin cascada se hacen 202.303 evaluaciones de prueba para 2003 candidatos; con cascada, 11.463, un 5,7 por ciento. Una etapa barata de 3 pruebas deja pasar 54 candidatos y no pierde ninguno de los 3 correctos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Pruebas ejecutadas para evaluar 2003 candidatos</text>
+<text x="40" y="130" font-size="18" fill="#0f172a" font-weight="bold">Sin cascada: 101 pruebas para cada candidato</text>
+<rect x="60" y="150" width="820" height="50" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+<text x="70" y="183" font-size="18" fill="#0f172a">202.303 pruebas</text>
+<text x="40" y="270" font-size="18" fill="#0f172a" font-weight="bold">Con cascada: 3 pruebas y, si pasa, 101</text>
+<rect x="60" y="290" width="47" height="50" fill="#38bdf8" stroke="#334155" stroke-width="2"/>
+<text x="125" y="323" font-size="18" fill="#0f172a">11.463 pruebas (5,7 %)</text>
+<rect x="60" y="390" width="880" height="130" rx="8" fill="#e2e8f0" stroke="#94a3b8"/>
+<text x="80" y="424" font-size="18" fill="#0f172a">Etapa 1: 3 pruebas baratas; pasan 54 de 2003 candidatos.</text>
+<text x="80" y="454" font-size="18" fill="#0f172a">Etapa 2: 101 pruebas solo para esos 54.</text>
+<text x="80" y="484" font-size="18" fill="#0f172a">Se conservan los 3 candidatos correctos de los 3 que había.</text>
+<text x="80" y="508" font-size="16" fill="#475569">El umbral de la etapa 1 es una decisión: si es demasiado estricto, descarta buenos.</text>
+</svg>

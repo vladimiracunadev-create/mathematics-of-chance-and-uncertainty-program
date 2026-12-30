@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de detectar un defecto según el número de pruebas aleatorias</title>
+<desc>Curva de la probabilidad de encontrar al menos un fallo en n pruebas independientes cuando cada prueba falla con probabilidad 0,0702: vale 0,52 con 10 pruebas, 0,77 con 20, 0,95 con 42 y 0,999 con 100.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Detección de un defecto que aparece en el 7,02 % de las entradas</text>
+<line x1="100" y1="470" x2="920" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="70" x2="100" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="90" x2="920" y2="90" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 5"/>
+<line x1="100" y1="280" x2="920" y2="280" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="5 5"/>
+<text x="90" y="96" font-size="16" text-anchor="end" fill="#334155">1,0</text>
+<text x="90" y="286" font-size="16" text-anchor="end" fill="#334155">0,5</text>
+<text x="90" y="476" font-size="16" text-anchor="end" fill="#334155">0</text>
+<polyline points="100,470 116,419 132,374 148,336 164,302 180,274 196,249 212,227 228,209 244,193 260,179 276,167 292,156 308,147 324,140 340,133 356,127 372,122 388,118 404,114 420,111 436,108 452,105 468,103 484,102 500,100 516,99 532,97 548,96 564,96 580,95 596,94 612,94 628,93 644,93 660,92 676,92 692,92 708,92 724,91 740,91 756,91 772,91 788,91 804,91 820,91 836,90 852,90 868,90 884,90 900,90" fill="none" stroke="#0369a1" stroke-width="4"/>
+<line x1="436" y1="470" x2="436" y2="108" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="436" cy="108" r="8" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="452" y="138" font-size="18" fill="#0f172a">42 pruebas: 95 %</text>
+<g font-size="16" text-anchor="middle" fill="#334155">
+<text x="100" y="496">0</text><text x="260" y="496">20</text><text x="420" y="496">40</text><text x="580" y="496">60</text><text x="740" y="496">80</text><text x="900" y="496">100</text>
+</g>
+<text x="510" y="526" font-size="18" text-anchor="middle" fill="#0f172a">número de pruebas aleatorias independientes</text>
+<text x="40" y="270" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 270)">probabilidad de detección</text>
+<text x="560" y="160" font-size="16" fill="#475569">1 − (1 − p)^n con p = 0,0702</text>
+</svg>

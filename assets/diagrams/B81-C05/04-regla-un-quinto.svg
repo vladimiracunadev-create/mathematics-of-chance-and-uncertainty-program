@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La regla del un quinto de éxitos para ajustar el paso</title>
+<desc>Diagrama de decisión: cada diez pasos se mide la fracción de éxitos. Si supera un quinto, el paso se multiplica por uno entre cero coma ochenta y dos; si no, se multiplica por cero coma ochenta y dos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla del 1/5: el paso se adapta al éxito reciente</text>
+<rect x="60" y="110" width="260" height="130" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="190.0" y="141.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Medir</text>
+<text x="190.0" y="167.0" font-size="16" text-anchor="middle" fill="#0f172a">se dan 10 pasos</text>
+<text x="190.0" y="193.0" font-size="16" text-anchor="middle" fill="#0f172a">y se cuentan los hijos</text>
+<text x="190.0" y="219.0" font-size="16" text-anchor="middle" fill="#0f172a">que no empeoran</text>
+<rect x="370" y="110" width="260" height="130" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500.0" y="154.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Decidir</text>
+<text x="500.0" y="180.0" font-size="16" text-anchor="middle" fill="#0f172a">¿más de 2 de cada 10</text>
+<text x="500.0" y="206.0" font-size="16" text-anchor="middle" fill="#0f172a">fueron éxitos?</text>
+<rect x="680" y="60" width="260" height="100" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="810.0" y="89.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Sí</text>
+<text x="810.0" y="115.0" font-size="16" text-anchor="middle" fill="#0f172a">σ pasa a σ / 0,82</text>
+<text x="810.0" y="141.0" font-size="16" text-anchor="middle" fill="#0f172a">(paso mayor, explorar)</text>
+<rect x="680" y="200" width="260" height="100" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="810.0" y="229.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">No</text>
+<text x="810.0" y="255.0" font-size="16" text-anchor="middle" fill="#0f172a">σ pasa a σ · 0,82</text>
+<text x="810.0" y="281.0" font-size="16" text-anchor="middle" fill="#0f172a">(paso menor, afinar)</text>
+<line x1="320" y1="175" x2="368" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="630" y1="150" x2="678" y2="115" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="630" y1="200" x2="678" y2="245" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<path d="M810 302 L810 360 L190 360 L190 242" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="350" font-size="16" text-anchor="middle" fill="#0f172a">se repite hasta agotar las evaluaciones</text>
+<text x="500" y="420" font-size="16" text-anchor="middle" fill="#0f172a">En la esfera, cerca del óptimo casi todo paso pequeño mejora: σ se achica sin parar y el error cae.</text>
+<text x="500" y="450" font-size="16" text-anchor="middle" fill="#0f172a">En Rastrigin, atrapado en un pozo, casi nada mejora: σ se achica y ya no puede salir.</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Una regla que se adapta al éxito local no sabe si hay mejores pozos lejos.</text>
+</svg>

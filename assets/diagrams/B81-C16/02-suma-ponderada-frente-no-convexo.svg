@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La suma ponderada no alcanza los puntos del seno de un frente no convexo</title>
+<desc>Cinco puntos no dominados con coordenadas (1, 9), (2, 7,5), (3, 3), (7,5, 2) y (9, 1). Una recta de suma ponderada solo toca los puntos (1, 9), (3, 3) y (9, 1) al variar los pesos; los puntos (2, 7,5) y (7,5, 2) quedan por encima de la envoltura convexa y nunca son elegidos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Puntos del frente que la suma ponderada nunca elige</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="80" x2="100" y2="480" stroke="#334155" stroke-width="2"/>
+<polyline points="180,120 260,180 340,360 700,400 820,440" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+<polyline points="180,120 340,360 820,440" fill="none" stroke="#0369a1" stroke-width="3"/>
+<circle cx="180" cy="120" r="10" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<circle cx="340" cy="360" r="10" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<circle cx="820" cy="440" r="10" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<circle cx="260" cy="180" r="10" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+<circle cx="700" cy="400" r="10" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+<text x="196" y="112" font-size="18" fill="#0f172a">(1; 9)</text>
+<text x="356" y="356" font-size="18" fill="#0f172a">(3; 3)</text>
+<text x="800" y="424" font-size="18" fill="#0f172a">(9; 1)</text>
+<text x="276" y="176" font-size="18" fill="#7f1d1d">(2; 7,5) nunca elegido</text>
+<text x="640" y="384" font-size="18" fill="#7f1d1d">(7,5; 2) nunca elegido</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">objetivo 1: coste (menos es mejor)</text>
+<text x="40" y="280" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 280)">objetivo 2: error (menos es mejor)</text>
+<rect x="520" y="110" width="400" height="110" rx="8" fill="#e2e8f0" stroke="#94a3b8"/>
+<text x="540" y="142" font-size="16" fill="#0f172a">Línea azul: envoltura convexa inferior.</text>
+<text x="540" y="168" font-size="16" fill="#0f172a">Verde: puntos que alcanza w·x + (1−w)·y.</text>
+<text x="540" y="194" font-size="16" fill="#0f172a">Rojo: puntos del frente que quedan fuera.</text>
+<text x="540" y="212" font-size="14" fill="#475569">Con 101 pesos entre 0 y 1 solo salen 3 de los 5.</text>
+</svg>

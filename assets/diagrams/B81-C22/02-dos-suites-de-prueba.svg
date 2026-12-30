@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Fracción de aciertos con dos suites de prueba distintas</title>
+<desc>Gráfico de barras agrupadas. Para cada uno de cinco candidatos de ordenación se muestra la fracción de aciertos en la suite exhaustiva de 873 permutaciones y en una suite de 12 listas casi ordenadas. El candidato de una pasada parece perfecto en la segunda suite y casi siempre falla en la primera.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La misma máquina, dos suites, dos veredictos</text>
+<line x1="80" y1="450" x2="940" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="450" x2="80" y2="110" stroke="#334155" stroke-width="2"/>
+<text x="70" y="456" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="70" y="286" font-size="16" text-anchor="end" fill="#475569">0,5</text>
+<text x="70" y="124" font-size="16" text-anchor="end" fill="#475569">1</text>
+<line x1="80" y1="280" x2="940" y2="280" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="650" y="62" width="22" height="22" fill="#2563eb"/>
+<text x="680" y="80" font-size="16" fill="#0f172a">Suite exhaustiva (873)</text>
+<rect x="650" y="90" width="22" height="22" fill="#f59e0b"/>
+<text x="680" y="108" font-size="16" fill="#0f172a">Suite casi ordenada (12)</text>
+<rect x="110" y="120" width="60" height="330" fill="#2563eb"/>
+<rect x="180" y="120" width="60" height="330" fill="#f59e0b"/>
+<text x="175" y="478" font-size="16" text-anchor="middle" fill="#0f172a">insercion</text>
+<rect x="280" y="120" width="60" height="330" fill="#2563eb"/>
+<rect x="350" y="120" width="60" height="330" fill="#f59e0b"/>
+<text x="345" y="478" font-size="16" text-anchor="middle" fill="#0f172a">mezcla</text>
+<rect x="450" y="426" width="60" height="24" fill="#2563eb"/>
+<rect x="520" y="120" width="60" height="330" fill="#f59e0b"/>
+<text x="515" y="478" font-size="16" text-anchor="middle" fill="#0f172a">una_pasada</text>
+<text x="480" y="418" font-size="16" text-anchor="middle" fill="#0f172a">0,07</text>
+<rect x="620" y="358" width="60" height="92" fill="#2563eb"/>
+<rect x="690" y="120" width="60" height="330" fill="#f59e0b"/>
+<text x="685" y="478" font-size="16" text-anchor="middle" fill="#0f172a">dos_pasadas</text>
+<text x="650" y="350" font-size="16" text-anchor="middle" fill="#0f172a">0,28</text>
+<rect x="790" y="446" width="60" height="4" fill="#2563eb"/>
+<rect x="860" y="449" width="60" height="1" fill="#f59e0b"/>
+<text x="855" y="478" font-size="16" text-anchor="middle" fill="#0f172a">atajo_extremos</text>
+<text x="820" y="436" font-size="16" text-anchor="middle" fill="#0f172a">0,01</text>
+<text x="890" y="436" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="510" y="530" font-size="18" text-anchor="middle" fill="#0f172a">Barras cortas a la derecha de cada par: la suite pequeña no detecta el defecto</text>
+</svg>

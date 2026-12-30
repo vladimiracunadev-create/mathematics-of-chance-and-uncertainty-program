@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Mediana del valor final en la esfera de diez variables</title>
+<desc>Barras horizontales en escala logarítmica para cinco métodos con 2000 evaluaciones: azar 16,71; paso fijo 0,05 da 4,129 por diez a la menos tres; paso fijo 1,0 da 1,585; regla del un quinto 1,137 por diez a la menos veintitrés; población diez más cuarenta 1,105 por diez a la menos tres.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Esfera, 10 variables, 2000 evaluaciones: la mediana de 20 semillas</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#475569">Escala logarítmica; menos es mejor. El óptimo es 0.</text>
+<line x1="260" y1="100" x2="260" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="260" y1="440" x2="900" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="260.0" y1="436" x2="260.0" y2="444" stroke="#334155" stroke-width="2"/>
+<text x="260.0" y="466" font-size="15" text-anchor="middle" fill="#0f172a">10^−24</text>
+<line x1="407.7" y1="436" x2="407.7" y2="444" stroke="#334155" stroke-width="2"/>
+<text x="407.69230769230774" y="466" font-size="15" text-anchor="middle" fill="#0f172a">10^−18</text>
+<line x1="555.4" y1="436" x2="555.4" y2="444" stroke="#334155" stroke-width="2"/>
+<text x="555.3846153846155" y="466" font-size="15" text-anchor="middle" fill="#0f172a">10^−12</text>
+<line x1="703.1" y1="436" x2="703.1" y2="444" stroke="#334155" stroke-width="2"/>
+<text x="703.0769230769231" y="466" font-size="15" text-anchor="middle" fill="#0f172a">10^−6</text>
+<line x1="850.8" y1="436" x2="850.8" y2="444" stroke="#334155" stroke-width="2"/>
+<text x="850.7692307692308" y="466" font-size="15" text-anchor="middle" fill="#0f172a">10^0</text>
+<text x="248" y="145" font-size="17" text-anchor="end" fill="#0f172a">azar uniforme</text>
+<rect x="260" y="115" width="620.9" height="44" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="890.8732664589143" y="145" font-size="16" text-anchor="start" fill="#0f172a">16,71</text>
+<text x="248" y="209" font-size="17" text-anchor="end" fill="#0f172a">paso fijo 1,0</text>
+<rect x="260" y="179" width="595.7" height="44" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="865.6930280997851" y="209" font-size="16" text-anchor="start" fill="#0f172a">1,585</text>
+<text x="248" y="273" font-size="17" text-anchor="end" fill="#0f172a">paso fijo 0,05</text>
+<rect x="260" y="243" width="532.1" height="44" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="802.0823355784543" y="273" font-size="16" text-anchor="start" fill="#0f172a">4,13·10^-3</text>
+<text x="248" y="337" font-size="17" text-anchor="end" fill="#0f172a">(10+40)-ES</text>
+<rect x="260" y="307" width="518.0" height="44" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="787.9904560743662" y="337" font-size="16" text-anchor="start" fill="#0f172a">1,11·10^-3</text>
+<text x="248" y="401" font-size="17" text-anchor="end" fill="#0f172a">regla del 1/5</text>
+<rect x="260" y="371" width="26.0" height="44" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="295.98794990000584" y="401" font-size="16" text-anchor="start" fill="#0f172a">1,14·10^-23</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#0f172a">Entre el azar y la regla del 1/5 hay 24 órdenes de magnitud en la mediana.</text>
+</svg>

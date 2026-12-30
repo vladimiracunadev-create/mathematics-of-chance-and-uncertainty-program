@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El juego de descomponer un tensor, paso a paso</title>
+<desc>Cuatro cajas conectadas por flechas: el tensor pendiente, una jugada que elige un término de rango uno, la resta que actualiza el tensor y la comprobación de que llegó a cero. Un bucle devuelve a la primera caja.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Descomponer el tensor como un juego de una sola ficha por turno</text>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect x="40" y="150" width="200" height="170" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140" y="185" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Tensor pendiente</text>
+<text x="140" y="235" font-size="15" text-anchor="middle" fill="#0f172a">T, al inicio el tensor</text>
+<text x="140" y="262" font-size="15" text-anchor="middle" fill="#0f172a">de la multiplicación</text>
+<rect x="280" y="150" width="200" height="170" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="380" y="185" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Una jugada</text>
+<text x="380" y="235" font-size="15" text-anchor="middle" fill="#0f172a">elegir tres vectores</text>
+<text x="380" y="262" font-size="15" text-anchor="middle" fill="#0f172a">u, v, w: un término</text>
+<rect x="520" y="150" width="200" height="170" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="620" y="185" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Restar</text>
+<text x="620" y="235" font-size="15" text-anchor="middle" fill="#0f172a">T pasa a ser</text>
+<text x="620" y="262" font-size="15" text-anchor="middle" fill="#0f172a">T − u⊗v⊗w</text>
+<rect x="760" y="150" width="200" height="170" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="860" y="185" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. ¿Es cero?</text>
+<text x="860" y="235" font-size="15" text-anchor="middle" fill="#0f172a">si sí, el número de</text>
+<text x="860" y="262" font-size="15" text-anchor="middle" fill="#0f172a">jugadas es el rango</text>
+<text x="380" y="289" font-size="15" text-anchor="middle" fill="#0f172a"></text>
+<line x1="240" y1="235" x2="278" y2="235" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="480" y1="235" x2="518" y2="235" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="720" y1="235" x2="758" y2="235" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<path d="M860 320 L860 400 L140 400 L140 322" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="392" font-size="15" text-anchor="middle" fill="#0f172a"></text>
+<rect x="300" y="408" width="400" height="36" fill="#f8fafc"/>
+<text x="500" y="433" font-size="16" text-anchor="middle" fill="#0f172a">si no es cero, se vuelve a jugar</text>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Menos jugadas hasta llegar a cero significa menos multiplicaciones.</text>
+<text x="500" y="530" font-size="15" text-anchor="middle" fill="#475569">Idea general descrita por los autores de AlphaTensor; los detalles exactos son de su artículo.</text>
+</svg>

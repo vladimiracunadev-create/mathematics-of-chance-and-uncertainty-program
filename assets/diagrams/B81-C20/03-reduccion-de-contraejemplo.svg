@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reducción de un contraejemplo de nueve elementos a uno de cuatro</title>
+<desc>Ocho listas sucesivas que fallan la propiedad ordenada con el defecto cero primero. Se parte de nueve elementos y, quitando elementos y acercando valores a cero, se llega a la lista de cuatro elementos 0, 0, 0 y menos 1, que es mínima.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Reducir un contraejemplo hasta lo esencial</text>
+<g stroke="#334155" stroke-width="1.5">
+<rect x="60" y="56" width="560" height="44" rx="6" fill="#fecaca"/>
+<rect x="60" y="116" width="560" height="44" rx="6" fill="#fed7aa"/>
+<rect x="60" y="176" width="560" height="44" rx="6" fill="#fed7aa"/>
+<rect x="60" y="236" width="560" height="44" rx="6" fill="#fef08a"/>
+<rect x="60" y="296" width="560" height="44" rx="6" fill="#fef08a"/>
+<rect x="60" y="356" width="560" height="44" rx="6" fill="#d9f99d"/>
+<rect x="60" y="416" width="560" height="44" rx="6" fill="#d9f99d"/>
+<rect x="60" y="476" width="560" height="44" rx="6" fill="#86efac"/>
+</g>
+<g font-size="20" fill="#0f172a">
+<text x="76" y="86">[0, -91, -1, 1, -1, -26, -61, -14, -1]</text>
+<text x="76" y="146">[0, -1, 1, -1, -26, -61, -14, -1]</text>
+<text x="76" y="206">[0, 1, -1, -26, -61, -14, -1]</text>
+<text x="76" y="266">[0, -1, -26, -61, -14, -1]</text>
+<text x="76" y="326">[0, -26, -61, -14, -1]</text>
+<text x="76" y="386">[0, -61, -14, -1]</text>
+<text x="76" y="446">[0, 0, -14, -1]</text>
+<text x="76" y="506" font-weight="bold">[0, 0, 0, -1]</text>
+</g>
+<g font-size="17" fill="#0f172a">
+<text x="650" y="86">9 elementos: el fallo hallado</text>
+<text x="650" y="146">se quita un elemento</text>
+<text x="650" y="206">se quita un elemento</text>
+<text x="650" y="266">se quita un elemento</text>
+<text x="650" y="326">se quita un elemento</text>
+<text x="650" y="386">se quita un elemento</text>
+<text x="650" y="446">−61 pasa a 0</text>
+<text x="650" y="506" font-weight="bold">−14 pasa a 0: mínimo</text>
+</g>
+<text x="650" y="540" font-size="15" fill="#475569">cada paso conserva el fallo</text>
+</svg>

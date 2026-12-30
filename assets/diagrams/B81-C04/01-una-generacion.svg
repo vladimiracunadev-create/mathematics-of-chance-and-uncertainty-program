@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Una generación de un algoritmo genético con cadenas de ocho bits</title>
+<desc>Cuatro pasos en fila: se eligen dos padres por torneo, se cruzan en un punto de corte, se muta un bit y el hijo entra en la nueva población. Con cadenas de ejemplo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una generación: elegir, cruzar, mutar, reemplazar</text>
+<rect x="40" y="100" width="200" height="150" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140.0" y="141.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Elegir</text>
+<text x="140.0" y="167.0" font-size="16" text-anchor="middle" fill="#0f172a">torneo entre 3</text>
+<text x="140.0" y="193.0" font-size="16" text-anchor="middle" fill="#0f172a">al azar; gana el</text>
+<text x="140.0" y="219.0" font-size="16" text-anchor="middle" fill="#0f172a">de mayor fitness</text>
+<line x1="240" y1="175" x2="273" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="275" y="100" width="200" height="150" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="141.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Cruzar</text>
+<text x="375.0" y="167.0" font-size="16" text-anchor="middle" fill="#0f172a">se corta en un punto</text>
+<text x="375.0" y="193.0" font-size="16" text-anchor="middle" fill="#0f172a">y se pegan cabeza</text>
+<text x="375.0" y="219.0" font-size="16" text-anchor="middle" fill="#0f172a">de A y cola de B</text>
+<line x1="475" y1="175" x2="508" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="510" y="100" width="200" height="150" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="610.0" y="141.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Mutar</text>
+<text x="610.0" y="167.0" font-size="16" text-anchor="middle" fill="#0f172a">cada bit cambia</text>
+<text x="610.0" y="193.0" font-size="16" text-anchor="middle" fill="#0f172a">con probabilidad</text>
+<text x="610.0" y="219.0" font-size="16" text-anchor="middle" fill="#0f172a">pequeña (1/n)</text>
+<line x1="710" y1="175" x2="743" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="745" y="100" width="200" height="150" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="845.0" y="141.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Reemplazar</text>
+<text x="845.0" y="167.0" font-size="16" text-anchor="middle" fill="#0f172a">el hijo entra en la</text>
+<text x="845.0" y="193.0" font-size="16" text-anchor="middle" fill="#0f172a">nueva generación;</text>
+<text x="845.0" y="219.0" font-size="16" text-anchor="middle" fill="#0f172a">el mejor se conserva</text>
+<text x="500" y="295" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejemplo con cadenas de 8 bits, corte después del bit 3</text>
+<text x="210" y="345" font-size="16" text-anchor="end" fill="#0f172a">Padre A</text>
+<text x="310" y="345" font-size="22" font-family="monospace" text-anchor="middle" fill="#0f172a" letter-spacing="3">111|10000</text>
+<text x="210" y="385" font-size="16" text-anchor="end" fill="#0f172a">Padre B</text>
+<text x="310" y="385" font-size="22" font-family="monospace" text-anchor="middle" fill="#0f172a" letter-spacing="3">000|01111</text>
+<text x="210" y="435" font-size="16" text-anchor="end" fill="#0f172a">Hijo</text>
+<text x="310" y="435" font-size="22" font-family="monospace" text-anchor="middle" fill="#0f172a" letter-spacing="3">111|01111</text>
+<line x1="430" y1="435" x2="500" y2="435" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="600" y="425" font-size="16" text-anchor="middle" fill="#0f172a">mutación</text>
+<text x="600" y="448" font-size="16" text-anchor="middle" fill="#0f172a">cambia el bit 7</text>
+<line x1="690" y1="435" x2="760" y2="435" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="870" y="435" font-size="22" font-family="monospace" text-anchor="middle" fill="#0f172a" letter-spacing="3">11101101</text>
+<text x="870" y="470" font-size="16" text-anchor="middle" fill="#0f172a">individuo nuevo</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Cruce y mutación producen variedad; la selección decide qué variedad sobrevive.</text>
+</svg>

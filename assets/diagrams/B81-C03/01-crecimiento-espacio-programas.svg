@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuántas expresiones hay por tamaño, con y sin podar duplicados</title>
+<desc>Barras en escala logarítmica para los tamaños 1, 3, 5 y 7: sin podar 4, 48, 1152 y 34560 expresiones; con poda por conducta 4, 19, 85 y 433 conductas nuevas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="42" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">El espacio de programas crece casi ×30 por cada paso de tamaño</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Escala logarítmica: cada marca vale diez veces la anterior</text>
+<line x1="110" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/><line x1="110" y1="110" x2="110" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="106" y1="470.0" x2="114" y2="470.0" stroke="#334155" stroke-width="2"/>
+<text x="98" y="475.0" font-size="15" text-anchor="end" fill="#0f172a">1</text>
+<line x1="106" y1="398.0" x2="114" y2="398.0" stroke="#334155" stroke-width="2"/>
+<text x="98" y="403.0" font-size="15" text-anchor="end" fill="#0f172a">10^1</text>
+<line x1="106" y1="326.0" x2="114" y2="326.0" stroke="#334155" stroke-width="2"/>
+<text x="98" y="331.0" font-size="15" text-anchor="end" fill="#0f172a">10^2</text>
+<line x1="106" y1="254.0" x2="114" y2="254.0" stroke="#334155" stroke-width="2"/>
+<text x="98" y="259.0" font-size="15" text-anchor="end" fill="#0f172a">10^3</text>
+<line x1="106" y1="182.0" x2="114" y2="182.0" stroke="#334155" stroke-width="2"/>
+<text x="98" y="187.0" font-size="15" text-anchor="end" fill="#0f172a">10^4</text>
+<line x1="106" y1="110.0" x2="114" y2="110.0" stroke="#334155" stroke-width="2"/>
+<text x="98" y="115.0" font-size="15" text-anchor="end" fill="#0f172a">10^5</text>
+<rect x="150" y="426.6516806243867" width="70" height="43.3483193756133" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="185" y="418.6516806243867" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<rect x="230" y="426.6516806243867" width="70" height="43.3483193756133" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="265" y="418.6516806243867" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="225" y="498" font-size="16" text-anchor="middle" fill="#0f172a">tamaño 1</text>
+<rect x="345" y="348.9506309089577" width="70" height="121.04936909104231" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="380" y="340.9506309089577" font-size="15" text-anchor="middle" fill="#0f172a">48</text>
+<rect x="425" y="377.92974073139635" width="70" height="92.07025926860365" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="460" y="369.92974073139635" font-size="15" text-anchor="middle" fill="#0f172a">19</text>
+<text x="420" y="498" font-size="16" text-anchor="middle" fill="#0f172a">tamaño 3</text>
+<rect x="540" y="249.5754215057221" width="70" height="220.4245784942779" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="575" y="241.5754215057221" font-size="15" text-anchor="middle" fill="#0f172a">1.152</text>
+<rect x="620" y="331.0818373485709" width="70" height="138.9181626514291" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="655" y="323.0818373485709" font-size="15" text-anchor="middle" fill="#0f172a">85</text>
+<text x="615" y="498" font-size="16" text-anchor="middle" fill="#0f172a">tamaño 5</text>
+<rect x="735" y="143.22269116590638" width="70" height="326.7773088340936" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="770" y="135.22269116590638" font-size="15" text-anchor="middle" fill="#0f172a">34.560</text>
+<rect x="815" y="280.1728714625577" width="70" height="189.82712853744232" fill="#fcd34d" stroke="#334155" stroke-width="2"/>
+<text x="850" y="272.1728714625577" font-size="15" text-anchor="middle" fill="#0f172a">433</text>
+<text x="810" y="498" font-size="16" text-anchor="middle" fill="#0f172a">tamaño 7</text>
+<rect x="330" y="88" width="18" height="18" fill="#7dd3fc" stroke="#334155" stroke-width="2"/><text x="355" y="102" font-size="15" text-anchor="start" fill="#0f172a">sin podar</text>
+<rect x="520" y="88" width="18" height="18" fill="#fcd34d" stroke="#334155" stroke-width="2"/><text x="545" y="102" font-size="15" text-anchor="start" fill="#0f172a">conductas nuevas</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Podar por conducta ahorra más cuanto mayor es el tamaño.</text>
+</svg>

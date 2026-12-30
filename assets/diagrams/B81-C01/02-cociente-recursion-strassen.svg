@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cociente de multiplicaciones entre Strassen recursivo y el método clásico</title>
+<desc>Ocho barras, una por tamaño de matriz de 2 a 256, con el cociente 7 elevado a k entre 8 elevado a k, que baja de 0,875 a 0,3436.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Siete de cada ocho, elevado a k: la ventaja crece con el tamaño</text>
+<text x="500" y="80" font-size="16" text-anchor="middle" fill="#475569">Cociente de multiplicaciones escalares: Strassen recursivo / clásico, para n×n con n = 2^k</text>
+<line x1="90" y1="470" x2="940" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="120" x2="90" y2="470" stroke="#334155" stroke-width="2"/>
+<line x1="86" y1="470.0" x2="94" y2="470.0" stroke="#334155" stroke-width="2"/>
+<text x="78" y="475.0" font-size="16" text-anchor="end" fill="#0f172a">0</text>
+<line x1="86" y1="295.0" x2="94" y2="295.0" stroke="#334155" stroke-width="2"/>
+<text x="78" y="300.0" font-size="16" text-anchor="end" fill="#0f172a">0,5</text>
+<line x1="86" y1="120.0" x2="94" y2="120.0" stroke="#334155" stroke-width="2"/>
+<text x="78" y="125.0" font-size="16" text-anchor="end" fill="#0f172a">1,0</text>
+<rect x="120" y="163.75" width="70" height="306.25" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="155" y="155.75" font-size="16" text-anchor="middle" fill="#0f172a">0,875</text>
+<text x="155" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 2</text>
+<rect x="220" y="202.04000000000002" width="70" height="267.96" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="255" y="194.04000000000002" font-size="16" text-anchor="middle" fill="#0f172a">0,7656</text>
+<text x="255" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 4</text>
+<rect x="320" y="235.53499999999997" width="70" height="234.46500000000003" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="355" y="227.53499999999997" font-size="16" text-anchor="middle" fill="#0f172a">0,6699</text>
+<text x="355" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 8</text>
+<rect x="420" y="264.83" width="70" height="205.17000000000002" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="455" y="256.83" font-size="16" text-anchor="middle" fill="#0f172a">0,5862</text>
+<text x="455" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 16</text>
+<rect x="520" y="290.485" width="70" height="179.51500000000001" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="555" y="282.485" font-size="16" text-anchor="middle" fill="#0f172a">0,5129</text>
+<text x="555" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 32</text>
+<rect x="620" y="312.92" width="70" height="157.07999999999998" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="655" y="304.92" font-size="16" text-anchor="middle" fill="#0f172a">0,4488</text>
+<text x="655" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 64</text>
+<rect x="720" y="332.555" width="70" height="137.445" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="755" y="324.555" font-size="16" text-anchor="middle" fill="#0f172a">0,3927</text>
+<text x="755" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 128</text>
+<rect x="820" y="349.74" width="70" height="120.26" fill="#7dd3fc" stroke="#334155" stroke-width="2"/>
+<text x="855" y="341.74" font-size="16" text-anchor="middle" fill="#0f172a">0,3436</text>
+<text x="855" y="498" font-size="16" text-anchor="middle" fill="#0f172a">n = 256</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Cada nivel de recursión ahorra un octavo de los productos, y los ahorros se componen.</text>
+</svg>

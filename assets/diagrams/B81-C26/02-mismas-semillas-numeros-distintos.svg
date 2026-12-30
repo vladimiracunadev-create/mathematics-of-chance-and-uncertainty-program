@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Evaluaciones por semilla de la implementación original y de la reimplementación fiel</title>
+<desc>Barras agrupadas para las cinco primeras semillas. Cada semilla muestra el número de evaluaciones de la original y de la reimplementación fiel. Los números por semilla no coinciden, a veces de forma muy distinta, aunque las dos implementaciones son el mismo algoritmo y sus medias son parecidas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Semilla a semilla no coinciden; la distribución sí</text>
+<line x1="80" y1="440" x2="640" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="440" x2="80" y2="110" stroke="#334155" stroke-width="2"/>
+<rect x="100" y="367" width="38" height="73" fill="#2563eb"/>
+<rect x="142" y="359" width="38" height="81" fill="#16a34a"/>
+<text x="119" y="360" font-size="14" text-anchor="middle" fill="#0f172a">306</text>
+<text x="161" y="352" font-size="14" text-anchor="middle" fill="#0f172a">339</text>
+<text x="140" y="468" font-size="16" text-anchor="middle" fill="#0f172a">semilla 0</text>
+<rect x="215" y="310" width="38" height="130" fill="#2563eb"/>
+<rect x="257" y="384" width="38" height="56" fill="#16a34a"/>
+<text x="234" y="303" font-size="14" text-anchor="middle" fill="#0f172a">542</text>
+<text x="276" y="377" font-size="14" text-anchor="middle" fill="#0f172a">232</text>
+<text x="255" y="468" font-size="16" text-anchor="middle" fill="#0f172a">semilla 1</text>
+<rect x="330" y="283" width="38" height="157" fill="#2563eb"/>
+<rect x="372" y="283" width="38" height="157" fill="#16a34a"/>
+<text x="349" y="276" font-size="14" text-anchor="middle" fill="#0f172a">656</text>
+<text x="391" y="276" font-size="14" text-anchor="middle" fill="#0f172a">654</text>
+<text x="370" y="468" font-size="16" text-anchor="middle" fill="#0f172a">semilla 2</text>
+<rect x="445" y="143" width="38" height="297" fill="#2563eb"/>
+<rect x="487" y="303" width="38" height="137" fill="#16a34a"/>
+<text x="464" y="136" font-size="14" text-anchor="middle" fill="#0f172a">1239</text>
+<text x="506" y="296" font-size="14" text-anchor="middle" fill="#0f172a">571</text>
+<text x="485" y="468" font-size="16" text-anchor="middle" fill="#0f172a">semilla 3</text>
+<rect x="560" y="248" width="38" height="192" fill="#2563eb"/>
+<rect x="602" y="140" width="38" height="300" fill="#16a34a"/>
+<text x="579" y="241" font-size="14" text-anchor="middle" fill="#0f172a">800</text>
+<text x="621" y="133" font-size="14" text-anchor="middle" fill="#0f172a">1253</text>
+<text x="600" y="468" font-size="16" text-anchor="middle" fill="#0f172a">semilla 4</text>
+<rect x="100" y="500" width="18" height="18" fill="#2563eb"/>
+<text x="126" y="515" font-size="16" fill="#0f172a">Original</text>
+<rect x="240" y="500" width="18" height="18" fill="#16a34a"/>
+<text x="266" y="515" font-size="16" fill="#0f172a">Reimplementación fiel</text>
+<rect x="680" y="110" width="290" height="330" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="825" y="146" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué sí se reproduce</text>
+<text x="825" y="184" font-size="16" text-anchor="middle" fill="#334155">Con la misma semilla y</text>
+<text x="825" y="208" font-size="16" text-anchor="middle" fill="#334155">el mismo código: 755 y 755</text>
+<text x="825" y="250" font-size="16" text-anchor="middle" fill="#334155">Con otro código fiel: la</text>
+<text x="825" y="274" font-size="16" text-anchor="middle" fill="#334155">media, 853,7 frente a 896,1,</text>
+<text x="825" y="298" font-size="16" text-anchor="middle" fill="#334155">y no cada semilla</text>
+<text x="825" y="340" font-size="16" text-anchor="middle" fill="#334155">Diferencia de medias 42,4</text>
+<text x="825" y="364" font-size="16" text-anchor="middle" fill="#334155">con intervalo de -53,8 a</text>
+<text x="825" y="388" font-size="16" text-anchor="middle" fill="#334155">138,7: compatible con cero</text>
+</svg>

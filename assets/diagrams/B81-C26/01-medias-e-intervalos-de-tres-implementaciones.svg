@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Evaluaciones medias de tres implementaciones con su intervalo, en escala logarítmica</title>
+<desc>Tres filas con la media de evaluaciones y su intervalo aproximado del 95 por ciento sobre un eje logarítmico. La implementación original y la reimplementación fiel coinciden dentro de la banda de tolerancia de más o menos 25 por ciento de la media original. La reimplementación con aceptación estricta queda cerca de 40.000 evaluaciones, fuera de la banda y casi en el tope.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un detalle de una línea cambia el algoritmo, no solo los números</text>
+<rect x="315" y="90" width="59" height="320" fill="#dcfce7" stroke="#15803d" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="345" y="82" font-size="16" text-anchor="middle" fill="#14532d">Tolerancia ±25 %</text>
+<line x1="100" y1="430" x2="900" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="424" x2="100" y2="436" stroke="#334155" stroke-width="2"/>
+<line x1="367" y1="424" x2="367" y2="436" stroke="#334155" stroke-width="2"/>
+<line x1="633" y1="424" x2="633" y2="436" stroke="#334155" stroke-width="2"/>
+<line x1="900" y1="424" x2="900" y2="436" stroke="#334155" stroke-width="2"/>
+<text x="100" y="456" font-size="16" text-anchor="middle" fill="#475569">100</text>
+<text x="367" y="456" font-size="16" text-anchor="middle" fill="#475569">1.000</text>
+<text x="633" y="456" font-size="16" text-anchor="middle" fill="#475569">10.000</text>
+<text x="900" y="456" font-size="16" text-anchor="middle" fill="#475569">100.000</text>
+<text x="500" y="492" font-size="18" text-anchor="middle" fill="#0f172a">Evaluaciones hasta la meta, media de las semillas (escala logarítmica)</text>
+<line x1="339" y1="150" x2="357" y2="150" stroke="#1e3a8a" stroke-width="4"/>
+<circle cx="348" cy="150" r="9" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<text x="420" y="144" font-size="16" fill="#0f172a">Original: 853,7 (200 semillas)</text>
+<line x1="345" y1="250" x2="362" y2="250" stroke="#15803d" stroke-width="4"/>
+<circle cx="354" cy="250" r="9" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<text x="420" y="244" font-size="16" fill="#0f172a">Reimplementación fiel: 896,1 (200 semillas)</text>
+<text x="420" y="270" font-size="16" fill="#334155">Reproduce según el criterio previo</text>
+<line x1="764" y1="350" x2="811" y2="350" stroke="#7f1d1d" stroke-width="4"/>
+<circle cx="790" cy="350" r="9" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="740" y="326" font-size="16" text-anchor="middle" fill="#0f172a">Aceptación estricta: 39.488 (20 semillas)</text>
+<text x="740" y="384" font-size="16" text-anchor="middle" fill="#334155">Solo 6 de 20 llegan a la meta antes del tope</text>
+</svg>

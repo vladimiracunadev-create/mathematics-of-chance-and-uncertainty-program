@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un paisaje con valle y la tasa que más favorece el salto</title>
+<desc>Izquierda: valor de la función Jump con 30 bits y k igual a 2 según el número de unos: sube de cero a veintiocho, cae a uno con veintinueve unos y vale treinta con treinta unos. Derecha: probabilidad por paso de saltar el valle según la tasa; la máxima, 0,000644, ocurre con 2 sobre n.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Paisaje con valle: el salto pide cambiar dos bits a la vez</text>
+<text x="270" y="95" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Valor según el número de unos (n = 30, k = 2)</text>
+<line x1="70" y1="420" x2="470" y2="420" stroke="#334155" stroke-width="2"/><line x1="70" y1="140" x2="70" y2="420" stroke="#334155" stroke-width="2"/>
+<polyline points="70.0,420.0 82.7,410.7 95.3,401.3 108.0,392.0 120.7,382.7 133.3,373.3 146.0,364.0 158.7,354.7 171.3,345.3 184.0,336.0 196.7,326.7 209.3,317.3 222.0,308.0 234.7,298.7 247.3,289.3 260.0,280.0 272.7,270.7 285.3,261.3 298.0,252.0 310.7,242.7 323.3,233.3 336.0,224.0 348.7,214.7 361.3,205.3 374.0,196.0 386.7,186.7 399.3,177.3 412.0,168.0 424.7,158.7 437.3,410.7 450.0,140.0" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="424.7" cy="158.7" r="7" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<circle cx="437.3" cy="410.7" r="7" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<circle cx="450.0" cy="140.0" r="7" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="421.3333333333333" y="396.6666666666667" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">valle</text>
+<text x="434.0" y="128.0" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">óptimo</text>
+<text x="84" y="175" font-size="15" text-anchor="start" fill="#0f172a">Con 28 unos hay un máximo local:</text>
+<text x="84" y="198" font-size="15" text-anchor="start" fill="#0f172a">para mejorar hay que pasar a 30.</text>
+<text x="70.0" y="446" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="196.66666666666666" y="446" font-size="15" text-anchor="middle" fill="#0f172a">10</text>
+<text x="323.3333333333333" y="446" font-size="15" text-anchor="middle" fill="#0f172a">20</text>
+<text x="450.0" y="446" font-size="15" text-anchor="middle" fill="#0f172a">30</text>
+<text x="270" y="472" font-size="15" text-anchor="middle" fill="#475569">número de unos</text>
+<text x="760" y="95" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad de saltar el valle por paso</text>
+<line x1="560" y1="420" x2="960" y2="420" stroke="#334155" stroke-width="2"/>
+<rect x="575" y="350.4" width="62" height="69.60000000000001" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="606" y="342.4" font-size="14" text-anchor="middle" fill="#0f172a">0,174</text>
+<text x="606" y="446" font-size="15" text-anchor="middle" fill="#0f172a">0,5/n</text>
+<rect x="653" y="248.0" width="62" height="172.0" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="684" y="240.0" font-size="14" text-anchor="middle" fill="#0f172a">0,430</text>
+<text x="684" y="446" font-size="15" text-anchor="middle" fill="#0f172a">1/n</text>
+<rect x="731" y="162.39999999999998" width="62" height="257.6" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="762" y="154.39999999999998" font-size="14" text-anchor="middle" fill="#0f172a">0,644</text>
+<text x="762" y="446" font-size="15" text-anchor="middle" fill="#0f172a">2/n</text>
+<rect x="809" y="210.79999999999998" width="62" height="209.20000000000002" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="840" y="202.79999999999998" font-size="14" text-anchor="middle" fill="#0f172a">0,523</text>
+<text x="840" y="446" font-size="15" text-anchor="middle" fill="#0f172a">3/n</text>
+<rect x="887" y="352.4" width="62" height="67.6" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="918" y="344.4" font-size="14" text-anchor="middle" fill="#0f172a">0,169</text>
+<text x="918" y="446" font-size="15" text-anchor="middle" fill="#0f172a">5/n</text>
+<text x="760" y="472" font-size="15" text-anchor="middle" fill="#475569">valores multiplicados por mil</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#0f172a">La tasa de 1/n, buena en OneMax, no es la mejor cuando hay que cambiar dos bits juntos.</text>
+</svg>

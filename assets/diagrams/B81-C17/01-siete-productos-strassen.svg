@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los siete productos de Strassen y cómo se combinan en la matriz resultado</title>
+<desc>A la izquierda, siete cajas con los productos M1 a M7, cada uno con una combinación lineal de entradas de A multiplicada por una combinación lineal de entradas de B. A la derecha, cuatro cajas con las entradas c11, c12, c21 y c22 del resultado como sumas y restas de esos productos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="250" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Siete productos (el ingenuo usa ocho)</text>
+<text x="760" y="40" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado = sumas de productos</text>
+<g stroke="#334155" stroke-width="1.5" fill="#bae6fd">
+<rect x="30" y="64" width="440" height="58" rx="6"/>
+<rect x="30" y="134" width="440" height="58" rx="6"/>
+<rect x="30" y="204" width="440" height="58" rx="6"/>
+<rect x="30" y="274" width="440" height="58" rx="6"/>
+<rect x="30" y="344" width="440" height="58" rx="6"/>
+<rect x="30" y="414" width="440" height="58" rx="6"/>
+<rect x="30" y="484" width="440" height="58" rx="6"/>
+</g>
+<g font-size="20" fill="#0f172a">
+<text x="46" y="101">M1 = (a11 + a22)(b11 + b22)</text>
+<text x="46" y="171">M2 = (a21 + a22) b11</text>
+<text x="46" y="241">M3 = a11 (b12 − b22)</text>
+<text x="46" y="311">M4 = a22 (b21 − b11)</text>
+<text x="46" y="381">M5 = (a11 + a12) b22</text>
+<text x="46" y="451">M6 = (a21 − a11)(b11 + b12)</text>
+<text x="46" y="521">M7 = (a12 − a22)(b21 + b22)</text>
+</g>
+<g stroke="#334155" stroke-width="1.5" fill="#fde68a">
+<rect x="540" y="80" width="440" height="80" rx="6"/>
+<rect x="540" y="190" width="440" height="80" rx="6"/>
+<rect x="540" y="300" width="440" height="80" rx="6"/>
+<rect x="540" y="410" width="440" height="80" rx="6"/>
+</g>
+<g font-size="20" fill="#0f172a">
+<text x="560" y="128">c11 = M1 + M4 − M5 + M7</text>
+<text x="560" y="238">c12 = M3 + M5</text>
+<text x="560" y="348">c21 = M2 + M4</text>
+<text x="560" y="458">c22 = M1 − M2 + M3 + M6</text>
+</g>
+<text x="760" y="520" font-size="16" text-anchor="middle" fill="#475569">Cada fila de W en el laboratorio es una de estas sumas.</text>
+<line x1="472" y1="300" x2="538" y2="300" stroke="#334155" stroke-width="3"/>
+<polygon points="538,292 552,300 538,308" fill="#334155"/>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Piezas de un algoritmo evolutivo y sus perillas</title>
+<desc>Cinco cajas en ciclo: población, elección de padres, variación, reemplazo y parada. Debajo de cada una, las perillas que el diseñador puede ajustar: tamaño de población, tamaño de torneo, tasa de mutación y cruce, número de hijos y criterio de supervivencia, y tope de evaluaciones u objetivo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco piezas, cada una con sus perillas</text>
+<rect x="30" y="80" width="170" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="115" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Población</text>
+<text x="115" y="146" font-size="16" text-anchor="middle" fill="#0f172a">candidatos</text>
+<rect x="215" y="80" width="170" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="300" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Padres</text>
+<text x="300" y="146" font-size="16" text-anchor="middle" fill="#0f172a">elección</text>
+<rect x="400" y="80" width="170" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="485" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Variación</text>
+<text x="485" y="146" font-size="16" text-anchor="middle" fill="#0f172a">mutar y cruzar</text>
+<rect x="585" y="80" width="170" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="670" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Reemplazo</text>
+<text x="670" y="146" font-size="16" text-anchor="middle" fill="#0f172a">quién sobrevive</text>
+<rect x="770" y="80" width="200" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="870" y="118" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Parada</text>
+<text x="870" y="146" font-size="16" text-anchor="middle" fill="#0f172a">óptimo o tope</text>
+<line x1="200" y1="125" x2="213" y2="125" stroke="#334155" stroke-width="3"/>
+<line x1="385" y1="125" x2="398" y2="125" stroke="#334155" stroke-width="3"/>
+<line x1="570" y1="125" x2="583" y2="125" stroke="#334155" stroke-width="3"/>
+<line x1="755" y1="125" x2="768" y2="125" stroke="#334155" stroke-width="3"/>
+<text x="115" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Perilla: tamaño</text>
+<text x="115" y="240" font-size="16" text-anchor="middle" fill="#0f172a">1, 20, 100</text>
+<text x="300" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Perilla: presión</text>
+<text x="300" y="240" font-size="16" text-anchor="middle" fill="#0f172a">torneo de 2</text>
+<text x="485" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Perillas: tasa 1/n</text>
+<text x="485" y="240" font-size="16" text-anchor="middle" fill="#0f172a">o 3/n; cruce o no</text>
+<text x="670" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Perilla: hijos por</text>
+<text x="670" y="240" font-size="16" text-anchor="middle" fill="#0f172a">generación y elitismo</text>
+<text x="870" y="215" font-size="16" text-anchor="middle" fill="#0f172a">Perilla: tope de</text>
+<text x="870" y="240" font-size="16" text-anchor="middle" fill="#0f172a">5000 evaluaciones</text>
+<path d="M 670 170 L 670 300 L 115 300 L 115 172" fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="8 6"/>
+<polygon points="107,178 115,166 123,178" fill="#64748b"/>
+<text x="392" y="326" font-size="16" text-anchor="middle" fill="#475569">siguiente generación</text>
+<rect x="60" y="370" width="880" height="150" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="500" y="406" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ajustar las perillas es en sí mismo una búsqueda costosa</text>
+<text x="500" y="440" font-size="17" text-anchor="middle" fill="#0f172a">La mejor configuración para un problema puede ser mala para otro.</text>
+<text x="500" y="470" font-size="17" text-anchor="middle" fill="#0f172a">En el laboratorio, la ganadora en contar unos es la peor configuración en la trampa.</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">No existe una configuración universalmente mejor.</text>
+</svg>

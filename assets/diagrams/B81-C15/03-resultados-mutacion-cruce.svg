@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Generaciones hasta el óptimo con mutación sola, cruce solo y ambos</title>
+<desc>Tres barras horizontales con la generación media en que aparece el óptimo del banco de pruebas de dos bloques, en 30 semillas. Solo mutación: 16,7 generaciones y 30 de 30 éxitos. Solo cruce: 347,3 generaciones y 4 de 30 éxitos. Mutación y cruce juntos: 10,6 generaciones y 30 de 30 éxitos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Generación media hasta el óptimo (30 semillas, tope 400)</text>
+<text x="230" y="160" font-size="18" text-anchor="end" fill="#0f172a">solo mutación</text>
+<rect x="250" y="130" width="35" height="44" fill="#38bdf8" stroke="#334155"/>
+<text x="300" y="158" font-size="18" fill="#0f172a">16,7 · éxitos 30/30</text>
+<text x="230" y="290" font-size="18" text-anchor="end" fill="#0f172a">solo cruce</text>
+<rect x="250" y="260" width="650" height="44" fill="#f59e0b" stroke="#334155"/>
+<text x="262" y="288" font-size="18" fill="#0f172a">347,3 · éxitos 4/30</text>
+<text x="230" y="420" font-size="18" text-anchor="end" fill="#0f172a">ambos</text>
+<rect x="250" y="390" width="22" height="44" fill="#22c55e" stroke="#334155"/>
+<text x="288" y="418" font-size="18" fill="#0f172a">10,6 · éxitos 30/30</text>
+<line x1="250" y1="110" x2="250" y2="460" stroke="#334155" stroke-width="2"/>
+<line x1="900" y1="110" x2="900" y2="460" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="900" y="100" font-size="16" text-anchor="middle" fill="#dc2626">tope 400</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#475569">Población de 20 genomas de 20 bits; las barras se dibujan a escala (650 px = 400 generaciones).</text>
+</svg>

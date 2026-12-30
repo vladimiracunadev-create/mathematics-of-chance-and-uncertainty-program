@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Costo medio frente a corrección de cinco candidatos de ordenación</title>
+<desc>Diagrama de dispersión. El eje horizontal es la fracción de casos correctos en la suite exhaustiva y el eje vertical es el número medio de comparaciones. Los candidatos correctos están arriba a la derecha y los rápidos pero defectuosos abajo a la izquierda.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo más barato casi nunca es correcto</text>
+<line x1="100" y1="480" x2="900" y2="480" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="480" x2="100" y2="80" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="310" x2="900" y2="310" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="500" y1="480" x2="500" y2="80" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<text x="100" y="505" font-size="16" text-anchor="middle" fill="#475569">0</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">0,5</text>
+<text x="900" y="505" font-size="16" text-anchor="middle" fill="#475569">1</text>
+<text x="500" y="535" font-size="18" text-anchor="middle" fill="#0f172a">Fracción de casos correctos (873 permutaciones)</text>
+<text x="88" y="486" font-size="16" text-anchor="end" fill="#475569">0</text>
+<text x="88" y="316" font-size="16" text-anchor="end" fill="#475569">5</text>
+<text x="88" y="140" font-size="16" text-anchor="end" fill="#475569">10</text>
+<text x="40" y="280" font-size="18" text-anchor="middle" fill="#0f172a" transform="rotate(-90 40 280)">Comparaciones por caso</text>
+<circle cx="900" cy="123" r="12" fill="#2563eb" stroke="#1e3a8a" stroke-width="2"/>
+<text x="880" y="108" font-size="16" text-anchor="end" fill="#0f172a">insercion (10,33)</text>
+<circle cx="900" cy="161" r="12" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+<text x="880" y="196" font-size="16" text-anchor="end" fill="#0f172a">mezcla (9,24)</text>
+<circle cx="323" cy="150" r="12" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+<text x="345" y="140" font-size="16" fill="#0f172a">dos_pasadas (9,54)</text>
+<circle cx="158" cy="315" r="12" fill="#f59e0b" stroke="#92400e" stroke-width="2"/>
+<text x="180" y="305" font-size="16" fill="#0f172a">una_pasada (4,77)</text>
+<circle cx="110" cy="446" r="12" fill="#dc2626" stroke="#7f1d1d" stroke-width="2"/>
+<text x="132" y="440" font-size="16" fill="#0f172a">atajo_extremos (1,00)</text>
+<rect x="560" y="330" width="320" height="110" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="720" y="360" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Región vacía</text>
+<text x="720" y="388" font-size="16" text-anchor="middle" fill="#334155">Ningún candidato es a la vez</text>
+<text x="720" y="412" font-size="16" text-anchor="middle" fill="#334155">barato y correcto en este</text>
+<text x="720" y="436" font-size="16" text-anchor="middle" fill="#334155">conjunto pequeño</text>
+</svg>

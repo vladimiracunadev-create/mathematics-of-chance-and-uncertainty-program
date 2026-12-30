@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Escalera de la evidencia: qué permite afirmar cada nivel</title>
+<desc>Cuatro peldaños de abajo arriba: ejemplos aislados, pruebas aleatorias sin fallos con cota de 3 sobre n para la tasa de fallo, comprobación exhaustiva hasta un tamaño y demostración. Cada peldaño indica lo que permite afirmar y lo que no.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro peldaños, cuatro afirmaciones distintas</text>
+<rect x="40" y="410" width="920" height="100" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+<text x="60" y="442" font-size="18" fill="#0f172a" font-weight="bold">1. Ejemplos que funcionan</text>
+<text x="60" y="470" font-size="16" fill="#334155">Permite: sospechar una regularidad. No permite: afirmar nada sobre los casos no vistos.</text>
+<text x="60" y="494" font-size="16" fill="#334155">Ejemplo: regiones del círculo, 1, 2, 4, 8, 16, y luego 31.</text>
+<rect x="100" y="300" width="800" height="100" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="120" y="332" font-size="18" fill="#0f172a" font-weight="bold">2. Pruebas aleatorias sin fallos</text>
+<text x="120" y="360" font-size="16" fill="#334155">Permite: cota de unos 3 sobre n para la tasa de fallo, en la distribución muestreada.</text>
+<text x="120" y="384" font-size="16" fill="#334155">No permite: hablar de entradas que esa distribución casi nunca produce.</text>
+<rect x="160" y="190" width="680" height="100" rx="8" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<text x="180" y="222" font-size="18" fill="#0f172a" font-weight="bold">3. Comprobación exhaustiva hasta un tamaño</text>
+<text x="180" y="250" font-size="16" fill="#334155">Permite: verdad completa para todos los casos hasta ese tamaño.</text>
+<text x="180" y="274" font-size="16" fill="#334155">No permite: extrapolar; la búsqueda binaria falló en 2^30+1.</text>
+<rect x="220" y="80" width="560" height="100" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<text x="240" y="112" font-size="18" fill="#0f172a" font-weight="bold">4. Demostración</text>
+<text x="240" y="140" font-size="16" fill="#334155">Permite: afirmar para todos los casos, bajo los supuestos declarados.</text>
+<text x="240" y="164" font-size="16" fill="#334155">Requiere: un argumento general, revisable por otras personas.</text>
+</svg>

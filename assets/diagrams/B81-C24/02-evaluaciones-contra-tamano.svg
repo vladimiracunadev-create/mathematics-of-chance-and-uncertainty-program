@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Evaluaciones de la búsqueda (1+1) frente al tamaño del problema</title>
+<desc>Barras agrupadas para tamaños 16, 32, 64 y 128 de un problema de contar unos. La barra azul es la media observada de evaluaciones de la búsqueda local en 30 corridas y la barra gris es la referencia e por n por logaritmo natural de n. A la derecha, cuántas evaluaciones esperaría el muestreo al azar puro.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La búsqueda guiada crece como n por logaritmo de n</text>
+<line x1="70" y1="450" x2="580" y2="450" stroke="#334155" stroke-width="2"/>
+<line x1="70" y1="450" x2="70" y2="130" stroke="#334155" stroke-width="2"/>
+<text x="62" y="456" font-size="14" text-anchor="end" fill="#475569">0</text>
+<text x="62" y="368" font-size="14" text-anchor="end" fill="#475569">500</text>
+<text x="62" y="280" font-size="14" text-anchor="end" fill="#475569">1000</text>
+<text x="62" y="191" font-size="14" text-anchor="end" fill="#475569">1500</text>
+<line x1="70" y1="185" x2="580" y2="185" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="70" y1="274" x2="580" y2="274" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<line x1="70" y1="362" x2="580" y2="362" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<rect x="90" y="436" width="40" height="14" fill="#2563eb"/>
+<rect x="136" y="429" width="40" height="21" fill="#94a3b8"/>
+<rect x="210" y="414" width="40" height="36" fill="#2563eb"/>
+<rect x="256" y="397" width="40" height="53" fill="#94a3b8"/>
+<rect x="330" y="342" width="40" height="108" fill="#2563eb"/>
+<rect x="376" y="322" width="40" height="128" fill="#94a3b8"/>
+<rect x="450" y="191" width="40" height="259" fill="#2563eb"/>
+<rect x="496" y="152" width="40" height="298" fill="#94a3b8"/>
+<text x="110" y="428" font-size="14" text-anchor="middle" fill="#0f172a">82</text>
+<text x="230" y="406" font-size="14" text-anchor="middle" fill="#0f172a">205</text>
+<text x="350" y="334" font-size="14" text-anchor="middle" fill="#0f172a">611</text>
+<text x="470" y="183" font-size="14" text-anchor="middle" fill="#0f172a">1465</text>
+<text x="516" y="144" font-size="14" text-anchor="middle" fill="#0f172a">1688</text>
+<text x="133" y="478" font-size="16" text-anchor="middle" fill="#0f172a">n = 16</text>
+<text x="253" y="478" font-size="16" text-anchor="middle" fill="#0f172a">n = 32</text>
+<text x="373" y="478" font-size="16" text-anchor="middle" fill="#0f172a">n = 64</text>
+<text x="493" y="478" font-size="16" text-anchor="middle" fill="#0f172a">n = 128</text>
+<rect x="90" y="500" width="18" height="18" fill="#2563eb"/>
+<text x="116" y="515" font-size="16" fill="#0f172a">Media observada (30 corridas)</text>
+<rect x="340" y="500" width="18" height="18" fill="#94a3b8"/>
+<text x="366" y="515" font-size="16" fill="#0f172a">Referencia e·n·ln n</text>
+<rect x="620" y="120" width="340" height="330" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<text x="790" y="155" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Muestreo al azar puro</text>
+<text x="790" y="180" font-size="16" text-anchor="middle" fill="#334155">evaluaciones esperadas, 2^n</text>
+<text x="790" y="226" font-size="16" text-anchor="middle" fill="#0f172a">n = 16: 65.536</text>
+<text x="790" y="262" font-size="16" text-anchor="middle" fill="#0f172a">n = 32: unos 4,3 · 10^9</text>
+<text x="790" y="298" font-size="16" text-anchor="middle" fill="#0f172a">n = 64: unos 1,8 · 10^19</text>
+<text x="790" y="334" font-size="16" text-anchor="middle" fill="#0f172a">n = 128: unos 3,4 · 10^38</text>
+<text x="790" y="388" font-size="16" text-anchor="middle" fill="#334155">La búsqueda guiada usa una</text>
+<text x="790" y="412" font-size="16" text-anchor="middle" fill="#334155">fracción ínfima, porque el</text>
+<text x="790" y="436" font-size="16" text-anchor="middle" fill="#334155">problema tiene estructura</text>
+</svg>

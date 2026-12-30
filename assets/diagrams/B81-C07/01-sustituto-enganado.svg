@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un fitness sustituto que se puede engañar</title>
+<desc>Tres cajas conectadas: el fitness sustituto cuenta pares contiguos en orden; la escalada alcanza el máximo de cinco en 199 de 200 ejecuciones; pero las salidas constantes resuelven en promedio solo 0,00022 de las entradas. Abajo, un ejemplo con la salida 000000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Maximizar el sustituto no es resolver la tarea</text>
+<rect x="40" y="100" width="280" height="150" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180.0" y="141.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Fitness sustituto</text>
+<text x="180.0" y="167.0" font-size="16" text-anchor="middle" fill="#0f172a">pares contiguos en orden</text>
+<text x="180.0" y="193.0" font-size="16" text-anchor="middle" fill="#0f172a">de la salida (de 0 a 5)</text>
+<text x="180.0" y="219.0" font-size="16" text-anchor="middle" fill="#0f172a">no mira la entrada</text>
+<rect x="360" y="100" width="280" height="150" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500.0" y="141.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">La escalada lo maximiza</text>
+<text x="500.0" y="167.0" font-size="16" text-anchor="middle" fill="#0f172a">199 de 200 ejecuciones</text>
+<text x="500.0" y="193.0" font-size="16" text-anchor="middle" fill="#0f172a">llegan a 5 de 5</text>
+<text x="500.0" y="219.0" font-size="16" text-anchor="middle" fill="#0f172a">en 300 pasos</text>
+<rect x="680" y="100" width="280" height="150" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="141.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que se quería</text>
+<text x="820.0" y="167.0" font-size="16" text-anchor="middle" fill="#0f172a">acierto real medio</text>
+<text x="820.0" y="193.0" font-size="16" text-anchor="middle" fill="#0f172a">0,00022 de las entradas</text>
+<text x="820.0" y="219.0" font-size="16" text-anchor="middle" fill="#0f172a">(máximo posible 0,00072)</text>
+<line x1="320" y1="175" x2="358" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="640" y1="175" x2="678" y2="175" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="500" y="300" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ejemplo: entrada 3 1 4 1 5 9</text>
+<text x="250" y="350" font-size="16" text-anchor="end" fill="#0f172a">salida del programa</text>
+<text x="380" y="350" font-size="22" font-family="monospace" text-anchor="middle" fill="#0f172a" letter-spacing="3">0 0 0 0 0 0</text>
+<text x="540" y="350" font-size="16" text-anchor="start" fill="#0f172a">sustituto: 5 de 5</text>
+<text x="250" y="395" font-size="16" text-anchor="end" fill="#0f172a">respuesta correcta</text>
+<text x="380" y="395" font-size="22" font-family="monospace" text-anchor="middle" fill="#0f172a" letter-spacing="3">1 1 3 4 5 9</text>
+<text x="540" y="395" font-size="16" text-anchor="start" fill="#0f172a">sustituto: 5 de 5</text>
+<text x="500" y="450" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Las dos salidas obtienen el máximo del sustituto; solo una resuelve la tarea.</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#0f172a">De 1.000.000 de listas posibles, 5.005 (0,5 %) maximizan el sustituto.</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Una salida constante resuelve como mucho 720 entradas de 1.000.000.</text>
+</svg>

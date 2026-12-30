@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El bucle evolutivo de un agente que mejora programas</title>
+<desc>Cuatro cajas en círculo: banco de programas, selección de padres, proponente que escribe una variante y evaluador automático que la puntúa; el resultado vuelve al banco.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Bucle de un sistema evolutivo de programas</text>
+<rect x="60" y="130" width="240" height="130" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180.0" y="174.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Banco</text>
+<text x="180.0" y="200.0" font-size="16" text-anchor="middle" fill="#0f172a">guarda programas</text>
+<text x="180.0" y="226.0" font-size="16" text-anchor="middle" fill="#0f172a">y sus puntajes</text>
+<rect x="380" y="130" width="240" height="130" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500.0" y="174.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Selección</text>
+<text x="500.0" y="200.0" font-size="16" text-anchor="middle" fill="#0f172a">elige uno o varios</text>
+<text x="500.0" y="226.0" font-size="16" text-anchor="middle" fill="#0f172a">programas buenos</text>
+<rect x="700" y="130" width="240" height="130" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="174.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Proponente</text>
+<text x="820.0" y="200.0" font-size="16" text-anchor="middle" fill="#0f172a">propone una variante</text>
+<text x="820.0" y="226.0" font-size="16" text-anchor="middle" fill="#0f172a">(modelo o azar)</text>
+<rect x="700" y="340" width="240" height="130" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820.0" y="384.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Evaluador</text>
+<text x="820.0" y="410.0" font-size="16" text-anchor="middle" fill="#0f172a">ejecuta y puntúa</text>
+<text x="820.0" y="436.0" font-size="16" text-anchor="middle" fill="#0f172a">con límite de tiempo</text>
+<line x1="300" y1="195" x2="378" y2="195" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="620" y1="195" x2="698" y2="195" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<line x1="820" y1="262" x2="820" y2="338" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<path d="M700 405 L180 405 L180 264" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<text x="440" y="395" font-size="16" text-anchor="middle" fill="#0f172a">si el puntaje es válido, entra al banco</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">El evaluador es automático y exacto: sin él, el bucle no distingue lo bueno de lo que solo suena bien.</text>
+</svg>

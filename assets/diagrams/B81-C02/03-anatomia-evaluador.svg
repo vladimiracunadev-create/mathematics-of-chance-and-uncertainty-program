@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué hace un evaluador automático y qué le falta</title>
+<desc>Cuatro cajas en fila: ejecutar el programa candidato con límite de tiempo, comprobar que el resultado es válido, medir el costo en listas de entrenamiento y medir otra vez en listas de prueba nuevas. Debajo, tres avisos sobre trampas posibles.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<defs><marker id="f" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="500" y="45" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un evaluador es la ley del sistema: lo que no mide, no existe</text>
+<rect x="40" y="120" width="200" height="130" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="140.0" y="164.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Ejecutar</text>
+<text x="140.0" y="190.0" font-size="16" text-anchor="middle" fill="#0f172a">con límite de tiempo</text>
+<text x="140.0" y="216.0" font-size="16" text-anchor="middle" fill="#0f172a">y de memoria</text>
+<line x1="240" y1="185" x2="273" y2="185" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="275" y="120" width="200" height="130" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="375.0" y="164.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Validar</text>
+<text x="375.0" y="190.0" font-size="16" text-anchor="middle" fill="#0f172a">¿resultado legal?</text>
+<text x="375.0" y="216.0" font-size="16" text-anchor="middle" fill="#0f172a">¿cabe cada objeto?</text>
+<line x1="475" y1="185" x2="508" y2="185" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="510" y="120" width="200" height="130" fill="#fbcfe8" stroke="#334155" stroke-width="2"/>
+<text x="610.0" y="164.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Medir</text>
+<text x="610.0" y="190.0" font-size="16" text-anchor="middle" fill="#0f172a">contenedores usados</text>
+<text x="610.0" y="216.0" font-size="16" text-anchor="middle" fill="#0f172a">en listas de entreno</text>
+<line x1="710" y1="185" x2="743" y2="185" stroke="#334155" stroke-width="3" marker-end="url(#f)"/>
+<rect x="745" y="120" width="200" height="130" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="845.0" y="164.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Contrastar</text>
+<text x="845.0" y="190.0" font-size="16" text-anchor="middle" fill="#0f172a">mismo programa en</text>
+<text x="845.0" y="216.0" font-size="16" text-anchor="middle" fill="#0f172a">listas nunca vistas</text>
+<rect x="40" y="310" width="290" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="185.0" y="350.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Aviso 1</text>
+<text x="185.0" y="375.0" font-size="15" text-anchor="middle" fill="#0f172a">El programa puede</text>
+<text x="185.0" y="400.0" font-size="15" text-anchor="middle" fill="#0f172a">intentar saltarse la</text>
+<text x="185.0" y="425.0" font-size="15" text-anchor="middle" fill="#0f172a">validación o agotar</text>
+<text x="185.0" y="450.0" font-size="15" text-anchor="middle" fill="#0f172a">el tiempo</text>
+<rect x="355" y="310" width="290" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="500.0" y="350.0" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Aviso 2</text>
+<text x="500.0" y="375.0" font-size="15" text-anchor="middle" fill="#0f172a">Si solo se mide en</text>
+<text x="500.0" y="400.0" font-size="15" text-anchor="middle" fill="#0f172a">entreno, se premia</text>
+<text x="500.0" y="425.0" font-size="15" text-anchor="middle" fill="#0f172a">memorizar las listas</text>
+<text x="500.0" y="450.0" font-size="15" text-anchor="middle" fill="#0f172a">y no resolver el problema</text>
+<rect x="670" y="310" width="290" height="170" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="815.0" y="362.5" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Aviso 3</text>
+<text x="815.0" y="387.5" font-size="15" text-anchor="middle" fill="#0f172a">Un puntaje bajo sin</text>
+<text x="815.0" y="412.5" font-size="15" text-anchor="middle" fill="#0f172a">línea de base no dice</text>
+<text x="815.0" y="437.5" font-size="15" text-anchor="middle" fill="#0f172a">si el programa es bueno</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Por eso se compara siempre contra un método conocido y en datos reservados.</text>
+</svg>
