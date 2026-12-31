@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un generador compartido frente a un flujo por tarea</title>
+<desc>A la izquierda, dos tareas comparten un generador con semilla 7: la tarea B recibe 0,0724; 0,5359; 0,3657 si va segunda y 0,3238; 0,1508; 0,6509 si va primera. A la derecha, cada tarea tiene su propio flujo derivado de la semilla y del nombre, y recibe siempre los mismos números sin importar el orden.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El orden de ejecución no debe cambiar el resultado de cada tarea</text>
+<rect x="30" y="70" width="450" height="450" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="255" y="108" font-size="21" text-anchor="middle" font-weight="bold" fill="#b91c1c">Un solo generador compartido</text>
+<rect x="60" y="130" width="390" height="50" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="255" y="162" font-size="18" text-anchor="middle" fill="#0f172a">Orden 1: A toma 3 números, luego B</text>
+<text x="255" y="210" font-size="18" text-anchor="middle" fill="#0f172a">B recibe 0,0724 · 0,5359 · 0,3657</text>
+<rect x="60" y="260" width="390" height="50" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="255" y="292" font-size="18" text-anchor="middle" fill="#0f172a">Orden 2: B va primero</text>
+<text x="255" y="340" font-size="18" text-anchor="middle" fill="#0f172a">B recibe 0,3238 · 0,1508 · 0,6509</text>
+<text x="255" y="400" font-size="20" text-anchor="middle" font-weight="bold" fill="#b91c1c">B cambia solo por el orden</text>
+<text x="255" y="432" font-size="18" text-anchor="middle" fill="#475569">Paralelizar o reordenar rompe la repetición</text>
+<rect x="520" y="70" width="450" height="450" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="745" y="108" font-size="21" text-anchor="middle" font-weight="bold" fill="#15803d">Un flujo por tarea</text>
+<rect x="550" y="130" width="390" height="46" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="745" y="160" font-size="18" text-anchor="middle" fill="#0f172a">semilla de A = «7:A»</text>
+<rect x="550" y="196" width="390" height="46" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="745" y="226" font-size="18" text-anchor="middle" fill="#0f172a">semilla de B = «7:B»</text>
+<rect x="550" y="262" width="390" height="46" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="745" y="292" font-size="18" text-anchor="middle" fill="#0f172a">semilla de C = «7:C»</text>
+<text x="745" y="350" font-size="18" text-anchor="middle" fill="#0f172a">Orden A, B, C o C, B, A:</text>
+<text x="745" y="380" font-size="18" text-anchor="middle" fill="#0f172a">los resultados son los mismos</text>
+<text x="745" y="432" font-size="20" text-anchor="middle" font-weight="bold" fill="#15803d">Se puede repartir el trabajo</text>
+<text x="745" y="464" font-size="18" text-anchor="middle" fill="#475569">y la repetición se mantiene</text>
+</svg>

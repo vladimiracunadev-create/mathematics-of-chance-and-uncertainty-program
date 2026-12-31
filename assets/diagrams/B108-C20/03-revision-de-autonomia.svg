@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Revisión automática de la autonomía de un cuaderno</title>
+<desc>Un fragmento de código sospechoso pasa por una revisión que lee su árbol sintáctico y levanta tres banderas: importación externa de numpy, dirección de red https y ruta absoluta de un fichero. El cuaderno de la clase pasa la revisión sin banderas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Lo que impide que otra persona lo ejecute</text>
+<rect x="40" y="80" width="400" height="260" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="240" y="115" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Código sospechoso</text>
+<text x="70" y="160" font-size="19" font-family="monospace" fill="#0f172a">import numpy</text>
+<text x="70" y="195" font-size="19" font-family="monospace" fill="#0f172a">import json</text>
+<text x="70" y="230" font-size="19" font-family="monospace" fill="#0f172a">open('/home/alguien/datos.csv')</text>
+<text x="70" y="265" font-size="19" font-family="monospace" fill="#0f172a">'https://ejemplo.invalid/datos'</text>
+<path d="M440 210 L520 210" stroke="#334155" stroke-width="4" fill="none"/>
+<path d="M520 210 l-14 -9 v18 z" fill="#334155"/>
+<rect x="520" y="140" width="200" height="140" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="620" y="190" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Revisión</text>
+<text x="620" y="222" font-size="18" text-anchor="middle" fill="#0f172a">árbol sintáctico</text>
+<text x="620" y="248" font-size="18" text-anchor="middle" fill="#0f172a">y lista estándar</text>
+<path d="M720 210 L780 210" stroke="#334155" stroke-width="4" fill="none"/>
+<path d="M780 210 l-14 -9 v18 z" fill="#334155"/>
+<rect x="780" y="90" width="190" height="64" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="875" y="118" font-size="17" text-anchor="middle" fill="#0f172a">importación</text>
+<text x="875" y="142" font-size="17" text-anchor="middle" fill="#0f172a">externa: numpy</text>
+<rect x="780" y="178" width="190" height="64" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="875" y="206" font-size="17" text-anchor="middle" fill="#0f172a">red: dirección</text>
+<text x="875" y="230" font-size="17" text-anchor="middle" fill="#0f172a">https</text>
+<rect x="780" y="266" width="190" height="64" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="875" y="294" font-size="17" text-anchor="middle" fill="#0f172a">ruta absoluta</text>
+<text x="875" y="318" font-size="17" text-anchor="middle" fill="#0f172a">de un fichero</text>
+<rect x="40" y="390" width="930" height="130" rx="12" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="505" y="430" font-size="21" text-anchor="middle" font-weight="bold" fill="#0f172a">El cuaderno de la clase pasa la revisión sin banderas</text>
+<text x="505" y="464" font-size="18" text-anchor="middle" fill="#0f172a">Solo importa módulos de la biblioteca estándar y genera sus datos dentro.</text>
+<text x="505" y="494" font-size="18" text-anchor="middle" fill="#475569">Pasar la revisión no prueba la autonomía: solo descarta tres fallos comunes.</text>
+</svg>

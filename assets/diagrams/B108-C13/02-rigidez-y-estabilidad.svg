@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Estabilidad de Euler explícito para y prima igual a menos 50 y</title>
+<desc>Eje con el tamaño de paso h de 0 a 0,06. Hasta h igual a 0,04 el factor de amplificación 1 menos 50 h tiene módulo menor o igual que 1 y el método es estable. Con h igual a 0,05 el factor vale menos 1,5 y la solución explota hasta 3325 en t igual a 1. El método implícito es estable con cualquier h.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Euler explícito en y' = −50y: el paso manda</text>
+<rect x="80" y="80" width="560" height="60" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="360" y="118" font-size="18" text-anchor="middle" fill="#0f172a">h menor que 0,04: |1 − 50h| menor que 1, estable</text>
+<rect x="640" y="80" width="280" height="60" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="780" y="118" font-size="18" text-anchor="middle" fill="#0f172a">h mayor que 0,04: explota</text>
+<line x1="80" y1="190" x2="920" y2="190" stroke="#334155" stroke-width="3"/>
+<line x1="80" y1="175" x2="80" y2="205" stroke="#334155" stroke-width="3"/>
+<line x1="640" y1="175" x2="640" y2="205" stroke="#dc2626" stroke-width="4"/>
+<line x1="920" y1="175" x2="920" y2="205" stroke="#334155" stroke-width="3"/>
+<text x="80" y="232" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="640" y="232" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">0,04</text>
+<text x="920" y="232" font-size="16" text-anchor="middle" fill="#0f172a">0,06</text>
+<circle cx="220" cy="190" r="9" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<circle cx="430" cy="190" r="9" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<circle cx="640" cy="190" r="9" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<circle cx="780" cy="190" r="9" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<rect x="30" y="270" width="940" height="52" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="110" y="303" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Paso h</text>
+<text x="300" y="303" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Factor 1 − 50h</text>
+<text x="560" y="303" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">y explícito en t = 1</text>
+<text x="830" y="303" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">y implícito en t = 1</text>
+<rect x="30" y="322" width="940" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="110" y="352" font-size="18" text-anchor="middle" fill="#0f172a">0,010</text>
+<text x="300" y="352" font-size="18" text-anchor="middle" fill="#0f172a">+0,50</text>
+<text x="560" y="352" font-size="18" text-anchor="middle" fill="#0f172a">7,889e-31</text>
+<text x="830" y="352" font-size="18" text-anchor="middle" fill="#0f172a">2,460e-18</text>
+<rect x="30" y="366" width="940" height="44" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="110" y="396" font-size="18" text-anchor="middle" fill="#0f172a">0,025</text>
+<text x="300" y="396" font-size="18" text-anchor="middle" fill="#0f172a">−0,25</text>
+<text x="560" y="396" font-size="18" text-anchor="middle" fill="#0f172a">8,272e-25</text>
+<text x="830" y="396" font-size="18" text-anchor="middle" fill="#0f172a">8,179e-15</text>
+<rect x="30" y="410" width="940" height="44" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="110" y="440" font-size="18" text-anchor="middle" fill="#0f172a">0,040</text>
+<text x="300" y="440" font-size="18" text-anchor="middle" fill="#0f172a">−1,00</text>
+<text x="560" y="440" font-size="18" text-anchor="middle" fill="#0f172a">−1,000 (oscila)</text>
+<text x="830" y="440" font-size="18" text-anchor="middle" fill="#0f172a">1,180e-12</text>
+<rect x="30" y="454" width="940" height="44" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="110" y="484" font-size="18" text-anchor="middle" fill="#0f172a">0,050</text>
+<text x="300" y="484" font-size="18" text-anchor="middle" fill="#0f172a">−1,50</text>
+<text x="560" y="484" font-size="18" text-anchor="middle" fill="#0f172a">3,325e+03 (explota)</text>
+<text x="830" y="484" font-size="18" text-anchor="middle" fill="#0f172a">1,314e-11</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Valor exacto en t = 1: e^−50 = 1,929e-22. Estable no significa preciso.</text>
+</svg>

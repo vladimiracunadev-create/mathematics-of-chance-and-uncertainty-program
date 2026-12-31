@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de decisión para clasificar un país del Golfo ficticio</title>
+<desc>Diagrama de decisión con cuatro preguntas en cadena: texto que prohíbe leído, licencia publicada leída, comunicado ambiguo y número de búsquedas. Termina en seis etiquetas, incluida la de conflicto cuando coinciden prohibición y autorización.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cómo se asigna un estado a cada registro</text>
+<rect x="30" y="70" width="270" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="165" y="100" font-size="16" text-anchor="middle" fill="#0f172a">¿Leíste un texto que</text>
+<text x="165" y="124" font-size="16" text-anchor="middle" fill="#0f172a">prohíbe y una licencia?</text>
+<rect x="30" y="190" width="270" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="165" y="220" font-size="16" text-anchor="middle" fill="#0f172a">¿Leíste solo un texto</text>
+<text x="165" y="244" font-size="16" text-anchor="middle" fill="#0f172a">que prohíbe?</text>
+<rect x="30" y="310" width="270" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="165" y="340" font-size="16" text-anchor="middle" fill="#0f172a">¿Leíste solo una</text>
+<text x="165" y="364" font-size="16" text-anchor="middle" fill="#0f172a">licencia publicada?</text>
+<rect x="30" y="430" width="270" height="70" rx="8" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="165" y="460" font-size="16" text-anchor="middle" fill="#0f172a">¿Hay un comunicado</text>
+<text x="165" y="484" font-size="16" text-anchor="middle" fill="#0f172a">ambiguo o una cita?</text>
+<line x1="165" y1="140" x2="165" y2="190" stroke="#334155" stroke-width="3"/>
+<line x1="165" y1="260" x2="165" y2="310" stroke="#334155" stroke-width="3"/>
+<line x1="165" y1="380" x2="165" y2="430" stroke="#334155" stroke-width="3"/>
+<text x="178" y="170" font-size="16" fill="#334155">no</text>
+<text x="178" y="290" font-size="16" fill="#334155">no</text>
+<text x="178" y="410" font-size="16" fill="#334155">no</text>
+<line x1="300" y1="105" x2="500" y2="105" stroke="#334155" stroke-width="3"/>
+<line x1="300" y1="225" x2="500" y2="225" stroke="#334155" stroke-width="3"/>
+<line x1="300" y1="345" x2="500" y2="345" stroke="#334155" stroke-width="3"/>
+<line x1="300" y1="465" x2="500" y2="465" stroke="#334155" stroke-width="3"/>
+<text x="400" y="97" font-size="16" text-anchor="middle" fill="#334155">sí</text>
+<text x="400" y="217" font-size="16" text-anchor="middle" fill="#334155">sí</text>
+<text x="400" y="337" font-size="16" text-anchor="middle" fill="#334155">sí</text>
+<text x="400" y="457" font-size="16" text-anchor="middle" fill="#334155">sí</text>
+<rect x="500" y="70" width="470" height="70" rx="8" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="735" y="112" font-size="18" text-anchor="middle" fill="#0f172a">Conflicto: leer ambos textos</text>
+<rect x="500" y="190" width="470" height="70" rx="8" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="735" y="232" font-size="18" text-anchor="middle" fill="#0f172a">Prohibición documentada</text>
+<rect x="500" y="310" width="470" height="70" rx="8" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="735" y="352" font-size="18" text-anchor="middle" fill="#0f172a">Autorización documentada</text>
+<rect x="500" y="430" width="470" height="70" rx="8" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="735" y="472" font-size="18" text-anchor="middle" fill="#0f172a">Parcial</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Si todo es «no»: ausencia de evidencia, suficiente con 3 o más búsquedas e insuficiente con menos.</text>
+</svg>

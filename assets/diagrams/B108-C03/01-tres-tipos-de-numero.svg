@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres formas de guardar un número: float, Decimal y Fraction</title>
+<desc>Tres tarjetas comparan float de 64 bits, Decimal y Fraction. El float guarda diádicos con coste fijo, Decimal guarda decimales finitos con precisión elegible y Fraction guarda cualquier racional exacto con un coste que crece con las operaciones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Qué guarda exactamente cada tipo</text>
+<rect x="40" y="90" width="290" height="370" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="185" y="135" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">float (binary64)</text>
+<text x="185" y="200" font-size="17" text-anchor="middle" fill="#0f172a">base 2, 53 cifras binarias</text>
+<text x="185" y="252" font-size="17" text-anchor="middle" fill="#0f172a">exacto: diádicos (0,5; 0,375)</text>
+<text x="185" y="304" font-size="17" text-anchor="middle" fill="#0f172a">0,1: aproximado</text>
+<text x="185" y="356" font-size="17" text-anchor="middle" fill="#0f172a">1/3: aproximado</text>
+<text x="185" y="408" font-size="17" text-anchor="middle" fill="#0f172a">coste: fijo y muy rápido</text>
+<rect x="355" y="90" width="290" height="370" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="135" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Decimal</text>
+<text x="500" y="200" font-size="17" text-anchor="middle" fill="#0f172a">base 10, precisión elegible</text>
+<text x="500" y="252" font-size="17" text-anchor="middle" fill="#0f172a">exacto: decimales finitos</text>
+<text x="500" y="304" font-size="17" text-anchor="middle" fill="#0f172a">0,1: exacto</text>
+<text x="500" y="356" font-size="17" text-anchor="middle" fill="#0f172a">1/3: aproximado (28 cifras)</text>
+<text x="500" y="408" font-size="17" text-anchor="middle" fill="#0f172a">coste: intermedio</text>
+<rect x="670" y="90" width="290" height="370" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="815" y="135" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Fraction</text>
+<text x="815" y="200" font-size="17" text-anchor="middle" fill="#0f172a">pares de enteros p/q</text>
+<text x="815" y="252" font-size="17" text-anchor="middle" fill="#0f172a">exacto: todo racional</text>
+<text x="815" y="304" font-size="17" text-anchor="middle" fill="#0f172a">0,1 y 1/3: exactos</text>
+<text x="815" y="356" font-size="17" text-anchor="middle" fill="#0f172a">π y √2: no son racionales</text>
+<text x="815" y="408" font-size="17" text-anchor="middle" fill="#0f172a">coste: crece con las operaciones</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Exacto no significa gratis: cada tipo cambia precisión por coste de cálculo.</text>
+</svg>

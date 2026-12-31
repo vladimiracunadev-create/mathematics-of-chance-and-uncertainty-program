@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Monte Carlo y singularidad integrable</title>
+<desc>Dos paneles. A la izquierda, el error de Monte Carlo para la integral de la densidad normal con 100, 10 mil y un millón de puntos, junto con el error estándar estimado: baja como uno entre la raíz de n. A la derecha, la integral de 1 entre raíz de x en el intervalo de 0 a 1, con error de 0,19, 0,019 y 0,0019 por el punto medio directo y error cero tras el cambio de variable x igual a t al cuadrado.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos formas de que la integración se complique</text>
+<rect x="25" y="70" width="460" height="400" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="255" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Monte Carlo (semilla 5)</text>
+<text x="255" y="135" font-size="16" text-anchor="middle" fill="#0f172a">n = 100</text>
+<text x="255" y="160" font-size="16" text-anchor="middle" fill="#0f172a">error real 2,89e-02 · estándar 1,01e-02</text>
+<text x="255" y="205" font-size="16" text-anchor="middle" fill="#0f172a">n = 10 000</text>
+<text x="255" y="230" font-size="16" text-anchor="middle" fill="#0f172a">error real 8,74e-04 · estándar 9,64e-04</text>
+<text x="255" y="275" font-size="16" text-anchor="middle" fill="#0f172a">n = 1 000 000</text>
+<text x="255" y="300" font-size="16" text-anchor="middle" fill="#0f172a">error real 1,11e-04 · estándar 9,69e-05</text>
+<text x="255" y="355" font-size="16" text-anchor="middle" fill="#0f172a">Cien veces más puntos dan solo</text>
+<text x="255" y="380" font-size="16" text-anchor="middle" fill="#0f172a">diez veces menos error: ley 1/√n.</text>
+<text x="255" y="425" font-size="16" text-anchor="middle" fill="#0f172a">Con 8 nodos de Gauss: 1,4e-12.</text>
+<rect x="515" y="70" width="460" height="400" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="745" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Singularidad: 1/√x en (0, 1]</text>
+<text x="745" y="135" font-size="16" text-anchor="middle" fill="#0f172a">valor exacto 2</text>
+<text x="745" y="175" font-size="16" text-anchor="middle" fill="#0f172a">Punto medio directo</text>
+<text x="745" y="205" font-size="16" text-anchor="middle" fill="#0f172a">n = 10: error 1,911e-01</text>
+<text x="745" y="230" font-size="16" text-anchor="middle" fill="#0f172a">n = 1 000: error 1,913e-02</text>
+<text x="745" y="255" font-size="16" text-anchor="middle" fill="#0f172a">n = 100 000: error 1,913e-03</text>
+<text x="745" y="300" font-size="16" text-anchor="middle" fill="#0f172a">Con el cambio x = t²</text>
+<text x="745" y="325" font-size="16" text-anchor="middle" fill="#0f172a">el integrando pasa a ser 2</text>
+<text x="745" y="350" font-size="16" text-anchor="middle" fill="#0f172a">y el error es 0 con cualquier n.</text>
+<text x="745" y="400" font-size="16" text-anchor="middle" fill="#0f172a">El error del método directo cae</text>
+<text x="745" y="425" font-size="16" text-anchor="middle" fill="#0f172a">solo como n elevado a −1/2.</text>
+<text x="500" y="515" font-size="18" text-anchor="middle" fill="#0f172a">Antes de aumentar n, conviene cambiar de variable o de método.</text>
+</svg>

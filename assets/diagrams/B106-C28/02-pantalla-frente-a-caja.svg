@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Saldo en pantalla frente a efectivo real</title>
+<desc>Dos curvas durante 34 meses de una plataforma ficticia: el saldo mostrado crece hasta unos 4 millones, mientras el efectivo real sube hasta unos 1,4 millones en el mes 18 y después cae. En el mes 34 aparece el primer retiro que no se puede pagar completo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La pantalla sube; la caja se vacía</text>
+<line x1="90" y1="470" x2="920" y2="470" stroke="#334155" stroke-width="1"/>
+<line x1="90" y1="470" x2="90" y2="130" stroke="#334155" stroke-width="1"/>
+<line x1="90" y1="397" x2="920" y2="397" stroke="#cbd5e1" stroke-width="1"/>
+<text x="82" y="402" font-size="14" text-anchor="end" fill="#0f172a">1 M</text>
+<line x1="90" y1="323" x2="920" y2="323" stroke="#cbd5e1" stroke-width="1"/>
+<text x="82" y="328" font-size="14" text-anchor="end" fill="#0f172a">2 M</text>
+<line x1="90" y1="250" x2="920" y2="250" stroke="#cbd5e1" stroke-width="1"/>
+<text x="82" y="255" font-size="14" text-anchor="end" fill="#0f172a">3 M</text>
+<line x1="90" y1="177" x2="920" y2="177" stroke="#cbd5e1" stroke-width="1"/>
+<text x="82" y="182" font-size="14" text-anchor="end" fill="#0f172a">4 M</text>
+<text x="90" y="492" font-size="14" text-anchor="middle" fill="#0f172a">1</text>
+<text x="216" y="492" font-size="14" text-anchor="middle" fill="#0f172a">6</text>
+<text x="367" y="492" font-size="14" text-anchor="middle" fill="#0f172a">12</text>
+<text x="518" y="492" font-size="14" text-anchor="middle" fill="#0f172a">18</text>
+<text x="668" y="492" font-size="14" text-anchor="middle" fill="#0f172a">24</text>
+<text x="819" y="492" font-size="14" text-anchor="middle" fill="#0f172a">30</text>
+<text x="920" y="492" font-size="14" text-anchor="middle" fill="#0f172a">34</text>
+<polyline points="90,463 115,455 140,447 165,438 191,429 216,420 241,410 266,399 291,387 316,374 342,360 367,346 392,331 417,318 442,306 467,294 492,282 518,272 543,262 568,252 593,243 618,235 643,227 668,219 694,212 719,206 744,199 769,193 794,187 819,182 845,177 870,172 895,168 920,154" fill="none" stroke="#ef4444" stroke-width="3"/>
+<polyline points="90,463 115,457 140,450 165,444 191,437 216,431 241,424 266,417 291,410 316,403 342,396 367,388 392,381 417,376 442,373 467,370 492,369 518,369 543,370 568,372 593,375 618,379 643,383 668,389 694,395 719,402 744,410 769,418 794,427 819,436 845,446 870,457 895,468 920,470" fill="none" stroke="#0ea5e9" stroke-width="3"/>
+<line x1="920" y1="470" x2="920" y2="140" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="912" y="126" font-size="15" text-anchor="end" fill="#0f172a">mes 34: primer impago</text>
+<text x="505" y="518" font-size="16" text-anchor="middle" fill="#0f172a">Meses desde el inicio</text>
+<line x1="130" y1="82" x2="170" y2="82" stroke="#ef4444" stroke-width="3"/><text x="178" y="87" font-size="16" fill="#0f172a">saldo en pantalla (unidades ficticias)</text>
+<line x1="500" y1="82" x2="540" y2="82" stroke="#0ea5e9" stroke-width="3"/><text x="548" y="87" font-size="16" fill="#0f172a">efectivo real</text>
+<text x="500" y="540" font-size="15" text-anchor="middle" fill="#475569">Simulación del laboratorio: entradas con crecimiento del 10 % mensual durante 12 meses, después constantes.</text></svg>

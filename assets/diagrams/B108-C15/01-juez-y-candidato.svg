@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El candidato en coma flotante y el juez exacto</title>
+<desc>Esquema de tres cajas: el cálculo candidato en doble precisión, el juez exacto con racionales o decimales de 60 cifras, y la medida de cifras correctas que sale de compararlos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="50" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">Medir un error exige una vara más fina que lo medido</text>
+<rect x="40" y="130" width="260" height="170" rx="12" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="175" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Candidato</text>
+<text x="170" y="210" font-size="18" text-anchor="middle" fill="#0f172a">float de 64 bits</text>
+<text x="170" y="238" font-size="18" text-anchor="middle" fill="#0f172a">unas 16 cifras</text>
+<text x="170" y="266" font-size="18" text-anchor="middle" fill="#0f172a">1,4142135623730951</text>
+<rect x="370" y="130" width="260" height="170" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="175" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Juez exacto</text>
+<text x="500" y="210" font-size="18" text-anchor="middle" fill="#0f172a">Fraction o Decimal</text>
+<text x="500" y="238" font-size="18" text-anchor="middle" fill="#0f172a">60 cifras o racional</text>
+<text x="500" y="266" font-size="18" text-anchor="middle" fill="#0f172a">1,41421356237309504880…</text>
+<rect x="700" y="130" width="260" height="170" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="830" y="175" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Medida</text>
+<text x="830" y="210" font-size="18" text-anchor="middle" fill="#0f172a">error relativo</text>
+<text x="830" y="238" font-size="18" text-anchor="middle" fill="#0f172a">cifras = -log10(error)</text>
+<text x="830" y="266" font-size="18" text-anchor="middle" fill="#0f172a">aquí 16,17 cifras</text>
+<path d="M300 215 L370 215" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M630 215 L700 215" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M360 215 l-14 -8 v16 z M690 215 l-14 -8 v16 z" fill="#334155"/>
+<rect x="40" y="350" width="920" height="150" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="500" y="392" font-size="20" text-anchor="middle" fill="#0f172a">El juez debe tener más precisión que el candidato, o ser exacto.</text>
+<text x="500" y="426" font-size="20" text-anchor="middle" fill="#0f172a">Si el juez y el candidato comparten el mismo fallo, la comparación no ve nada.</text>
+<text x="500" y="460" font-size="20" text-anchor="middle" fill="#0f172a">El juez también puede equivocarse: se le exige otra ruta de cálculo.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Los 64 bits de un número en doble precisión</title>
+<desc>Un bit de signo, once bits de exponente con sesgo 1023 y cincuenta y dos bits de fracción. Ejemplo con 0,1: signo 0, exponente 1019 y fracción 999999999999A en hexadecimal, que equivale a 1,6 por 2 elevado a menos 4. Exponente 0 indica subnormales y exponente 2047 indica infinitos y NaN.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Anatomía de un número de 64 bits</text>
+<rect x="50" y="110" width="70" height="70" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<rect x="120" y="110" width="280" height="70" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="110" width="550" height="70" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="85" y="95" font-size="18" text-anchor="middle" fill="#0f172a">1 bit</text>
+<text x="260" y="95" font-size="18" text-anchor="middle" fill="#0f172a">11 bits</text>
+<text x="675" y="95" font-size="18" text-anchor="middle" fill="#0f172a">52 bits</text>
+<text x="85" y="155" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">0</text>
+<text x="260" y="155" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">01111111011</text>
+<text x="675" y="155" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">1001 1001 … 1001 1010</text>
+<text x="85" y="210" font-size="18" text-anchor="middle" fill="#0f172a">signo s</text>
+<text x="260" y="210" font-size="18" text-anchor="middle" fill="#0f172a">exponente e</text>
+<text x="675" y="210" font-size="18" text-anchor="middle" fill="#0f172a">fracción f</text>
+<text x="500" y="270" font-size="24" text-anchor="middle" fill="#0f172a">valor = (−1)^s × (1 + f / 2^52) × 2^(e − 1023)</text>
+<text x="500" y="312" font-size="20" text-anchor="middle" fill="#0f172a">Ejemplo 0,1: s = 0, e = 1019, f = 999999999999A (hex)</text>
+<text x="500" y="346" font-size="20" text-anchor="middle" fill="#0f172a">e − 1023 = −4 y 1 + f / 2^52 ≈ 1,6, de modo que el valor es 1,6 × 2^−4</text>
+<rect x="50" y="385" width="440" height="110" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="270" y="420" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">e = 0</text>
+<text x="270" y="450" font-size="16" text-anchor="middle" fill="#0f172a">cero y subnormales: 0,f × 2^−1022</text>
+<text x="270" y="476" font-size="16" text-anchor="middle" fill="#475569">sin el 1 implícito</text>
+<rect x="510" y="385" width="440" height="110" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+<text x="730" y="420" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">e = 2047</text>
+<text x="730" y="450" font-size="16" text-anchor="middle" fill="#0f172a">f = 0: infinito; f distinto de 0: NaN</text>
+<text x="730" y="476" font-size="16" text-anchor="middle" fill="#475569">resultados no numéricos</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#475569">Para 1 ≤ e ≤ 2046 el número es normal y lleva un 1 implícito delante de la fracción.</text>
+</svg>

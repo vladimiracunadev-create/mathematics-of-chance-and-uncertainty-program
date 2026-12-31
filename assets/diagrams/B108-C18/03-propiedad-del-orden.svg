@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La suma no depende del orden: tres comprobaciones sobre 500 casos</title>
+<desc>Tres barras horizontales sobre 500 casos: la suma exacta fsum fue idéntica tras permutar en 500, la suma simple fue idéntica en 60, y la suma simple quedó dentro de la cota teórica en 500.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Propiedad: sumar en otro orden da el mismo resultado</text>
+<text x="500" y="76" font-size="18" text-anchor="middle" fill="#475569">500 casos pseudoaleatorios de 200 términos, cada uno permutado</text>
+<line x1="330" y1="120" x2="330" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="330" y="140" width="580" height="70" fill="#22c55e"/>
+<rect x="330" y="250" width="70" height="70" fill="#f59e0b"/>
+<rect x="330" y="360" width="580" height="70" fill="#38bdf8"/>
+<text x="315" y="168" font-size="19" text-anchor="end" fill="#0f172a">fsum: resultado</text>
+<text x="315" y="192" font-size="19" text-anchor="end" fill="#0f172a">idéntico</text>
+<text x="315" y="278" font-size="19" text-anchor="end" fill="#0f172a">suma simple:</text>
+<text x="315" y="302" font-size="19" text-anchor="end" fill="#0f172a">idéntica</text>
+<text x="315" y="388" font-size="19" text-anchor="end" fill="#0f172a">suma simple:</text>
+<text x="315" y="412" font-size="19" text-anchor="end" fill="#0f172a">dentro de la cota</text>
+<text x="890" y="185" font-size="24" text-anchor="end" font-weight="bold" fill="#0f172a">500</text>
+<text x="420" y="295" font-size="24" text-anchor="start" font-weight="bold" fill="#0f172a">60</text>
+<text x="890" y="405" font-size="24" text-anchor="end" font-weight="bold" fill="#0f172a">500</text>
+<line x1="330" y1="460" x2="910" y2="460" stroke="#94a3b8" stroke-width="1"/>
+<text x="330" y="486" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="620" y="486" font-size="16" text-anchor="middle" fill="#0f172a">250</text>
+<text x="910" y="486" font-size="16" text-anchor="middle" fill="#0f172a">500</text>
+<text x="500" y="530" font-size="18" text-anchor="middle" fill="#475569">La igualdad exacta falla en el 88 % de los casos; la propiedad con tolerancia se cumple siempre.</text>
+</svg>

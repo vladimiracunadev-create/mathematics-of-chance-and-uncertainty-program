@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de huellas de un registro de evidencias</title>
+<desc>Cuatro bloques encadenados. Cada huella se calcula con el texto de la entrada y la huella anterior. Las huellas de ejemplo comienzan con fd76, 8423, 8568 y 05e2. Si se altera la entrada 2, cambian las huellas de las entradas 2, 3 y 4, pero no la 1.</desc>
+<defs><marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada huella depende de la anterior</text>
+<rect x="30" y="100" width="200" height="190" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="130" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 1</text>
+<text x="130" y="165" font-size="16" text-anchor="middle" fill="#0f172a">Mensaje recibido</text>
+<text x="130" y="195" font-size="16" text-anchor="middle" fill="#475569">huella</text>
+<text x="130" y="225" font-size="18" text-anchor="middle" fill="#0f172a">fd76cbe1…</text>
+<rect x="270" y="100" width="200" height="190" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="370" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 2</text>
+<text x="370" y="165" font-size="16" text-anchor="middle" fill="#0f172a">Llamada al banco</text>
+<text x="370" y="195" font-size="16" text-anchor="middle" fill="#475569">huella</text>
+<text x="370" y="225" font-size="18" text-anchor="middle" fill="#0f172a">8423b3f9…</text>
+<rect x="510" y="100" width="200" height="190" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="610" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 3</text>
+<text x="610" y="165" font-size="16" text-anchor="middle" fill="#0f172a">Extracto descargado</text>
+<text x="610" y="195" font-size="16" text-anchor="middle" fill="#475569">huella</text>
+<text x="610" y="225" font-size="18" text-anchor="middle" fill="#0f172a">8568e6ca…</text>
+<rect x="750" y="100" width="200" height="190" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="850" y="130" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Entrada 4</text>
+<text x="850" y="165" font-size="16" text-anchor="middle" fill="#0f172a">Denuncia presentada</text>
+<text x="850" y="195" font-size="16" text-anchor="middle" fill="#475569">huella</text>
+<text x="850" y="225" font-size="18" text-anchor="middle" fill="#0f172a">05e22e4a…</text>
+<line x1="230" y1="195" x2="265" y2="195" stroke="#334155" stroke-width="3" marker-end="url(#c)"/>
+<line x1="470" y1="195" x2="505" y2="195" stroke="#334155" stroke-width="3" marker-end="url(#c)"/>
+<line x1="710" y1="195" x2="745" y2="195" stroke="#334155" stroke-width="3" marker-end="url(#c)"/>
+<rect x="30" y="335" width="920" height="120" rx="10" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+<text x="50" y="370" font-size="18" fill="#0f172a" font-weight="bold">Si alguien cambia «09:20» por «09:25» en la entrada 2:</text>
+<text x="50" y="402" font-size="16" fill="#0f172a">cambian las huellas de las entradas 2, 3 y 4 (rojo); la 1 sigue igual (verde).</text>
+<text x="50" y="430" font-size="16" fill="#0f172a">La alteración no se puede esconder sin rehacer toda la cadena posterior.</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">La huella detecta cambios; no prueba por sí sola que el contenido original sea verdadero.</text>
+</svg>

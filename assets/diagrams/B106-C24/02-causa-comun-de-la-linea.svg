@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de entrada del atacante según el diseño</title>
+<desc>Barras con la probabilidad ficticia de que un atacante entre en una cuenta: capas supuestas independientes 2,07 %, con la causa común de la línea 3,47 %, con bloqueo de la línea 1,89 % y con app o llave sin SMS 1,50 %. Cada 1 % mide 150 píxeles.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos capas que comparten la línea no son dos capas</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Valores ficticios del laboratorio; cada 1 % mide 150 píxeles</text>
+<text x="360" y="148" font-size="17" text-anchor="end" fill="#0f172a">SMS, capas «independientes»</text>
+<rect x="380" y="120" width="311" height="40" fill="#94a3b8" stroke="#334155"/>
+<text x="703" y="148" font-size="17" fill="#0f172a">2,07 %</text>
+<text x="360" y="228" font-size="17" text-anchor="end" fill="#0f172a">SMS, con causa común</text>
+<rect x="380" y="200" width="521" height="40" fill="#ef4444" stroke="#334155"/>
+<text x="913" y="228" font-size="17" fill="#0f172a">3,47 %</text>
+<text x="360" y="308" font-size="17" text-anchor="end" fill="#0f172a">SMS con bloqueo de línea</text>
+<rect x="380" y="280" width="284" height="40" fill="#f59e0b" stroke="#334155"/>
+<text x="676" y="308" font-size="17" fill="#0f172a">1,89 %</text>
+<text x="360" y="388" font-size="17" text-anchor="end" fill="#0f172a">App o llave, sin SMS</text>
+<rect x="380" y="360" width="225" height="40" fill="#22c55e" stroke="#334155"/>
+<text x="617" y="388" font-size="17" fill="#0f172a">1,50 %</text>
+<line x1="380" y1="105" x2="380" y2="415" stroke="#334155" stroke-width="1"/>
+<text x="40" y="455" font-size="16" fill="#0f172a">La causa común añade 1,40 puntos porcentuales al cálculo ingenuo: la recuperación por SMS salta la clave.</text>
+<text x="40" y="485" font-size="16" fill="#475569">La mejora de quitar el SMS no viene de más capas, sino de capas que no caen juntas.</text>
+<text x="40" y="515" font-size="16" fill="#475569">Ninguna de estas cifras es una estadística de operadoras reales.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena del SIM swap y puntos donde actúan los controles</title>
+<desc>Cuatro eslabones conectados: datos de identidad en circulación, solicitud engañosa a la operadora, el número pasa a una tarjeta ajena, y los códigos y recuperaciones por SMS llegan al atacante. Debajo, tres controles: bloqueo de portabilidad, alertas y espera en pagos nuevos, y factores que no dependen del SMS.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una cadena de cuatro eslabones y tres puntos de corte</text>
+<rect x="30" y="90" width="205" height="120" rx="10" fill="#fee2e2" stroke="#334155"/>
+<text x="132" y="122" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Datos en circulación</text>
+<text x="132" y="150" font-size="15" text-anchor="middle" fill="#0f172a">Nombre, documento y</text>
+<text x="132" y="172" font-size="15" text-anchor="middle" fill="#0f172a">datos de contacto de</text>
+<text x="132" y="194" font-size="15" text-anchor="middle" fill="#0f172a">filtraciones y perfiles</text>
+<rect x="275" y="90" width="205" height="120" rx="10" fill="#fee2e2" stroke="#334155"/>
+<text x="377" y="122" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Solicitud engañosa</text>
+<text x="377" y="150" font-size="15" text-anchor="middle" fill="#0f172a">Alguien se hace pasar</text>
+<text x="377" y="172" font-size="15" text-anchor="middle" fill="#0f172a">por ti ante la operadora</text>
+<text x="377" y="194" font-size="15" text-anchor="middle" fill="#0f172a">y pide otra tarjeta</text>
+<rect x="520" y="90" width="205" height="120" rx="10" fill="#fee2e2" stroke="#334155"/>
+<text x="622" y="122" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">3. El número se traslada</text>
+<text x="622" y="150" font-size="15" text-anchor="middle" fill="#0f172a">Tu teléfono pierde</text>
+<text x="622" y="172" font-size="15" text-anchor="middle" fill="#0f172a">señal; la línea responde</text>
+<text x="622" y="194" font-size="15" text-anchor="middle" fill="#0f172a">a otra tarjeta</text>
+<rect x="765" y="90" width="205" height="120" rx="10" fill="#fee2e2" stroke="#334155"/>
+<text x="867" y="122" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Códigos desviados</text>
+<text x="867" y="150" font-size="15" text-anchor="middle" fill="#0f172a">Los SMS y las llamadas</text>
+<text x="867" y="172" font-size="15" text-anchor="middle" fill="#0f172a">de verificación llegan</text>
+<text x="867" y="194" font-size="15" text-anchor="middle" fill="#0f172a">a quien no debe</text>
+<line x1="235" y1="150" x2="273" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="480" y1="150" x2="518" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="725" y1="150" x2="763" y2="150" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="377" y1="212" x2="377" y2="290" stroke="#16a34a" stroke-width="3"/>
+<line x1="622" y1="212" x2="622" y2="290" stroke="#16a34a" stroke-width="3" stroke-dasharray="6 4"/>
+<line x1="867" y1="212" x2="867" y2="290" stroke="#16a34a" stroke-width="3"/>
+<rect x="265" y="290" width="225" height="150" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="377" y="322" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">A: cerrar la puerta</text>
+<text x="377" y="352" font-size="15" text-anchor="middle" fill="#0f172a">Bloqueo de portabilidad</text>
+<text x="377" y="374" font-size="15" text-anchor="middle" fill="#0f172a">y de cambio de tarjeta</text>
+<text x="377" y="396" font-size="15" text-anchor="middle" fill="#0f172a">con clave propia</text>
+<rect x="510" y="290" width="225" height="150" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="622" y="322" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">B: acortar la ventana</text>
+<text x="622" y="352" font-size="15" text-anchor="middle" fill="#0f172a">Alertas fuera del móvil</text>
+<text x="622" y="374" font-size="15" text-anchor="middle" fill="#0f172a">y espera ante pagos</text>
+<text x="622" y="396" font-size="15" text-anchor="middle" fill="#0f172a">y destinos nuevos</text>
+<rect x="755" y="290" width="225" height="150" rx="10" fill="#dcfce7" stroke="#334155"/>
+<text x="867" y="322" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">C: quitar el valor</text>
+<text x="867" y="352" font-size="15" text-anchor="middle" fill="#0f172a">Factor en app o llave</text>
+<text x="867" y="374" font-size="15" text-anchor="middle" fill="#0f172a">y recuperación sin</text>
+<text x="867" y="396" font-size="15" text-anchor="middle" fill="#0f172a">depender del número</text>
+<text x="500" y="480" font-size="16" text-anchor="middle" fill="#475569">La figura describe el mecanismo en términos generales y no es una guía de ejecución.</text>
+<text x="500" y="508" font-size="16" text-anchor="middle" fill="#475569">Cada operadora y cada país tiene procesos y garantías distintos.</text>
+</svg>

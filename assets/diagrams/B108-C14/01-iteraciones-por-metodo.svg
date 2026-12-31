@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Iteraciones de cuatro métodos en el problema de Poisson unidimensional</title>
+<desc>Barras horizontales en escala logarítmica con el número de iteraciones para resolver un sistema tridiagonal de 20 incógnitas con tolerancia relativa 1e-8. Jacobi necesita 1633, Gauss-Seidel 818, SOR con parámetro óptimo 78 y gradiente conjugado 10.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El mismo sistema, cuatro métodos iterativos</text>
+<text x="500" y="80" font-size="18" text-anchor="middle" fill="#0f172a">Matriz tridiagonal 2, −1 de tamaño 20; tolerancia relativa 1e-8</text>
+<text x="150" y="168" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Jacobi</text>
+<rect x="170" y="130" width="643" height="56" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="823" y="165" font-size="18" fill="#0f172a" font-weight="bold">1633</text>
+<text x="150" y="248" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Gauss-Seidel</text>
+<rect x="170" y="210" width="583" height="56" fill="#fb923c" stroke="#334155" stroke-width="2"/>
+<text x="763" y="245" font-size="18" fill="#0f172a" font-weight="bold">818</text>
+<text x="150" y="328" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">SOR óptimo</text>
+<rect x="170" y="290" width="378" height="56" fill="#fbbf24" stroke="#334155" stroke-width="2"/>
+<text x="558" y="325" font-size="18" fill="#0f172a" font-weight="bold">78</text>
+<text x="150" y="408" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">Grad. conjugado</text>
+<rect x="170" y="370" width="200" height="56" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="380" y="405" font-size="18" fill="#0f172a" font-weight="bold">10</text>
+<text x="500" y="475" font-size="18" text-anchor="middle" fill="#0f172a">Gauss-Seidel necesita la mitad de iteraciones que Jacobi.</text>
+<text x="500" y="505" font-size="16" text-anchor="middle" fill="#475569">Longitud de cada barra proporcional al logaritmo del número de iteraciones. Cifras del laboratorio.</text>
+</svg>

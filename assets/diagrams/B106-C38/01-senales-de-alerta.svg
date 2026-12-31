@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de fraude de una solicitud según las señales acumuladas</title>
+<desc>Cuatro barras con una probabilidad inicial de 0,10: una señal de urgencia da 0,308, urgencia más ausencia de registro da 0,727, esas dos más pago en tarjetas regalo da 0,955, y un registro verificado por canal oficial da 0,022. Valores sintéticos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las señales de alerta se acumulan en las probabilidades</text>
+<text x="500" y="72" font-size="16" text-anchor="middle" fill="#334155">Probabilidad inicial de fraude 0,10; razones de verosimilitud supuestas.</text>
+<line x1="330" y1="100" x2="330" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="40" y="150" font-size="18" fill="#0f172a">A: urgencia</text>
+<rect x="330" y="120" width="185" height="45" fill="#ca8a04"/>
+<text x="527" y="152" font-size="18" fill="#0f172a">0,308</text>
+<text x="40" y="230" font-size="18" fill="#0f172a">B: urgencia + sin registro</text>
+<rect x="330" y="200" width="436" height="45" fill="#ea580c"/>
+<text x="778" y="232" font-size="18" fill="#0f172a">0,727</text>
+<text x="40" y="310" font-size="18" fill="#0f172a">C: B + tarjetas regalo</text>
+<rect x="330" y="280" width="573" height="45" fill="#dc2626"/>
+<text x="912" y="312" font-size="18" fill="#0f172a">0,955</text>
+<text x="40" y="390" font-size="18" fill="#0f172a">D: registro verificado</text>
+<rect x="330" y="360" width="13" height="45" fill="#16a34a"/>
+<text x="355" y="392" font-size="18" fill="#0f172a">0,022</text>
+<rect x="40" y="462" width="920" height="70" rx="8" fill="#e0f2fe" stroke="#334155" stroke-width="1"/>
+<text x="500" y="492" font-size="18" text-anchor="middle" fill="#0f172a">Una sola señal inquieta; varias juntas casi deciden. Verificar por canal oficial</text>
+<text x="500" y="518" font-size="18" text-anchor="middle" fill="#0f172a">baja mucho el riesgo, pero la verificación la haces tú, no quien pide.</text>
+</svg>

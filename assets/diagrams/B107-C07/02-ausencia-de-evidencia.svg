@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que una fuente exista tras búsquedas fallidas</title>
+<desc>Dos curvas con previa 0,5. Si cada búsqueda encuentra la fuente con probabilidad 0,6, la probabilidad de que exista baja a 0,286 tras una búsqueda fallida, 0,138 tras dos, 0,060 tras tres y 0,004 tras seis. Si cada búsqueda la encuentra con probabilidad 0,2, baja a 0,444, 0,390, 0,339 y 0,208. Una búsqueda poco sensible apenas informa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuánto vale no encontrar: depende de lo sensible que sea la búsqueda</text>
+<line x1="120" y1="100" x2="120" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="120" y1="420" x2="900" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="110" y="426" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="110" y="260" font-size="14" text-anchor="end" fill="#0f172a">0,25</text>
+<text x="110" y="106" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<line x1="120" y1="260" x2="900" y2="260" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="6 6"/>
+<polyline points="120,100 246.7,237 373.3,331.7 500,381.6 626.7,404 753.3,413.6 880,417.4" fill="none" stroke="#1e3a8a" stroke-width="4"/>
+<polyline points="120,100 246.7,135.8 373.3,170.4 500,203 626.7,233.8 753.3,261.9 880,286.9" fill="none" stroke="#9a3412" stroke-width="4"/>
+<circle cx="500" cy="381.6" r="7" fill="#1e3a8a"/>
+<circle cx="500" cy="203" r="7" fill="#9a3412"/>
+<text x="520" y="372" font-size="15" fill="#0f172a">0,060</text>
+<text x="520" y="194" font-size="15" fill="#0f172a">0,339</text>
+<text x="880" y="408" font-size="15" text-anchor="end" fill="#0f172a">0,004</text>
+<text x="880" y="278" font-size="15" text-anchor="end" fill="#0f172a">0,208</text>
+<text x="120" y="446" font-size="15" text-anchor="middle" fill="#0f172a">0</text>
+<text x="246.7" y="446" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="373.3" y="446" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="500" y="446" font-size="15" text-anchor="middle" fill="#0f172a">3</text>
+<text x="626.7" y="446" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<text x="753.3" y="446" font-size="15" text-anchor="middle" fill="#0f172a">5</text>
+<text x="880" y="446" font-size="15" text-anchor="middle" fill="#0f172a">6</text>
+<text x="500" y="470" font-size="16" text-anchor="middle" fill="#0f172a">Búsquedas fallidas</text>
+<line x1="600" y1="150" x2="640" y2="150" stroke="#1e3a8a" stroke-width="4"/>
+<text x="650" y="156" font-size="16" fill="#0f172a">Cada búsqueda halla con prob. 0,6</text>
+<line x1="600" y1="180" x2="640" y2="180" stroke="#9a3412" stroke-width="4"/>
+<text x="650" y="186" font-size="16" fill="#0f172a">Cada búsqueda halla con prob. 0,2</text>
+<rect x="40" y="488" width="920" height="56" rx="10" fill="#fef9c3" stroke="#854d0e" stroke-width="2"/>
+<text x="500" y="513" font-size="16" text-anchor="middle" fill="#0f172a">Tras 3 fallos: 0,060 con una búsqueda sensible y 0,339 con una poco sensible.</text>
+<text x="500" y="535" font-size="16" text-anchor="middle" fill="#0f172a">«No encontré» informa mucho solo si buscar suele encontrar.</text>
+</svg>

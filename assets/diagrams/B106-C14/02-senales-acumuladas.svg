@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de estafa tras acumular señales de alerta</title>
+<desc>Barras horizontales con la probabilidad posterior de que el contacto sea una estafa, bajo supuestos sintéticos de señales independientes. Previa 0,05. Tras declarar amor pronto, 0,2963; tras evitar videollamadas, 0,7164; tras decir estar lejos por trabajo, 0,9681; tras pedir canal privado, 0,9918; tras pedir secreto, 0,9998; tras pedir dinero por urgencia, prácticamente 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada señal suma, pero ninguna decide sola</text>
+<text x="500" y="64" font-size="16" text-anchor="middle" fill="#475569">Probabilidad posterior (supuestos sintéticos; señales tratadas como independientes)</text>
+<line x1="380" y1="85" x2="380" y2="470" stroke="#94a3b8" stroke-width="1"/>
+<line x1="920" y1="85" x2="920" y2="470" stroke="#94a3b8" stroke-width="1"/>
+<text x="380" y="492" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="920" y="492" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="365" y="115" font-size="16" text-anchor="end" fill="#0f172a">Previa</text>
+<rect x="380" y="95" width="27" height="28" fill="#94a3b8" stroke="#334155" stroke-width="1"/>
+<text x="420" y="116" font-size="16" fill="#0f172a">0,05</text>
+<text x="365" y="170" font-size="16" text-anchor="end" fill="#0f172a">Amor en pocos días</text>
+<rect x="380" y="150" width="160" height="28" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="552" y="171" font-size="16" fill="#0f172a">0,2963</text>
+<text x="365" y="225" font-size="16" text-anchor="end" fill="#0f172a">Evita videollamadas</text>
+<rect x="380" y="205" width="387" height="28" fill="#fbbf24" stroke="#334155" stroke-width="1"/>
+<text x="779" y="226" font-size="16" fill="#0f172a">0,7164</text>
+<text x="365" y="280" font-size="16" text-anchor="end" fill="#0f172a">Dice estar lejos</text>
+<rect x="380" y="260" width="523" height="28" fill="#f97316" stroke="#334155" stroke-width="1"/>
+<text x="392" y="281" font-size="16" fill="#0f172a">0,9681</text>
+<text x="365" y="335" font-size="16" text-anchor="end" fill="#0f172a">Pide canal privado</text>
+<rect x="380" y="315" width="536" height="28" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="392" y="336" font-size="16" fill="#0f172a">0,9918</text>
+<text x="365" y="390" font-size="16" text-anchor="end" fill="#0f172a">Pide guardar secreto</text>
+<rect x="380" y="370" width="540" height="28" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="392" y="391" font-size="16" fill="#0f172a">0,9998</text>
+<text x="365" y="445" font-size="16" text-anchor="end" fill="#0f172a">Pide dinero urgente</text>
+<rect x="380" y="425" width="540" height="28" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<text x="392" y="446" font-size="16" fill="#0f172a">≈ 1</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Las señales reales se correlacionan: el cálculo exagera la certeza. Sirve para ver el orden.</text>
+</svg>

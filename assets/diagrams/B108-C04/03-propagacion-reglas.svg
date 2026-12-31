@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se propagan los errores en suma, resta y cociente</title>
+<desc>Tres tarjetas. En la suma de 12,345 y 12,340, cada uno con error de 0,005, el error absoluto se suma y es 0,01. En la resta de los mismos números el error absoluto también es 0,01 pero el resultado es 0,005 y el error relativo es 200 por ciento. En el cociente de 20 con error relativo 1 por ciento entre 4 con 5 por ciento el error relativo es de hasta 6 por ciento aproximadamente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Tres reglas de propagación en el peor caso</text>
+<rect x="40" y="90" width="290" height="380" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="185" y="135" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Suma</text>
+<text x="185" y="190" font-size="18" text-anchor="middle" fill="#0f172a">12,345 ± 0,005</text>
+<text x="185" y="245" font-size="18" text-anchor="middle" fill="#0f172a">+ 12,340 ± 0,005</text>
+<text x="185" y="300" font-size="18" text-anchor="middle" fill="#0f172a">= 24,685 ± 0,010</text>
+<text x="185" y="355" font-size="16" text-anchor="middle" fill="#0f172a">Los errores absolutos se suman</text>
+<text x="185" y="410" font-size="16" text-anchor="middle" fill="#0f172a">Error relativo: 0,04 %</text>
+<rect x="355" y="90" width="290" height="380" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="135" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Resta de casi iguales</text>
+<text x="500" y="190" font-size="18" text-anchor="middle" fill="#0f172a">12,345 ± 0,005</text>
+<text x="500" y="245" font-size="18" text-anchor="middle" fill="#0f172a">− 12,340 ± 0,005</text>
+<text x="500" y="300" font-size="18" text-anchor="middle" fill="#0f172a">= 0,005 ± 0,010</text>
+<text x="500" y="355" font-size="16" text-anchor="middle" fill="#0f172a">Mismo error absoluto, 0,010</text>
+<text x="500" y="410" font-size="16" text-anchor="middle" fill="#0f172a">Error relativo: 200 %</text>
+<rect x="670" y="90" width="290" height="380" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="815" y="135" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Cociente</text>
+<text x="815" y="190" font-size="18" text-anchor="middle" fill="#0f172a">20 ± 0,2   (1 %)</text>
+<text x="815" y="245" font-size="18" text-anchor="middle" fill="#0f172a">÷ 4 ± 0,2   (5 %)</text>
+<text x="815" y="300" font-size="18" text-anchor="middle" fill="#0f172a">= 5 con rango 4,71 a 5,32</text>
+<text x="815" y="355" font-size="16" text-anchor="middle" fill="#0f172a">Los errores relativos se suman</text>
+<text x="815" y="410" font-size="16" text-anchor="middle" fill="#0f172a">Peor caso: 6,3 %</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">Restar números casi iguales conserva el error absoluto y dispara el relativo.</text>
+</svg>

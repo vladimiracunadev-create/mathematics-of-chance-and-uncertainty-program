@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres maneras en que el método de Newton falla</title>
+<desc>Tres paneles. El primero muestra un ciclo entre 0 y 1 para x al cubo menos 2x más 2. El segundo muestra una divergencia para la raíz cúbica, donde cada iterado vale menos el doble del anterior. El tercero muestra la convergencia lenta, de factor un medio por paso, en una raíz doble.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuando Newton no converge como se espera</text>
+<rect x="25" y="70" width="300" height="400" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="175" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Ciclo</text>
+<text x="175" y="135" font-size="16" text-anchor="middle" fill="#0f172a">f(x) = x³ − 2x + 2</text>
+<text x="175" y="165" font-size="16" text-anchor="middle" fill="#0f172a">inicio x₀ = 0</text>
+<text x="175" y="215" font-size="18" text-anchor="middle" fill="#0f172a">0 → 1 → 0 → 1 → 0</text>
+<text x="175" y="260" font-size="16" text-anchor="middle" fill="#0f172a">Los iterados repiten</text>
+<text x="175" y="285" font-size="16" text-anchor="middle" fill="#0f172a">dos valores para siempre.</text>
+<text x="175" y="335" font-size="16" text-anchor="middle" fill="#0f172a">La raíz real está cerca</text>
+<text x="175" y="360" font-size="16" text-anchor="middle" fill="#0f172a">de −1,77 y nunca se</text>
+<text x="175" y="385" font-size="16" text-anchor="middle" fill="#0f172a">acerca a ella.</text>
+<rect x="350" y="70" width="300" height="400" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Divergencia</text>
+<text x="500" y="135" font-size="16" text-anchor="middle" fill="#0f172a">f(x) = raíz cúbica de x</text>
+<text x="500" y="165" font-size="16" text-anchor="middle" fill="#0f172a">inicio x₀ = 0,1</text>
+<text x="500" y="215" font-size="16" text-anchor="middle" fill="#0f172a">0,1 → −0,2 → 0,4</text>
+<text x="500" y="245" font-size="16" text-anchor="middle" fill="#0f172a">→ −0,8 → 1,6 → −3,2</text>
+<text x="500" y="300" font-size="16" text-anchor="middle" fill="#0f172a">Cada paso multiplica</text>
+<text x="500" y="325" font-size="16" text-anchor="middle" fill="#0f172a">el valor por −2: se</text>
+<text x="500" y="350" font-size="16" text-anchor="middle" fill="#0f172a">aleja de la raíz 0.</text>
+<rect x="675" y="70" width="300" height="400" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="825" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Convergencia lenta</text>
+<text x="825" y="135" font-size="16" text-anchor="middle" fill="#0f172a">f(x) = (x − 1)²</text>
+<text x="825" y="165" font-size="16" text-anchor="middle" fill="#0f172a">inicio x₀ = 2</text>
+<text x="825" y="215" font-size="16" text-anchor="middle" fill="#0f172a">errores: 1, 0,5, 0,25,</text>
+<text x="825" y="240" font-size="16" text-anchor="middle" fill="#0f172a">0,125, 0,0625, …</text>
+<text x="825" y="295" font-size="16" text-anchor="middle" fill="#0f172a">El error solo se divide</text>
+<text x="825" y="320" font-size="16" text-anchor="middle" fill="#0f172a">entre 2 en cada paso:</text>
+<text x="825" y="345" font-size="16" text-anchor="middle" fill="#0f172a">hacen falta 40 pasos.</text>
+<text x="500" y="515" font-size="18" text-anchor="middle" fill="#0f172a">Con bisección o con un intervalo que encierra la raíz, estos fallos no ocurren.</text>
+</svg>

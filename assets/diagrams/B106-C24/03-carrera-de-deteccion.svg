@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de detectar antes de que el atacante termine</title>
+<desc>Cuadrícula de cuatro por cuatro con la probabilidad de detectar a tiempo según el tiempo medio de detección (5, 15, 60 y 240 minutos) y el tiempo que necesita el atacante (15, 30, 120 y 1.440 minutos). Los valores van de 0,0606 a 1,0000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La detección compite contra el reloj del atacante</text>
+<text x="610" y="82" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Tiempo medio que tardas en detectarlo (minutos)</text>
+<text x="130" y="250" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Tiempo que</text>
+<text x="130" y="272" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">necesita el</text>
+<text x="130" y="294" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">atacante (min)</text>
+<text x="335" y="98" font-size="17" text-anchor="middle" fill="#0f172a">5</text>
+<text x="505" y="98" font-size="17" text-anchor="middle" fill="#0f172a">15</text>
+<text x="675" y="98" font-size="17" text-anchor="middle" fill="#0f172a">60</text>
+<text x="845" y="98" font-size="17" text-anchor="middle" fill="#0f172a">240</text>
+<text x="235" y="155" font-size="17" text-anchor="end" fill="#0f172a">15</text>
+<rect x="250" y="112" width="166" height="66" fill="#2cbe5c" stroke="#334155"/>
+<text x="333" y="151" font-size="18" text-anchor="middle" fill="#0f172a">0,9502</text>
+<rect x="420" y="112" width="166" height="66" fill="#6d9554" stroke="#334155"/>
+<text x="503" y="151" font-size="18" text-anchor="middle" fill="#0f172a">0,6321</text>
+<rect x="590" y="112" width="166" height="66" fill="#c16049" stroke="#334155"/>
+<text x="673" y="151" font-size="18" text-anchor="middle" fill="#0f172a">0,2212</text>
+<rect x="760" y="112" width="166" height="66" fill="#e24b45" stroke="#334155"/>
+<text x="843" y="151" font-size="18" text-anchor="middle" fill="#0f172a">0,0606</text>
+<text x="235" y="225" font-size="17" text-anchor="end" fill="#0f172a">30</text>
+<rect x="250" y="182" width="166" height="66" fill="#22c45d" stroke="#334155"/>
+<text x="333" y="221" font-size="18" text-anchor="middle" fill="#0f172a">0,9975</text>
+<rect x="420" y="182" width="166" height="66" fill="#3db35a" stroke="#334155"/>
+<text x="503" y="221" font-size="18" text-anchor="middle" fill="#0f172a">0,8647</text>
+<rect x="590" y="182" width="166" height="66" fill="#9e764e" stroke="#334155"/>
+<text x="673" y="221" font-size="18" text-anchor="middle" fill="#0f172a">0,3935</text>
+<rect x="760" y="182" width="166" height="66" fill="#d65347" stroke="#334155"/>
+<text x="843" y="221" font-size="18" text-anchor="middle" fill="#0f172a">0,1175</text>
+<text x="235" y="295" font-size="17" text-anchor="end" fill="#0f172a">120</text>
+<rect x="250" y="252" width="166" height="66" fill="#22c45d" stroke="#334155"/>
+<text x="333" y="291" font-size="18" text-anchor="middle" fill="#0f172a">1,0000</text>
+<rect x="420" y="252" width="166" height="66" fill="#22c45d" stroke="#334155"/>
+<text x="503" y="291" font-size="18" text-anchor="middle" fill="#0f172a">0,9997</text>
+<rect x="590" y="252" width="166" height="66" fill="#3db35a" stroke="#334155"/>
+<text x="673" y="291" font-size="18" text-anchor="middle" fill="#0f172a">0,8647</text>
+<rect x="760" y="252" width="166" height="66" fill="#9e764e" stroke="#334155"/>
+<text x="843" y="291" font-size="18" text-anchor="middle" fill="#0f172a">0,3935</text>
+<text x="235" y="365" font-size="17" text-anchor="end" fill="#0f172a">1.440</text>
+<rect x="250" y="322" width="166" height="66" fill="#22c55e" stroke="#334155"/>
+<text x="333" y="361" font-size="18" text-anchor="middle" fill="#0f172a">1,0000</text>
+<rect x="420" y="322" width="166" height="66" fill="#22c55e" stroke="#334155"/>
+<text x="503" y="361" font-size="18" text-anchor="middle" fill="#0f172a">1,0000</text>
+<rect x="590" y="322" width="166" height="66" fill="#22c45d" stroke="#334155"/>
+<text x="673" y="361" font-size="18" text-anchor="middle" fill="#0f172a">1,0000</text>
+<rect x="760" y="322" width="166" height="66" fill="#22c45d" stroke="#334155"/>
+<text x="843" y="361" font-size="18" text-anchor="middle" fill="#0f172a">0,9975</text>
+<text x="500" y="440" font-size="16" text-anchor="middle" fill="#0f172a">Rojo: el atacante suele terminar primero. Verde: casi siempre se detecta a tiempo.</text>
+<text x="500" y="472" font-size="16" text-anchor="middle" fill="#475569">Acortar la media de detección o alargar el tiempo del atacante mueve la fila hacia el verde.</text>
+<text x="500" y="504" font-size="16" text-anchor="middle" fill="#475569">Modelo: detección con tiempo exponencial; valores ficticios para razonar, no medidas reales.</text>
+</svg>

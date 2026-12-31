@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de fraude al acumular señales</title>
+<desc>Seis columnas muestran cómo la probabilidad de fraude sube desde una previa de 0,10 hasta 0,9988 cuando se suman cinco señales con razones de verosimilitud ficticias.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada señal multiplica las odds de fraude</text>
+<line x1="90" y1="90" x2="90" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="90" y1="430" x2="970" y2="430" stroke="#334155" stroke-width="2"/>
+<line x1="86" y1="430" x2="94" y2="430" stroke="#334155" stroke-width="2"/>
+<text x="80" y="435" font-size="15" text-anchor="end" fill="#0f172a">0</text>
+<line x1="86" y1="345.0" x2="94" y2="345.0" stroke="#334155" stroke-width="2"/>
+<text x="80" y="350.0" font-size="15" text-anchor="end" fill="#0f172a">0,25</text>
+<line x1="86" y1="260.0" x2="94" y2="260.0" stroke="#334155" stroke-width="2"/>
+<text x="80" y="265.0" font-size="15" text-anchor="end" fill="#0f172a">0,5</text>
+<line x1="86" y1="175.0" x2="94" y2="175.0" stroke="#334155" stroke-width="2"/>
+<text x="80" y="180.0" font-size="15" text-anchor="end" fill="#0f172a">0,75</text>
+<line x1="86" y1="90.0" x2="94" y2="90.0" stroke="#334155" stroke-width="2"/>
+<text x="80" y="95.0" font-size="15" text-anchor="end" fill="#0f172a">1,0</text>
+<rect x="115" y="396.0" width="110" height="34.0" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="170" y="388.0" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,1000</text>
+<text x="170" y="456" font-size="15" text-anchor="middle" fill="#0f172a">previa</text>
+<rect x="258" y="195.5" width="110" height="234.5" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="313" y="187.5" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,6897</text>
+<text x="313" y="456" font-size="15" text-anchor="middle" fill="#0f172a">sin participar</text>
+<rect x="401" y="99.9" width="110" height="330.1" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="456" y="91.9" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9709</text>
+<text x="456" y="456" font-size="15" text-anchor="middle" fill="#0f172a">pide pago</text>
+<rect x="544" y="92.5" width="110" height="337.5" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="599" y="84.5" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9926</text>
+<text x="599" y="456" font-size="15" text-anchor="middle" fill="#0f172a">urgencia</text>
+<rect x="687" y="90.8" width="110" height="339.2" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="742" y="82.8" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9975</text>
+<text x="742" y="456" font-size="15" text-anchor="middle" fill="#0f172a">correo gratuito</text>
+<rect x="830" y="90.4" width="110" height="339.6" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="885" y="82.4" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">0,9988</text>
+<text x="885" y="456" font-size="15" text-anchor="middle" fill="#0f172a">ortografía</text>
+<text x="500" y="498" font-size="16" text-anchor="middle" fill="#0f172a">Razones ficticias: sin participar 20, pide pago 15, urgencia 4, correo gratuito 3, ortografía 2.</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#334155">Supuesto de independencia entre señales; en la realidad suele sobrestimar.</text>
+</svg>

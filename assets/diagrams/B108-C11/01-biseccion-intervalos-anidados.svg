@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Intervalos anidados de la bisección para x al cuadrado menos 2</title>
+<desc>Cinco barras horizontales sobre un eje de 1 a 2. Cada barra es la mitad de la anterior y siempre contiene la raíz, 1,41421. Los anchos son 1, 0,5, 0,25, 0,125 y 0,0625. Una línea vertical marca la raíz.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Bisección: cada paso conserva la mitad que contiene la raíz</text>
+<line x1="100" y1="85" x2="900" y2="85" stroke="#334155" stroke-width="3"/>
+<line x1="100" y1="75" x2="100" y2="95" stroke="#334155" stroke-width="3"/>
+<line x1="900" y1="75" x2="900" y2="95" stroke="#334155" stroke-width="3"/>
+<text x="100" y="68" font-size="16" text-anchor="middle" fill="#0f172a">1</text>
+<text x="900" y="68" font-size="16" text-anchor="middle" fill="#0f172a">2</text>
+<line x1="431" y1="100" x2="431" y2="440" stroke="#dc2626" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="431" y="465" font-size="16" text-anchor="middle" fill="#dc2626" font-weight="bold">raíz 1,41421</text>
+<rect x="100" y="115" width="800" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="500" y="142" font-size="16" text-anchor="middle" fill="#0f172a">[1, 2]  punto medio 1,5: f &gt; 0</text>
+<text x="905" y="142" font-size="16" fill="#0f172a">  </text>
+<rect x="100" y="185" width="400" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="300" y="212" font-size="16" text-anchor="middle" fill="#0f172a">[1, 1,5]  medio 1,25: f &lt; 0</text>
+<rect x="300" y="255" width="200" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="400" y="282" font-size="16" text-anchor="middle" fill="#0f172a">[1,25, 1,5]  medio 1,375</text>
+<rect x="400" y="325" width="100" height="40" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="450" y="352" font-size="14" text-anchor="middle" fill="#0f172a">[1,375, 1,5]</text>
+<rect x="400" y="395" width="50" height="40" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="540" y="422" font-size="16" fill="#0f172a">[1,375, 1,4375]  ancho 0,0625</text>
+<text x="920" y="142" font-size="16" fill="#475569">ancho 1</text>
+<text x="520" y="212" font-size="16" fill="#475569">ancho 0,5</text>
+<text x="520" y="282" font-size="16" fill="#475569">ancho 0,25</text>
+<text x="520" y="352" font-size="16" fill="#475569">ancho 0,125</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Tras k pasos el ancho es 1 / 2^k: con 40 pasos baja de 1e-12.</text>
+</svg>

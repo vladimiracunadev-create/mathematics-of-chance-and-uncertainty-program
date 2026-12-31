@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recorrer una matriz por filas o por columnas</title>
+<desc>Una matriz guardada por filas en un buffer plano. A la izquierda, el recorrido por filas lee celdas contiguas. A la derecha, el recorrido por columnas salta de fila en fila. En la medición, por filas tardó entre 31 y 38 milisegundos y por columnas entre 96 y 171, según la repetición.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">El orden de lectura importa aunque el resultado sea el mismo</text>
+<text x="260" y="100" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Por filas: pasos contiguos</text>
+<text x="740" y="100" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Por columnas: saltos de una fila</text>
+<g stroke="#334155" stroke-width="2" fill="#bbf7d0">
+<rect x="80" y="130" width="90" height="70"/><rect x="170" y="130" width="90" height="70"/><rect x="260" y="130" width="90" height="70"/><rect x="350" y="130" width="90" height="70"/>
+<rect x="80" y="200" width="90" height="70" fill="#e2e8f0"/><rect x="170" y="200" width="90" height="70" fill="#e2e8f0"/><rect x="260" y="200" width="90" height="70" fill="#e2e8f0"/><rect x="350" y="200" width="90" height="70" fill="#e2e8f0"/>
+<rect x="80" y="270" width="90" height="70" fill="#e2e8f0"/><rect x="170" y="270" width="90" height="70" fill="#e2e8f0"/><rect x="260" y="270" width="90" height="70" fill="#e2e8f0"/><rect x="350" y="270" width="90" height="70" fill="#e2e8f0"/>
+</g>
+<path d="M95 165 L425 165" stroke="#15803d" stroke-width="4" fill="none"/>
+<path d="M425 165 l-14 -8 v16 z" fill="#15803d"/>
+<g stroke="#334155" stroke-width="2" fill="#e2e8f0">
+<rect x="560" y="130" width="90" height="70" fill="#fecaca"/><rect x="650" y="130" width="90" height="70"/><rect x="740" y="130" width="90" height="70"/><rect x="830" y="130" width="90" height="70"/>
+<rect x="560" y="200" width="90" height="70" fill="#fecaca"/><rect x="650" y="200" width="90" height="70"/><rect x="740" y="200" width="90" height="70"/><rect x="830" y="200" width="90" height="70"/>
+<rect x="560" y="270" width="90" height="70" fill="#fecaca"/><rect x="650" y="270" width="90" height="70"/><rect x="740" y="270" width="90" height="70"/><rect x="830" y="270" width="90" height="70"/>
+</g>
+<path d="M605 140 L605 330" stroke="#b91c1c" stroke-width="4" fill="none"/>
+<path d="M605 330 l-8 -14 h16 z" fill="#b91c1c"/>
+<text x="260" y="385" font-size="18" text-anchor="middle" fill="#0f172a">La fila 1 entera ocupa un bloque continuo</text>
+<text x="740" y="385" font-size="18" text-anchor="middle" fill="#0f172a">Cada paso cae lejos del anterior</text>
+<rect x="80" y="420" width="360" height="90" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="260" y="462" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">31 a 38 ms</text>
+<text x="260" y="492" font-size="16" text-anchor="middle" fill="#0f172a">1500 x 1500, medido aquí</text>
+<rect x="560" y="420" width="360" height="90" rx="10" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="740" y="462" font-size="26" text-anchor="middle" font-weight="bold" fill="#0f172a">96 a 171 ms</text>
+<text x="740" y="492" font-size="16" text-anchor="middle" fill="#0f172a">el mismo trabajo, medido aquí</text>
+</svg>

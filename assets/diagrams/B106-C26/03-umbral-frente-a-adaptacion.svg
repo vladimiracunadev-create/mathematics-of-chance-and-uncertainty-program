@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Umbral de importe frente a un atacante que se adapta</title>
+<desc>Barras apiladas de pérdidas y costo de verificar. Con umbral de 3.000 y fraude sin adaptar: 18.696 y 33.408. Con fraude adaptado por debajo del umbral: 198.496 y 32.664. Añadiendo la verificación de destinatarios nuevos: 0 y 39.876.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien conoce el umbral se queda justo debajo</text>
+<rect x="540" y="62" width="18" height="18" fill="#ef4444" stroke="#334155"/>
+<text x="566" y="77" font-size="16" fill="#0f172a">pérdidas</text>
+<rect x="670" y="62" width="18" height="18" fill="#38bdf8" stroke="#334155"/>
+<text x="696" y="77" font-size="16" fill="#0f172a">costo de verificar</text>
+<text x="290" y="150" font-size="16" text-anchor="end" fill="#0f172a">umbral, fraude sin adaptar</text>
+<rect x="310" y="120" width="39" height="44" fill="#ef4444" stroke="#334155"/>
+<rect x="349" y="120" width="70" height="44" fill="#38bdf8" stroke="#334155"/>
+<text x="429" y="149" font-size="16" fill="#0f172a">total 52.104</text>
+<text x="290" y="240" font-size="16" text-anchor="end" fill="#0f172a">umbral, fraude adaptado</text>
+<rect x="310" y="210" width="417" height="44" fill="#ef4444" stroke="#334155"/>
+<rect x="727" y="210" width="69" height="44" fill="#38bdf8" stroke="#334155"/>
+<text x="806" y="239" font-size="16" fill="#0f172a">total 231.160</text>
+<text x="290" y="330" font-size="16" text-anchor="end" fill="#0f172a">umbral + destinatario nuevo</text>
+<rect x="310" y="300" width="1" height="44" fill="#ef4444" stroke="#334155"/>
+<rect x="310" y="300" width="84" height="44" fill="#38bdf8" stroke="#334155"/>
+<text x="404" y="329" font-size="16" fill="#0f172a">total 39.876</text>
+<text x="40" y="430" font-size="16" fill="#0f172a">El umbral solo protege si el atacante no lo conoce; la verificación de destinatarios nuevos no depende del importe.</text>
+<text x="40" y="460" font-size="16" fill="#475569">Las pérdidas de la última fila son cero por azar de la semilla: con 70 fraudes se esperaban 1,4 escapes.</text>
+<text x="40" y="490" font-size="16" fill="#475569">Todo es sintético: 20.000 solicitudes, 70 fraudes, importes ficticios.</text>
+</svg>

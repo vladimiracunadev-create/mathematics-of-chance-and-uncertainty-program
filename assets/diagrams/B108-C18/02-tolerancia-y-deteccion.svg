@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué tolerancias aprueban el programa bueno y detectan el fallo sembrado</title>
+<desc>Tabla visual con cinco tolerancias relativas: 0,1; 0,001; 0,000001; 0,000000000001 y cero. Con 0,1 el programa bueno pasa pero el fallo no se detecta. Con 0,001, un millonésimo y un billonésimo, el bueno pasa y el fallo se detecta. Con tolerancia cero el programa bueno ya no pasa.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="45" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Una tolerancia sirve si aprueba lo bueno y rechaza lo malo</text>
+<text x="500" y="76" font-size="18" text-anchor="middle" fill="#475569">fallo sembrado: error relativo de 1,06e-03</text>
+<rect x="60" y="100" width="880" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="190" y="138" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">tolerancia</text>
+<text x="500" y="138" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">¿pasa el programa bueno?</text>
+<text x="800" y="138" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">¿detecta el fallo?</text>
+<rect x="60" y="160" width="880" height="62" fill="#fee2e2" stroke="#334155" stroke-width="1"/>
+<text x="190" y="199" font-size="22" text-anchor="middle" fill="#0f172a">1e-1</text>
+<text x="500" y="199" font-size="22" text-anchor="middle" fill="#15803d">sí</text>
+<text x="800" y="199" font-size="22" text-anchor="middle" fill="#b91c1c">no: demasiado laxa</text>
+<rect x="60" y="222" width="880" height="62" fill="#fef9c3" stroke="#334155" stroke-width="1"/>
+<text x="190" y="261" font-size="22" text-anchor="middle" fill="#0f172a">1e-3</text>
+<text x="500" y="261" font-size="22" text-anchor="middle" fill="#15803d">sí</text>
+<text x="800" y="261" font-size="22" text-anchor="middle" fill="#15803d">sí, por poco</text>
+<rect x="60" y="284" width="880" height="62" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="190" y="323" font-size="22" text-anchor="middle" fill="#0f172a">1e-6</text>
+<text x="500" y="323" font-size="22" text-anchor="middle" fill="#15803d">sí</text>
+<text x="800" y="323" font-size="22" text-anchor="middle" fill="#15803d">sí</text>
+<rect x="60" y="346" width="880" height="62" fill="#dcfce7" stroke="#334155" stroke-width="1"/>
+<text x="190" y="385" font-size="22" text-anchor="middle" fill="#0f172a">1e-12</text>
+<text x="500" y="385" font-size="22" text-anchor="middle" fill="#15803d">sí</text>
+<text x="800" y="385" font-size="22" text-anchor="middle" fill="#15803d">sí</text>
+<rect x="60" y="408" width="880" height="62" fill="#fee2e2" stroke="#334155" stroke-width="1"/>
+<text x="190" y="447" font-size="22" text-anchor="middle" fill="#0f172a">0 (igualdad)</text>
+<text x="500" y="447" font-size="22" text-anchor="middle" fill="#b91c1c">no: demasiado estricta</text>
+<text x="800" y="447" font-size="22" text-anchor="middle" fill="#475569">no aplica</text>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#475569">La zona útil queda entre el error numérico esperable y el tamaño del fallo que importa.</text>
+</svg>

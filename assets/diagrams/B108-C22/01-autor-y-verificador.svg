@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Dos caminos independientes hacia la misma cantidad</title>
+<desc>El autor y el verificador parten de la misma pregunta. El autor simula con semilla registrada; el verificador, sin ver el código del autor, enumera todos los casos y obtiene una fracción exacta. Ambos resultados se comparan con una tolerancia pactada antes. Los veredictos posibles son coincide, no coincide y no concluyente.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Verificar es llegar al mismo valor por otro camino</text>
+<rect x="340" y="65" width="320" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="102" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Pregunta y tolerancia pactada</text>
+<path d="M420 125 L240 175" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M580 125 L760 175" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M240 175 l4 -16 l12 12 z" fill="#334155"/>
+<path d="M760 175 l-4 -16 l-12 12 z" fill="#334155"/>
+<rect x="60" y="175" width="360" height="190" rx="12" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="240" y="210" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Autor</text>
+<text x="240" y="245" font-size="18" text-anchor="middle" fill="#0f172a">simulación con semilla</text>
+<text x="240" y="273" font-size="18" text-anchor="middle" fill="#0f172a">20 000 repeticiones</text>
+<text x="240" y="301" font-size="18" text-anchor="middle" fill="#0f172a">todas las semillas, no la mejor</text>
+<text x="240" y="340" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">≈ 0,52</text>
+<rect x="580" y="175" width="360" height="190" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="760" y="210" font-size="22" text-anchor="middle" font-weight="bold" fill="#0f172a">Verificador</text>
+<text x="760" y="245" font-size="18" text-anchor="middle" fill="#0f172a">sin ver el código del autor</text>
+<text x="760" y="273" font-size="18" text-anchor="middle" fill="#0f172a">enumera los 1296 casos</text>
+<text x="760" y="301" font-size="18" text-anchor="middle" fill="#0f172a">con fracciones exactas</text>
+<text x="760" y="340" font-size="19" text-anchor="middle" font-weight="bold" fill="#0f172a">671/1296</text>
+<path d="M240 365 L240 400 L420 420" stroke="#334155" stroke-width="3" fill="none"/>
+<path d="M760 365 L760 400 L580 420" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="340" y="400" width="320" height="60" rx="10" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="436" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Comparación con la tolerancia</text>
+<rect x="60" y="485" width="270" height="55" rx="8" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="195" y="520" font-size="19" text-anchor="middle" fill="#0f172a">coincide</text>
+<rect x="365" y="485" width="270" height="55" rx="8" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="500" y="520" font-size="19" text-anchor="middle" fill="#0f172a">no coincide</text>
+<rect x="670" y="485" width="270" height="55" rx="8" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="805" y="520" font-size="19" text-anchor="middle" fill="#0f172a">no concluyente</text>
+</svg>

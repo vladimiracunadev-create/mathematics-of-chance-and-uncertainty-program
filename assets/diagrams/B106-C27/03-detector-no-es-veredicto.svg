@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de ataque cuando un detector de deepfakes marca</title>
+<desc>Barras con la probabilidad de que sea un ataque cuando el detector marca, con sensibilidad 0,90 y 5 % de falsas alarmas: 0,0177 con tasa base 0,001; 0,1538 con 0,01; 0,6667 con 0,1; 0,7660 con dos detectores independientes y 0,1538 con dos totalmente correlacionados. Escala de 700 píxeles para 1,0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un detector que marca no es un veredicto</text>
+<text x="500" y="70" font-size="16" text-anchor="middle" fill="#475569">Sensibilidad 0,90 y 5 % de falsas alarmas; escala: 700 píxeles equivalen a probabilidad 1</text>
+<text x="330" y="136" font-size="16" text-anchor="end" fill="#0f172a">tasa base 0,001</text>
+<rect x="350" y="110" width="12" height="38" fill="#ef4444" stroke="#334155"/>
+<text x="372" y="136" font-size="16" fill="#0f172a">0,0177</text>
+<text x="330" y="204" font-size="16" text-anchor="end" fill="#0f172a">tasa base 0,01</text>
+<rect x="350" y="178" width="108" height="38" fill="#ef4444" stroke="#334155"/>
+<text x="468" y="204" font-size="16" fill="#0f172a">0,1538</text>
+<text x="330" y="272" font-size="16" text-anchor="end" fill="#0f172a">tasa base 0,1</text>
+<rect x="350" y="246" width="467" height="38" fill="#f59e0b" stroke="#334155"/>
+<text x="827" y="272" font-size="16" fill="#0f172a">0,6667</text>
+<text x="330" y="340" font-size="16" text-anchor="end" fill="#0f172a">dos detectores independientes (0,01)</text>
+<rect x="350" y="314" width="536" height="38" fill="#22c55e" stroke="#334155"/>
+<text x="896" y="340" font-size="16" fill="#0f172a">0,7660</text>
+<text x="330" y="408" font-size="16" text-anchor="end" fill="#0f172a">dos detectores correlacionados (0,01)</text>
+<rect x="350" y="382" width="108" height="38" fill="#ef4444" stroke="#334155"/>
+<text x="468" y="408" font-size="16" fill="#0f172a">0,1538</text>
+<line x1="350" y1="95" x2="350" y2="440" stroke="#334155" stroke-width="1"/>
+<text x="40" y="475" font-size="16" fill="#0f172a">Con un ataque raro, la mayoría de las marcas son falsas alarmas; dos detectores iguales no suman información.</text>
+<text x="40" y="505" font-size="16" fill="#475569">El detector orienta; el protocolo de confirmación decide.</text>
+</svg>

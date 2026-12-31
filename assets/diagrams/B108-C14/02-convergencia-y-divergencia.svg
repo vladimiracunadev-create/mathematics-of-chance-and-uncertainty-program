@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Convergencia y divergencia de Jacobi según el radio espectral</title>
+<desc>Dos paneles. A la izquierda, un sistema diagonalmente dominante converge: Jacobi llega al error 1e-10 en 17 iteraciones y Gauss-Seidel en 8. A la derecha, la matriz uno, dos, tres, uno tiene radio espectral raíz de 6, igual a 2,449, y Jacobi produce los valores 3, menos 5, 13, menos 35, 73 y menos 215, que se alejan de la solución uno.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Radio espectral menor que 1: converge; mayor que 1: diverge</text>
+<rect x="25" y="70" width="455" height="400" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="252" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Diagonalmente dominante</text>
+<text x="252" y="140" font-size="16" text-anchor="middle" fill="#0f172a">filas 10, −1, 2 · −1, 11, −1 · 2, −1, 10</text>
+<text x="252" y="190" font-size="16" text-anchor="middle" fill="#0f172a">Jacobi: 17 iteraciones</text>
+<text x="252" y="220" font-size="16" text-anchor="middle" fill="#0f172a">Gauss-Seidel: 8 iteraciones</text>
+<text x="252" y="270" font-size="16" text-anchor="middle" fill="#0f172a">Tolerancia relativa del residuo 1e-10</text>
+<text x="252" y="320" font-size="16" text-anchor="middle" fill="#0f172a">Cada fila tiene un elemento diagonal</text>
+<text x="252" y="345" font-size="16" text-anchor="middle" fill="#0f172a">mayor que la suma de los demás:</text>
+<text x="252" y="370" font-size="16" text-anchor="middle" fill="#0f172a">condición suficiente de convergencia.</text>
+<rect x="520" y="70" width="455" height="400" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="747" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin dominancia: matriz [1, 2; 3, 1]</text>
+<text x="747" y="140" font-size="16" text-anchor="middle" fill="#0f172a">solución exacta (1, 1)</text>
+<text x="747" y="185" font-size="16" text-anchor="middle" fill="#0f172a">Jacobi, primer componente:</text>
+<text x="747" y="215" font-size="16" text-anchor="middle" fill="#0f172a">3 → −5 → 13 → −35 → 73 → −215</text>
+<text x="747" y="265" font-size="16" text-anchor="middle" fill="#0f172a">Radio espectral de Jacobi = √6 = 2,449</text>
+<text x="747" y="295" font-size="16" text-anchor="middle" fill="#0f172a">Gauss-Seidel: radio 6, tras 6 pasos</text>
+<text x="747" y="320" font-size="16" text-anchor="middle" fill="#0f172a">el valor es 15553 y −46655.</text>
+<text x="747" y="370" font-size="16" text-anchor="middle" fill="#0f172a">Intercambiar las dos filas sí</text>
+<text x="747" y="395" font-size="16" text-anchor="middle" fill="#0f172a">daría un sistema dominante.</text>
+<text x="500" y="515" font-size="18" text-anchor="middle" fill="#0f172a">El error se multiplica por el radio espectral en cada iteración.</text>
+</svg>

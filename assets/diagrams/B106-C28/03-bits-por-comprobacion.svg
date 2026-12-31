@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuánta evidencia aporta cada comprobación</title>
+<desc>Barras divergentes en bits de la razón de verosimilitud. A la derecha, evidencia a favor de fraude: promesa garantizada 5,49 bits, presión 3,81, no figurar en el registro 3,25. A la izquierda, evidencia contra: figurar en el registro 4,17 bits, retiro grande pagado 1,71, ausencia de alerta 0,66, retiro pequeño pagado 0,01.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué comprobaciones pesan y cuáles casi no</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#475569">Bits de log2(razón de verosimilitud); 36 píxeles por bit; valores ficticios</text>
+<text x="612" y="100" font-size="16" fill="#dc2626" font-weight="bold">hacia fraude →</text>
+<text x="588" y="100" font-size="16" text-anchor="end" fill="#16a34a" font-weight="bold">← hacia legítima</text>
+<text x="30" y="140" font-size="15" fill="#0f172a">promete rentabilidad garantizada alta</text>
+<rect x="600" y="118" width="198" height="32" fill="#ef4444" stroke="#334155"/>
+<text x="808" y="140" font-size="15" fill="#0f172a">+5,49 bits</text>
+<text x="30" y="196" font-size="15" fill="#0f172a">presiona para depositar más ya</text>
+<rect x="600" y="174" width="137" height="32" fill="#ef4444" stroke="#334155"/>
+<text x="747" y="196" font-size="15" fill="#0f172a">+3,81 bits</text>
+<text x="30" y="252" font-size="15" fill="#0f172a">retiro pequeño pagado sin problema</text>
+<rect x="599" y="230" width="2" height="32" fill="#22c55e" stroke="#334155"/>
+<text x="589" y="252" font-size="15" text-anchor="end" fill="#0f172a">-0,01 bits</text>
+<text x="30" y="308" font-size="15" fill="#0f172a">retiro grande pagado sin problema</text>
+<rect x="539" y="286" width="61" height="32" fill="#22c55e" stroke="#334155"/>
+<text x="529" y="308" font-size="15" text-anchor="end" fill="#0f172a">-1,71 bits</text>
+<text x="30" y="364" font-size="15" fill="#0f172a">figura en el registro (verificado tú)</text>
+<rect x="450" y="342" width="150" height="32" fill="#22c55e" stroke="#334155"/>
+<text x="440" y="364" font-size="15" text-anchor="end" fill="#0f172a">-4,17 bits</text>
+<text x="30" y="420" font-size="15" fill="#0f172a">NO figura en el registro (verificado tú)</text>
+<rect x="600" y="398" width="117" height="32" fill="#ef4444" stroke="#334155"/>
+<text x="727" y="420" font-size="15" fill="#0f172a">+3,25 bits</text>
+<text x="30" y="476" font-size="15" fill="#0f172a">no hay alerta pública en su contra</text>
+<rect x="576" y="454" width="24" height="32" fill="#22c55e" stroke="#334155"/>
+<text x="566" y="476" font-size="15" text-anchor="end" fill="#0f172a">-0,66 bits</text>
+<line x1="600" y1="108" x2="600" y2="500" stroke="#334155" stroke-width="1"/>
+<text x="30" y="535" font-size="15" fill="#475569">Pagar un retiro pequeño casi no informa; figurar en un registro que tú verificas pesa mucho; la falta de alerta, poco.</text>
+</svg>

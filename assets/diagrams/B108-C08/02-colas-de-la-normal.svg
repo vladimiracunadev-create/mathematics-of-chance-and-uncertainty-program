@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>La cola de la normal calculada de dos maneras</title>
+<desc>Tabla con cinco valores de x. Para cada uno se muestra la cola superior de la normal estándar calculada como uno menos la función de distribución, que se vuelve cero a partir de x igual a 9, y la calculada con la función de error complementaria, que sigue dando cifras correctas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cola superior de la normal: 1 − Φ(x) frente a erfc</text>
+<rect x="40" y="70" width="920" height="50" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="120" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">x</text>
+<text x="360" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1 − Φ(x), por resta</text>
+<text x="640" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">erfc, sin resta</text>
+<text x="880" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Veredicto</text>
+<rect x="40" y="120" width="920" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="120" y="156" font-size="18" text-anchor="middle" fill="#0f172a">3</text>
+<text x="360" y="156" font-size="18" text-anchor="middle" fill="#0f172a">1.349898e-03</text>
+<text x="640" y="156" font-size="18" text-anchor="middle" fill="#0f172a">1.349898e-03</text>
+<text x="880" y="156" font-size="18" text-anchor="middle" fill="#0f172a">iguales</text>
+<rect x="40" y="176" width="920" height="56" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="120" y="212" font-size="18" text-anchor="middle" fill="#0f172a">6</text>
+<text x="360" y="212" font-size="18" text-anchor="middle" fill="#0f172a">9.865877e-10</text>
+<text x="640" y="212" font-size="18" text-anchor="middle" fill="#0f172a">9.865876e-10</text>
+<text x="880" y="212" font-size="18" text-anchor="middle" fill="#0f172a">dudosa</text>
+<rect x="40" y="232" width="920" height="56" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="120" y="268" font-size="18" text-anchor="middle" fill="#0f172a">8</text>
+<text x="360" y="268" font-size="18" text-anchor="middle" fill="#0f172a">6.661338e-16</text>
+<text x="640" y="268" font-size="18" text-anchor="middle" fill="#0f172a">6.220961e-16</text>
+<text x="880" y="268" font-size="18" text-anchor="middle" fill="#0f172a">7 % de error</text>
+<rect x="40" y="288" width="920" height="56" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="120" y="324" font-size="18" text-anchor="middle" fill="#0f172a">9</text>
+<text x="360" y="324" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<text x="640" y="324" font-size="18" text-anchor="middle" fill="#0f172a">1.128588e-19</text>
+<text x="880" y="324" font-size="18" text-anchor="middle" fill="#0f172a">falso cero</text>
+<rect x="40" y="344" width="920" height="56" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="120" y="380" font-size="18" text-anchor="middle" fill="#0f172a">38</text>
+<text x="360" y="380" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<text x="640" y="380" font-size="18" text-anchor="middle" fill="#0f172a">2.885428e-316</text>
+<text x="880" y="380" font-size="18" text-anchor="middle" fill="#0f172a">falso cero</text>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">La resta 1 − Φ(x) pierde todo lo que está por debajo de 1,1e-16.</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">erfc calcula la cola directamente y no pasa por el número 1.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Valores producidos por el laboratorio de la clase, con math.erf y math.erfc.</text>
+</svg>

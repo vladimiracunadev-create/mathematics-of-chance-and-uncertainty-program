@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Grafo de recuperación de cuentas</title>
+<desc>Nodos y flechas con probabilidades ficticias: el exterior ataca un correo viejo, el teléfono o el correo principal; el correo principal abre el banco, la nube, las redes, la tienda y el gestor de claves. La arista del teléfono al banco, con 0,35, no se dibuja para mantener limpia la figura.</desc>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La recuperación es una puerta trasera con forma de grafo</text>
+<rect x="30" y="235" width="120" height="50" rx="8" fill="#fee2e2" stroke="#334155"/>
+<text x="90" y="266" font-size="17" text-anchor="middle" fill="#0f172a">atacante</text>
+<rect x="230" y="95" width="140" height="50" rx="8" fill="#e0f2fe" stroke="#334155"/>
+<text x="300" y="126" font-size="17" text-anchor="middle" fill="#0f172a">correo viejo</text>
+<rect x="230" y="375" width="140" height="50" rx="8" fill="#e0f2fe" stroke="#334155"/>
+<text x="300" y="406" font-size="17" text-anchor="middle" fill="#0f172a">teléfono</text>
+<rect x="450" y="225" width="180" height="70" rx="8" fill="#fef3c7" stroke="#334155" stroke-width="3"/>
+<text x="540" y="256" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">correo principal</text>
+<text x="540" y="280" font-size="15" text-anchor="middle" fill="#0f172a">nodo central</text>
+<rect x="800" y="70" width="160" height="50" rx="8" fill="#e0f2fe" stroke="#334155"/>
+<text x="880" y="101" font-size="17" text-anchor="middle" fill="#0f172a">banco</text>
+<rect x="800" y="170" width="160" height="50" rx="8" fill="#e0f2fe" stroke="#334155"/>
+<text x="880" y="201" font-size="17" text-anchor="middle" fill="#0f172a">nube de archivos</text>
+<rect x="800" y="270" width="160" height="50" rx="8" fill="#e0f2fe" stroke="#334155"/>
+<text x="880" y="301" font-size="17" text-anchor="middle" fill="#0f172a">redes sociales</text>
+<rect x="800" y="370" width="160" height="50" rx="8" fill="#e0f2fe" stroke="#334155"/>
+<text x="880" y="401" font-size="17" text-anchor="middle" fill="#0f172a">tienda en línea</text>
+<rect x="800" y="470" width="160" height="50" rx="8" fill="#dcfce7" stroke="#334155"/>
+<text x="880" y="501" font-size="17" text-anchor="middle" fill="#0f172a">gestor de claves</text>
+<line x1="150" y1="245" x2="228" y2="127" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="150" y1="275" x2="228" y2="393" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="150" y1="260" x2="448" y2="260" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="370" y1="130" x2="448" y2="240" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="370" y1="390" x2="448" y2="280" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="630" y1="240" x2="798" y2="102" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="630" y1="250" x2="798" y2="195" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="630" y1="262" x2="798" y2="295" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="630" y1="275" x2="798" y2="395" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<line x1="630" y1="288" x2="798" y2="490" stroke="#334155" stroke-width="2" marker-end="url(#f)"/>
+<rect x="168" y="168" width="44" height="22" fill="#f8fafc"/><text x="190" y="185" font-size="16" text-anchor="middle" fill="#0f172a">0,20</text>
+<rect x="168" y="322" width="44" height="22" fill="#f8fafc"/><text x="190" y="339" font-size="16" text-anchor="middle" fill="#0f172a">0,02</text>
+<rect x="278" y="268" width="44" height="22" fill="#f8fafc"/><text x="300" y="285" font-size="16" text-anchor="middle" fill="#0f172a">0,05</text>
+<rect x="388" y="176" width="44" height="22" fill="#f8fafc"/><text x="410" y="193" font-size="16" text-anchor="middle" fill="#0f172a">0,30</text>
+<rect x="388" y="322" width="44" height="22" fill="#f8fafc"/><text x="410" y="339" font-size="16" text-anchor="middle" fill="#0f172a">0,25</text>
+<rect x="695" y="150" width="44" height="22" fill="#f8fafc"/><text x="717" y="167" font-size="16" text-anchor="middle" fill="#0f172a">0,40</text>
+<rect x="695" y="212" width="44" height="22" fill="#f8fafc"/><text x="717" y="229" font-size="16" text-anchor="middle" fill="#0f172a">0,60</text>
+<rect x="695" y="268" width="44" height="22" fill="#f8fafc"/><text x="717" y="285" font-size="16" text-anchor="middle" fill="#0f172a">0,70</text>
+<rect x="695" y="326" width="44" height="22" fill="#f8fafc"/><text x="717" y="343" font-size="16" text-anchor="middle" fill="#0f172a">0,80</text>
+<rect x="695" y="396" width="44" height="22" fill="#f8fafc"/><text x="717" y="413" font-size="16" text-anchor="middle" fill="#0f172a">0,05</text>
+<text x="40" y="500" font-size="16" fill="#475569">Cada número es la probabilidad ficticia de que el paso funcione.</text>
+<text x="40" y="525" font-size="16" fill="#475569">Se omite la flecha teléfono a banco (0,35) para no cruzar el nodo central.</text>
+</svg>

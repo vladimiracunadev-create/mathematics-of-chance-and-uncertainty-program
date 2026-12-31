@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Escalada de peticiones y monto acumulado</title>
+<desc>Barras verticales de seis peticiones ficticias que se duplican: 50, 100, 200, 400, 800 y 1600 unidades. El monto acumulado tras cada una es 50, 150, 350, 750, 1550 y 3150. La última petición supera en 50 unidades a la suma de las cinco anteriores, que es 1550, y la primera equivale a solo el 1,6 por ciento del total.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La primera petición es la más barata de rechazar</text>
+<line x1="90" y1="440" x2="940" y2="440" stroke="#334155" stroke-width="2"/>
+<rect x="120" y="428" width="90" height="12" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="165" y="420" font-size="16" text-anchor="middle" fill="#0f172a">50</text>
+<rect x="260" y="416" width="90" height="24" fill="#a3e635" stroke="#334155" stroke-width="1"/>
+<text x="305" y="408" font-size="16" text-anchor="middle" fill="#0f172a">100</text>
+<rect x="400" y="392" width="90" height="48" fill="#fbbf24" stroke="#334155" stroke-width="1"/>
+<text x="445" y="384" font-size="16" text-anchor="middle" fill="#0f172a">200</text>
+<rect x="540" y="344" width="90" height="96" fill="#f97316" stroke="#334155" stroke-width="1"/>
+<text x="585" y="336" font-size="16" text-anchor="middle" fill="#0f172a">400</text>
+<rect x="680" y="248" width="90" height="192" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="725" y="240" font-size="16" text-anchor="middle" fill="#0f172a">800</text>
+<rect x="820" y="56" width="90" height="384" fill="#ef4444" stroke="#334155" stroke-width="1"/>
+<text x="865" y="50" font-size="16" text-anchor="middle" fill="#0f172a">1600</text>
+<text x="165" y="465" font-size="16" text-anchor="middle" fill="#0f172a">1.ª</text>
+<text x="305" y="465" font-size="16" text-anchor="middle" fill="#0f172a">2.ª</text>
+<text x="445" y="465" font-size="16" text-anchor="middle" fill="#0f172a">3.ª</text>
+<text x="585" y="465" font-size="16" text-anchor="middle" fill="#0f172a">4.ª</text>
+<text x="725" y="465" font-size="16" text-anchor="middle" fill="#0f172a">5.ª</text>
+<text x="865" y="465" font-size="16" text-anchor="middle" fill="#0f172a">6.ª</text>
+<text x="165" y="492" font-size="16" text-anchor="middle" fill="#475569">acum. 50</text>
+<text x="305" y="492" font-size="16" text-anchor="middle" fill="#475569">150</text>
+<text x="445" y="492" font-size="16" text-anchor="middle" fill="#475569">350</text>
+<text x="585" y="492" font-size="16" text-anchor="middle" fill="#475569">750</text>
+<text x="725" y="492" font-size="16" text-anchor="middle" fill="#475569">1550</text>
+<text x="865" y="492" font-size="16" text-anchor="middle" fill="#475569">3150</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Lo ya entregado pesa en la decisión («costo hundido»), pero no debería: solo importa lo que viene.</text>
+</svg>

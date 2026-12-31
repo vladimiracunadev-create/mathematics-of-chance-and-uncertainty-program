@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>El mismo programa en C++ con dos opciones de compilación</title>
+<desc>Comparación de tres resultados del mismo programa de C++ compilado con -O2 y con -O3 -ffast-math. La suma hacia delante pasa de 14,392726722864989 a 14,392726722865984. La suma de Kahan pasa de 14,392726722865724 a 14,392726722865984, igual que la ingenua, porque el compilador eliminó la compensación. La suma en float de 32 bits pasa de 14,357357978820801 a 14,389887809753418.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Mismo código, distinta opción de compilación, otro resultado</text>
+<rect x="40" y="75" width="920" height="50" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="150" y="107" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">suma</text>
+<text x="450" y="107" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">g++ -O2</text>
+<text x="780" y="107" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">g++ -O3 -ffast-math</text>
+<rect x="40" y="125" width="920" height="90" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="150" y="177" font-size="20" text-anchor="middle" fill="#0f172a">hacia delante</text>
+<text x="450" y="177" font-size="20" text-anchor="middle" fill="#0f172a">14,392726722864989</text>
+<text x="780" y="177" font-size="20" text-anchor="middle" fill="#b91c1c">14,392726722865984</text>
+<rect x="40" y="215" width="920" height="90" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="150" y="267" font-size="20" text-anchor="middle" fill="#0f172a">Kahan</text>
+<text x="450" y="267" font-size="20" text-anchor="middle" fill="#15803d">14,392726722865724</text>
+<text x="780" y="267" font-size="20" text-anchor="middle" fill="#b91c1c">14,392726722865984</text>
+<rect x="40" y="305" width="920" height="90" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="150" y="357" font-size="20" text-anchor="middle" fill="#0f172a">float de 32 bits</text>
+<text x="450" y="357" font-size="20" text-anchor="middle" fill="#0f172a">14,357357978820801</text>
+<text x="780" y="357" font-size="20" text-anchor="middle" fill="#b91c1c">14,389887809753418</text>
+<rect x="40" y="420" width="920" height="100" rx="10" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="500" y="458" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Con -ffast-math, Kahan es igual a la suma ingenua</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">El compilador supone que la suma es asociativa y deshace la compensación.</text>
+</svg>

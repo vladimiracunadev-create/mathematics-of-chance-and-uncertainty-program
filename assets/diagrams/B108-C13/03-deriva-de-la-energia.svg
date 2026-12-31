@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Energía del oscilador armónico en t igual a 100 con cuatro métodos</title>
+<desc>Cuatro barras verticales con la energía del oscilador en t igual a 100 y una línea de referencia en 0,5, el valor inicial. Euler explícito llega a 1,359. Euler simpléctico da 0,5022. RK4 con paso 0,1 da 0,499993. RK4 con paso 0,01 da 0,500000.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Energía del oscilador en t = 100 (valor correcto: 0,5)</text>
+<line x1="90" y1="460" x2="940" y2="460" stroke="#334155" stroke-width="3"/>
+<line x1="90" y1="360" x2="940" y2="360" stroke="#dc2626" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="100" y="350" font-size="16" fill="#dc2626" font-weight="bold">E = 0,5</text>
+<rect x="150" y="188" width="150" height="272" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="225" y="176" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1,359</text>
+<text x="225" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Euler explícito</text>
+<text x="225" y="512" font-size="16" text-anchor="middle" fill="#0f172a">h = 0,01</text>
+<rect x="350" y="359" width="150" height="101" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="425" y="346" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,5022</text>
+<text x="425" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Euler simpléctico</text>
+<text x="425" y="512" font-size="16" text-anchor="middle" fill="#0f172a">h = 0,01</text>
+<rect x="550" y="360" width="150" height="100" fill="#60a5fa" stroke="#334155" stroke-width="2"/>
+<text x="625" y="346" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,499993</text>
+<text x="625" y="490" font-size="16" text-anchor="middle" fill="#0f172a">RK4</text>
+<text x="625" y="512" font-size="16" text-anchor="middle" fill="#0f172a">h = 0,1</text>
+<rect x="750" y="360" width="150" height="100" fill="#60a5fa" stroke="#334155" stroke-width="2"/>
+<text x="825" y="346" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">0,500000</text>
+<text x="825" y="490" font-size="16" text-anchor="middle" fill="#0f172a">RK4</text>
+<text x="825" y="512" font-size="16" text-anchor="middle" fill="#0f172a">h = 0,01</text>
+<text x="500" y="90" font-size="18" text-anchor="middle" fill="#0f172a">Euler explícito suma energía en cada paso: 0,5 se vuelve 1,359.</text>
+<text x="500" y="125" font-size="18" text-anchor="middle" fill="#0f172a">La altura de cada barra es proporcional a la energía final.</text>
+</svg>

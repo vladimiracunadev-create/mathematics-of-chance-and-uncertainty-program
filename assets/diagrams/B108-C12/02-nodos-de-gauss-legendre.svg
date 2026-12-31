@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres nodos equiespaciados frente a tres nodos de Gauss-Legendre</title>
+<desc>Dos ejes de menos 1 a 1. El de arriba muestra tres nodos equiespaciados, menos 1, 0 y 1, con los pesos 1/3, 4/3 y 1/3 de la regla de Simpson. El de abajo muestra los nodos de Gauss-Legendre, menos 0,7746, 0 y 0,7746, con pesos 0,5556, 0,8889 y 0,5556. Una tabla da el error de Gauss con 2 a 8 nodos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Mismo número de evaluaciones, nodos distintos</text>
+<text x="500" y="82" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Simpson con 3 nodos (exacto hasta grado 3)</text>
+<line x1="100" y1="130" x2="600" y2="130" stroke="#334155" stroke-width="3"/>
+<circle cx="100" cy="130" r="10" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<circle cx="350" cy="130" r="10" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<circle cx="600" cy="130" r="10" fill="#f87171" stroke="#334155" stroke-width="2"/>
+<text x="100" y="170" font-size="16" text-anchor="middle" fill="#0f172a">x = −1</text>
+<text x="350" y="170" font-size="16" text-anchor="middle" fill="#0f172a">x = 0</text>
+<text x="600" y="170" font-size="16" text-anchor="middle" fill="#0f172a">x = 1</text>
+<text x="100" y="195" font-size="16" text-anchor="middle" fill="#0f172a">peso 1/3</text>
+<text x="350" y="195" font-size="16" text-anchor="middle" fill="#0f172a">peso 4/3</text>
+<text x="600" y="195" font-size="16" text-anchor="middle" fill="#0f172a">peso 1/3</text>
+<text x="385" y="262" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Gauss-Legendre con 3 nodos (exacto hasta grado 5)</text>
+<line x1="100" y1="310" x2="600" y2="310" stroke="#334155" stroke-width="3"/>
+<circle cx="156" cy="310" r="10" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<circle cx="350" cy="310" r="10" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<circle cx="544" cy="310" r="10" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="156" y="350" font-size="16" text-anchor="middle" fill="#0f172a">−0,7746</text>
+<text x="350" y="350" font-size="16" text-anchor="middle" fill="#0f172a">0</text>
+<text x="544" y="350" font-size="16" text-anchor="middle" fill="#0f172a">0,7746</text>
+<text x="156" y="375" font-size="16" text-anchor="middle" fill="#0f172a">peso 0,5556</text>
+<text x="350" y="375" font-size="16" text-anchor="middle" fill="#0f172a">peso 0,8889</text>
+<text x="544" y="375" font-size="16" text-anchor="middle" fill="#0f172a">peso 0,5556</text>
+<rect x="670" y="100" width="300" height="300" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="820" y="132" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Error de Gauss</text>
+<text x="820" y="158" font-size="16" text-anchor="middle" fill="#0f172a">(densidad normal, −1 a 1)</text>
+<text x="820" y="196" font-size="16" text-anchor="middle" fill="#0f172a">2 nodos: 7,295e-03</text>
+<text x="820" y="226" font-size="16" text-anchor="middle" fill="#0f172a">3 nodos: 3,078e-04</text>
+<text x="820" y="256" font-size="16" text-anchor="middle" fill="#0f172a">4 nodos: 9,686e-06</text>
+<text x="820" y="286" font-size="16" text-anchor="middle" fill="#0f172a">5 nodos: 2,433e-07</text>
+<text x="820" y="316" font-size="16" text-anchor="middle" fill="#0f172a">6 nodos: 5,084e-09</text>
+<text x="820" y="346" font-size="16" text-anchor="middle" fill="#0f172a">8 nodos: 1,424e-12</text>
+<text x="820" y="382" font-size="16" text-anchor="middle" fill="#0f172a">Simpson con 64: 5,13e-09</text>
+<text x="500" y="445" font-size="18" text-anchor="middle" fill="#0f172a">Elegir bien dónde evaluar vale más que evaluar en más sitios.</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">Con 6 nodos Gauss iguala a Simpson con 64 subintervalos.</text>
+<text x="500" y="525" font-size="16" text-anchor="middle" fill="#475569">Nodos y pesos calculados por el laboratorio con el método de Newton sobre el polinomio de Legendre.</text>
+</svg>

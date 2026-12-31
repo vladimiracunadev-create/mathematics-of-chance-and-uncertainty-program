@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de interpolación con nodos equiespaciados y de Chebyshev</title>
+<desc>Barras horizontales, en escala logarítmica, del error máximo al interpolar la función 1 dividido entre 1 más 25 x al cuadrado con 5, 9, 13, 17 y 21 nodos. Con nodos equiespaciados el error crece hasta 59,8. Con nodos de Chebyshev baja hasta 0,0153.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Fenómeno de Runge: más nodos no siempre mejora</text>
+<rect x="300" y="62" width="22" height="22" fill="#f87171" stroke="#334155"/>
+<text x="330" y="80" font-size="16" fill="#0f172a">Nodos equiespaciados</text>
+<rect x="560" y="62" width="22" height="22" fill="#4ade80" stroke="#334155"/>
+<text x="590" y="80" font-size="16" fill="#0f172a">Nodos de Chebyshev</text>
+<text x="110" y="140" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 5</text>
+<rect x="130" y="110" width="312" height="26" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="450" y="130" font-size="16" fill="#0f172a">0,438</text>
+<rect x="130" y="140" width="305" height="26" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="443" y="160" font-size="16" fill="#0f172a">0,402</text>
+<text x="110" y="212" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 9</text>
+<rect x="130" y="182" width="384" height="26" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="522" y="202" font-size="16" fill="#0f172a">1,05</text>
+<rect x="130" y="212" width="234" height="26" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="372" y="232" font-size="16" fill="#0f172a">0,171</text>
+<text x="110" y="284" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 13</text>
+<rect x="130" y="254" width="487" height="26" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="625" y="274" font-size="16" fill="#0f172a">3,66</text>
+<rect x="130" y="284" width="160" height="26" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="298" y="304" font-size="16" fill="#0f172a">0,0692</text>
+<text x="110" y="356" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 17</text>
+<rect x="130" y="326" width="600" height="26" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="738" y="346" font-size="16" fill="#0f172a">14,4</text>
+<rect x="130" y="356" width="98" height="26" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="236" y="376" font-size="16" fill="#0f172a">0,0326</text>
+<text x="110" y="428" font-size="18" text-anchor="end" fill="#0f172a" font-weight="bold">n = 21</text>
+<rect x="130" y="398" width="718" height="26" fill="#f87171" stroke="#334155" stroke-width="1"/>
+<text x="856" y="418" font-size="16" fill="#0f172a">59,8</text>
+<rect x="130" y="428" width="35" height="26" fill="#4ade80" stroke="#334155" stroke-width="1"/>
+<text x="173" y="448" font-size="16" fill="#0f172a">0,0153</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Longitud de cada barra proporcional al logaritmo del error máximo sobre [−1, 1].</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Cifras producidas por el laboratorio de la clase, sobre una malla de 2001 puntos.</text>
+</svg>

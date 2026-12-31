@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Producto directo frente a suma de logaritmos</title>
+<desc>Dos caminos paralelos para combinar 400 probabilidades de 0,01. El camino superior multiplica y termina en cero por desbordamiento hacia abajo. El camino inferior suma logaritmos y obtiene menos 800 en base diez, que es el exponente correcto.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">400 factores de 0,01: dos maneras de combinarlos</text>
+<rect x="40" y="215" width="190" height="130" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="135" y="262" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">400 factores</text>
+<text x="135" y="292" font-size="18" text-anchor="middle" fill="#0f172a">cada uno</text>
+<text x="135" y="320" font-size="18" text-anchor="middle" fill="#0f172a">vale 0,01</text>
+<line x1="230" y1="250" x2="330" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="230" y1="310" x2="330" y2="410" stroke="#334155" stroke-width="3"/>
+<rect x="330" y="100" width="300" height="100" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="480" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Camino A: multiplicar</text>
+<text x="480" y="172" font-size="18" text-anchor="middle" fill="#0f172a">0,01 × 0,01 × … × 0,01</text>
+<rect x="330" y="360" width="300" height="100" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="480" y="400" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Camino B: sumar logaritmos</text>
+<text x="480" y="432" font-size="18" text-anchor="middle" fill="#0f172a">400 × log10(0,01)</text>
+<line x1="630" y1="150" x2="720" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="630" y1="410" x2="720" y2="410" stroke="#334155" stroke-width="3"/>
+<rect x="720" y="100" width="240" height="100" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="840" y="140" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado: 0,0</text>
+<text x="840" y="172" font-size="16" text-anchor="middle" fill="#0f172a">el valor real es 1e-800</text>
+<rect x="720" y="360" width="240" height="100" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="840" y="400" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Resultado: −800</text>
+<text x="840" y="432" font-size="16" text-anchor="middle" fill="#0f172a">exponente exacto en base 10</text>
+<text x="500" y="515" font-size="16" text-anchor="middle" fill="#475569">El menor número normal es 2,2e-308: por debajo de 1e-324 el valor se redondea a cero.</text>
+</svg>

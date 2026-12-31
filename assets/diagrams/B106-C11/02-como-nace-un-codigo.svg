@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cómo se genera un código temporal de seis dígitos</title>
+<desc>Flujo de izquierda a derecha: el secreto compartido y el reloj, dividido en pasos de 30 segundos, alimentan una función de huella con clave; de su resultado se toma un fragmento y se reduce a seis dígitos. Con el secreto de prueba de los estándares y el instante 59 segundos, el código de seis dígitos es 287082.</desc>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#334155"/></marker></defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Del secreto compartido al código de seis dígitos</text>
+<rect x="30" y="110" width="200" height="90" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="130" y="150" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Secreto</text>
+<text x="130" y="178" font-size="16" text-anchor="middle" fill="#0f172a">guardado en ambos</text>
+<rect x="30" y="260" width="200" height="90" rx="10" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="130" y="300" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Reloj</text>
+<text x="130" y="328" font-size="16" text-anchor="middle" fill="#0f172a">segundos ÷ 30</text>
+<rect x="320" y="185" width="200" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="420" y="225" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Huella con clave</text>
+<text x="420" y="253" font-size="16" text-anchor="middle" fill="#0f172a">HMAC (20 bytes)</text>
+<rect x="610" y="185" width="170" height="90" rx="10" fill="#fef3c7" stroke="#334155" stroke-width="2"/>
+<text x="695" y="225" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Recorte</text>
+<text x="695" y="253" font-size="16" text-anchor="middle" fill="#0f172a">4 bytes, módulo</text>
+<rect x="840" y="185" width="140" height="90" rx="10" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="910" y="225" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Código</text>
+<text x="910" y="253" font-size="16" text-anchor="middle" fill="#0f172a">6 dígitos</text>
+<line x1="230" y1="155" x2="315" y2="215" stroke="#334155" stroke-width="3" marker-end="url(#h)"/>
+<line x1="230" y1="305" x2="315" y2="245" stroke="#334155" stroke-width="3" marker-end="url(#h)"/>
+<line x1="520" y1="230" x2="605" y2="230" stroke="#334155" stroke-width="3" marker-end="url(#h)"/>
+<line x1="780" y1="230" x2="835" y2="230" stroke="#334155" stroke-width="3" marker-end="url(#h)"/>
+<text x="500" y="420" font-size="18" text-anchor="middle" fill="#0f172a">Ejemplo de prueba de los estándares: instante 59 s, paso 1, código 287082</text>
+<text x="500" y="455" font-size="16" text-anchor="middle" fill="#475569">Servidor y aplicación calculan lo mismo sin enviarse nada; por eso el secreto no debe copiarse a ningún otro sitio.</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">Cada 30 segundos el contador cambia y el código también.</text>
+</svg>

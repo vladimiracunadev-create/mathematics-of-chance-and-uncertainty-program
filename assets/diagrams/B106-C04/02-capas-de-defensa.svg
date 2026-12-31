@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro capas de defensa y lo que deja pasar cada una</title>
+<desc>Un flujo de izquierda a derecha atraviesa cuatro capas: filtro del proveedor, desconfiar del enlace, gestor de contraseñas y segunda verificación con llave; el grosor del flujo disminuye de 1 a 0,0003 al pasar por todas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada capa deja pasar solo una fracción</text>
+<line x1="20" y1="230" x2="40" y2="230" stroke="#ef4444" stroke-width="44"/>
+<rect x="80" y="130" width="140" height="200" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="150" y="215" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Filtro del</text>
+<text x="150" y="238" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">proveedor</text>
+<text x="150" y="360" font-size="16" text-anchor="middle" fill="#0f172a">fuga de la capa 0,15</text>
+<text x="150" y="390" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">acumulada 0,150000</text>
+<line x1="40" y1="230" x2="80" y2="230" stroke="#ef4444" stroke-width="44"/>
+<line x1="220" y1="230" x2="290" y2="230" stroke="#ef4444" stroke-width="16"/>
+<rect x="330" y="130" width="140" height="200" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="400" y="215" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Desconfiar</text>
+<text x="400" y="238" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">del enlace</text>
+<text x="400" y="360" font-size="16" text-anchor="middle" fill="#0f172a">fuga de la capa 0,40</text>
+<text x="400" y="390" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">acumulada 0,060000</text>
+<line x1="290" y1="230" x2="330" y2="230" stroke="#ef4444" stroke-width="16"/>
+<line x1="470" y1="230" x2="540" y2="230" stroke="#ef4444" stroke-width="9"/>
+<rect x="580" y="130" width="140" height="200" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="650" y="215" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Gestor que no</text>
+<text x="650" y="238" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">rellena</text>
+<text x="650" y="360" font-size="16" text-anchor="middle" fill="#0f172a">fuga de la capa 0,25</text>
+<text x="650" y="390" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">acumulada 0,015000</text>
+<line x1="540" y1="230" x2="580" y2="230" stroke="#ef4444" stroke-width="9"/>
+<line x1="720" y1="230" x2="790" y2="230" stroke="#ef4444" stroke-width="4"/>
+<rect x="830" y="130" width="140" height="200" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="900" y="215" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Segunda ver.</text>
+<text x="900" y="238" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">con llave</text>
+<text x="900" y="360" font-size="16" text-anchor="middle" fill="#0f172a">fuga de la capa 0,02</text>
+<text x="900" y="390" font-size="16" text-anchor="middle" fill="#b91c1c" font-weight="bold">acumulada 0,000300</text>
+<line x1="790" y1="230" x2="830" y2="230" stroke="#ef4444" stroke-width="4"/>
+<line x1="970" y1="230" x2="990" y2="230" stroke="#ef4444" stroke-width="2"/>
+<text x="500" y="460" font-size="17" text-anchor="middle" fill="#0f172a">Si las capas fallan por separado, las fugas se multiplican: 1 de cada 3333 pasa las cuatro.</text>
+<text x="500" y="490" font-size="16" text-anchor="middle" fill="#334155">Si el usuario cansado falla en la capa humana, la fuga total sube de 0,000300 a 0,000390.</text>
+</svg>
