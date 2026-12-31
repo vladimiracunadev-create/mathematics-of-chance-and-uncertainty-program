@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que un pago sea revertido según las confirmaciones</title>
+<desc>Tres curvas descendentes para un atacante con 10, 25 y 30 por ciento del poder de la red. Con cero confirmaciones la probabilidad es 1. Con 10 confirmaciones vale prácticamente 0 para el 10 por ciento, 0,0085 para el 25 por ciento y 0,0417 para el 30 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada confirmación reduce la probabilidad de reversión</text>
+<line x1="110" y1="440" x2="930" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="100" x2="110" y2="440" stroke="#334155" stroke-width="2"/>
+<line x1="110" y1="270" x2="930" y2="270" stroke="#cbd5e1" stroke-width="1"/>
+<text x="102" y="444" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="102" y="274" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="102" y="104" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<text x="110" y="465" font-size="14" text-anchor="middle" fill="#0f172a">0</text>
+<text x="270" y="465" font-size="14" text-anchor="middle" fill="#0f172a">2</text>
+<text x="430" y="465" font-size="14" text-anchor="middle" fill="#0f172a">4</text>
+<text x="590" y="465" font-size="14" text-anchor="middle" fill="#0f172a">6</text>
+<text x="750" y="465" font-size="14" text-anchor="middle" fill="#0f172a">8</text>
+<text x="910" y="465" font-size="14" text-anchor="middle" fill="#0f172a">10</text>
+<text x="520" y="490" font-size="16" text-anchor="middle" fill="#0f172a">Confirmaciones z (bloques añadidos sobre el pago)</text>
+<polyline points="110,100 190,370 270,423 350,436 430,439 510,440 590,440 670,440 750,440 830,440 910,440" fill="none" stroke="#16a34a" stroke-width="4"/>
+<polyline points="110,100 190,262 270,333 350,373 430,398 510,413 590,423 670,429 750,433 830,436 910,437" fill="none" stroke="#f59e0b" stroke-width="4"/>
+<polyline points="110,100 190,227 270,288 350,330 430,359 510,380 590,395 670,406 750,415 830,421 910,426" fill="none" stroke="#dc2626" stroke-width="4"/>
+<rect x="230" y="515" width="18" height="18" fill="#16a34a"/>
+<text x="256" y="530" font-size="16" fill="#0f172a">atacante con 10 %</text>
+<rect x="470" y="515" width="18" height="18" fill="#f59e0b"/>
+<text x="496" y="530" font-size="16" fill="#0f172a">atacante con 25 %</text>
+<rect x="710" y="515" width="18" height="18" fill="#dc2626"/>
+<text x="736" y="530" font-size="16" fill="#0f172a">atacante con 30 %</text>
+<text x="620" y="200" font-size="16" fill="#0f172a">Con 30 %, siguen quedando 4,2 %</text>
+<text x="620" y="222" font-size="16" fill="#0f172a">de riesgo tras 10 confirmaciones.</text>
+</svg>

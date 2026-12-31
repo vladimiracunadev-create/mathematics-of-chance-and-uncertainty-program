@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Error de un oráculo de precio con media y con mediana según reportantes maliciosos</title>
+<desc>Siete reportantes con precio verdadero 100 u. Con 0, 1, 2, 3 y 4 maliciosos que reportan 1000 u, el error de la media es 0,09, 128,77, 257,27, 385,67 y 514,29; el de la mediana es 0,20, 0,50, 0,90, 0,90 y 900,00.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La mediana aguanta hasta que los maliciosos son mayoría</text>
+<text x="500" y="68" font-size="15" text-anchor="middle" fill="#475569">7 reportantes, precio verdadero 100 u; los maliciosos reportan 1000 u. Altura = error absoluto</text>
+<line x1="90" y1="100" x2="90" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="90" y1="440" x2="960" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="90" y1="140" x2="960" y2="140" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="90" y1="290" x2="960" y2="290" stroke="#cbd5e1" stroke-width="1"/>
+<text x="80" y="145" font-size="14" text-anchor="end" fill="#0f172a">1000</text>
+<text x="80" y="295" font-size="14" text-anchor="end" fill="#0f172a">500</text>
+<text x="80" y="445" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<rect x="130" y="437" width="40" height="3" fill="#2563eb"/>
+<rect x="175" y="437" width="40" height="3" fill="#f59e0b"/>
+<rect x="300" y="401" width="40" height="39" fill="#2563eb"/>
+<rect x="345" y="438" width="40" height="2" fill="#f59e0b"/>
+<rect x="470" y="363" width="40" height="77" fill="#2563eb"/>
+<rect x="515" y="437" width="40" height="3" fill="#f59e0b"/>
+<rect x="640" y="324" width="40" height="116" fill="#2563eb"/>
+<rect x="685" y="437" width="40" height="3" fill="#f59e0b"/>
+<rect x="810" y="286" width="40" height="154" fill="#2563eb"/>
+<rect x="855" y="170" width="40" height="270" fill="#f59e0b"/>
+<text x="172" y="470" font-size="15" text-anchor="middle" fill="#0f172a">0 maliciosos</text>
+<text x="342" y="470" font-size="15" text-anchor="middle" fill="#0f172a">1</text>
+<text x="512" y="470" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="682" y="470" font-size="15" text-anchor="middle" fill="#0f172a">3</text>
+<text x="852" y="470" font-size="15" text-anchor="middle" fill="#0f172a">4 (mayoría)</text>
+<text x="320" y="392" font-size="14" text-anchor="middle" fill="#0f172a">129</text>
+<text x="490" y="354" font-size="14" text-anchor="middle" fill="#0f172a">257</text>
+<text x="660" y="315" font-size="14" text-anchor="middle" fill="#0f172a">386</text>
+<text x="830" y="277" font-size="14" text-anchor="middle" fill="#0f172a">514</text>
+<text x="875" y="162" font-size="14" text-anchor="middle" fill="#0f172a">900</text>
+<rect x="120" y="500" width="22" height="22" fill="#2563eb"/>
+<text x="150" y="518" font-size="16" fill="#0f172a">Error de la media</text>
+<rect x="360" y="500" width="22" height="22" fill="#f59e0b"/>
+<text x="390" y="518" font-size="16" fill="#0f172a">Error de la mediana (0,2 a 0,9 hasta 3 maliciosos)</text>
+</svg>

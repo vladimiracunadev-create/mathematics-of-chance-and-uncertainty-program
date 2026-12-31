@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres etapas de una transacción y dos formas de finalidad</title>
+<desc>Fila superior: una transacción pasa de propuesta a incluida en un bloque y luego a confirmada. Abajo, dos maneras de llegar a ser definitiva: finalidad probabilística, en la que la reversión se vuelve cada vez menos probable, y finalidad explícita, en la que un cuórum de validadores firma y la decisión queda cerrada.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Confirmada no siempre significa irreversible</text>
+<rect x="40" y="70" width="260" height="90" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="170" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Propuesta</text>
+<text x="170" y="132" font-size="15" text-anchor="middle" fill="#0f172a">La orden espera en cola</text>
+<rect x="370" y="70" width="260" height="90" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Incluida en un bloque</text>
+<text x="500" y="132" font-size="15" text-anchor="middle" fill="#0f172a">Aún puede reorganizarse</text>
+<rect x="700" y="70" width="260" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="830" y="105" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Confirmada</text>
+<text x="830" y="132" font-size="15" text-anchor="middle" fill="#0f172a">Hay bloques encima</text>
+<line x1="300" y1="115" x2="370" y2="115" stroke="#334155" stroke-width="3"/>
+<line x1="630" y1="115" x2="700" y2="115" stroke="#334155" stroke-width="3"/>
+<text x="500" y="205" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">¿Cómo pasa de confirmada a definitiva?</text>
+<rect x="40" y="225" width="440" height="230" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="260" y="260" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Finalidad probabilística</text>
+<text x="260" y="295" font-size="16" text-anchor="middle" fill="#0f172a">Cada bloque nuevo hace más costoso</text>
+<text x="260" y="319" font-size="16" text-anchor="middle" fill="#0f172a">deshacer la operación.</text>
+<text x="260" y="354" font-size="16" text-anchor="middle" fill="#0f172a">Nunca llega a cero: se elige un umbral</text>
+<text x="260" y="378" font-size="16" text-anchor="middle" fill="#0f172a">de riesgo aceptable.</text>
+<text x="260" y="423" font-size="15" text-anchor="middle" fill="#475569">Ejemplo: esperar z confirmaciones.</text>
+<rect x="520" y="225" width="440" height="230" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="740" y="260" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Finalidad explícita</text>
+<text x="740" y="295" font-size="16" text-anchor="middle" fill="#0f172a">Un cuórum de validadores firma y</text>
+<text x="740" y="319" font-size="16" text-anchor="middle" fill="#0f172a">la decisión queda cerrada.</text>
+<text x="740" y="354" font-size="16" text-anchor="middle" fill="#0f172a">Es definitiva mientras no fallen más</text>
+<text x="740" y="378" font-size="16" text-anchor="middle" fill="#0f172a">miembros de los previstos.</text>
+<text x="740" y="423" font-size="15" text-anchor="middle" fill="#475569">Ejemplo: 5 firmas de 7 miembros.</text>
+<text x="500" y="500" font-size="17" text-anchor="middle" fill="#0f172a">En ambos casos, «definitiva» depende de supuestos sobre quién puede fallar o mentir.</text>
+<text x="500" y="532" font-size="15" text-anchor="middle" fill="#475569">Esquema conceptual con datos ficticios.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuándo conviene una transferencia de prueba</title>
+<desc>Para enviar 5.000 u con probabilidad ficticia de error de 0,5 por ciento, la pérdida esperada sin prueba es 25 u. Con una prueba de 10 u y una comisión de 2 u, el costo es 2 u de comisión más 0,05 u de pérdida esperada. La prueba conviene cuando monto por probabilidad de error supera 2,05 u, es decir, para montos mayores que 410 u con ese riesgo.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="500" y="38" font-size="24" font-weight="bold">La prueba pequeña compra información a precio fijo</text>
+<rect x="40" y="75" width="420" height="230" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="250" y="108" font-weight="bold">Sin prueba</text>
+<text x="250" y="145">Monto 5.000 u</text>
+<text x="250" y="173">Probabilidad de error 0,5 %</text>
+<text x="250" y="213" font-size="18" font-weight="bold">Pérdida esperada: 25 u</text>
+<text x="250" y="249" font-size="15">el error, si ocurre, cuesta 5.000 u</text>
+<text x="250" y="275" font-size="15">y no hay a quién reclamar</text>
+<rect x="540" y="75" width="420" height="230" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="750" y="108" font-weight="bold">Con prueba de 10 u</text>
+<text x="750" y="145">Comisión extra: 2 u</text>
+<text x="750" y="173">Pérdida esperada de la prueba: 0,05 u</text>
+<text x="750" y="213" font-size="18" font-weight="bold">Costo total esperado: 2,05 u</text>
+<text x="750" y="249" font-size="15">si el destino es erróneo, se pierden</text>
+<text x="750" y="275" font-size="15">10 u y no 5.000 u</text>
+<path d="M460 190 H540" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="500" y="180" font-size="15">se compara</text>
+<rect x="150" y="335" width="700" height="60" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="372" font-weight="bold">La prueba conviene si monto × prob. de error &gt; 2,05 u (aquí, montos mayores que 410 u)</text>
+<rect x="30" y="420" width="940" height="115" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="452">El razonamiento es de pérdida esperada: no dice que el error vaya a ocurrir, sino qué precio tiene evitarlo.</text>
+<text x="500" y="482">La prueba solo cubre el error de destino: no cubre una red equivocada ni una comisión mal elegida.</text>
+<text x="500" y="512">Las cifras son ficticias; el cálculo se rehace con los costos reales de cada caso.</text>
+</g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que un error pase todos los controles según la política</title>
+<desc>Cuatro barras horizontales. Una persona con tasa de detección de 0,60: pasa 0,40. Dos independientes: 0,16. Dos con sello, el segundo con 0,15: 0,34. Dos con canal aparte, el segundo con 0,70: 0,12.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos firmas valen según lo que cada una ve</text>
+<text x="500" y="76" font-size="18" text-anchor="middle" fill="#334155">P(un error pasa) con detección del primero de 0,60; 1400 px por unidad</text>
+<g font-size="17" fill="#0f172a">
+<text x="40" y="160">Una persona</text>
+<rect x="320" y="132" width="560" height="42" fill="#dc2626"/>
+<text x="888" y="160" font-size="16">0,40</text>
+<text x="40" y="250">Dos independientes</text>
+<rect x="320" y="222" width="224" height="42" fill="#16a34a"/>
+<text x="552" y="250" font-size="16">0,16</text>
+<text x="40" y="340">Dos con sello</text>
+<rect x="320" y="312" width="476" height="42" fill="#f59e0b"/>
+<text x="804" y="340" font-size="16">0,34</text>
+<text x="40" y="430">Dos, canal aparte</text>
+<rect x="320" y="402" width="168" height="42" fill="#0d9488"/>
+<text x="496" y="430" font-size="16">0,12</text>
+</g>
+<line x1="320" y1="110" x2="320" y2="470" stroke="#475569" stroke-width="2"/>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">El «sello» (segundo detecta 0,15) casi no mejora a una sola persona.</text>
+<text x="500" y="536" font-size="18" text-anchor="middle" fill="#0f172a">El canal aparte (segundo detecta 0,70) es la mejor de las cuatro.</text>
+</svg>

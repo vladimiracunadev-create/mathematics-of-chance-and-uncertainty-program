@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Tres roles separados en una transferencia con doble autorización</title>
+<desc>Tres cajas en fila: quien prepara la orden, quien la aprueba y quien la ejecuta o la libera. Debajo de cada una, lo que ve y lo que no debe poder hacer. Una banda inferior recuerda que el aprobador verifica el beneficiario por un canal distinto del de la orden.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Quien pide no aprueba, y quien aprueba no ejecuta solo</text>
+<g font-size="17" text-anchor="middle">
+<rect x="30" y="80" width="280" height="64" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="170" y="120" font-size="21" font-weight="bold" fill="#1e3a8a">1. Prepara</text>
+<rect x="360" y="80" width="280" height="64" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="120" font-size="21" font-weight="bold" fill="#78350f">2. Aprueba</text>
+<rect x="690" y="80" width="280" height="64" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="830" y="120" font-size="21" font-weight="bold" fill="#14532d">3. Libera</text>
+<rect x="30" y="170" width="280" height="200" rx="10" fill="#ffffff" stroke="#1e40af" stroke-width="2"/>
+<text x="170" y="204" font-weight="bold" fill="#1e3a8a">Hace</text>
+<text x="170" y="232" fill="#0f172a">captura beneficiario,</text>
+<text x="170" y="256" fill="#0f172a">monto y motivo</text>
+<text x="170" y="296" font-weight="bold" fill="#7f1d1d">No puede</text>
+<text x="170" y="324" fill="#0f172a">aprobar su propia</text>
+<text x="170" y="348" fill="#0f172a">orden</text>
+<rect x="360" y="170" width="280" height="200" rx="10" fill="#ffffff" stroke="#92400e" stroke-width="2"/>
+<text x="500" y="204" font-weight="bold" fill="#78350f">Hace</text>
+<text x="500" y="232" fill="#0f172a">compara con el documento</text>
+<text x="500" y="256" fill="#0f172a">y confirma por otro canal</text>
+<text x="500" y="296" font-weight="bold" fill="#7f1d1d">No puede</text>
+<text x="500" y="324" fill="#0f172a">cambiar los datos ni</text>
+<text x="500" y="348" fill="#0f172a">aprobar a ciegas</text>
+<rect x="690" y="170" width="280" height="200" rx="10" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+<text x="830" y="204" font-weight="bold" fill="#14532d">Hace</text>
+<text x="830" y="232" fill="#0f172a">envía lo aprobado, tal</text>
+<text x="830" y="256" fill="#0f172a">cual, y guarda el comprobante</text>
+<text x="830" y="296" font-weight="bold" fill="#7f1d1d">No puede</text>
+<text x="830" y="324" fill="#0f172a">modificar la orden</text>
+<text x="830" y="348" fill="#0f172a">aprobada</text>
+</g>
+<g stroke="#475569" stroke-width="3"><path d="M312 112 L358 112"/><path d="M642 112 L688 112"/></g>
+<rect x="30" y="410" width="940" height="110" rx="12" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="448" font-size="19" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla del segundo canal</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">El aprobador comprueba el beneficiario con una fuente que no viene de la propia orden.</text>
+<text x="500" y="505" font-size="18" text-anchor="middle" fill="#0f172a">Dos firmas sobre la misma información no son dos controles.</text>
+</svg>

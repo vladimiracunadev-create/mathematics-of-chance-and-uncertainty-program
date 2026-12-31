@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de bloques mínima y efecto de alterar un bloque</title>
+<desc>Fila superior: cuatro bloques enlazados, cada uno con el hash del anterior. Fila inferior: el bloque 5 se altera y los bloques 6 y 7 dejan de verificar porque guardan el hash antiguo. Abajo se indica que ocultar la alteración obliga a rehacer los siete bloques del 5 al 11 en el laboratorio.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada bloque guarda la huella del anterior</text>
+<text x="40" y="80" font-size="17" fill="#0f172a" font-weight="bold">Cadena íntegra</text>
+<rect x="40" y="95" width="190" height="110" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="135" y="125" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 4</text>
+<text x="135" y="150" font-size="15" text-anchor="middle" fill="#0f172a">pagos del bloque</text>
+<text x="135" y="175" font-size="15" text-anchor="middle" fill="#0f172a">huella del 3</text>
+<rect x="290" y="95" width="190" height="110" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="385" y="125" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 5</text>
+<text x="385" y="150" font-size="15" text-anchor="middle" fill="#0f172a">pagos del bloque</text>
+<text x="385" y="175" font-size="15" text-anchor="middle" fill="#0f172a">huella del 4</text>
+<rect x="540" y="95" width="190" height="110" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="635" y="125" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 6</text>
+<text x="635" y="150" font-size="15" text-anchor="middle" fill="#0f172a">pagos del bloque</text>
+<text x="635" y="175" font-size="15" text-anchor="middle" fill="#0f172a">huella del 5</text>
+<rect x="790" y="95" width="170" height="110" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="875" y="125" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 7</text>
+<text x="875" y="150" font-size="15" text-anchor="middle" fill="#0f172a">pagos del bloque</text>
+<text x="875" y="175" font-size="15" text-anchor="middle" fill="#0f172a">huella del 6</text>
+<line x1="230" y1="150" x2="290" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="480" y1="150" x2="540" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="730" y1="150" x2="790" y2="150" stroke="#334155" stroke-width="3"/>
+<text x="40" y="270" font-size="17" fill="#0f172a" font-weight="bold">Se altera el bloque 5</text>
+<rect x="40" y="285" width="190" height="110" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="135" y="315" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 4</text>
+<text x="135" y="340" font-size="15" text-anchor="middle" fill="#0f172a">sin cambios</text>
+<text x="135" y="365" font-size="15" text-anchor="middle" fill="#0f172a">verifica</text>
+<rect x="290" y="285" width="190" height="110" fill="#fecaca" stroke="#b91c1c" stroke-width="3"/>
+<text x="385" y="315" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 5</text>
+<text x="385" y="340" font-size="15" text-anchor="middle" fill="#0f172a">pago alterado</text>
+<text x="385" y="365" font-size="15" text-anchor="middle" fill="#0f172a">su huella ya no cuadra</text>
+<rect x="540" y="285" width="190" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="635" y="315" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 6</text>
+<text x="635" y="340" font-size="15" text-anchor="middle" fill="#0f172a">guarda la huella</text>
+<text x="635" y="365" font-size="15" text-anchor="middle" fill="#0f172a">antigua del 5</text>
+<rect x="790" y="285" width="170" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="875" y="315" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 7</text>
+<text x="875" y="340" font-size="15" text-anchor="middle" fill="#0f172a">arrastra la</text>
+<text x="875" y="365" font-size="15" text-anchor="middle" fill="#0f172a">discrepancia</text>
+<line x1="230" y1="340" x2="290" y2="340" stroke="#334155" stroke-width="3"/>
+<line x1="480" y1="340" x2="540" y2="340" stroke="#b91c1c" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="730" y1="340" x2="790" y2="340" stroke="#334155" stroke-width="3"/>
+<text x="500" y="450" font-size="17" text-anchor="middle" fill="#0f172a">Ocultar la alteración exige recalcular todos los bloques posteriores:</text>
+<text x="500" y="478" font-size="17" text-anchor="middle" fill="#0f172a">en el laboratorio, 7 bloques (del 5 al 11).</text>
+<text x="500" y="520" font-size="15" text-anchor="middle" fill="#475569">Quien guardó la huella del último bloque antes de la alteración detecta el cambio.</text>
+</svg>

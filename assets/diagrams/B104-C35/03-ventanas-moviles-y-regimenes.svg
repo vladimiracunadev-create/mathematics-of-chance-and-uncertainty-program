@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Correlación en ventanas móviles frente a la correlación verdadera con dos regímenes</title>
+<desc>Serie sintética de 120 meses. La correlación verdadera es 0,2 durante 100 meses y 0,8 durante los últimos 20. La correlación estimada con ventanas móviles de 24 meses oscila entre menos 0,420 y 0,468, y no refleja con claridad ni el nivel ni el cambio de régimen. La correlación en los últimos 20 meses es 0,731.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La correlación cambia y la ventana móvil la sigue mal</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Correlación verdadera de dos regímenes y estimación con ventanas móviles de 24 meses</text>
+<line x1="100" y1="100" x2="100" y2="400" stroke="#334155" stroke-width="2"/><line x1="100" y1="400" x2="900" y2="400" stroke="#334155" stroke-width="2"/>
+<line x1="100" y1="400" x2="900" y2="400" stroke="#e2e8f0"/><text x="90" y="405" font-size="14" text-anchor="end" fill="#334155">-0,5</text>
+<line x1="100" y1="300" x2="900" y2="300" stroke="#e2e8f0"/><text x="90" y="305" font-size="14" text-anchor="end" fill="#334155">0</text>
+<line x1="100" y1="200" x2="900" y2="200" stroke="#e2e8f0"/><text x="90" y="205" font-size="14" text-anchor="end" fill="#334155">0,5</text>
+<line x1="100" y1="100" x2="900" y2="100" stroke="#e2e8f0"/><text x="90" y="105" font-size="14" text-anchor="end" fill="#334155">1,0</text>
+<text x="100" y="424" font-size="14" text-anchor="middle" fill="#334155">1</text>
+<text x="261" y="424" font-size="14" text-anchor="middle" fill="#334155">25</text>
+<text x="423" y="424" font-size="14" text-anchor="middle" fill="#334155">49</text>
+<text x="584" y="424" font-size="14" text-anchor="middle" fill="#334155">73</text>
+<text x="745" y="424" font-size="14" text-anchor="middle" fill="#334155">97</text>
+<text x="900" y="424" font-size="14" text-anchor="middle" fill="#334155">120</text>
+<polyline points="100,260 769,260 769,140 900,140" fill="none" stroke="#dc2626" stroke-width="4" stroke-dasharray="10 6"/>
+<polyline points="255,265 261,265 268,251 275,244 282,237 288,246 295,258 302,249 308,248 315,241 322,248 329,259 335,267 342,278 349,276 355,260 362,263 369,255 376,254 382,252 389,250 396,254 403,241 409,233 416,236 423,235 429,235 436,247 443,228 450,222 456,206 463,218 470,213 476,218 483,225 490,245 497,242 503,244 510,240 517,256 524,265 530,264 537,264 544,277 550,280 557,275 564,278 571,293 577,284 584,282 591,257 597,264 604,283 611,314 618,321 624,306 631,302 638,306 645,295 651,309 658,314 665,322 671,344 678,341 685,331 692,344 698,347 705,353 712,342 718,334 725,350 732,355 739,355 745,361 752,372 759,384 766,368 772,349 779,341 786,349 792,348 799,342 806,335 813,317 819,316 826,289 833,267 839,263 846,270 853,251 860,244 866,222 873,230 880,232 887,225 893,226 900,228" fill="none" stroke="#0369a1" stroke-width="3"/>
+<text x="500" y="456" font-size="16" text-anchor="middle" fill="#0f172a">Mes de la muestra (fin de cada ventana)</text>
+<rect x="220" y="480" width="40" height="6" fill="#dc2626"/><text x="270" y="488" font-size="16" fill="#0f172a">Correlación verdadera</text>
+<rect x="520" y="480" width="40" height="6" fill="#0369a1"/><text x="570" y="488" font-size="16" fill="#0f172a">Estimada con ventana de 24 meses</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#334155">Rango de la estimada: -0,420 a 0,468; en los últimos 20 meses, en conjunto, 0,731</text>
+</svg>

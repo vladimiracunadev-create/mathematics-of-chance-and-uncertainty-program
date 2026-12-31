@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Del dato de cada plataforma al reporte y la conciliación</title>
+<desc>Diagrama de flujo de izquierda a derecha: fuentes de datos (plataformas, cadena pública, comprobantes), clasificación de operaciones, libro único, lotes y método de asignación, y reporte con resumen, detalle y notas. Debajo, cuatro controles de conciliación que vuelven a comparar con las fuentes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un dato, cinco pasos y cuatro controles</text>
+<rect x="20" y="90" width="170" height="190" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="105" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Fuentes</text>
+<text x="105" y="165" font-size="16" text-anchor="middle" fill="#0f172a">Plataformas</text>
+<text x="105" y="195" font-size="16" text-anchor="middle" fill="#0f172a">Cadena pública</text>
+<text x="105" y="225" font-size="16" text-anchor="middle" fill="#0f172a">Comprobantes</text>
+<text x="105" y="255" font-size="16" text-anchor="middle" fill="#0f172a">Notas propias</text>
+<rect x="215" y="90" width="170" height="190" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="300" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Clasificar</text>
+<text x="300" y="165" font-size="16" text-anchor="middle" fill="#0f172a">Compra, venta</text>
+<text x="300" y="195" font-size="16" text-anchor="middle" fill="#0f172a">Permuta, pago</text>
+<text x="300" y="225" font-size="16" text-anchor="middle" fill="#0f172a">Traspaso propio</text>
+<text x="300" y="255" font-size="16" text-anchor="middle" fill="#0f172a">Comisión</text>
+<rect x="410" y="90" width="170" height="190" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="495" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Libro único</text>
+<text x="495" y="165" font-size="16" text-anchor="middle" fill="#0f172a">Fecha con zona</text>
+<text x="495" y="195" font-size="16" text-anchor="middle" fill="#0f172a">Cantidad exacta</text>
+<text x="495" y="225" font-size="16" text-anchor="middle" fill="#0f172a">Precio y fuente</text>
+<text x="495" y="255" font-size="16" text-anchor="middle" fill="#0f172a">Enlace al comprobante</text>
+<rect x="605" y="90" width="170" height="190" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="690" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Lotes</text>
+<text x="690" y="165" font-size="16" text-anchor="middle" fill="#0f172a">Cada compra</text>
+<text x="690" y="195" font-size="16" text-anchor="middle" fill="#0f172a">abre un lote</text>
+<text x="690" y="225" font-size="16" text-anchor="middle" fill="#0f172a">Cada venta lo</text>
+<text x="690" y="255" font-size="16" text-anchor="middle" fill="#0f172a">consume</text>
+<rect x="800" y="90" width="180" height="190" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="890" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Reporte</text>
+<text x="890" y="165" font-size="16" text-anchor="middle" fill="#0f172a">Resumen</text>
+<text x="890" y="195" font-size="16" text-anchor="middle" fill="#0f172a">Detalle por venta</text>
+<text x="890" y="225" font-size="16" text-anchor="middle" fill="#0f172a">Nota de supuestos</text>
+<text x="890" y="255" font-size="16" text-anchor="middle" fill="#0f172a">Huella del libro</text>
+<line x1="190" y1="185" x2="213" y2="185" stroke="#334155" stroke-width="3"/>
+<line x1="385" y1="185" x2="408" y2="185" stroke="#334155" stroke-width="3"/>
+<line x1="580" y1="185" x2="603" y2="185" stroke="#334155" stroke-width="3"/>
+<line x1="775" y1="185" x2="798" y2="185" stroke="#334155" stroke-width="3"/>
+<text x="500" y="330" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Controles que vuelven a comparar con las fuentes</text>
+<rect x="30" y="355" width="220" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="140" y="390" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">1. Tenencia</text>
+<text x="140" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Nunca vender más</text>
+<text x="140" y="445" font-size="16" text-anchor="middle" fill="#0f172a">de lo que se tiene</text>
+<rect x="270" y="355" width="220" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="380" y="390" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">2. Cantidades</text>
+<text x="380" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Compras menos ventas</text>
+<text x="380" y="445" font-size="16" text-anchor="middle" fill="#0f172a">igual a lo que queda</text>
+<rect x="510" y="355" width="220" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="620" y="390" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">3. Costo</text>
+<text x="620" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Vendido más restante</text>
+<text x="620" y="445" font-size="16" text-anchor="middle" fill="#0f172a">igual al total comprado</text>
+<rect x="750" y="355" width="220" height="130" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="860" y="390" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">4. Saldo real</text>
+<text x="860" y="420" font-size="16" text-anchor="middle" fill="#0f172a">Libro igual a saldos</text>
+<text x="860" y="445" font-size="16" text-anchor="middle" fill="#0f172a">de plataformas y carteras</text>
+<text x="500" y="530" font-size="16" text-anchor="middle" fill="#475569">Cada diferencia se explica partida por partida; nunca se absorbe en un ajuste.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Inestabilidad de los pesos óptimos estimados según los años de datos</title>
+<desc>Desviación del peso estimado de cada uno de tres activos, entre 300 muestras sintéticas, con 20, 60 y 240 años de datos. Con 20 años las desviaciones son 0,98; 1,51 y 1,57, mayores que cualquier peso razonable. Con 60 años son 0,16; 0,17 y 0,12 y con 240 años 0,07; 0,08 y 0,06. La fracción de muestras con algún peso negativo es 0,67; 0,43 y 0,13.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Con pocos datos el optimizador amplifica el error</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#555">Desviación del peso estimado de cada activo en 300 muestras; pesos verdaderos 0,78; 0,15 y 0,07</text>
+<line x1="80" y1="450" x2="720" y2="450" stroke="#555" stroke-width="2"/>
+<line x1="80" y1="150" x2="80" y2="450" stroke="#555" stroke-width="2"/>
+<text x="72" y="455" font-size="15" text-anchor="end" fill="#222">0</text>
+<text x="72" y="275" font-size="15" text-anchor="end" fill="#222">1</text>
+<text x="72" y="175" font-size="15" text-anchor="end" fill="#222">1,5</text>
+<line x1="80" y1="275" x2="720" y2="275" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="110" y="279" width="50" height="171" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.5"/>
+<rect x="170" y="186" width="50" height="264" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+<rect x="230" y="175" width="50" height="275" fill="#f87171" stroke="#7f1d1d" stroke-width="1.5"/>
+<rect x="340" y="422" width="50" height="28" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.5"/>
+<rect x="400" y="420" width="50" height="30" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+<rect x="460" y="429" width="50" height="21" fill="#f87171" stroke="#7f1d1d" stroke-width="1.5"/>
+<rect x="540" y="438" width="50" height="12" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.5"/>
+<rect x="600" y="436" width="50" height="14" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+<rect x="660" y="440" width="50" height="10" fill="#f87171" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="135" y="270" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">0,98</text>
+<text x="195" y="177" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">1,51</text>
+<text x="255" y="166" font-size="15" font-weight="bold" text-anchor="middle" fill="#222">1,57</text>
+<text x="365" y="414" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">0,16</text>
+<text x="425" y="412" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">0,17</text>
+<text x="485" y="421" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">0,12</text>
+<text x="565" y="430" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">0,07</text>
+<text x="625" y="428" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">0,08</text>
+<text x="685" y="432" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">0,06</text>
+<text x="195" y="476" font-size="16" text-anchor="middle" fill="#222">20 años de datos</text>
+<text x="425" y="476" font-size="16" text-anchor="middle" fill="#222">60 años</text>
+<text x="625" y="476" font-size="16" text-anchor="middle" fill="#222">240 años</text>
+<rect x="760" y="150" width="210" height="150" rx="10" fill="#ffffff" stroke="#1f2a44" stroke-width="2"/>
+<rect x="778" y="170" width="20" height="14" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1.5"/>
+<text x="806" y="182" font-size="15" fill="#222">Activo 1 (bono)</text>
+<rect x="778" y="198" width="20" height="14" fill="#fbbf24" stroke="#92400e" stroke-width="1.5"/>
+<text x="806" y="210" font-size="15" fill="#222">Activo 2 (mixto)</text>
+<rect x="778" y="226" width="20" height="14" fill="#f87171" stroke="#7f1d1d" stroke-width="1.5"/>
+<text x="806" y="238" font-size="15" fill="#222">Activo 3 (acciones)</text>
+<text x="865" y="270" font-size="14" text-anchor="middle" fill="#555">Peso negativo en alguna</text>
+<text x="865" y="288" font-size="14" text-anchor="middle" fill="#555">posición: 67 %, 43 %, 13 %</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#222">Las mismas reglas con los mismos activos dan carteras muy distintas según la muestra.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cadena de cuatro bloques enlazados por hash</title>
+<desc>Cuatro cajas con índice, dato y hash. Cada bloque guarda el hash del anterior. Debajo, se muestra que al alterar el dato del bloque 1 su hash deja de coincidir y la validación falla en el bloque 1.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada bloque guarda la huella del anterior</text>
+<rect x="20" y="70" width="210" height="190" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="125" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 0</text>
+<text x="125" y="135" font-size="15" text-anchor="middle" fill="#0f172a">dato: génesis</text>
+<text x="125" y="170" font-size="15" text-anchor="middle" fill="#0f172a">previo: 000000…</text>
+<text x="125" y="205" font-size="15" text-anchor="middle" fill="#0f172a">hash: ce13b6bf…</text>
+<rect x="265" y="70" width="210" height="190" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="370" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 1</text>
+<text x="370" y="135" font-size="15" text-anchor="middle" fill="#0f172a">Ana paga 5 a Beto</text>
+<text x="370" y="170" font-size="15" text-anchor="middle" fill="#0f172a">previo: ce13b6bf…</text>
+<text x="370" y="205" font-size="15" text-anchor="middle" fill="#0f172a">hash: acc1c873…</text>
+<rect x="510" y="70" width="210" height="190" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="615" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 2</text>
+<text x="615" y="135" font-size="15" text-anchor="middle" fill="#0f172a">Beto paga 2 a Carla</text>
+<text x="615" y="170" font-size="15" text-anchor="middle" fill="#0f172a">previo: acc1c873…</text>
+<text x="615" y="205" font-size="15" text-anchor="middle" fill="#0f172a">hash: 508104ec…</text>
+<rect x="755" y="70" width="225" height="190" fill="#e0f2fe" stroke="#334155" stroke-width="2"/>
+<text x="867" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloque 3</text>
+<text x="867" y="135" font-size="15" text-anchor="middle" fill="#0f172a">Carla paga 1 a Ana</text>
+<text x="867" y="170" font-size="15" text-anchor="middle" fill="#0f172a">previo: 508104ec…</text>
+<text x="867" y="205" font-size="15" text-anchor="middle" fill="#0f172a">hash: 8e0cd8a3…</text>
+<path d="M232 165 L263 165" stroke="#334155" stroke-width="3"/>
+<path d="M477 165 L508 165" stroke="#334155" stroke-width="3"/>
+<path d="M722 165 L753 165" stroke="#334155" stroke-width="3"/>
+<rect x="20" y="300" width="960" height="235" fill="#fef2f2" stroke="#334155" stroke-width="2"/>
+<text x="500" y="335" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Si alguien altera el dato del bloque 1</text>
+<text x="500" y="375" font-size="17" text-anchor="middle" fill="#0f172a">Nuevo dato: «Ana paga 500 a Beto». El hash que se calcula ya no es acc1c873…</text>
+<text x="500" y="410" font-size="17" text-anchor="middle" fill="#0f172a">La validación falla en el bloque 1: contenido y hash guardado no coinciden.</text>
+<text x="500" y="445" font-size="17" text-anchor="middle" fill="#0f172a">Si recalcula ese hash, el bloque 2 sigue apuntando al hash antiguo.</text>
+<text x="500" y="480" font-size="17" text-anchor="middle" fill="#0f172a">Habría que rehacer los bloques 1, 2 y 3, cada uno con su prueba de trabajo.</text>
+<text x="500" y="515" font-size="15" text-anchor="middle" fill="#475569">Maqueta didáctica: sin red de nodos, sin firmas y sin reglas de validez de operaciones.</text>
+</svg>

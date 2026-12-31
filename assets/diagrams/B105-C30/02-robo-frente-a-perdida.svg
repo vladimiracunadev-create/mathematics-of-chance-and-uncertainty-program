@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Robo frente a pérdida: dos fallas que se compensan al añadir copias</title>
+<desc>Una balanza conceptual: más copias de recuperación reducen la probabilidad de perder el acceso pero aumentan la superficie de robo; menos copias hacen lo contrario. Debajo, la fórmula de pérdida total con q por copia y el valor 0,05 al cubo igual a 0,000125.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="46" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Las copias bajan un riesgo y suben el otro</text>
+<rect x="60" y="90" width="400" height="230" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="260" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Más copias de recuperación</text>
+<text x="260" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Pérdida de acceso: baja</text>
+<text x="260" y="198" font-size="15" text-anchor="middle" fill="#0f172a">se necesita que fallen todas</text>
+<text x="260" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Robo de la frase: sube</text>
+<text x="260" y="268" font-size="15" text-anchor="middle" fill="#0f172a">basta con que una caiga en</text>
+<text x="260" y="292" font-size="15" text-anchor="middle" fill="#0f172a">manos equivocadas</text>
+<rect x="540" y="90" width="400" height="230" rx="12" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="740" y="125" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Menos copias de recuperación</text>
+<text x="740" y="170" font-size="16" text-anchor="middle" fill="#0f172a">Pérdida de acceso: sube</text>
+<text x="740" y="198" font-size="15" text-anchor="middle" fill="#0f172a">una sola falla basta</text>
+<text x="740" y="240" font-size="16" text-anchor="middle" fill="#0f172a">Robo de la frase: baja</text>
+<text x="740" y="268" font-size="15" text-anchor="middle" fill="#0f172a">hay menos lugares donde</text>
+<text x="740" y="292" font-size="15" text-anchor="middle" fill="#0f172a">puede ser encontrada</text>
+<line x1="462" y1="205" x2="538" y2="205" stroke="#0f172a" stroke-width="3"/>
+<polygon points="462,205 474,199 474,211" fill="#0f172a"/>
+<polygon points="538,205 526,199 526,211" fill="#0f172a"/>
+<rect x="60" y="355" width="880" height="170" rx="12" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="388" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">La parte de pérdida se calcula con una potencia</text>
+<text x="500" y="422" font-size="16" text-anchor="middle" fill="#0f172a">Si cada copia se pierde con probabilidad q, perder todas = q elevado al número de copias</text>
+<text x="500" y="452" font-size="16" text-anchor="middle" fill="#0f172a">q = 0,05: 1 copia 0,050 · 2 copias 0,0025 · 3 copias 0,000125</text>
+<text x="500" y="482" font-size="16" text-anchor="middle" fill="#0f172a">q = 0,20: 1 copia 0,200 · 2 copias 0,040 · 3 copias 0,008</text>
+<text x="500" y="510" font-size="15" text-anchor="middle" fill="#475569">Supone que las pérdidas son independientes; un incendio o una mudanza pueden afectar varias copias a la vez.</text>
+</svg>

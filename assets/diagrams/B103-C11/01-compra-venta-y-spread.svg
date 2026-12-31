@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Precio de compra, tipo medio y precio de venta de una divisa ficticia</title>
+<desc>Una recta numérica con tres marcas: el banco compra la divisa a 891, el tipo medio es 900 y el banco vende a 909. El cliente que compra paga 909; el que vende recibe 891. La distancia entre 891 y 909 es el spread de 18, que equivale a 1,98 por ciento de ida y vuelta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos precios para la misma divisa: el banco gana en la diferencia</text>
+<line x1="100" y1="250" x2="900" y2="250" stroke="#475569" stroke-width="3"/>
+<line x1="200" y1="230" x2="200" y2="270" stroke="#991b1b" stroke-width="4"/>
+<line x1="500" y1="225" x2="500" y2="275" stroke="#0f172a" stroke-width="4"/>
+<line x1="800" y1="230" x2="800" y2="270" stroke="#1e40af" stroke-width="4"/>
+<text x="200" y="300" font-size="22" text-anchor="middle" fill="#991b1b" font-weight="bold">891</text>
+<text x="200" y="326" font-size="16" text-anchor="middle" fill="#991b1b">el banco compra D</text>
+<text x="500" y="300" font-size="22" text-anchor="middle" fill="#0f172a" font-weight="bold">900</text>
+<text x="500" y="326" font-size="16" text-anchor="middle" fill="#0f172a">tipo medio de referencia</text>
+<text x="800" y="300" font-size="22" text-anchor="middle" fill="#1e40af" font-weight="bold">909</text>
+<text x="800" y="326" font-size="16" text-anchor="middle" fill="#1e40af">el banco vende D</text>
+<line x1="200" y1="190" x2="800" y2="190" stroke="#475569" stroke-width="2"/>
+<line x1="200" y1="182" x2="200" y2="198" stroke="#475569" stroke-width="2"/>
+<line x1="800" y1="182" x2="800" y2="198" stroke="#475569" stroke-width="2"/>
+<text x="500" y="176" font-size="18" text-anchor="middle" fill="#334155" font-weight="bold">spread: 909 − 891 = 18 unidades locales por D</text>
+<rect x="60" y="360" width="400" height="130" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="260" y="396" font-size="18" text-anchor="middle" fill="#1e3a8a" font-weight="bold">Si el cliente compra D</text>
+<text x="260" y="428" font-size="16" text-anchor="middle" fill="#1e3a8a">paga 909 por cada D,</text>
+<text x="260" y="454" font-size="16" text-anchor="middle" fill="#1e3a8a">1 % sobre el medio</text>
+<rect x="540" y="360" width="400" height="130" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="740" y="396" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">Si el cliente vende D</text>
+<text x="740" y="428" font-size="16" text-anchor="middle" fill="#7f1d1d">recibe 891 por cada D,</text>
+<text x="740" y="454" font-size="16" text-anchor="middle" fill="#7f1d1d">1 % bajo el medio</text>
+<text x="500" y="525" font-size="18" text-anchor="middle" fill="#0f172a">Ida y vuelta con el tipo medio quieto: se pierde 1 − 891/909 = 1,98 %</text>
+</svg>

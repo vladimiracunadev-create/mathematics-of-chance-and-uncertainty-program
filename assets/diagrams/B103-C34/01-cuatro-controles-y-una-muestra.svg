@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cuatro controles de una auditoría de estado de cuenta y qué problema atrapa cada uno</title>
+<desc>Cuatro cajas en fila: recomputar los saldos, buscar duplicados, comparar con la tarifa y contrastar con los propios registros. Debajo de cada una, el problema que detecta: saltos de saldo, cargos repetidos, cargos fuera de tarifa y depósitos ausentes. Una banda inferior muestra que el muestreo se usa cuando son demasiadas líneas.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuatro preguntas que se hacen a cada estado de cuenta</text>
+<g font-size="17" text-anchor="middle">
+<rect x="30" y="80" width="220" height="100" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="140" y="118" font-weight="bold" fill="#1e3a8a">1. Recomputar</text>
+<text x="140" y="146" fill="#1e3a8a">¿el saldo cuadra</text>
+<text x="140" y="168" fill="#1e3a8a">línea a línea?</text>
+<rect x="270" y="80" width="220" height="100" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="380" y="118" font-weight="bold" fill="#1e3a8a">2. Duplicados</text>
+<text x="380" y="146" fill="#1e3a8a">¿se repite un</text>
+<text x="380" y="168" fill="#1e3a8a">mismo cargo?</text>
+<rect x="510" y="80" width="220" height="100" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="620" y="118" font-weight="bold" fill="#1e3a8a">3. Tarifa</text>
+<text x="620" y="146" fill="#1e3a8a">¿el cargo está</text>
+<text x="620" y="168" fill="#1e3a8a">en el contrato?</text>
+<rect x="750" y="80" width="220" height="100" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="860" y="118" font-weight="bold" fill="#1e3a8a">4. Mis registros</text>
+<text x="860" y="146" fill="#1e3a8a">¿falta algo que</text>
+<text x="860" y="168" fill="#1e3a8a">yo anoté?</text>
+<rect x="30" y="210" width="220" height="130" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="140" y="244" font-weight="bold" fill="#7f1d1d">Atrapa</text>
+<text x="140" y="274" fill="#0f172a">salto de saldo</text>
+<text x="140" y="298" fill="#0f172a">de 25,00</text>
+<text x="140" y="322" fill="#0f172a">sin movimiento</text>
+<rect x="270" y="210" width="220" height="130" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="380" y="244" font-weight="bold" fill="#7f1d1d">Atrapa</text>
+<text x="380" y="274" fill="#0f172a">cargo de luz de</text>
+<text x="380" y="298" fill="#0f172a">35,41 cobrado</text>
+<text x="380" y="322" fill="#0f172a">dos veces</text>
+<rect x="510" y="210" width="220" height="130" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="620" y="244" font-weight="bold" fill="#7f1d1d">Atrapa</text>
+<text x="620" y="274" fill="#0f172a">comisión de 3,00</text>
+<text x="620" y="298" fill="#0f172a">que no figura en</text>
+<text x="620" y="322" fill="#0f172a">la tarifa</text>
+<rect x="750" y="210" width="220" height="130" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="860" y="244" font-weight="bold" fill="#7f1d1d">Atrapa</text>
+<text x="860" y="274" fill="#0f172a">depósito de 150,00</text>
+<text x="860" y="298" fill="#0f172a">anotado y ausente</text>
+<text x="860" y="322" fill="#0f172a">del estado</text>
+</g>
+<rect x="30" y="370" width="940" height="150" rx="12" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="408" font-size="20" text-anchor="middle" fill="#0f172a" font-weight="bold">Si hay demasiadas líneas: muestrear</text>
+<text x="500" y="442" font-size="18" text-anchor="middle" fill="#0f172a">Revisar todo es lo ideal; cuando no se puede, se revisa una muestra elegida al azar.</text>
+<text x="500" y="470" font-size="18" text-anchor="middle" fill="#0f172a">Una muestra sin hallazgos no prueba que no haya errores: solo baja su cota probable.</text>
+<text x="500" y="498" font-size="18" text-anchor="middle" fill="#0f172a">Total en cuestión en el ejemplo: 213,41 unidades monetarias.</text>
+</svg>

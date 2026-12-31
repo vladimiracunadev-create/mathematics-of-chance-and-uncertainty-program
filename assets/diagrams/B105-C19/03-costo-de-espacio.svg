@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Bytes por transacción según el esquema de firma</title>
+<desc>Barras horizontales: curva elíptica de 256 bits, 97 bytes por transacción y 10.309 transacciones por megabyte; ML-DSA-44, 3.732 bytes y 267 transacciones, 38,5 veces más; SLH-DSA-128s, 7.888 bytes y 126 transacciones, 81,3 veces más.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Lo que cuesta, en espacio, firmar con otro esquema</text>
+<text x="500" y="66" font-size="16" text-anchor="middle" fill="#475569">Firma más clave pública por transacción, en bytes (tamaños recordados de la literatura)</text>
+<text x="40" y="150" font-size="18" fill="#0f172a">Curva elíptica 256 bits</text>
+<rect x="40" y="165" width="9" height="56" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="62" y="200" font-size="18" fill="#0f172a">97 B | 10.309 por MB | 1,0 veces</text>
+<text x="40" y="270" font-size="18" fill="#0f172a">ML-DSA-44</text>
+<rect x="40" y="285" width="373" height="56" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="425" y="320" font-size="18" fill="#0f172a">3.732 B | 267 por MB | 38,5 veces</text>
+<text x="40" y="390" font-size="18" fill="#0f172a">SLH-DSA-128s</text>
+<rect x="40" y="405" width="789" height="56" fill="#fecaca" stroke="#334155" stroke-width="1"/>
+<text x="60" y="440" font-size="18" fill="#0f172a">7.888 B | 126 por MB | 81,3 veces</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Más seguridad frente a un atacante cuántico se paga con más datos por operación.</text>
+</svg>

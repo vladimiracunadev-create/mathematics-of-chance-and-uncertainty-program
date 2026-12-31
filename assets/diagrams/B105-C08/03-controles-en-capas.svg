@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que un dispositivo manipulado pase todos los controles</title>
+<desc>Barras decrecientes: sin controles 1,0; tras el sello 0,6; tras la firma del firmware 0,18; tras la dirección en pantalla 0,036; tras la transacción de prueba 0,018. Valores ficticios que suponen controles independientes.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="500" y="38" font-size="24" font-weight="bold">Cada control independiente multiplica el riesgo restante</text>
+<line x1="90" y1="400" x2="940" y2="400" stroke="#334155" stroke-width="3"/>
+<line x1="90" y1="80" x2="90" y2="400" stroke="#334155" stroke-width="3"/>
+<text x="60" y="88">1,0</text><text x="60" y="248">0,5</text><text x="60" y="404">0</text>
+<rect x="130" y="80" width="110" height="320" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<rect x="290" y="208" width="110" height="192" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<rect x="450" y="342" width="110" height="58" fill="#bef264" stroke="#334155" stroke-width="2"/>
+<rect x="610" y="388" width="110" height="12" fill="#86efac" stroke="#334155" stroke-width="2"/>
+<rect x="770" y="394" width="110" height="6" fill="#4ade80" stroke="#334155" stroke-width="2"/>
+<text x="185" y="70" font-weight="bold">1,000</text>
+<text x="345" y="198" font-weight="bold">0,600</text>
+<text x="505" y="332" font-weight="bold">0,180</text>
+<text x="665" y="378" font-weight="bold">0,036</text>
+<text x="825" y="384" font-weight="bold">0,018</text>
+<text x="185" y="428">Sin control</text>
+<text x="345" y="428">Sello</text>
+<text x="505" y="428">Firma del firmware</text>
+<text x="665" y="428">Dirección en pantalla</text>
+<text x="825" y="428">Prueba pequeña</text>
+<rect x="40" y="450" width="920" height="90" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="482">Detección supuesta: sello 40 %, firma 70 %, pantalla 80 %, prueba 50 %. Son cifras ficticias.</text>
+<text x="500" y="512">El producto solo vale si los controles son independientes: si fallan juntos, la barra no baja así.</text>
+</g>
+</svg>

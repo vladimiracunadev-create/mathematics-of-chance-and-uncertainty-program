@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Cascada de pagos en la liquidación de una entidad ficticia</title>
+  <desc id="d1">Los activos recuperables de 70 unidades se reparten por orden de prioridad: 30 a los depósitos garantizados, 40 de 50 a los depósitos no garantizados y 0 de 20 a otros acreedores.</desc>
+  <rect width="1000" height="560" fill="#f7f9fc"/>
+  <text x="500" y="40" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1b2a41">Cascada de pagos en una liquidación (caso ficticio)</text>
+  <text x="500" y="68" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#4a5a70">Los activos alcanzan para 70 unidades; las deudas suman 100</text>
+  <g font-family="sans-serif" font-size="16" text-anchor="middle" fill="#1b2a41">
+    <text x="170" y="115" font-weight="bold">Activos recuperables</text>
+    <rect x="80" y="130" width="180" height="350" fill="#dbe8ff" stroke="#2f5da8" stroke-width="2"/>
+    <text x="170" y="315" font-size="22" font-weight="bold">70</text>
+    <text x="170" y="342">unidades</text>
+    <text x="660" y="115" font-weight="bold">Deudas por orden de prioridad</text>
+    <rect x="450" y="130" width="420" height="105" fill="#e3f5e6" stroke="#2e7d4f" stroke-width="2"/>
+    <text x="660" y="170" font-weight="bold">1.º Depósitos garantizados: 30</text>
+    <text x="660" y="198">se pagan 30 (100 %)</text>
+    <rect x="450" y="235" width="420" height="175" fill="#fff0d6" stroke="#b9770e" stroke-width="2"/>
+    <rect x="450" y="235" width="336" height="175" fill="#ffd89b" stroke="#b9770e" stroke-width="2"/>
+    <text x="618" y="310" font-weight="bold">2.º No garantizados: 50</text>
+    <text x="618" y="338">se pagan 40 (80 %)</text>
+    <rect x="450" y="410" width="420" height="70" fill="#f9dede" stroke="#b03a3a" stroke-width="2"/>
+    <text x="660" y="440" font-weight="bold">3.º Otros acreedores: 20</text>
+    <text x="660" y="464">se pagan 0 (0 %)</text>
+  </g>
+  <g stroke="#1b2a41" stroke-width="2.5" fill="none"><path d="M260 300 L440 300"/></g>
+  <polygon points="440,292 454,300 440,308" fill="#1b2a41"/>
+  <text x="350" y="285" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#1b2a41">se reparte</text>
+  <text x="500" y="525" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5a70">Cifras inventadas para razonar; el orden real depende de la ley de cada país y de la fecha</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Detección de errores de digitación con una suma simple y con el algoritmo de Luhn</title>
+<desc>Cuatro barras horizontales sobre números sintéticos de ocho dígitos. Sustituciones de un dígito: la suma simple detecta 100 por ciento y Luhn 100 por ciento. Trasposiciones de dígitos vecinos distintos: la suma simple detecta 0 por ciento y Luhn 97,60 por ciento. Escala de 6 píxeles por punto porcentual.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un dígito verificador detecta errores, según su diseño</text>
+<text x="500" y="76" font-size="18" text-anchor="middle" fill="#334155">Modelo didáctico con 2000 números sintéticos de ocho dígitos</text>
+<g font-size="17" fill="#0f172a">
+<text x="40" y="160">Sustitución, suma simple</text>
+<rect x="320" y="132" width="600" height="40" fill="#2563eb"/>
+<text x="930" y="160" font-size="14">100 %</text>
+<text x="40" y="250">Sustitución, Luhn</text>
+<rect x="320" y="222" width="600" height="40" fill="#16a34a"/>
+<text x="930" y="250" font-size="14">100 %</text>
+<text x="40" y="340">Trasposición, suma simple</text>
+<rect x="320" y="312" width="3" height="40" fill="#dc2626"/>
+<text x="332" y="340" font-size="16">0,00 %: no detecta ninguna</text>
+<text x="40" y="430">Trasposición, Luhn</text>
+<rect x="320" y="402" width="586" height="40" fill="#16a34a"/>
+<text x="500" y="430" font-size="16" fill="#ffffff">97,60 %: falla en el par 0-9</text>
+</g>
+<line x1="320" y1="110" x2="320" y2="470" stroke="#475569" stroke-width="2"/>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Detectar un error de tipeo no es detectar un engaño: el número puede ser válido y ajeno.</text>
+<text x="500" y="536" font-size="16" text-anchor="middle" fill="#334155">Escala: 6 px por punto porcentual</text>
+</svg>

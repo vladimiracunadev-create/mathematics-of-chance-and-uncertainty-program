@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Pérdida crediticia esperada y cola de pérdidas</title>
+<desc>A la izquierda, tres cajas multiplican probabilidad de impago, pérdida dado el impago y exposición para dar la pérdida esperada de 12 unidades en un bono de 1000. A la derecha, barras comparan una cartera de 100 bonos con impagos independientes y con un factor común: la media es casi igual, 1196 y 1204, pero el percentil 99 sube de 3600 a 6600.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Pérdida esperada y pérdida en la cola no son lo mismo</text>
+<rect x="30" y="80" width="140" height="110" rx="10" fill="#e8f1ff" stroke="#1f6feb" stroke-width="2"/>
+<text x="100" y="116" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f6feb">PD</text>
+<text x="100" y="142" font-size="15" text-anchor="middle" fill="#222">probabilidad</text>
+<text x="100" y="162" font-size="15" text-anchor="middle" fill="#222">de impago</text>
+<text x="100" y="182" font-size="15" text-anchor="middle" fill="#222">ej. 2 %</text>
+<text x="190" y="142" font-size="26" font-weight="bold" text-anchor="middle" fill="#555">x</text>
+<rect x="210" y="80" width="140" height="110" rx="10" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="280" y="116" font-size="18" font-weight="bold" text-anchor="middle" fill="#b45f06">LGD</text>
+<text x="280" y="142" font-size="15" text-anchor="middle" fill="#222">pérdida si</text>
+<text x="280" y="162" font-size="15" text-anchor="middle" fill="#222">hay impago</text>
+<text x="280" y="182" font-size="15" text-anchor="middle" fill="#222">ej. 60 %</text>
+<text x="370" y="142" font-size="26" font-weight="bold" text-anchor="middle" fill="#555">x</text>
+<rect x="390" y="80" width="140" height="110" rx="10" fill="#e9f7ee" stroke="#2e8b57" stroke-width="2"/>
+<text x="460" y="116" font-size="18" font-weight="bold" text-anchor="middle" fill="#2e8b57">EAD</text>
+<text x="460" y="142" font-size="15" text-anchor="middle" fill="#222">exposición</text>
+<text x="460" y="162" font-size="15" text-anchor="middle" fill="#222">al impago</text>
+<text x="460" y="182" font-size="15" text-anchor="middle" fill="#222">ej. 1000</text>
+<rect x="30" y="230" width="500" height="90" rx="10" fill="#1f2a44"/>
+<text x="280" y="268" font-size="20" font-weight="bold" text-anchor="middle" fill="#ffffff">Pérdida esperada = 12 por bono</text>
+<text x="280" y="298" font-size="16" text-anchor="middle" fill="#ffffff">0,02 x 0,60 x 1000, un promedio, no un peor caso</text>
+<rect x="30" y="350" width="500" height="170" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+<text x="280" y="382" font-size="17" font-weight="bold" text-anchor="middle" fill="#c0392b">Lo que el promedio esconde</text>
+<text x="280" y="414" font-size="15" text-anchor="middle" fill="#222">Con 100 bonos, la pérdida media es casi igual</text>
+<text x="280" y="438" font-size="15" text-anchor="middle" fill="#222">con o sin factor común. Cambia la cola:</text>
+<text x="280" y="462" font-size="15" text-anchor="middle" fill="#222">los impagos llegan juntos en los años malos.</text>
+<text x="280" y="496" font-size="15" text-anchor="middle" fill="#555">Cifras de 20.000 escenarios sintéticos</text>
+<line x1="600" y1="470" x2="960" y2="470" stroke="#555" stroke-width="2"/>
+<rect x="620" y="422" width="50" height="48" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1"/>
+<rect x="676" y="422" width="50" height="48" fill="#fbbf24" stroke="#92400e" stroke-width="1"/>
+<rect x="760" y="326" width="50" height="144" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1"/>
+<rect x="816" y="206" width="50" height="264" fill="#fbbf24" stroke="#92400e" stroke-width="1"/>
+<text x="645" y="412" font-size="14" text-anchor="middle" fill="#222">1196</text>
+<text x="701" y="412" font-size="14" text-anchor="middle" fill="#222">1204</text>
+<text x="785" y="316" font-size="14" text-anchor="middle" fill="#222">3600</text>
+<text x="841" y="196" font-size="14" text-anchor="middle" fill="#222">6600</text>
+<text x="675" y="494" font-size="15" text-anchor="middle" fill="#222">media</text>
+<text x="813" y="494" font-size="15" text-anchor="middle" fill="#222">percentil 99</text>
+<rect x="590" y="90" width="20" height="16" fill="#60a5fa" stroke="#1e3a8a" stroke-width="1"/>
+<text x="620" y="104" font-size="15" fill="#222">Impagos independientes</text>
+<rect x="590" y="118" width="20" height="16" fill="#fbbf24" stroke="#92400e" stroke-width="1"/>
+<text x="620" y="132" font-size="15" fill="#222">Con factor común de crisis</text>
+</svg>

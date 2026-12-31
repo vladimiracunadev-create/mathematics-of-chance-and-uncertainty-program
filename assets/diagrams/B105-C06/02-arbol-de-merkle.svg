@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Árbol de Merkle de ocho clientes y prueba de inclusión de c3</title>
+<desc>Árbol de tres niveles sobre ocho hojas, de c1 a c8, con la raíz arriba. Se resalta el camino de c3: su hoja, el hermano c4, el nodo de c1 y c2, y el nodo de c5 a c8.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Prueba de inclusión de c3 en tres pasos</text>
+<line x1="500" y1="110" x2="270" y2="190" stroke="#334155" stroke-width="2"/>
+<line x1="500" y1="110" x2="730" y2="190" stroke="#334155" stroke-width="2"/>
+<line x1="270" y1="220" x2="145" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="270" y1="220" x2="395" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="730" y1="220" x2="605" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="730" y1="220" x2="855" y2="290" stroke="#334155" stroke-width="2"/>
+<line x1="145" y1="320" x2="82" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="145" y1="320" x2="207" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="395" y1="320" x2="332" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="395" y1="320" x2="457" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="605" y1="320" x2="542" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="605" y1="320" x2="667" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="855" y1="320" x2="792" y2="380" stroke="#334155" stroke-width="2"/>
+<line x1="855" y1="320" x2="917" y2="380" stroke="#334155" stroke-width="2"/>
+<rect x="400" y="62" width="200" height="48" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+<text x="500" y="93" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Raíz publicada</text>
+<rect x="170" y="190" width="200" height="40" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<text x="270" y="216" font-size="15" text-anchor="middle" fill="#0f172a">hash(c1…c4)</text>
+<rect x="630" y="190" width="200" height="40" fill="#86efac" stroke="#334155" stroke-width="3"/>
+<text x="730" y="216" font-size="15" text-anchor="middle" fill="#0f172a">hash(c5…c8): hermano</text>
+<rect x="55" y="290" width="180" height="40" fill="#86efac" stroke="#334155" stroke-width="3"/>
+<text x="145" y="316" font-size="15" text-anchor="middle" fill="#0f172a">hash(c1,c2): hermano</text>
+<rect x="305" y="290" width="180" height="40" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<text x="395" y="316" font-size="15" text-anchor="middle" fill="#0f172a">hash(c3,c4)</text>
+<rect x="515" y="290" width="180" height="40" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="605" y="316" font-size="15" text-anchor="middle" fill="#0f172a">hash(c5,c6)</text>
+<rect x="765" y="290" width="180" height="40" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="855" y="316" font-size="15" text-anchor="middle" fill="#0f172a">hash(c7,c8)</text>
+<rect x="37" y="380" width="90" height="50" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="82" y="402" font-size="15" text-anchor="middle" fill="#0f172a">c1</text><text x="82" y="422" font-size="14" text-anchor="middle" fill="#0f172a">120</text>
+<rect x="162" y="380" width="90" height="50" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="207" y="402" font-size="15" text-anchor="middle" fill="#0f172a">c2</text><text x="207" y="422" font-size="14" text-anchor="middle" fill="#0f172a">75</text>
+<rect x="287" y="380" width="90" height="50" fill="#fde68a" stroke="#334155" stroke-width="3"/>
+<text x="332" y="402" font-size="15" text-anchor="middle" fill="#0f172a">c3</text><text x="332" y="422" font-size="14" text-anchor="middle" fill="#0f172a">300</text>
+<rect x="412" y="380" width="90" height="50" fill="#86efac" stroke="#334155" stroke-width="3"/>
+<text x="457" y="402" font-size="15" text-anchor="middle" fill="#0f172a">c4</text><text x="457" y="422" font-size="14" text-anchor="middle" fill="#0f172a">50</text>
+<rect x="497" y="380" width="90" height="50" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="542" y="402" font-size="15" text-anchor="middle" fill="#0f172a">c5</text><text x="542" y="422" font-size="14" text-anchor="middle" fill="#0f172a">410</text>
+<rect x="622" y="380" width="90" height="50" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="667" y="402" font-size="15" text-anchor="middle" fill="#0f172a">c6</text><text x="667" y="422" font-size="14" text-anchor="middle" fill="#0f172a">95</text>
+<rect x="747" y="380" width="90" height="50" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="792" y="402" font-size="15" text-anchor="middle" fill="#0f172a">c7</text><text x="792" y="422" font-size="14" text-anchor="middle" fill="#0f172a">220</text>
+<rect x="872" y="380" width="90" height="50" fill="#ffffff" stroke="#334155" stroke-width="1"/>
+<text x="917" y="402" font-size="15" text-anchor="middle" fill="#0f172a">c8</text><text x="917" y="422" font-size="14" text-anchor="middle" fill="#0f172a">130</text>
+<rect x="30" y="460" width="940" height="85" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="492" font-size="16" text-anchor="middle" fill="#0f172a">Amarillo: lo que c3 calcula. Verde: los tres hermanos que recibe (c4, hash de c1 y c2, hash de c5 a c8).</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Si el resultado coincide con la raíz publicada, el saldo de c3 está incluido tal como se declaró.</text>
+</svg>

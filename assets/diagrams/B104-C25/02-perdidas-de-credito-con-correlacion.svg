@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pérdidas de una cartera de 200 préstamos con y sin correlación</title>
+<desc>Tres grupos de barras. Pérdida media: 2,40 sin correlación y 2,30 con correlación 0,2. Percentil 99: 5,40 y 15,00. Máxima: 7,20 y 48,00. La correlación casi no cambia la media pero multiplica por casi tres el percentil 99 y por más de seis la máxima.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La correlación engorda la cola, no la media</text>
+<line x1="80" y1="480" x2="920" y2="480" stroke="#334155" stroke-width="3"/>
+<g stroke="#334155" stroke-width="2">
+<rect x="165" y="460" width="80" height="20" fill="#93c5fd"/><rect x="255" y="461" width="80" height="19" fill="#dc2626"/>
+<rect x="415" y="435" width="80" height="45" fill="#93c5fd"/><rect x="505" y="355" width="80" height="125" fill="#dc2626"/>
+<rect x="665" y="420" width="80" height="60" fill="#93c5fd"/><rect x="755" y="80" width="80" height="400" fill="#dc2626"/>
+</g>
+<g font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">
+<text x="205" y="450">2,40</text><text x="295" y="451">2,30</text>
+<text x="455" y="425">5,40</text><text x="545" y="345">15,00</text>
+<text x="705" y="410">7,20</text><text x="795" y="70">48,00</text>
+</g>
+<g font-size="18" text-anchor="middle" fill="#0f172a">
+<text x="250" y="510">Pérdida media</text><text x="500" y="510">Percentil 99</text><text x="750" y="510">Máxima</text>
+</g>
+<rect x="80" y="528" width="18" height="18" fill="#93c5fd" stroke="#334155" stroke-width="2"/>
+<text x="106" y="543" font-size="16" fill="#0f172a">Sin correlación</text>
+<rect x="260" y="528" width="18" height="18" fill="#dc2626" stroke="#334155" stroke-width="2"/>
+<text x="286" y="543" font-size="16" fill="#0f172a">Correlación 0,2</text>
+<text x="920" y="543" font-size="16" text-anchor="end" fill="#334155">PD 2 %, pérdida dado el incumplimiento 60 %</text>
+</svg>

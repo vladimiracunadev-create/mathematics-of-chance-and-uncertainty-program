@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Relación exacta entre tasa nominal, inflación y rendimiento real</title>
+<desc>Esquema de la relación de Fisher: un monto de 100 crece con la tasa nominal a 106, los precios suben 4 por ciento, y el poder adquisitivo crece 1,9231 por ciento, no 2 por ciento.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" font-weight="bold" fill="#0f172a">Fisher: (1 + nominal) = (1 + real) x (1 + inflación)</text>
+<rect x="60" y="90" width="240" height="110" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="180" y="130" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">Hoy</text>
+<text x="180" y="160" font-size="16" text-anchor="middle" fill="#0f172a">100 unidades</text>
+<text x="180" y="184" font-size="16" text-anchor="middle" fill="#0f172a">canasta cuesta 100</text>
+<rect x="380" y="90" width="240" height="110" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="130" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">En un año</text>
+<text x="500" y="160" font-size="16" text-anchor="middle" fill="#0f172a">106 unidades (n = 6 %)</text>
+<text x="500" y="184" font-size="16" text-anchor="middle" fill="#0f172a">canasta cuesta 104</text>
+<rect x="700" y="90" width="240" height="110" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="820" y="130" font-size="18" text-anchor="middle" font-weight="bold" fill="#0f172a">En canastas</text>
+<text x="820" y="160" font-size="16" text-anchor="middle" fill="#0f172a">106 / 104 = 1,019231</text>
+<text x="820" y="184" font-size="16" text-anchor="middle" fill="#0f172a">real = 1,9231 %</text>
+<line x1="300" y1="145" x2="378" y2="145" stroke="#334155" stroke-width="3"/>
+<line x1="620" y1="145" x2="698" y2="145" stroke="#334155" stroke-width="3"/>
+<text x="340" y="135" font-size="14" text-anchor="middle" fill="#475569">x 1,06</text>
+<text x="660" y="135" font-size="14" text-anchor="middle" fill="#475569">÷ 1,04</text>
+<text x="500" y="260" font-size="20" text-anchor="middle" font-weight="bold" fill="#0f172a">Aproximar con n - π da 2 %; el error es 0,0769 puntos</text>
+<rect x="60" y="300" width="880" height="200" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+<text x="90" y="340" font-size="16" fill="#0f172a">n = 6 %, π = 4 %: exacto 1,9231 %, aproximado 2,0000 %</text>
+<text x="90" y="375" font-size="16" fill="#0f172a">n = 3 %, π = 8 %: exacto -4,6296 %, aproximado -5,0000 %</text>
+<text x="90" y="410" font-size="16" fill="#0f172a">n = 0 %, π = -2 %: exacto 2,0408 %, aproximado 2,0000 %</text>
+<text x="90" y="445" font-size="16" fill="#0f172a">n = 30 %, π = 25 %: exacto 4,0000 %, aproximado 5,0000 %</text>
+<text x="90" y="480" font-size="16" fill="#475569">El error crece con la inflación; con tasas altas conviene la fórmula exacta.</text>
+</svg>

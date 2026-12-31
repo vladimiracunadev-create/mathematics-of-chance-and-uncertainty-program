@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Alertas por cada 10000 pagos y fracción que corresponde a fraude real según la prevalencia</title>
+<desc>Tres barras apiladas, una por prevalencia de fraude. Con 0,1 por ciento hay 308,7 alertas, de ellas 9 reales. Con 0,5 por ciento hay 343,5 alertas, 45 reales. Con 2 por ciento hay 474,0 alertas, 180 reales. Sensibilidad de 90 por ciento y 3 por ciento de falsas alarmas. Escala de 1,4 píxeles por alerta.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cuando el fraude es raro, casi todas las alertas son falsas</text>
+<text x="500" y="76" font-size="18" text-anchor="middle" fill="#334155">Alertas por cada 10000 pagos; sensibilidad 90 %, falsas alarmas 3 %</text>
+<g font-size="17" fill="#0f172a">
+<text x="40" y="160">Fraude 0,1 %</text>
+<rect x="250" y="130" width="13" height="46" fill="#dc2626"/>
+<rect x="263" y="130" width="419" height="46" fill="#94a3b8"/>
+<text x="690" y="152" font-size="16">308,7 alertas</text>
+<text x="690" y="172" font-size="16">9 reales (2,9 %)</text>
+<text x="40" y="270">Fraude 0,5 %</text>
+<rect x="250" y="240" width="63" height="46" fill="#dc2626"/>
+<rect x="313" y="240" width="418" height="46" fill="#94a3b8"/>
+<text x="739" y="262" font-size="16">343,5 alertas</text>
+<text x="739" y="282" font-size="16">45 reales (13,1 %)</text>
+<text x="40" y="380">Fraude 2 %</text>
+<rect x="250" y="350" width="252" height="46" fill="#dc2626"/>
+<rect x="502" y="350" width="412" height="46" fill="#94a3b8"/>
+<text x="260" y="378" font-size="16" fill="#ffffff">180 reales (38,0 %)</text>
+<text x="640" y="378" font-size="16" fill="#0f172a">474,0 alertas</text>
+</g>
+<rect x="250" y="440" width="20" height="20" fill="#dc2626"/><text x="278" y="457" font-size="17" fill="#0f172a">alerta sobre fraude real</text>
+<rect x="520" y="440" width="20" height="20" fill="#94a3b8"/><text x="548" y="457" font-size="17" fill="#0f172a">falsa alarma</text>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Un sistema útil no es el que alerta más, sino el que alerta mejor.</text>
+</svg>

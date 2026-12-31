@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Qué pasa con la copia cuando el bloqueo pierde valor</title>
+<desc>Un puente ficticio bloquea 1.000 u en una red y emite 1.000 u de copia en otra. Tras perder 30 por ciento de lo bloqueado quedan 700 u, un respaldo de 0,7 por unidad emitida. Con una fila de diez titulares de 100 u, los siete primeros cobran 100 u y los tres últimos 0 u; con un reparto proporcional cada uno cobra 70 u.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="500" y="38" font-size="24" font-weight="bold">La copia vale lo que vale el bloqueo que la respalda</text>
+<rect x="30" y="70" width="270" height="130" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="165" y="102" font-weight="bold">Red de origen</text><text x="165" y="130">bloqueado: 1.000 u</text><text x="165" y="158">tras la pérdida: 700 u</text>
+<rect x="365" y="70" width="270" height="130" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="102" font-weight="bold">Puente</text><text x="500" y="130">custodia, contrato</text><text x="500" y="158">y validadores</text>
+<rect x="700" y="70" width="270" height="130" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="835" y="102" font-weight="bold">Red de destino</text><text x="835" y="130">emitido: 1.000 u de copia</text><text x="835" y="158">respaldo: 0,7 por unidad</text>
+<path d="M300 135 H365 M635 135 H700" stroke="#334155" stroke-width="3" fill="none"/>
+<text x="500" y="240" font-size="18" font-weight="bold">Diez titulares con 100 u de copia cada uno</text>
+<g stroke="#334155" stroke-width="2">
+<rect x="45" y="260" width="82" height="50" fill="#86efac"/><rect x="135" y="260" width="82" height="50" fill="#86efac"/><rect x="225" y="260" width="82" height="50" fill="#86efac"/><rect x="315" y="260" width="82" height="50" fill="#86efac"/><rect x="405" y="260" width="82" height="50" fill="#86efac"/><rect x="495" y="260" width="82" height="50" fill="#86efac"/><rect x="585" y="260" width="82" height="50" fill="#86efac"/>
+<rect x="675" y="260" width="82" height="50" fill="#fca5a5"/><rect x="765" y="260" width="82" height="50" fill="#fca5a5"/><rect x="855" y="260" width="82" height="50" fill="#fca5a5"/>
+</g>
+<text x="86" y="290" font-size="15">1: 100</text><text x="176" y="290" font-size="15">2: 100</text><text x="266" y="290" font-size="15">3: 100</text><text x="356" y="290" font-size="15">4: 100</text><text x="446" y="290" font-size="15">5: 100</text><text x="536" y="290" font-size="15">6: 100</text><text x="626" y="290" font-size="15">7: 100</text>
+<text x="716" y="290" font-size="15">8: 0</text><text x="806" y="290" font-size="15">9: 0</text><text x="896" y="290" font-size="15">10: 0</text>
+<text x="500" y="340" font-weight="bold">Canje por orden de llegada: los primeros cobran todo y los últimos nada</text>
+<rect x="150" y="362" width="700" height="46" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="392" font-weight="bold">Canje proporcional: cada titular cobra 70 u de 100</text>
+<rect x="30" y="430" width="940" height="105" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="462">Perder 30 % de lo bloqueado deja la copia con un respaldo de 0,7 por unidad.</text>
+<text x="500" y="490">Si se canjea por orden de llegada aparece la carrera por salir primero, como en una corrida bancaria.</text>
+<text x="500" y="518">Cifras ficticias; en un caso real, las reglas de canje dependen del diseño y del contrato.</text>
+</g>
+</svg>

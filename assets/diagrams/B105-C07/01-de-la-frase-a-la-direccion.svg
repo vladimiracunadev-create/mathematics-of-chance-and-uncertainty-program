@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>De la frase de recuperación a la dirección</title>
+<desc>Cinco cajas en cadena: frase de recuperación, semilla, clave privada, clave pública y dirección. Flechas hacia la derecha en un solo sentido. Debajo, una banda indica que el camino inverso no es viable y qué se puede compartir.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cada paso solo funciona en un sentido</text>
+<rect x="15" y="90" width="170" height="120" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="100" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Frase de</text>
+<text x="100" y="158" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">recuperación</text>
+<text x="100" y="188" font-size="15" text-anchor="middle" fill="#0f172a">12 o 24 palabras</text>
+<rect x="215" y="90" width="170" height="120" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="300" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Semilla</text>
+<text x="300" y="170" font-size="15" text-anchor="middle" fill="#0f172a">número de origen</text>
+<rect x="415" y="90" width="170" height="120" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="500" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Clave privada</text>
+<text x="500" y="165" font-size="15" text-anchor="middle" fill="#0f172a">autoriza movimientos</text>
+<text x="500" y="187" font-size="15" text-anchor="middle" fill="#0f172a">(firma)</text>
+<rect x="615" y="90" width="170" height="120" fill="#fef9c3" stroke="#334155" stroke-width="2"/>
+<text x="700" y="135" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Clave pública</text>
+<text x="700" y="165" font-size="15" text-anchor="middle" fill="#0f172a">verifica firmas</text>
+<rect x="815" y="90" width="170" height="120" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="900" y="140" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Dirección</text>
+<text x="900" y="170" font-size="15" text-anchor="middle" fill="#0f172a">sirve para recibir</text>
+<path d="M187 150 L213 150" stroke="#334155" stroke-width="4"/>
+<path d="M387 150 L413 150" stroke="#334155" stroke-width="4"/>
+<path d="M587 150 L613 150" stroke="#334155" stroke-width="4"/>
+<path d="M787 150 L813 150" stroke="#334155" stroke-width="4"/>
+<text x="500" y="260" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Más secreto a la izquierda, más público a la derecha</text>
+<line x1="880" y1="300" x2="120" y2="300" stroke="#dc2626" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="500" y="335" font-size="17" text-anchor="middle" fill="#dc2626" font-weight="bold">Camino inverso: no es viable en la práctica</text>
+<rect x="30" y="375" width="450" height="160" fill="#fef2f2" stroke="#334155" stroke-width="2"/>
+<text x="255" y="408" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Nunca se comparte</text>
+<text x="255" y="442" font-size="16" text-anchor="middle" fill="#0f172a">La frase y la clave privada.</text>
+<text x="255" y="468" font-size="16" text-anchor="middle" fill="#0f172a">Quien las tiene mueve el activo</text>
+<text x="255" y="494" font-size="16" text-anchor="middle" fill="#0f172a">desde cualquier dispositivo.</text>
+<rect x="520" y="375" width="450" height="160" fill="#f0fdf4" stroke="#334155" stroke-width="2"/>
+<text x="745" y="408" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Se puede mostrar</text>
+<text x="745" y="442" font-size="16" text-anchor="middle" fill="#0f172a">La dirección, para recibir.</text>
+<text x="745" y="468" font-size="16" text-anchor="middle" fill="#0f172a">No da control sobre el activo,</text>
+<text x="745" y="494" font-size="16" text-anchor="middle" fill="#0f172a">aunque la operación es pública.</text>
+</svg>

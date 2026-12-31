@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Pérdida de una conversión de ida y vuelta y costo de fraccionar un envío</title>
+<desc>Arriba, la pérdida al convertir y reconvertir 1000 unidades con spread por tramo de 0,5, 1,5 y 2,5 por ciento: 1,00, 2,98 y 4,94 por ciento. Abajo, enviar 2000 en un solo envío cuesta 27,9 dólares equivalentes y en diez envíos de 200 cuesta 45,76.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Dos pérdidas que se acumulan sin avisar</text>
+<text x="40" y="84" font-size="19" fill="#1e3a8a" font-weight="bold">Convertir y reconvertir 1000 (100 px por punto porcentual)</text>
+<g font-size="17" fill="#0f172a">
+<text x="40" y="132">spread 0,5 % por tramo</text><rect x="300" y="110" width="100" height="30" fill="#16a34a"/><text x="410" y="132" font-size="16">pierde 1,00 %, vuelven 990,03</text>
+<text x="40" y="180">spread 1,5 % por tramo</text><rect x="300" y="158" width="298" height="30" fill="#f59e0b"/><text x="608" y="180" font-size="16">pierde 2,98 %, vuelven 970,23</text>
+<text x="40" y="228">spread 2,5 % por tramo</text><rect x="300" y="206" width="494" height="30" fill="#dc2626"/><text x="312" y="228" font-size="16" fill="#ffffff">pierde 4,94 %, vuelven 950,62</text>
+</g>
+<line x1="300" y1="96" x2="300" y2="244" stroke="#475569" stroke-width="2"/>
+<text x="40" y="320" font-size="19" fill="#1e3a8a" font-weight="bold">Enviar 2000 con la fintech ficticia (10 px por USD de costo)</text>
+<g font-size="17" fill="#0f172a">
+<text x="40" y="368">un envío de 2000</text><rect x="300" y="346" width="279" height="30" fill="#2563eb"/><text x="590" y="368" font-size="16">27,90 USD</text>
+<text x="40" y="416">diez envíos de 200</text><rect x="300" y="394" width="458" height="30" fill="#dc2626"/><text x="768" y="416" font-size="16">45,76 USD</text>
+</g>
+<line x1="300" y1="330" x2="300" y2="436" stroke="#475569" stroke-width="2"/>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a">El cargo fijo se paga por envío: fraccionar lo multiplica.</text>
+<text x="500" y="518" font-size="18" text-anchor="middle" fill="#0f172a">Convertir y volver a convertir paga el margen dos veces.</text>
+</svg>

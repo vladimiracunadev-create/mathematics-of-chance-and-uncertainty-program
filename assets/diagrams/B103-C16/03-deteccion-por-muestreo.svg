@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="t3 d3">
+  <title id="t3">Probabilidad de detectar errores al revisar una muestra</title>
+  <desc id="d3">Cinco barras con la probabilidad de encontrar al menos un movimiento erróneo: 19,1 % con 2 errores entre 100 y muestra de 10; 51,2 % con muestra de 30; 41,6 % con 5 errores y muestra de 10; 34,5 % con 4 errores entre 400 y muestra de 40; 68,5 % con muestra de 100.</desc>
+  <rect width="1000" height="560" fill="#f7f9fc"/>
+  <text x="500" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1b2a41">Revisar una muestra no basta si es pequeña</text>
+  <line x1="110" y1="420" x2="940" y2="420" stroke="#1b2a41" stroke-width="2"/>
+  <line x1="110" y1="80" x2="110" y2="420" stroke="#1b2a41" stroke-width="2"/>
+  <g font-family="sans-serif" font-size="14" fill="#1b2a41" text-anchor="end">
+    <text x="102" y="425">0 %</text><text x="102" y="340">25 %</text><text x="102" y="255">50 %</text><text x="102" y="170">75 %</text>
+  </g>
+  <g stroke="#c9d1de" stroke-width="1"><line x1="110" y1="335" x2="940" y2="335"/><line x1="110" y1="250" x2="940" y2="250"/><line x1="110" y1="165" x2="940" y2="165"/></g>
+  <g font-family="sans-serif" font-size="14" fill="#1b2a41" text-anchor="middle">
+    <rect x="150" y="355" width="90" height="65" fill="#2f5da8"/><text x="195" y="347">19,1 %</text><text x="195" y="445">N 100, 2 errores</text><text x="195" y="465">muestra 10</text>
+    <rect x="300" y="246" width="90" height="174" fill="#2f5da8"/><text x="345" y="238">51,2 %</text><text x="345" y="445">N 100, 2 errores</text><text x="345" y="465">muestra 30</text>
+    <rect x="450" y="279" width="90" height="141" fill="#2e7d4f"/><text x="495" y="271">41,6 %</text><text x="495" y="445">N 100, 5 errores</text><text x="495" y="465">muestra 10</text>
+    <rect x="600" y="303" width="90" height="117" fill="#b9770e"/><text x="645" y="295">34,5 %</text><text x="645" y="445">N 400, 4 errores</text><text x="645" y="465">muestra 40</text>
+    <rect x="750" y="187" width="90" height="233" fill="#b9770e"/><text x="795" y="179">68,5 %</text><text x="795" y="445">N 400, 4 errores</text><text x="795" y="465">muestra 100</text>
+  </g>
+  <text x="500" y="520" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4a5a70">Muestreo sin reemplazo; valores calculados con la fórmula hipergeométrica del laboratorio</text>
+</svg>

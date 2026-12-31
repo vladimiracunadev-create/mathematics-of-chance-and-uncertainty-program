@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Desviación de una cartera de igual peso según el número de activos y la correlación</title>
+<desc>Tres curvas de la desviación de una cartera de N activos con desviación individual de 20 por ciento y correlación común de 0, 0,3 y 0,6, con N en escala logarítmica de 1 a 1000. Con correlación cero la desviación cae hasta 0,6 por ciento a 1000 activos. Con 0,3 se estabiliza en 11,0 por ciento y con 0,6 en 15,5 por ciento: agregar activos deja de ayudar cuando domina el componente común.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Más activos ayudan hasta que domina lo que comparten</text>
+<text x="500" y="62" font-size="16" text-anchor="middle" fill="#555">Cada activo con desviación de 20 %, mismo peso y correlación común entre pares</text>
+<line x1="100" y1="470" x2="900" y2="470" stroke="#555" stroke-width="2"/>
+<line x1="100" y1="130" x2="100" y2="470" stroke="#555" stroke-width="2"/>
+<text x="92" y="154" font-size="15" text-anchor="end" fill="#222">20 %</text>
+<text x="92" y="314" font-size="15" text-anchor="end" fill="#222">10 %</text>
+<text x="92" y="474" font-size="15" text-anchor="end" fill="#222">0 %</text>
+<line x1="100" y1="310" x2="900" y2="310" stroke="#e2e8f0" stroke-width="1"/>
+<text x="100" y="494" font-size="15" text-anchor="middle" fill="#222">1</text>
+<text x="360" y="494" font-size="15" text-anchor="middle" fill="#222">10</text>
+<text x="620" y="494" font-size="15" text-anchor="middle" fill="#222">100</text>
+<text x="880" y="494" font-size="15" text-anchor="middle" fill="#222">1000</text>
+<text x="500" y="524" font-size="16" text-anchor="middle" fill="#222">Número de activos N (escala logarítmica)</text>
+<polyline points="100,150 178,244 282,327 360,369 484,412 620,438 880,460" fill="none" stroke="#2e8b57" stroke-width="4"/>
+<polyline points="100,150 178,212 282,258 360,275 484,288 620,293 880,295" fill="none" stroke="#1f6feb" stroke-width="4"/>
+<polyline points="100,150 178,184 282,206 360,214 484,219 620,221 880,222" fill="none" stroke="#c0392b" stroke-width="4"/>
+<text x="890" y="226" font-size="15" text-anchor="start" fill="#c0392b">15,5 %</text>
+<text x="890" y="299" font-size="15" text-anchor="start" fill="#1f6feb">11,0 %</text>
+<text x="890" y="464" font-size="15" text-anchor="start" fill="#2e8b57">0,6 %</text>
+<rect x="520" y="76" width="300" height="104" rx="10" fill="#ffffff" stroke="#1f2a44" stroke-width="2"/>
+<line x1="538" y1="102" x2="580" y2="102" stroke="#2e8b57" stroke-width="4"/>
+<text x="590" y="108" font-size="16" fill="#222">Correlación 0</text>
+<line x1="538" y1="128" x2="580" y2="128" stroke="#1f6feb" stroke-width="4"/>
+<text x="590" y="134" font-size="16" fill="#222">Correlación 0,3</text>
+<line x1="538" y1="154" x2="580" y2="154" stroke="#c0392b" stroke-width="4"/>
+<text x="590" y="160" font-size="16" fill="#222">Correlación 0,6</text>
+</svg>

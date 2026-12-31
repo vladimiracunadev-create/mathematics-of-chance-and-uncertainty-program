@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de que un defecto siga presente tras varias auditorías</title>
+<desc>Tres curvas con q igual a 0,5 por auditoría. Sin punto ciego: 0,50, 0,25, 0,125 y 0,0625 tras 1 a 4 auditorías. Con 10 por ciento de defectos que ninguna auditoría detecta: 0,55, 0,325, 0,2125 y 0,1562. Con 30 por ciento: 0,65, 0,475, 0,3875 y 0,3438.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Más auditorías ayudan, pero el punto ciego no baja</text>
+<text x="500" y="68" font-size="15" text-anchor="middle" fill="#475569">Cada auditoría encuentra un defecto detectable con probabilidad 0,5; f es la fracción que ninguna encuentra</text>
+<line x1="110" y1="100" x2="110" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="440" x2="800" y2="440" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="140" x2="800" y2="140" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="110" y1="290" x2="800" y2="290" stroke="#cbd5e1" stroke-width="1"/>
+<text x="100" y="145" font-size="14" text-anchor="end" fill="#0f172a">1,0</text>
+<text x="100" y="295" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="100" y="445" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="200" y="465" font-size="15" text-anchor="middle" fill="#0f172a">1 auditoría</text>
+<text x="360" y="465" font-size="15" text-anchor="middle" fill="#0f172a">2</text>
+<text x="520" y="465" font-size="15" text-anchor="middle" fill="#0f172a">3</text>
+<text x="680" y="465" font-size="15" text-anchor="middle" fill="#0f172a">4</text>
+<polyline points="200,290 360,365 520,402 680,421" fill="none" stroke="#16a34a" stroke-width="4"/>
+<polyline points="200,275 360,342 520,376 680,393" fill="none" stroke="#f59e0b" stroke-width="4"/>
+<polyline points="200,245 360,298 520,324 680,337" fill="none" stroke="#dc2626" stroke-width="4"/>
+<circle cx="200" cy="290" r="6" fill="#16a34a"/>
+<circle cx="360" cy="365" r="6" fill="#16a34a"/>
+<circle cx="520" cy="402" r="6" fill="#16a34a"/>
+<circle cx="680" cy="421" r="6" fill="#16a34a"/>
+<circle cx="200" cy="275" r="6" fill="#f59e0b"/>
+<circle cx="360" cy="342" r="6" fill="#f59e0b"/>
+<circle cx="520" cy="376" r="6" fill="#f59e0b"/>
+<circle cx="680" cy="393" r="6" fill="#f59e0b"/>
+<circle cx="200" cy="245" r="6" fill="#dc2626"/>
+<circle cx="360" cy="298" r="6" fill="#dc2626"/>
+<circle cx="520" cy="324" r="6" fill="#dc2626"/>
+<circle cx="680" cy="337" r="6" fill="#dc2626"/>
+<text x="815" y="425" font-size="15" fill="#16a34a" font-weight="bold">f = 0: 0,0625</text>
+<text x="815" y="397" font-size="15" fill="#b45309" font-weight="bold">f = 0,1: 0,1562</text>
+<text x="815" y="342" font-size="15" fill="#dc2626" font-weight="bold">f = 0,3: 0,3438</text>
+<rect x="120" y="490" width="760" height="50" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<text x="500" y="513" font-size="15" text-anchor="middle" fill="#0f172a">Fórmula usada: probabilidad residual = f + (1 - f) por (1 - q) elevado al número de auditorías.</text>
+<text x="500" y="531" font-size="14" text-anchor="middle" fill="#475569">Una auditoría reduce el riesgo; no lo elimina ni demuestra que el contrato esté libre de defectos.</text>
+</svg>

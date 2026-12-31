@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Saldo acumulado con el registro completo y con una compra faltante</title>
+<desc>Dos filas de saldos acumulados tras cada movimiento. Con el registro completo: 2,0000; 3,0000; 1,5000; 3,5000; 3,4998; 1,4998; 0,4998. Sin la compra del 15 de febrero: 2,0000; 2,0000; 0,5000; 2,5000; 2,4998; 0,4998; menos 0,5002, un saldo imposible.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un registro incompleto se delata con saldos imposibles</text>
+<text x="40" y="112" font-size="16" fill="#0f172a">Movimiento</text>
+<text x="170" y="112" font-size="16" text-anchor="middle" fill="#0f172a">10 ene</text>
+<text x="300" y="112" font-size="16" text-anchor="middle" fill="#0f172a">15 feb</text>
+<text x="430" y="112" font-size="16" text-anchor="middle" fill="#0f172a">20 mar</text>
+<text x="560" y="112" font-size="16" text-anchor="middle" fill="#0f172a">5 jun</text>
+<text x="690" y="112" font-size="16" text-anchor="middle" fill="#0f172a">1 ago</text>
+<text x="820" y="112" font-size="16" text-anchor="middle" fill="#0f172a">12 sep</text>
+<text x="950" y="112" font-size="16" text-anchor="middle" fill="#0f172a">30 nov</text>
+<text x="40" y="200" font-size="18" fill="#0f172a" font-weight="bold">Registro completo</text>
+<rect x="110" y="215" width="120" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="170" y="252" font-size="18" text-anchor="middle" fill="#0f172a">2,0000</text>
+<rect x="240" y="215" width="120" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="300" y="252" font-size="18" text-anchor="middle" fill="#0f172a">3,0000</text>
+<rect x="370" y="215" width="120" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="430" y="252" font-size="18" text-anchor="middle" fill="#0f172a">1,5000</text>
+<rect x="500" y="215" width="120" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="560" y="252" font-size="18" text-anchor="middle" fill="#0f172a">3,5000</text>
+<rect x="630" y="215" width="120" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="690" y="252" font-size="18" text-anchor="middle" fill="#0f172a">3,4998</text>
+<rect x="760" y="215" width="120" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="820" y="252" font-size="18" text-anchor="middle" fill="#0f172a">1,4998</text>
+<rect x="890" y="215" width="100" height="60" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="940" y="252" font-size="18" text-anchor="middle" fill="#0f172a">0,4998</text>
+<text x="40" y="340" font-size="18" fill="#0f172a" font-weight="bold">Falta la compra del 15 feb</text>
+<rect x="110" y="355" width="120" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="1"/>
+<text x="170" y="392" font-size="18" text-anchor="middle" fill="#0f172a">2,0000</text>
+<rect x="240" y="355" width="120" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="300" y="392" font-size="18" text-anchor="middle" fill="#0f172a">sin fila</text>
+<rect x="370" y="355" width="120" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="1"/>
+<text x="430" y="392" font-size="18" text-anchor="middle" fill="#0f172a">0,5000</text>
+<rect x="500" y="355" width="120" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="1"/>
+<text x="560" y="392" font-size="18" text-anchor="middle" fill="#0f172a">2,5000</text>
+<rect x="630" y="355" width="120" height="60" fill="#e2e8f0" stroke="#334155" stroke-width="1"/>
+<text x="690" y="392" font-size="18" text-anchor="middle" fill="#0f172a">2,4998</text>
+<rect x="760" y="355" width="120" height="60" fill="#fde68a" stroke="#334155" stroke-width="1"/>
+<text x="820" y="392" font-size="18" text-anchor="middle" fill="#0f172a">0,4998</text>
+<rect x="890" y="355" width="100" height="60" fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+<text x="940" y="392" font-size="18" text-anchor="middle" fill="#0f172a">-0,5002</text>
+<text x="940" y="445" font-size="16" text-anchor="middle" fill="#dc2626">imposible</text>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#475569">El saldo negativo del 30 nov no dice cuál fila falta: dice que alguna falta.</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#475569">Saldo observado en la billetera: 0,4998, igual al del registro completo.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un precio leído de una reserva pequeña puede moverse con una compra</title>
+<desc>Reserva ficticia con 1.000 tokens y 100.000 u, producto constante, precio puntual 100. Comprar 100 tokens lleva el precio a 123,5 con un costo de 11.111 u; comprar 250, a 177,8 con 33.333 u; comprar 500, a 400,0 con 100.000 u. Con el precio en 400, diez tokens reales de 1.000 u respaldarían 3.200 u.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="500" y="38" font-size="24" font-weight="bold">Un dato falso produce una decisión falsa, aunque el contrato sea correcto</text>
+<rect x="30" y="70" width="250" height="200" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="155" y="102" font-weight="bold">Reserva inicial</text><text x="155" y="136">1.000 tokens</text><text x="155" y="164">100.000 u</text><text x="155" y="206" font-weight="bold">precio puntual 100</text><text x="155" y="240" font-size="15">producto x por y constante</text>
+<rect x="320" y="70" width="200" height="200" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="420" y="102" font-weight="bold">Compra de 100</text><text x="420" y="140">precio 123,5</text><text x="420" y="172">costo 11.111 u</text>
+<rect x="540" y="70" width="200" height="200" fill="#fdba74" stroke="#334155" stroke-width="2"/>
+<text x="640" y="102" font-weight="bold">Compra de 250</text><text x="640" y="140">precio 177,8</text><text x="640" y="172">costo 33.333 u</text>
+<rect x="760" y="70" width="210" height="200" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="865" y="102" font-weight="bold">Compra de 500</text><text x="865" y="140">precio 400,0</text><text x="865" y="172">costo 100.000 u</text>
+<path d="M280 170 H320 M520 170 H540 M740 170 H760" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="150" y="295" width="700" height="80" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="500" y="327" font-weight="bold">Si un préstamo lee ese precio, 10 tokens reales de 1.000 u</text>
+<text x="500" y="355" font-weight="bold">parecerían respaldar 3.200 u de deuda</text>
+<rect x="30" y="400" width="940" height="135" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="432">El precio de una reserva pequeña mide lo que cuesta mover esa reserva, no lo que vale el activo.</text>
+<text x="500" y="460">Una defensa es promediar en el tiempo o usar varias fuentes, que cuestan más de manipular.</text>
+<text x="500" y="488">Ninguna defensa elimina el riesgo: depende de quién publica el dato y de cuánto vale atacarlo.</text>
+<text x="500" y="516">Es un modelo ficticio para entender el principio, no una guía de ataque ni un caso real.</text>
+</g>
+</svg>

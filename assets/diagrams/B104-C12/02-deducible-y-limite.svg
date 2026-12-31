@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="sans-serif">
+<title>Pago del asegurador y parte retenida con deducible y límite</title>
+<desc>Gráfico del pago del asegurador según la pérdida, de 0 a 200.000, con deducible de 5.000 y límite de 100.000. El pago es cero hasta 5.000, crece una a una hasta 100.000 cuando la pérdida llega a 105.000 y luego queda plano. La parte retenida por el asegurado es la pérdida hasta 5.000, queda en 5.000 hasta 105.000 y vuelve a crecer después.</desc>
+<rect width="1000" height="560" fill="#f7f9fc"/>
+<text x="500" y="36" font-size="22" font-weight="bold" text-anchor="middle" fill="#1f2a44">Deducible y límite reparten la pérdida entre las dos partes</text>
+<line x1="100" y1="470" x2="480" y2="470" stroke="#555" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="470" stroke="#555" stroke-width="2"/>
+<text x="290" y="520" font-size="16" text-anchor="middle" fill="#222">Pérdida del siniestro (0 a 200.000)</text>
+<text x="92" y="476" font-size="15" text-anchor="end" fill="#222">0</text>
+<text x="92" y="294" font-size="15" text-anchor="end" fill="#222">100.000</text>
+<text x="92" y="114" font-size="15" text-anchor="end" fill="#222">200.000</text>
+<text x="109" y="494" font-size="15" text-anchor="middle" fill="#222">5.000</text>
+<text x="289" y="494" font-size="15" text-anchor="middle" fill="#222">105.000</text>
+<text x="460" y="494" font-size="15" text-anchor="middle" fill="#222">200.000</text>
+<line x1="100" y1="290" x2="480" y2="290" stroke="#e2e8f0" stroke-width="1"/>
+<polyline points="100,470 109,470 289,290 460,290" fill="none" stroke="#1f6feb" stroke-width="4"/>
+<polyline points="100,470 109,461 289,461 460,290" fill="none" stroke="#c0392b" stroke-width="4" stroke-dasharray="10 6"/>
+<circle cx="109" cy="470" r="5" fill="#1f6feb"/>
+<circle cx="289" cy="290" r="5" fill="#1f6feb"/>
+<rect x="520" y="110" width="450" height="130" rx="10" fill="#ffffff" stroke="#1f2a44" stroke-width="2"/>
+<line x1="538" y1="140" x2="580" y2="140" stroke="#1f6feb" stroke-width="4"/>
+<text x="590" y="146" font-size="16" fill="#222">Paga el asegurador</text>
+<line x1="538" y1="176" x2="580" y2="176" stroke="#c0392b" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="590" y="182" font-size="16" fill="#222">Retiene el asegurado (sin prima)</text>
+<text x="745" y="214" font-size="15" text-anchor="middle" fill="#555">Escala igual en ambos ejes</text>
+<rect x="520" y="270" width="450" height="200" rx="10" fill="#fff4e0" stroke="#b45f06" stroke-width="2"/>
+<text x="745" y="300" font-size="17" font-weight="bold" text-anchor="middle" fill="#b45f06">Qué compra cada pieza</text>
+<text x="745" y="330" font-size="15" text-anchor="middle" fill="#222">Deducible 5.000: elimina muchos siniestros</text>
+<text x="745" y="352" font-size="15" text-anchor="middle" fill="#222">pequeños y baja la prima de 884 a 624.</text>
+<text x="745" y="384" font-size="15" text-anchor="middle" fill="#222">Límite 100.000: cuando la pérdida lo supera,</text>
+<text x="745" y="406" font-size="15" text-anchor="middle" fill="#222">el asegurado vuelve a cargar con el exceso;</text>
+<text x="745" y="428" font-size="15" text-anchor="middle" fill="#222">la prima baja a 500,5, pero el peor año</text>
+<text x="745" y="450" font-size="15" text-anchor="middle" fill="#222">pasa de 884 a 100.500.</text>
+</svg>

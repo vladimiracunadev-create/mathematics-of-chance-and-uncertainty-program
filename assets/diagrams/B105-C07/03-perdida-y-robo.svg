@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de pérdida y de robo según el esquema de respaldo</title>
+<desc>Barras horizontales para cinco esquemas. Pérdida: 0,10 una copia; 0,01 dos copias; 0,001 tres copias; 0,028 reparto 2 de 3; 0,00856 reparto 3 de 5. Robo: 0,02; 0,0396; 0,0588; 0,00118; 0,00008.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="36" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Copiar reduce la pérdida y aumenta el robo</text>
+<text x="500" y="62" font-size="15" text-anchor="middle" fill="#475569">Probabilidades por periodo con p = 10 % y q = 2 % (valores ficticios)</text>
+<line x1="270" y1="80" x2="270" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="260" y="130" font-size="16" text-anchor="end" fill="#0f172a">1 copia</text>
+<text x="260" y="205" font-size="16" text-anchor="end" fill="#0f172a">2 copias</text>
+<text x="260" y="280" font-size="16" text-anchor="end" fill="#0f172a">3 copias</text>
+<text x="260" y="355" font-size="16" text-anchor="end" fill="#0f172a">reparto 2 de 3</text>
+<text x="260" y="430" font-size="16" text-anchor="end" fill="#0f172a">reparto 3 de 5</text>
+<rect x="270" y="95" width="300" height="24" fill="#fca5a5" stroke="#334155" stroke-width="1"/>
+<text x="580" y="113" font-size="14" fill="#0f172a">pérdida 0,10</text>
+<rect x="270" y="121" width="60" height="24" fill="#93c5fd" stroke="#334155" stroke-width="1"/>
+<text x="340" y="139" font-size="14" fill="#0f172a">robo 0,02</text>
+<rect x="270" y="170" width="30" height="24" fill="#fca5a5" stroke="#334155" stroke-width="1"/>
+<text x="310" y="188" font-size="14" fill="#0f172a">pérdida 0,01</text>
+<rect x="270" y="196" width="119" height="24" fill="#93c5fd" stroke="#334155" stroke-width="1"/>
+<text x="399" y="214" font-size="14" fill="#0f172a">robo 0,0396</text>
+<rect x="270" y="245" width="3" height="24" fill="#fca5a5" stroke="#334155" stroke-width="1"/>
+<text x="283" y="263" font-size="14" fill="#0f172a">pérdida 0,001</text>
+<rect x="270" y="271" width="176" height="24" fill="#93c5fd" stroke="#334155" stroke-width="1"/>
+<text x="456" y="289" font-size="14" fill="#0f172a">robo 0,0588</text>
+<rect x="270" y="320" width="84" height="24" fill="#fca5a5" stroke="#334155" stroke-width="1"/>
+<text x="364" y="338" font-size="14" fill="#0f172a">pérdida 0,028</text>
+<rect x="270" y="346" width="4" height="24" fill="#93c5fd" stroke="#334155" stroke-width="1"/>
+<text x="284" y="364" font-size="14" fill="#0f172a">robo 0,00118</text>
+<rect x="270" y="395" width="26" height="24" fill="#fca5a5" stroke="#334155" stroke-width="1"/>
+<text x="306" y="413" font-size="14" fill="#0f172a">pérdida 0,00856</text>
+<rect x="270" y="421" width="2" height="24" fill="#93c5fd" stroke="#334155" stroke-width="1"/>
+<text x="282" y="439" font-size="14" fill="#0f172a">robo 0,00008</text>
+<rect x="640" y="130" width="22" height="18" fill="#fca5a5" stroke="#334155" stroke-width="1"/>
+<text x="670" y="145" font-size="15" fill="#0f172a">pérdida</text>
+<rect x="640" y="160" width="22" height="18" fill="#93c5fd" stroke="#334155" stroke-width="1"/>
+<text x="670" y="175" font-size="15" fill="#0f172a">robo</text>
+<rect x="30" y="470" width="940" height="75" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="500" font-size="16" text-anchor="middle" fill="#0f172a">Las copias completas bajan la pérdida pero suben el robo. Los repartos con umbral bajan ambos,</text>
+<text x="500" y="526" font-size="16" text-anchor="middle" fill="#0f172a">a costa de más complejidad: alguien debe saber recomponer el secreto el día que haga falta.</text>
+</svg>

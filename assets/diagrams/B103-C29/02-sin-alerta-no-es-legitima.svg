@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de fraude cuando no hay alerta, según la sensibilidad de las alertas</title>
+<desc>Barras horizontales con una probabilidad previa de fraude de cinco por ciento. Sin mirar alertas la probabilidad es 5,00 por ciento. Sin alerta y con alertas que detectan el 20 por ciento de los fraudes queda 4,04 por ciento; con 50 por ciento queda 2,56 por ciento; con 80 por ciento queda 1,04 por ciento. Ninguna llega a cero.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Sin alerta no significa sin riesgo</text>
+<text x="500" y="76" font-size="18" text-anchor="middle" fill="#334155">P(fraude) con probabilidad previa de 5 %, datos sintéticos</text>
+<g font-size="17" fill="#0f172a">
+<text x="40" y="160">Antes de mirar alertas</text>
+<rect x="330" y="132" width="600" height="40" fill="#94a3b8"/>
+<text x="936" y="160" font-size="16">5,00 %</text>
+<text x="40" y="250">Sin alerta, detectan 20 %</text>
+<rect x="330" y="222" width="485" height="40" fill="#dc2626"/>
+<text x="821" y="250" font-size="16">4,04 %</text>
+<text x="40" y="340">Sin alerta, detectan 50 %</text>
+<rect x="330" y="312" width="307" height="40" fill="#f59e0b"/>
+<text x="643" y="340" font-size="16">2,56 %</text>
+<text x="40" y="430">Sin alerta, detectan 80 %</text>
+<rect x="330" y="402" width="125" height="40" fill="#16a34a"/>
+<text x="461" y="430" font-size="16">1,04 %</text>
+</g>
+<line x1="330" y1="110" x2="330" y2="470" stroke="#475569" stroke-width="2"/>
+<text x="500" y="510" font-size="18" text-anchor="middle" fill="#0f172a">Cuanto menos detectan las alertas, menos informa su silencio.</text>
+<text x="500" y="538" font-size="18" text-anchor="middle" fill="#0f172a">Escala: 120 px equivalen a 1 punto porcentual.</text>
+</svg>

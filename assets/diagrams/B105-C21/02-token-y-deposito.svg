@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Depósito del banco y tokens en circulación a lo largo de cinco eventos</title>
+<desc>Tabla de cinco filas con el depósito, los tokens y la diferencia: tras depositar 500, 500 y 500 con diferencia 0; tras transferir 120 tokens, 500 y 500, diferencia 0; tras canjear 200, 300 y 300, diferencia 0; tras una emisión sin depósito de 50, depósito 300 y tokens 350, diferencia 50; tras quemar 50, 300 y 300, diferencia 0.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">El token vale mientras coincida con el depósito</text>
+<rect x="40" y="70" width="920" height="46" fill="#cbd5e1" stroke="#334155" stroke-width="1"/>
+<text x="60" y="100" font-size="18" fill="#0f172a" font-weight="bold">Evento</text>
+<text x="640" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Depósito</text>
+<text x="770" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Tokens</text>
+<text x="890" y="100" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Diferencia</text>
+<rect x="40" y="116" width="920" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="60" y="155" font-size="18" fill="#0f172a">1. Ana deposita 500; se emiten 500 tokens</text>
+<text x="640" y="155" font-size="18" text-anchor="middle" fill="#0f172a">500</text>
+<text x="770" y="155" font-size="18" text-anchor="middle" fill="#0f172a">500</text>
+<text x="890" y="155" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="40" y="180" width="920" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="60" y="219" font-size="18" fill="#0f172a">2. Ana transfiere 120 tokens a Beto</text>
+<text x="640" y="219" font-size="18" text-anchor="middle" fill="#0f172a">500</text>
+<text x="770" y="219" font-size="18" text-anchor="middle" fill="#0f172a">500</text>
+<text x="890" y="219" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="40" y="244" width="920" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="60" y="283" font-size="18" fill="#0f172a">3. Ana canjea 200 tokens; baja el depósito</text>
+<text x="640" y="283" font-size="18" text-anchor="middle" fill="#0f172a">300</text>
+<text x="770" y="283" font-size="18" text-anchor="middle" fill="#0f172a">300</text>
+<text x="890" y="283" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<rect x="40" y="308" width="920" height="64" fill="#fecaca" stroke="#dc2626" stroke-width="3"/>
+<text x="60" y="347" font-size="18" fill="#0f172a">4. Error: se emiten 50 tokens sin depósito</text>
+<text x="640" y="347" font-size="18" text-anchor="middle" fill="#0f172a">300</text>
+<text x="770" y="347" font-size="18" text-anchor="middle" fill="#0f172a">350</text>
+<text x="890" y="347" font-size="18" text-anchor="middle" fill="#dc2626" font-weight="bold">+50</text>
+<rect x="40" y="372" width="920" height="64" fill="#bbf7d0" stroke="#334155" stroke-width="1"/>
+<text x="60" y="411" font-size="18" fill="#0f172a">5. Se queman los 50 tokens sobrantes</text>
+<text x="640" y="411" font-size="18" text-anchor="middle" fill="#0f172a">300</text>
+<text x="770" y="411" font-size="18" text-anchor="middle" fill="#0f172a">300</text>
+<text x="890" y="411" font-size="18" text-anchor="middle" fill="#0f172a">0</text>
+<text x="500" y="480" font-size="18" text-anchor="middle" fill="#0f172a">Transferir tokens entre titulares no cambia el depósito total.</text>
+<text x="500" y="510" font-size="16" text-anchor="middle" fill="#475569">Emitir sin depósito rompe la equivalencia; la conciliación lo detecta.</text>
+</svg>

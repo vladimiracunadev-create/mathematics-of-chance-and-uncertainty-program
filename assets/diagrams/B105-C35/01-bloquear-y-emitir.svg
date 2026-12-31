@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Puente de bloquear y emitir entre dos redes</title>
+<desc>A la izquierda la red A, donde las unidades originales quedan bloqueadas como colateral en un contrato o custodia del puente. A la derecha la red B, donde se emiten unidades envueltas uno a uno. Entre ambas, los validadores atestiguan lo ocurrido. Debajo, la regla que debe cumplirse siempre y los tres puntos de falla: custodia, validadores y código.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Bloquear aquí, emitir allá: la regla que sostiene el puente</text>
+<rect x="40" y="80" width="300" height="190" rx="12" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="190" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Red A (origen)</text>
+<text x="190" y="150" font-size="15" text-anchor="middle" fill="#0f172a">El usuario envía 100 u</text>
+<text x="190" y="176" font-size="15" text-anchor="middle" fill="#0f172a">a la custodia del puente,</text>
+<text x="190" y="202" font-size="15" text-anchor="middle" fill="#0f172a">que las bloquea como</text>
+<text x="190" y="228" font-size="15" text-anchor="middle" fill="#0f172a">colateral</text>
+<rect x="660" y="80" width="300" height="190" rx="12" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="810" y="112" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Red B (destino)</text>
+<text x="810" y="150" font-size="15" text-anchor="middle" fill="#0f172a">Se emiten 100 u «envueltas»,</text>
+<text x="810" y="176" font-size="15" text-anchor="middle" fill="#0f172a">una por cada unidad</text>
+<text x="810" y="202" font-size="15" text-anchor="middle" fill="#0f172a">bloqueada, que el usuario</text>
+<text x="810" y="228" font-size="15" text-anchor="middle" fill="#0f172a">usa en esa red</text>
+<rect x="385" y="110" width="230" height="130" rx="12" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="500" y="142" font-size="17" text-anchor="middle" fill="#0f172a" font-weight="bold">Validadores</text>
+<text x="500" y="172" font-size="15" text-anchor="middle" fill="#0f172a">Atestiguan lo ocurrido</text>
+<text x="500" y="196" font-size="15" text-anchor="middle" fill="#0f172a">en cada red; se necesitan</text>
+<text x="500" y="220" font-size="15" text-anchor="middle" fill="#0f172a">m de n para actuar</text>
+<line x1="340" y1="175" x2="383" y2="175" stroke="#0f172a" stroke-width="3"/>
+<polygon points="383,175 372,169 372,181" fill="#0f172a"/>
+<line x1="617" y1="175" x2="658" y2="175" stroke="#0f172a" stroke-width="3"/>
+<polygon points="658,175 647,169 647,181" fill="#0f172a"/>
+<rect x="150" y="295" width="700" height="70" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="3"/>
+<text x="500" y="327" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Regla del puente: unidades emitidas ≤ unidades bloqueadas</text>
+<text x="500" y="352" font-size="15" text-anchor="middle" fill="#0f172a">Si se rompe, cada unidad envuelta vale menos que una original</text>
+<rect x="40" y="395" width="290" height="130" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="185" y="425" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Falla de custodia</text>
+<text x="185" y="453" font-size="15" text-anchor="middle" fill="#0f172a">Se roba o pierde el</text>
+<text x="185" y="477" font-size="15" text-anchor="middle" fill="#0f172a">colateral bloqueado en la</text>
+<text x="185" y="501" font-size="15" text-anchor="middle" fill="#0f172a">red A</text>
+<rect x="355" y="395" width="290" height="130" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="500" y="425" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Falla de validadores</text>
+<text x="500" y="453" font-size="15" text-anchor="middle" fill="#0f172a">m validadores comprometidos</text>
+<text x="500" y="477" font-size="15" text-anchor="middle" fill="#0f172a">pueden atestiguar emisiones</text>
+<text x="500" y="501" font-size="15" text-anchor="middle" fill="#0f172a">o liberaciones falsas</text>
+<rect x="670" y="395" width="290" height="130" rx="10" fill="#fecaca" stroke="#334155" stroke-width="2"/>
+<text x="815" y="425" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Falla de código</text>
+<text x="815" y="453" font-size="15" text-anchor="middle" fill="#0f172a">Un defecto en los contratos</text>
+<text x="815" y="477" font-size="15" text-anchor="middle" fill="#0f172a">permite emitir o liberar sin</text>
+<text x="815" y="501" font-size="15" text-anchor="middle" fill="#0f172a">el respaldo correspondiente</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Cociente rendimiento sobre riesgo real de distintas formas de elegir pesos</title>
+<desc>Cociente de Sharpe con los parámetros verdaderos: cartera óptima verdadera 0,438; pesos iguales 0,373; cartera optimizada con medias estimadas con ruido, en promedio 0,370; cartera de mínima varianza 0,347. La optimización con ruido resultó peor que pesos iguales en 140 de 300 repeticiones.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Optimizar con datos ruidosos no supera a repartir en partes iguales</text>
+<text x="500" y="68" font-size="16" text-anchor="middle" fill="#334155">Cociente rendimiento sobre riesgo evaluado con los parámetros verdaderos (cuatro activos sintéticos)</text>
+<line x1="330" y1="100" x2="330" y2="440" stroke="#334155" stroke-width="2"/>
+<text x="320" y="150" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">Óptimo verdadero</text>
+<rect x="330" y="120" width="463" height="46" fill="#a7f3d0" stroke="#334155" stroke-width="2"/>
+<text x="803" y="150" font-size="18" fill="#0f172a" font-weight="bold">0.438</text>
+<text x="320" y="230" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">Pesos iguales</text>
+<rect x="330" y="200" width="394" height="46" fill="#ddd6fe" stroke="#334155" stroke-width="2"/>
+<text x="734" y="230" font-size="18" fill="#0f172a" font-weight="bold">0.373</text>
+<text x="320" y="310" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">Optimizado con ruido (promedio)</text>
+<rect x="330" y="280" width="391" height="46" fill="#fecdd3" stroke="#334155" stroke-width="2"/>
+<text x="731" y="310" font-size="18" fill="#0f172a" font-weight="bold">0.370</text>
+<text x="320" y="390" font-size="16" text-anchor="end" fill="#0f172a" font-weight="bold">Mínima varianza</text>
+<rect x="330" y="360" width="366" height="46" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="706" y="390" font-size="18" fill="#0f172a" font-weight="bold">0.347</text>
+<text x="500" y="490" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">La optimización con ruido fue peor que pesos iguales en 140 de 300 repeticiones</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#334155">El óptimo verdadero no se conoce: es la referencia que ningún estimador alcanza</text>
+</svg>

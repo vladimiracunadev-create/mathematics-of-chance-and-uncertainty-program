@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recuperación esperada y peor caso de un saldo de 1000 según la estructura</title>
+<desc>Para cada una de tres estructuras, dos barras: la recuperación esperada y la del peor caso. A: 982 esperada, 400 en el peor caso. B: 995,5 esperada, 700 en el peor caso. C: 995,5 esperada, 850 en el peor caso. Datos sintéticos.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Casi igual en promedio, muy distinta en el peor caso</text>
+<text x="500" y="76" font-size="18" text-anchor="middle" fill="#334155">Saldo de 1000 u.m.; escala: 100 px por cada 200 u.m.</text>
+<g font-size="17" fill="#0f172a">
+<text x="40" y="150" font-weight="bold">A. Sin segregar</text>
+<rect x="260" y="118" width="491" height="30" fill="#2563eb"/>
+<text x="757" y="140" font-size="16">982 esperada</text>
+<rect x="260" y="154" width="200" height="30" fill="#dc2626"/>
+<text x="466" y="176" font-size="16">400 peor caso</text>
+<text x="40" y="290" font-weight="bold">B. Segregado</text>
+<rect x="260" y="258" width="498" height="30" fill="#2563eb"/>
+<text x="764" y="280" font-size="16">995,5 esperada</text>
+<rect x="260" y="294" width="350" height="30" fill="#f59e0b"/>
+<text x="616" y="316" font-size="16">700 peor caso</text>
+<text x="40" y="430" font-weight="bold">C. Banco con cobertura</text>
+<rect x="260" y="398" width="498" height="30" fill="#2563eb"/>
+<text x="764" y="420" font-size="16">995,5 esperada</text>
+<rect x="260" y="434" width="425" height="30" fill="#16a34a"/>
+<text x="691" y="456" font-size="16">850 peor caso</text>
+</g>
+<line x1="260" y1="100" x2="260" y2="480" stroke="#475569" stroke-width="2"/>
+<text x="500" y="520" font-size="18" text-anchor="middle" fill="#0f172a">El promedio esconde la cola: importa también lo que pasa si ocurre lo malo.</text>
+</svg>

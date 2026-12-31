@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Probabilidad de perder más de 10 por ciento del valor real según la volatilidad cambiaria</title>
+<desc>Con la mitad de la reserva en moneda extranjera, la probabilidad de que el valor real a cinco años sea menor que 90 es 0,017 con volatilidad cambiaria de 2 por ciento, 0,208 con 6 por ciento y 0,325 con 10 por ciento. Escala de 1400 píxeles por unidad de probabilidad.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="44" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">La moneda extranjera cubre o expone según su volatilidad</text>
+<text x="500" y="76" font-size="18" text-anchor="middle" fill="#334155">Mitad en A, mitad en B; P(valor real a 5 años menor que 90); 1400 px por unidad</text>
+<g font-size="17" fill="#0f172a">
+<text x="40" y="170">Volatilidad 2 %</text>
+<rect x="260" y="140" width="24" height="46" fill="#16a34a"/>
+<text x="292" y="170" font-size="16">0,017 · percentil 5: 91,2</text>
+<text x="40" y="290">Volatilidad 6 %</text>
+<rect x="260" y="260" width="291" height="46" fill="#f59e0b"/>
+<text x="559" y="290" font-size="16">0,208 · percentil 5: 85,0</text>
+<text x="40" y="410">Volatilidad 10 %</text>
+<rect x="260" y="380" width="455" height="46" fill="#dc2626"/>
+<text x="723" y="410" font-size="16">0,325 · percentil 5: 78,8</text>
+</g>
+<line x1="260" y1="110" x2="260" y2="450" stroke="#475569" stroke-width="2"/>
+<text x="500" y="500" font-size="18" text-anchor="middle" fill="#0f172a">Con poca volatilidad, la parte en B acompaña a la inflación y protege.</text>
+<text x="500" y="528" font-size="18" text-anchor="middle" fill="#0f172a">Con mucha, el ruido del tipo de cambio domina y la cola empeora.</text>
+</svg>

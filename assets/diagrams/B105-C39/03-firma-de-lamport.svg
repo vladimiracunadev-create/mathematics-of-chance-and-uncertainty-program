@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Firma de un solo uso de Lamport y pérdida de seguridad con la reutilización</title>
+<desc>A la izquierda, el esquema: clave privada de 256 parejas de secretos, clave pública con los hashes de cada secreto, y firma que revela un secreto por posición según los bits del hash del mensaje. A la derecha, la probabilidad de falsificar un mensaje nuevo tras 2, 4, 8 y 16 firmas observadas: casi cero, 0,00000007, 0,367 y 0,996.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="38" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Una clave, una firma</text>
+<rect x="30" y="70" width="440" height="95" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="250" y="102" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Clave privada</text>
+<text x="250" y="130" font-size="16" text-anchor="middle" fill="#0f172a">256 parejas de secretos aleatorios</text>
+<text x="250" y="152" font-size="16" text-anchor="middle" fill="#0f172a">(secreto 0, secreto 1), de 32 bytes cada uno</text>
+<line x1="250" y1="165" x2="250" y2="195" stroke="#334155" stroke-width="3"/>
+<text x="262" y="186" font-size="14" fill="#0f172a">hash de cada secreto</text>
+<rect x="30" y="195" width="440" height="95" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="250" y="227" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Clave pública: 16.384 bytes</text>
+<text x="250" y="255" font-size="16" text-anchor="middle" fill="#0f172a">512 hashes, uno por cada secreto</text>
+<text x="250" y="277" font-size="16" text-anchor="middle" fill="#0f172a">se publica; no revela los secretos</text>
+<rect x="30" y="320" width="440" height="95" fill="#fde68a" stroke="#334155" stroke-width="2"/>
+<text x="250" y="352" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Firma: 8.192 bytes</text>
+<text x="250" y="380" font-size="16" text-anchor="middle" fill="#0f172a">el bit i del hash del mensaje elige</text>
+<text x="250" y="402" font-size="16" text-anchor="middle" fill="#0f172a">cuál secreto de la pareja i se revela</text>
+<text x="250" y="450" font-size="16" text-anchor="middle" fill="#0f172a">Verificar: hashear cada secreto revelado</text>
+<text x="250" y="472" font-size="16" text-anchor="middle" fill="#0f172a">y comparar con la clave pública.</text>
+<line x1="500" y1="60" x2="500" y2="490" stroke="#cbd5e1" stroke-width="2"/>
+<text x="740" y="80" font-size="18" text-anchor="middle" fill="#0f172a" font-weight="bold">Probabilidad de falsificar tras k firmas</text>
+<line x1="560" y1="420" x2="960" y2="420" stroke="#334155" stroke-width="2"/>
+<line x1="560" y1="110" x2="560" y2="420" stroke="#334155" stroke-width="2"/>
+<text x="552" y="424" font-size="14" text-anchor="end" fill="#0f172a">0</text>
+<text x="552" y="270" font-size="14" text-anchor="end" fill="#0f172a">0,5</text>
+<text x="552" y="124" font-size="14" text-anchor="end" fill="#0f172a">1</text>
+<line x1="560" y1="265" x2="960" y2="265" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="560" y1="110" x2="960" y2="110" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="590" y="419" width="60" height="1" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="620" y="405" font-size="14" text-anchor="middle" fill="#0f172a">≈ 0</text>
+<text x="620" y="450" font-size="16" text-anchor="middle" fill="#0f172a">k = 2</text>
+<rect x="670" y="419" width="60" height="1" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="700" y="405" font-size="14" text-anchor="middle" fill="#0f172a">7·10⁻⁸</text>
+<text x="700" y="450" font-size="16" text-anchor="middle" fill="#0f172a">k = 4</text>
+<rect x="750" y="306" width="60" height="114" fill="#f59e0b" stroke="#334155" stroke-width="2"/>
+<text x="780" y="296" font-size="14" text-anchor="middle" fill="#0f172a">0,367</text>
+<text x="780" y="450" font-size="16" text-anchor="middle" fill="#0f172a">k = 8</text>
+<rect x="830" y="113" width="60" height="307" fill="#ef4444" stroke="#334155" stroke-width="2"/>
+<text x="860" y="103" font-size="14" text-anchor="middle" fill="#0f172a">0,996</text>
+<text x="860" y="450" font-size="16" text-anchor="middle" fill="#0f172a">k = 16</text>
+<text x="500" y="520" font-size="16" text-anchor="middle" fill="#0f172a">Fórmula: (1 − 2⁻ᵏ) elevado a 256. La seguridad colapsa de golpe, no poco a poco.</text>
+<text x="500" y="545" font-size="14" text-anchor="middle" fill="#475569">Maqueta educativa con datos ficticios; no usar para proteger nada real.</text>
+</svg>

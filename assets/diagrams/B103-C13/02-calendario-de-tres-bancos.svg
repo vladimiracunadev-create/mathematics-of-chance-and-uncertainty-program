@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Calendario de tres bancos con días no hábiles y los puntos de proceso de un pago</title>
+<desc>Una cuadrícula con tres filas, bancos A, C y B, y seis columnas de jueves 5 a martes 10 de marzo. Las celdas grises son días no hábiles: sábado y domingo en los tres, lunes 9 en A y viernes 6 en B. Un pago enviado el jueves a las 15 y 30 en A se procesa en A el jueves a las 16 y 30, en C el viernes a las 10 y en B el lunes a las 10. Dura 77 coma 5 horas.</desc>
+<defs>
+<marker id="p" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="40" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Un pago de jueves llega el lunes: 77,5 horas</text>
+<text x="225" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">jue 5</text>
+<text x="355" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">vie 6</text>
+<text x="485" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">sáb 7</text>
+<text x="615" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">dom 8</text>
+<text x="745" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">lun 9</text>
+<text x="875" y="92" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">mar 10</text>
+<text x="130" y="160" font-size="20" text-anchor="end" fill="#1e3a8a" font-weight="bold">Banco A</text>
+<text x="130" y="260" font-size="20" text-anchor="end" fill="#78350f" font-weight="bold">Banco C</text>
+<text x="130" y="360" font-size="20" text-anchor="end" fill="#4c1d95" font-weight="bold">Banco B</text>
+<rect x="160" y="110" width="780" height="80" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="160" y="210" width="780" height="80" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="160" y="310" width="780" height="80" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="420" y="110" width="260" height="80" fill="#cbd5e1"/>
+<rect x="680" y="110" width="130" height="80" fill="#fca5a5"/>
+<rect x="420" y="210" width="260" height="80" fill="#cbd5e1"/>
+<rect x="290" y="310" width="130" height="80" fill="#fca5a5"/>
+<rect x="420" y="310" width="260" height="80" fill="#cbd5e1"/>
+<text x="550" y="156" font-size="15" text-anchor="middle" fill="#334155">fin de semana</text>
+<text x="745" y="156" font-size="15" text-anchor="middle" fill="#7f1d1d">feriado</text>
+<text x="550" y="256" font-size="15" text-anchor="middle" fill="#334155">fin de semana</text>
+<text x="355" y="356" font-size="15" text-anchor="middle" fill="#7f1d1d">feriado</text>
+<text x="550" y="356" font-size="15" text-anchor="middle" fill="#334155">fin de semana</text>
+<line x1="160" y1="110" x2="160" y2="390" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="290" y1="110" x2="290" y2="390" stroke="#94a3b8" stroke-width="1"/>
+<line x1="420" y1="110" x2="420" y2="390" stroke="#94a3b8" stroke-width="1"/>
+<line x1="680" y1="110" x2="680" y2="390" stroke="#94a3b8" stroke-width="1"/>
+<line x1="810" y1="110" x2="810" y2="390" stroke="#94a3b8" stroke-width="1"/>
+<circle cx="250" cy="150" r="10" fill="#1d4ed8"/>
+<text x="250" y="130" font-size="16" text-anchor="middle" fill="#1e3a8a" font-weight="bold">jue 16:30</text>
+<circle cx="344" cy="250" r="10" fill="#b45309"/>
+<text x="344" y="232" font-size="16" text-anchor="middle" fill="#78350f" font-weight="bold">vie 10:00</text>
+<circle cx="734" cy="350" r="10" fill="#6d28d9"/>
+<text x="734" y="332" font-size="16" text-anchor="middle" fill="#4c1d95" font-weight="bold">lun 10:00</text>
+<line x1="262" y1="158" x2="334" y2="242" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="356" y1="258" x2="724" y2="342" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<rect x="60" y="425" width="880" height="105" rx="10" fill="#fff7ed" stroke="#9a3412" stroke-width="2"/>
+<text x="500" y="458" font-size="17" text-anchor="middle" fill="#7c2d12">Cada banco procesa en sus propios días hábiles y con su propia hora de corte.</text>
+<text x="500" y="486" font-size="17" text-anchor="middle" fill="#7c2d12">El feriado de B y el fin de semana empujan el último tramo al lunes,</text>
+<text x="500" y="512" font-size="17" text-anchor="middle" fill="#7c2d12">aunque el mensaje ya estaba en camino desde el jueves</text>
+</svg>

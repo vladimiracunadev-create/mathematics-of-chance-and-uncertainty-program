@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Un puente falla si falla cualquiera de sus partes</title>
+<desc>Cuatro componentes en serie con probabilidades anuales de falla ficticias: custodia 2 por ciento, contrato 3, validadores 2 y oráculo 1. La probabilidad de que falle alguno es 0,0777. Con cinco componentes de 2 por ciento sería 0,0961. Exigir más validadores baja la probabilidad de compromiso: 3 de 5, 1,158e-03; 5 de 8, 1,540e-05; 7 de 10, 8,198e-08; 13 de 19, 2,491e-13.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="500" y="38" font-size="24" font-weight="bold">En serie, los riesgos se suman casi por completo</text>
+<rect x="30" y="75" width="200" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="130" y="110" font-weight="bold">Custodia</text><text x="130" y="138">falla 2 %</text>
+<rect x="270" y="75" width="200" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="370" y="110" font-weight="bold">Contrato</text><text x="370" y="138">falla 3 %</text>
+<rect x="510" y="75" width="200" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="610" y="110" font-weight="bold">Validadores</text><text x="610" y="138">falla 2 %</text>
+<rect x="750" y="75" width="220" height="90" fill="#bae6fd" stroke="#334155" stroke-width="2"/><text x="860" y="110" font-weight="bold">Oráculo</text><text x="860" y="138">falla 1 %</text>
+<path d="M230 120 H270 M470 120 H510 M710 120 H750" stroke="#334155" stroke-width="3" fill="none"/>
+<rect x="150" y="190" width="700" height="55" fill="#fca5a5" stroke="#334155" stroke-width="2"/>
+<text x="500" y="224" font-weight="bold">Algún componente falla en el año: 0,0777 (con cinco de 2 %: 0,0961)</text>
+<text x="500" y="285" font-size="18" font-weight="bold">Validadores: cuántos deben comprometerse (cada uno con 5 %)</text>
+<g stroke="#334155" stroke-width="2" fill="#ffffff">
+<rect x="30" y="305" width="225" height="90"/><rect x="265" y="305" width="225" height="90"/><rect x="500" y="305" width="225" height="90"/><rect x="735" y="305" width="235" height="90"/>
+</g>
+<text x="142" y="338" font-weight="bold">3 de 5</text><text x="142" y="368">1,158e-03</text>
+<text x="377" y="338" font-weight="bold">5 de 8</text><text x="377" y="368">1,540e-05</text>
+<text x="612" y="338" font-weight="bold">7 de 10</text><text x="612" y="368">8,198e-08</text>
+<text x="852" y="338" font-weight="bold">13 de 19</text><text x="852" y="368">2,491e-13</text>
+<rect x="30" y="420" width="940" height="115" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="452">La probabilidad de compromiso baja mucho al exigir más validadores independientes.</text>
+<text x="500" y="480">Pero se supone independencia: si todos usan el mismo programa o el mismo proveedor, no se cumple.</text>
+<text x="500" y="508">Todas las probabilidades son ficticias; sirven para comparar estructuras, no para medir un puente real.</text>
+</g>
+</svg>

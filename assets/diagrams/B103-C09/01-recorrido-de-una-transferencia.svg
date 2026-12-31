@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Recorrido de una transferencia nacional con cuatro controles</title>
+<desc>Cinco etapas en fila: orden con cinco datos, validaciones automáticas, autorización, procesamiento en día hábil y comprobante. Debajo de cada etapa se indica qué puede fallar. Una franja inferior recuerda que ningún control cambia el monto ni el destino ya decididos.</desc>
+<defs>
+<marker id="p" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#334155"/></marker>
+</defs>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<text x="500" y="42" font-size="24" text-anchor="middle" fill="#0f172a" font-weight="bold">Cinco etapas entre «quiero pagar» y «quedó pagado»</text>
+<rect x="20" y="90" width="164" height="150" rx="10" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/>
+<text x="102" y="125" font-size="18" text-anchor="middle" fill="#1e3a8a" font-weight="bold">1. Orden</text>
+<text x="102" y="155" font-size="16" text-anchor="middle" fill="#1e3a8a">origen, destino,</text>
+<text x="102" y="180" font-size="16" text-anchor="middle" fill="#1e3a8a">monto, motivo,</text>
+<text x="102" y="205" font-size="16" text-anchor="middle" fill="#1e3a8a">fecha</text>
+<rect x="220" y="90" width="164" height="150" rx="10" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="302" y="125" font-size="18" text-anchor="middle" fill="#14532d" font-weight="bold">2. Validación</text>
+<text x="302" y="155" font-size="16" text-anchor="middle" fill="#14532d">dígito de control,</text>
+<text x="302" y="180" font-size="16" text-anchor="middle" fill="#14532d">saldo, límite,</text>
+<text x="302" y="205" font-size="16" text-anchor="middle" fill="#14532d">horario</text>
+<rect x="420" y="90" width="164" height="150" rx="10" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="502" y="125" font-size="18" text-anchor="middle" fill="#78350f" font-weight="bold">3. Autorización</text>
+<text x="502" y="155" font-size="16" text-anchor="middle" fill="#78350f">clave de un uso,</text>
+<text x="502" y="180" font-size="16" text-anchor="middle" fill="#78350f">segunda persona</text>
+<text x="502" y="205" font-size="16" text-anchor="middle" fill="#78350f">si el monto es alto</text>
+<rect x="620" y="90" width="164" height="150" rx="10" fill="#ede9fe" stroke="#5b21b6" stroke-width="2"/>
+<text x="702" y="125" font-size="18" text-anchor="middle" fill="#4c1d95" font-weight="bold">4. Proceso</text>
+<text x="702" y="155" font-size="16" text-anchor="middle" fill="#4c1d95">día hábil, hora</text>
+<text x="702" y="180" font-size="16" text-anchor="middle" fill="#4c1d95">de corte, cola de</text>
+<text x="702" y="205" font-size="16" text-anchor="middle" fill="#4c1d95">liquidación</text>
+<rect x="820" y="90" width="164" height="150" rx="10" fill="#fee2e2" stroke="#991b1b" stroke-width="2"/>
+<text x="902" y="125" font-size="18" text-anchor="middle" fill="#7f1d1d" font-weight="bold">5. Comprobante</text>
+<text x="902" y="155" font-size="16" text-anchor="middle" fill="#7f1d1d">número de</text>
+<text x="902" y="180" font-size="16" text-anchor="middle" fill="#7f1d1d">operación, hora,</text>
+<text x="902" y="205" font-size="16" text-anchor="middle" fill="#7f1d1d">monto, destino</text>
+<line x1="186" y1="165" x2="216" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="386" y1="165" x2="416" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="586" y1="165" x2="616" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<line x1="786" y1="165" x2="816" y2="165" stroke="#334155" stroke-width="3" marker-end="url(#p)"/>
+<text x="102" y="285" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué puede fallar</text>
+<text x="102" y="315" font-size="16" text-anchor="middle" fill="#0f172a">un dígito mal</text>
+<text x="102" y="340" font-size="16" text-anchor="middle" fill="#0f172a">escrito</text>
+<text x="302" y="285" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué puede fallar</text>
+<text x="302" y="315" font-size="16" text-anchor="middle" fill="#0f172a">monto sobre el</text>
+<text x="302" y="340" font-size="16" text-anchor="middle" fill="#0f172a">límite diario</text>
+<text x="502" y="285" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué puede fallar</text>
+<text x="502" y="315" font-size="16" text-anchor="middle" fill="#0f172a">aprobar sin</text>
+<text x="502" y="340" font-size="16" text-anchor="middle" fill="#0f172a">mirar el destino</text>
+<text x="702" y="285" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué puede fallar</text>
+<text x="702" y="315" font-size="16" text-anchor="middle" fill="#0f172a">orden tras la</text>
+<text x="702" y="340" font-size="16" text-anchor="middle" fill="#0f172a">hora de corte</text>
+<text x="902" y="285" font-size="16" text-anchor="middle" fill="#0f172a" font-weight="bold">Qué puede fallar</text>
+<text x="902" y="315" font-size="16" text-anchor="middle" fill="#0f172a">no guardarlo en</text>
+<text x="902" y="340" font-size="16" text-anchor="middle" fill="#0f172a">el archivo</text>
+<rect x="20" y="400" width="964" height="110" rx="10" fill="#fff7ed" stroke="#9a3412" stroke-width="2"/>
+<text x="502" y="440" font-size="18" text-anchor="middle" fill="#7c2d12">Los controles filtran errores y abusos, pero no corrigen una decisión equivocada:</text>
+<text x="502" y="470" font-size="18" text-anchor="middle" fill="#7c2d12">si el destino correcto era otro, la validación lo deja pasar igual</text>
+</svg>

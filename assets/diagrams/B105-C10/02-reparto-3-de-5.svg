@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="sans-serif">
+<title>Reparto de un secreto en cinco partes con umbral de tres</title>
+<desc>Un secreto ficticio se reparte en cinco partes. Con tres partes cualesquiera se recupera el secreto. Con dos partes, en un cuerpo de 101 elementos, los 101 secretos posibles son igualmente compatibles. Con 3 de 5 la pérdida es 1,158e-03 y la exposición 9,851e-06; con tres copias simples, 1,250e-04 y 2,970e-02.</desc>
+<rect width="1000" height="560" fill="#f8fafc"/>
+<g font-size="16" fill="#0f172a" text-anchor="middle">
+<text x="500" y="38" font-size="24" font-weight="bold">Repartir un secreto: tres partes lo recuperan, dos no dicen nada</text>
+<rect x="400" y="65" width="200" height="60" fill="#fca5a5" stroke="#334155" stroke-width="2"/><text x="500" y="92" font-weight="bold">Secreto ficticio</text><text x="500" y="113" font-size="15">solo existe en el reparto</text>
+<path d="M440 125 L130 190 M470 125 L315 190 M500 125 L500 190 M530 125 L685 190 M560 125 L870 190" stroke="#334155" stroke-width="2" fill="none"/>
+<g stroke="#334155" stroke-width="2">
+<rect x="50" y="190" width="160" height="70" fill="#fde68a"/><rect x="235" y="190" width="160" height="70" fill="#fde68a"/><rect x="420" y="190" width="160" height="70" fill="#fde68a"/><rect x="605" y="190" width="160" height="70" fill="#fde68a"/><rect x="790" y="190" width="160" height="70" fill="#fde68a"/>
+</g>
+<text x="130" y="220" font-weight="bold">Parte 1</text><text x="130" y="244" font-size="15">custodio A</text>
+<text x="315" y="220" font-weight="bold">Parte 2</text><text x="315" y="244" font-size="15">custodio B</text>
+<text x="500" y="220" font-weight="bold">Parte 3</text><text x="500" y="244" font-size="15">custodio C</text>
+<text x="685" y="220" font-weight="bold">Parte 4</text><text x="685" y="244" font-size="15">custodio D</text>
+<text x="870" y="220" font-weight="bold">Parte 5</text><text x="870" y="244" font-size="15">custodio E</text>
+<rect x="30" y="290" width="450" height="110" fill="#dcfce7" stroke="#334155" stroke-width="2"/>
+<text x="255" y="322" font-weight="bold">Tres partes cualesquiera</text><text x="255" y="350">recuperan el secreto exacto</text><text x="255" y="376" font-size="15">comprobado con dos grupos distintos</text>
+<rect x="520" y="290" width="450" height="110" fill="#fee2e2" stroke="#334155" stroke-width="2"/>
+<text x="745" y="322" font-weight="bold">Dos partes</text><text x="745" y="350">los 101 secretos posibles</text><text x="745" y="376" font-size="15">siguen siendo igual de compatibles</text>
+<rect x="30" y="420" width="940" height="120" fill="#ecfeff" stroke="#334155" stroke-width="2"/>
+<text x="500" y="452">3 de 5: pérdida 1,158e-03 y exposición 9,851e-06.</text>
+<text x="500" y="480">Tres copias simples: pérdida 1,250e-04 y exposición 2,970e-02.</text>
+<text x="500" y="508">Se pierde algo de continuidad y se gana unas tres mil veces menos exposición.</text>
+</g>
+</svg>
